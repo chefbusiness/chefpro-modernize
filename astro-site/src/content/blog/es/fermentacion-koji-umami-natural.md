@@ -17,41 +17,6 @@ wpId: 2728
 <p class="wp-block-paragraph">El <strong>koji</strong> es un hongo (Aspergillus oryzae) utilizado en Japón desde hace más de 2.000 años para fermentar alimentos. Es la base del sabor umami en la cocina japonesa y está revolucionando la gastronomía mundial.</p>
 
 
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					DESTACADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/Fermentaci%C3%B3n-Exploraci%C3%B3n-Profundidad-Conceptos-Fermentativos/dp/8484455645?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/71UqBVwYuLL._SL1500_.jpg" alt="El Arte De La Fermentación. Una Exploración En Profundidad De Los Conceptos Y Procesos Fermentativos De Todo El Mundo" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/Fermentaci%C3%B3n-Exploraci%C3%B3n-Profundidad-Conceptos-Fermentativos/dp/8484455645?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						El Arte De La Fermentación. Una Exploración En Profundidad De Los Conceptos Y Procesos Fermentativos De Todo El Mundo					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						32,30						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>El arte de la fermentación es la guía más completa y definitiva que se ha publicado hasta la fecha sobre la fermentación doméstica. Esta obra nos acerca a la historia, los conceptos científicos y los procesos básicos de esta maravillosa técnica, con sencillez suficiente para que el lector pueda elaborar por primera vez chucrut o yogur, pero también con la profundidad necesaria para ampliar los conocimientos de los fermentadores más experimentados.</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/Fermentaci%C3%B3n-Exploraci%C3%B3n-Profundidad-Conceptos-Fermentativos/dp/8484455645?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>
-		
-
-
-
 <h2 class="wp-block-heading">El Hongo Koji</h2>
 
 
@@ -199,41 +164,6 @@ wpId: 2728
 </ol>
 
 
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					RECOMENDADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/gu%C3%ADa-fermentaci%C3%B3n-Noma-hortalizas-Foundations/dp/8415887353?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/81N7Gc0nnVL._SL1500_.jpg" alt="La guía de fermentación de Noma: Incluye koji, kombuchas, salsas shoyu, misos, vinagres, garum, fermentos lácticos y frutas" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/gu%C3%ADa-fermentaci%C3%B3n-Noma-hortalizas-Foundations/dp/8415887353?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						La guía de fermentación de Noma: Incluye koji, kombuchas, salsas shoyu, misos, vinagres, garum, fermentos lácticos y frutas					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						32,30						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>En Noma todos los platos incluyen algún elemento fermentado, ya sea un toque ácido de vinagre, un miso sabroso o una impactante uva espina sometida a fermentación ácido láctica. René Redzepi, chef y copropietario de este restaurante nórdico que encabezó la lista de The World’s 50 Best Restaurants en 2010, 2011, 2012 y 2014, y el también chef David Zilber, director del laboratorio de fermentación de Noma, revelan en esta obra las técnicas con las que podremos elaborar su amplia despensa de fermentados en nuestra propia casa, y nos muestran además cómo utilizar esos ingredientes ―y transformar nuestra manera de cocinar― a través de más de 100 recetas originales y 500 fotografías en color.</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/gu%C3%ADa-fermentaci%C3%B3n-Noma-hortalizas-Foundations/dp/8415887353?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>
-		
-
-
-
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Tareas: Hotel Completo</h3><p class="mt-2 text-muted-foreground">F&amp;B, housekeeping, multi-punto de venta.</p><a href="/kit-tareas-hotel?utm_source=blog&amp;utm_medium=banner&amp;utm_content=fermentacion-koji-umami-natural" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Tareas: Hotel Completo por €18,50</a></aside>
 
 <h2 class="wp-block-heading">Beneficios del Koji</h2>
@@ -367,36 +297,3 @@ wpId: 2728
 
 
 <figure class="wp-block-table"><div class="table-scroll"><table class="has-fixed-layout"><tbody><tr><td><strong>Organismo</strong></td><td>Aspergillus oryzae</td></tr><tr><td><strong>Origen</strong></td><td>Japón (2000+ años)</td></tr><tr><td><strong>Función</strong></td><td>Fermentación, creación de umami</td></tr><tr><td><strong>Productos</strong></td><td>Miso, sake, salsa de soja, amasake</td></tr></tbody></table></div></figure>
-
-
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					RECOMENDADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/Fermentar-Fundamentos-t%C3%A9cnicas-milenario-fermentados/dp/8419043036?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/711BzHfWeXL._SL1500_.jpg" alt="Fermentar. Fundamentos y técnicas de un arte milenario" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/Fermentar-Fundamentos-t%C3%A9cnicas-milenario-fermentados/dp/8419043036?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						Fermentar. Fundamentos y técnicas de un arte milenario					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						25,53						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>Críticas “En este magnífico libro, Robert ofrece la posibilidad, a profesionales y aficionados, de adentrarse en el apasionante mundo de la fermentación a través de contenidos basados en una clasificación taxonómica que conduce a una mejor comprensión de sus aplicaciones en elaboraciones sólidas y líquidas con uso de comida o bebida, completadas con unos interesantes time-lines que permiten visualizar su evolución histórica” - Ferran Adrià “En efecto, explica todos los aspectos de esta técnica milenaria de conservación, desde las reacciones químicas que la producen, hasta las recetas que se pueden elaborar en casa y los utensilios necesarios para tal fin. Vino de frutos del bosque, yogourt, chucrut, encurtidos, y así hasta 60 recetas distintas.”</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/Fermentar-Fundamentos-t%C3%A9cnicas-milenario-fermentados/dp/8419043036?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>

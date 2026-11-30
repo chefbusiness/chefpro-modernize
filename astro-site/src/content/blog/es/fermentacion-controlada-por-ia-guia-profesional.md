@@ -17,41 +17,6 @@ wpId: 2007
 <p class="wp-block-paragraph">La llegada de la <strong>inteligencia artificial aplicada a la fermentación de alimentos</strong> está revolucionando completamente este paradigma, permitiendo a los chefs y profesionales de la hostelería controlar con precisión milimétrica cada variable del proceso fermentativo.</p>
 
 
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					RECOMENDADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/gu%C3%ADa-fermentaci%C3%B3n-Noma-hortalizas-Foundations/dp/8415887353?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/81N7Gc0nnVL._SL1500_.jpg" alt="La guía de fermentación de Noma: Incluye koji, kombuchas, salsas shoyu, misos, vinagres, garum, fermentos lácticos y frutas" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/gu%C3%ADa-fermentaci%C3%B3n-Noma-hortalizas-Foundations/dp/8415887353?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						La guía de fermentación de Noma: Incluye koji, kombuchas, salsas shoyu, misos, vinagres, garum, fermentos lácticos y frutas					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						32,30						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>En Noma todos los platos incluyen algún elemento fermentado, ya sea un toque ácido de vinagre, un miso sabroso o una impactante uva espina sometida a fermentación ácido láctica. René Redzepi, chef y copropietario de este restaurante nórdico que encabezó la lista de The World’s 50 Best Restaurants en 2010, 2011, 2012 y 2014, y el también chef David Zilber, director del laboratorio de fermentación de Noma, revelan en esta obra las técnicas con las que podremos elaborar su amplia despensa de fermentados en nuestra propia casa, y nos muestran además cómo utilizar esos ingredientes ―y transformar nuestra manera de cocinar― a través de más de 100 recetas originales y 500 fotografías en color.</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/gu%C3%ADa-fermentaci%C3%B3n-Noma-hortalizas-Foundations/dp/8415887353?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>
-		
-
-
-
 <p class="wp-block-paragraph">En esta guía especializada, exploraremos cómo la IA está transformando la <strong>fermentación controlada</strong> en cocinas profesionales de todo el mundo, desde los laboratorios de fermentación de restaurantes con estrella Michelin hasta obradores artesanales que buscan consistencia y excelencia. </p>
 
 
@@ -247,41 +212,6 @@ wpId: 2007
 
 
 <p class="wp-block-paragraph">La integración con <a href="https://aichef.pro/blog/el-futuro-de-los-restaurantes-inteligentes-ia-y-iot-en-la-gastronomia" target="_blank" rel="noopener">sistemas IoT en restaurantes</a> permite crear ecosistemas donde la fermentación se gestiona de forma centralizada junto con otros procesos de la cocina.</p>
-
-
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					DESTACADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/Fermentaci%C3%B3n-Exploraci%C3%B3n-Profundidad-Conceptos-Fermentativos/dp/8484455645?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/71UqBVwYuLL._SL1500_.jpg" alt="El Arte De La Fermentación. Una Exploración En Profundidad De Los Conceptos Y Procesos Fermentativos De Todo El Mundo" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/Fermentaci%C3%B3n-Exploraci%C3%B3n-Profundidad-Conceptos-Fermentativos/dp/8484455645?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						El Arte De La Fermentación. Una Exploración En Profundidad De Los Conceptos Y Procesos Fermentativos De Todo El Mundo					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						32,30						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>El arte de la fermentación es la guía más completa y definitiva que se ha publicado hasta la fecha sobre la fermentación doméstica. Esta obra nos acerca a la historia, los conceptos científicos y los procesos básicos de esta maravillosa técnica, con sencillez suficiente para que el lector pueda elaborar por primera vez chucrut o yogur, pero también con la profundidad necesaria para ampliar los conocimientos de los fermentadores más experimentados.</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/Fermentaci%C3%B3n-Exploraci%C3%B3n-Profundidad-Conceptos-Fermentativos/dp/8484455645?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>
-		
-
 
 
 <h3 class="wp-block-heading">Redes neuronales y aprendizaje profundo</h3>
@@ -945,41 +875,6 @@ wpId: 2007
 
 
 <p class="wp-block-paragraph">Las principales ventajas incluyen: consistencia entre lotes (variación inferior al 5% vs 20-30% tradicional), reducción de desperdicios por fallos (hasta 90% menos), documentación automática para trazabilidad, detección temprana de problemas, y la capacidad de experimentar con mayor seguridad. Todo esto mientras se mantiene la esencia artesanal del proceso.</p>
-
-
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					RECOMENDADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/Fermentar-Fundamentos-t%C3%A9cnicas-milenario-fermentados/dp/8419043036?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/711BzHfWeXL._SL1500_.jpg" alt="Fermentar. Fundamentos y técnicas de un arte milenario" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/Fermentar-Fundamentos-t%C3%A9cnicas-milenario-fermentados/dp/8419043036?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						Fermentar. Fundamentos y técnicas de un arte milenario					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						25,53						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>Críticas “En este magnífico libro, Robert ofrece la posibilidad, a profesionales y aficionados, de adentrarse en el apasionante mundo de la fermentación a través de contenidos basados en una clasificación taxonómica que conduce a una mejor comprensión de sus aplicaciones en elaboraciones sólidas y líquidas con uso de comida o bebida, completadas con unos interesantes time-lines que permiten visualizar su evolución histórica” - Ferran Adrià “En efecto, explica todos los aspectos de esta técnica milenaria de conservación, desde las reacciones químicas que la producen, hasta las recetas que se pueden elaborar en casa y los utensilios necesarios para tal fin. Vino de frutos del bosque, yogourt, chucrut, encurtidos, y así hasta 60 recetas distintas.”</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/Fermentar-Fundamentos-t%C3%A9cnicas-milenario-fermentados/dp/8419043036?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>
-		
-
 
 
 <div class="wp-block-group has-border-color has-palette-color-1-border-color has-palette-color-6-background-color has-background is-layout-constrained wp-container-core-group-is-layout-952f9f1f wp-block-group-is-layout-constrained" style="margin-top:var(--wp--preset--spacing--70);margin-bottom:var(--wp--preset--spacing--70)">
