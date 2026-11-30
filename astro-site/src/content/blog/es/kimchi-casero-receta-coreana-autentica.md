@@ -21,41 +21,6 @@ wpId: 2770
 <p class="wp-block-paragraph">Si buscas una receta de kimchi fácil, saludable y llena de umami, esta guía te lleva paso a paso desde la selección de ingredientes hasta el almacenamiento correcto para mantener tus beneficios probióticos intactos.</p>
 
 
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					RECOMENDADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/dp/8419043389?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/718qS4rNUFL._SL1500_.jpg" alt="Cocina casera coreana: 100 recetas, técnicas y consejos para que cocines en casa como en Corea" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/dp/8419043389?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						Cocina casera coreana: 100 recetas, técnicas y consejos para que cocines en casa como en Corea					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						33,25						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>Sumérgete en la vibrante cultura culinaria de Corea mientras exploras recetas auténticas que reflejan la esencia misma de la cocina coreana. La autora comparte sus experiencias familiares y su profundo amor por la cocina coreana, que ella describe como "una fuente de nutrición o de placer: es el testimonio vivo tanto de una historia como de una cultura plasmadas en los sabores, los aliños y la degustación de los platos".</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/dp/8419043389?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>
-		
-
-
-
 <h2 class="wp-block-heading">¿Qué es el Kimchi?</h2>
 
 
@@ -511,42 +476,6 @@ wpId: 2770
 
 
 <p class="wp-block-paragraph">Consulta con tu médico por la fermentación y el contenido de sal, aunque generalmente es seguro.</p>
-
-
-		<div class="enlazzo-box">
-							<div class="enlazzo-ribbon">
-					RECOMENDADO				</div>
-						
-			<div class="enlazzo-image-col">
-				<a href="https://www.amazon.es/Cocina-casera-japonesa-t%C3%A9cnicas-consejos/dp/8419043168?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-					<img decoding="async" src="/blog-assets/2026/03/81FeXMeuEoL._SL1500_.jpg" alt="Cocina casera japonesa: 100 recetas, técnicas y consejos para que cocines en casa" />
-				</a>
-			</div>
-			
-			<div class="enlazzo-content-col">
-				<h3 class="enlazzo-title">
-					<a href="https://www.amazon.es/Cocina-casera-japonesa-t%C3%A9cnicas-consejos/dp/8419043168?tag=chefbusines23-21" target="_blank" rel="nofollow sponsored noopener">
-						Cocina casera japonesa: 100 recetas, técnicas y consejos para que cocines en casa					</a>
-				</h3>
-				
-									<div class="enlazzo-price">
-						33,25						<span class="enlazzo-prime-badge"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.2L4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2z"/></svg> Prime</span>					</div>
-								
-									<div class="enlazzo-description">
-						<p>Viaja al corazón de la cocina casera japonesa actual: una cocina de fusión que combina la tradición con múltiples influencias sin perder ni un ápice de sencillez y accesibilidad y que ofrece las máximas alternativas veganas.<br />
-Maori Murota te presenta sus recetas preferidas y cien por cien caseras: sushi y ramen, pero también miso, natto y curris japoneses, espaguetis con berenjena, pimiento y salsa de miso, donburi, boniato al horno, ensalada de soba, pollo asado con hierba limón, onigiris, Frankfurt casero, bizcocho de nueces al vapor…</p>
-					</div>
-								
-				<div class="enlazzo-button-wrap">
-					<a href="https://www.amazon.es/Cocina-casera-japonesa-t%C3%A9cnicas-consejos/dp/8419043168?tag=chefbusines23-21" class="enlazzo-btn" target="_blank" rel="nofollow sponsored noopener">
-						Ver Oferta en Amazon					</a>
-											<div class="enlazzo-disclaimer">
-							En calidad de Afiliado de Amazon, obtenemos comisiones por las compras adscritas que cumplen los requisitos aplicables. Esto no supone un coste extra para ti de ninguna manera.						</div>
-									</div>
-			</div>
-		</div>
-		
-
 
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Tareas: Restaurante Creativo</h3><p class="mt-2 text-muted-foreground">Operativa para restaurantes de autor y creativos.</p><a href="/kit-tareas-restaurante-creativo?utm_source=blog&amp;utm_medium=banner&amp;utm_content=kimchi-casero-receta-coreana-autentica" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Tareas: Restaurante Creativo por €12</a></aside>
