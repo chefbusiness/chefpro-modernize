@@ -346,7 +346,7 @@ imageAlt: "Chef at workstation with laptop showing recipe costing spreadsheet an
 </tbody>
 </table></div>
 <h3>Why AI Chef Pro Stands Out</h3>
-<p>AI Chef Pro offers a unique value proposition in the recipe costing space. With access to <strong>More than 80 AI-powered tools</strong>, users can:</p>
+<p>AI Chef Pro offers a unique value proposition in the recipe costing space. With access to <strong>more than 80 AI-powered tools</strong>, users can:</p>
 <ul>
 <li><strong>Automate recipe costing</strong> with intelligent ingredient matching</li>
 <li><strong>Scale recipes instantly</strong> without manual recalculation</li>
