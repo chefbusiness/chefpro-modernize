@@ -224,7 +224,7 @@ imageAlt: "Menu Pricing Strategy"
 <p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Join 50,000+ restaurants using AI Chef Pro to optimize their menu pricing.<br />    Price Optimizer • Menu Analytics • Cost Control • Profit Maximization  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    START WITH AI CHEF PREMIUM PRO →  </a>  </p>
 <p style="color: #888; font-size: 14px; margin-top: 15px;">    <strong>85,000 credits a month</strong> • <strong>€25/month</strong>  </p>
-<p style="color: #666; font-size: 12px; margin-top: 5px;">    75+ AI tools for restaurant success • Cancel anytime.  </p>
+<p style="color: #666; font-size: 12px; margin-top: 5px;">    more than 80 AI tools for restaurant success • Cancel anytime.  </p>
 </div>
 <h2>Conclusion: The Future of Restaurant Menu Pricing</h2>
 <p>Restaurant menu pricing is undergoing a revolution. The days of guessing, copying competitors, or using simplistic cost-plus formulas are ending. In their place, AI-powered optimization is enabling restaurants to capture profit that was previously invisible—often 8-15% margin improvements that transform struggling operations into thriving businesses.</p>

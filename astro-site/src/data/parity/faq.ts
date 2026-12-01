@@ -13,14 +13,14 @@ export const FAQ: Record<ParityLang, PageCopy> = {
   en: {
     title: 'FAQ: AI agents for restaurant kitchens | AI Chef Pro',
     description:
-      'FAQ on AI agents for restaurants: what the suite of 75+ includes, plans from €25 a month and how to cancel. Get a straight answer and start today.',
+      'FAQ on AI agents for restaurants: what the suite of more than 80 agents includes, plans from €25 a month and how to cancel. Get a straight answer and start today.',
     keywords: 'AI Chef Pro FAQ, AI Chef Pro pricing, restaurant AI credits, cancel AI Chef Pro',
     eyebrow: 'FAQ',
     h1: 'Questions operators actually ask',
     lead: 'Prices, credits, cancellation and what the allergen help does — and does not — decide for you.',
     answerLabel: 'Direct answer',
     answer:
-      'AI Chef Pro is a browser suite of specialized agents for professional kitchens, not a generic chatbot. Premium Pro, the entry plan, is €25 per month with 85,000 credits and, on the English pricing page, access to 75+ agents. There is no free plan. Monthly plans have no lock-in. Prices on this site are in euro.',
+      'AI Chef Pro is a browser suite of specialized agents for professional kitchens, not a generic chatbot. Premium Pro, the entry plan, is €25 per month with 85,000 credits and, on the English pricing page, access to more than 80 agents. There is no free plan. Monthly plans have no lock-in. Prices on this site are in euro.',
     homeLabel: 'Home',
     crumb: 'FAQ',
     faqHeading: 'FAQ',
@@ -33,7 +33,7 @@ export const FAQ: Record<ParityLang, PageCopy> = {
         faqs: [
           {
             q: 'What is AI Chef Pro?',
-            a: 'A suite of specialized AI agents for cooks and restaurant operators. It is not a general chatbot. The English pricing page states 75+ agents. You start on Premium Pro at €25 per month with 85,000 credits.',
+            a: 'A suite of specialized AI agents for cooks and restaurant operators. It is not a general chatbot. The English pricing page states more than 80 agents. You start on Premium Pro at €25 per month with 85,000 credits.',
           },
           {
             q: 'Who is behind it?',

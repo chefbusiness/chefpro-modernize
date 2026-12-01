@@ -116,7 +116,7 @@ imageAlt: "Break Even Analysis"
 <p></p>
 <div style="background: linear-gradient(135deg, #000000 0%, #333333 100%); padding: 40px; text-align: center; border-radius: 8px; margin: 40px 0;">
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">📊 Calculate Your True Break-Even Point</h3>
-<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    AI Chef Pro: Break-Even Calculator + Financial Planner powered by AI.<br />    Precise projections • Scenario modeling • Real-time adjustments • 75+ tools  </p>
+<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    AI Chef Pro: Break-Even Calculator + Financial Planner powered by AI.<br />    Precise projections • Scenario modeling • Real-time adjustments • more than 80 tools  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    CALCULATE YOUR BREAK-EVEN →  </a>  </p>
 <p style="color: #888; font-size: 12px; margin-top: 10px;">    85,000 credits a month with Premium Pro  </p>
 </div>
@@ -197,7 +197,7 @@ imageAlt: "Break Even Analysis"
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">🎯 Know Exactly When You&#8217;ll Be Profitable</h3>
 <p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Join 50,000+ restaurants using AI Chef Pro&#8217;s break-even tools.<br />    Accurate projections • Scenario planning • Financial confidence • Maximum ROI  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    START FROM €25/MONTH →  </a>  </p>
-<p style="color: #888; font-size: 12px; margin-top: 10px;">    Break-Even Calculator • Financial Planner • 75+ AI apps   </p>
+<p style="color: #888; font-size: 12px; margin-top: 10px;">    Break-Even Calculator • Financial Planner • more than 80 AI apps   </p>
 </div>
 <h2>Conclusion: Precision Planning for Restaurant Success</h2>
 <p>Break-even analysis isn&#8217;t just an accounting exercise—it&#8217;s the foundation of strategic restaurant management. Knowing exactly how much you need to sell, when you&#8217;ll achieve profitability, and how different decisions affect your timeline transforms uncertainty into confidence.</p>
@@ -208,5 +208,5 @@ imageAlt: "Break Even Analysis"
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">🚀 Your Complete Restaurant Financial Intelligence Platform</h3>
 <p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Break-even analysis • Financial planning • Scenario modeling • Growth forecasting<br />    Join 50,000+ hospitality professionals using AI Chef Pro.  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    GET STARTED WITH PREMIUM PRO →  </a>  </p>
-<p style="color: #888; font-size: 12px; margin-top: 10px;">    Break-Even Calculator • Financial Planner • 75+ AI tools   </p>
+<p style="color: #888; font-size: 12px; margin-top: 10px;">    Break-Even Calculator • Financial Planner • more than 80 AI tools   </p>
 </div>

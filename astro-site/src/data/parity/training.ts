@@ -48,7 +48,7 @@ export const TRAINING: Record<ParityLang, PageCopy> = {
   en: {
     title: 'In-person AI agent training for kitchens | AI Chef Pro',
     description:
-      'In-person AI agent training for kitchens: conference, workshop or full day with John Guerrero and 75+ AI agents. Ask for a date. Prices in euro.',
+      'In-person AI agent training for kitchens: conference, workshop or full day with John Guerrero and more than 80 AI agents. Ask for a date. Prices in euro.',
     keywords: 'in-person AI training restaurants, restaurant AI workshop, chef AI course, hospitality AI training',
     eyebrow: 'In-person training',
     h1: 'AI training in your kitchen, with the chef who built the suite',
@@ -94,7 +94,7 @@ export const TRAINING: Record<ParityLang, PageCopy> = {
         answer:
           'It is a working session on costing, allergens, the menu or the content the team posts. It is not a funded-training claim and not a legal opinion.',
         paragraphs: [
-          'FUNDAE applies only to the Spanish page’s market and is not offered here. We do not claim CPD, a US state credit, or any public subsidy. The agent catalog you practice on is the one in the workspace you log into. The English pricing page states 75+ agents.',
+          'FUNDAE applies only to the Spanish page’s market and is not offered here. We do not claim CPD, a US state credit, or any public subsidy. The agent catalog you practice on is the one in the workspace you log into. The English pricing page states more than 80 agents.',
         ],
       },
     ],

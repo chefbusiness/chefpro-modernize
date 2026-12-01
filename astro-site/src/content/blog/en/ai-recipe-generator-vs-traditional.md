@@ -15,7 +15,7 @@ imageAlt: "Comparison traditional versus AI recipe development"
 <div style="background: #f8f9fa; padding: 25px; border-left: 4px solid #ffde59; margin: 30px 0;">    <strong>Key Finding:</strong> AI recipe generators shorten the blank-page and paperwork parts of recipe development. They don&#8217;t replace kitchen testing: an AI recipe is a draft until a trained chef has cooked it, tasted it and signed off on it.</div>
 <div style="background: linear-gradient(135deg, #000000 0%, #333333 100%); padding: 40px; text-align: center; border-radius: 8px; margin: 40px 0;">
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">⚡ Faster Recipe Drafts, Tested by You</h3>
-<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    AI Chef Pro: a suite of 75+ AI agents for hospitality.<br />    Avant-garde Cuisine • World cuisines • Staff Meal • Allergen ID • Food Pairing AI  </p>
+<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    AI Chef Pro: a suite of more than 80 AI agents for hospitality.<br />    Avant-garde Cuisine • World cuisines • Staff Meal • Allergen ID • Food Pairing AI  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    EXPLORE ALL TOOLS →  </a>  </p>
 <p style="color: #888; font-size: 12px; margin-top: 10px;">    Plans from €25/month • Billed in euros  </p>
 </div>
@@ -237,7 +237,7 @@ imageAlt: "Comparison traditional versus AI recipe development"
 <p>This approach leverages AI&#8217;s speed and data-processing capabilities while preserving the chef&#8217;s creative vision and technical expertise. It doesn&#8217;t make testing optional; it gives you more, better-prepared ideas to test.</p>
 <div style="background: linear-gradient(135deg, #000000 0%, #333333 100%); padding: 40px; text-align: center; border-radius: 8px; margin: 40px 0;">
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">🚀 Put the Recipe Agents to Work</h3>
-<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Avant-garde Cuisine • 27 world-cuisine recipe agents • Staff Meal • Waste GenCal<br />    A suite of 75+ AI agents for hospitality.  </p>
+<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Avant-garde Cuisine • 27 world-cuisine recipe agents • Staff Meal • Waste GenCal<br />    A suite of more than 80 AI agents for hospitality.  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    START FROM €25/MONTH →  </a>  </p>
 <p style="color: #888; font-size: 12px; margin-top: 10px;">    AI Chef Premium Pro: €25/month for 85,000 credits • Billed in euros  </p>
 </div>
@@ -256,12 +256,12 @@ imageAlt: "Comparison traditional versus AI recipe development"
 <h3>What about food safety in AI recipes?</h3>
 <p>A good AI draft will mention cooking temperatures and basic food safety, but it isn&#8217;t a HACCP plan. Verify critical control points yourself, especially for proteins, and check allergens against the labels of the products you actually buy. AI Chef Pro&#8217;s Allergen ID agent and the free allergen detector on aichef.pro (no sign-up) help you list allergens—as a check, not a substitute for your own food safety system.</p>
 <h3>How do I choose the right AI recipe generator?</h3>
-<p>Consider your needs: recipe volume, complexity level and budget—and check what each tool can actually see (AI Chef Pro&#8217;s agents, for example, don&#8217;t see your inventory, POS or invoices). For professional kitchens, look for agents built for hospitality work: AI Chef Pro brings 75+ of them in one suite, including recipe, allergen, pairing and waste agents, with plans from €25/month (there is no free plan or free trial). For home use or simple ideation, a general recipe generator such as DishGen may be enough.</p>
+<p>Consider your needs: recipe volume, complexity level and budget—and check what each tool can actually see (AI Chef Pro&#8217;s agents, for example, don&#8217;t see your inventory, POS or invoices). For professional kitchens, look for agents built for hospitality work: AI Chef Pro brings more than 80 of them in one suite, including recipe, allergen, pairing and waste agents, with plans from €25/month (there is no free plan or free trial). For home use or simple ideation, a general recipe generator such as DishGen may be enough.</p>
 <div style="background: linear-gradient(135deg, #000000 0%, #333333 100%); padding: 40px; text-align: center; border-radius: 8px; margin: 40px 0;">
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">🎯 One Suite of AI Agents for Your Kitchen</h3>
 <p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Recipes, allergens, food pairing, waste and staff meal: drafts you check and test.<br />    Premium Pro €25 • Premium Plus €50 • Premium Max €95 per month  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    GET STARTED →  </a>  </p>
-<p style="color: #888; font-size: 12px; margin-top: 10px;">    75+ AI agents • Billed in euros • No free plan or trial  </p>
+<p style="color: #888; font-size: 12px; margin-top: 10px;">    more than 80 AI agents • Billed in euros • No free plan or trial  </p>
 </div>
 <h2>Conclusion: The Future of Recipe Development</h2>
 <p>AI recipe generators aren&#8217;t a replacement for culinary expertise—they&#8217;re an evolution of the chef&#8217;s toolkit. Just as blenders didn&#8217;t eliminate knife skills and sous vide didn&#8217;t replace traditional cooking, AI serves as another instrument in the professional kitchen.</p>

@@ -345,6 +345,6 @@ Before you buy the truck, run your numbers in a pessimistic scenario. The <a hre
 
 AI Chef Pro gives you AI agents that help with the daily work of a truck: designing a short menu, costing recipes, planning events and writing social posts. Instead of juggling spreadsheets between service and prep, you ask an agent and get a draft to refine.
 
-The Food Truck AI+ agent is specialized in food trucks and mobile kitchens, with a focus on menu, recipe costing and events. You can see how it works on our <a href="https://aichef.pro/en/use-cases/concept/food-truck">AI for food trucks</a> page. It is one of more than 75 AI agents for hospitality on the platform.
+The Food Truck AI+ agent is specialized in food trucks and mobile kitchens, with a focus on menu, recipe costing and events. You can see how it works on our <a href="https://aichef.pro/en/use-cases/concept/food-truck">AI for food trucks</a> page. It is one of more than 80 AI agents for hospitality on the platform.
 
 <a href="https://enapp.aichef.pro/?utm_source=blog&amp;utm_medium=cta-inline&amp;utm_content=how-to-start-a-food-truck-business">Try AI Chef Pro</a>, with plans from €25/month.

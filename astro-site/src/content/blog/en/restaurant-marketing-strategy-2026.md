@@ -235,7 +235,7 @@ faq:
 <li><strong>Social Sharing:</strong> Encourage members to share achievements on social media.</li>
 </ul>
 <h2>AI-Powered Marketing: The Competitive Advantage</h2>
-<p>Artificial intelligence has transformed restaurant marketing from guesswork to precision targeting. <strong>AI Chef Pro</strong> (<a href="https://aichef.pro/en" target="_blank" rel="noopener">https://aichef.pro/en</a>) offers 75+ AI agents built for foodservice professionals, from €25/month (AI Chef Premium Pro, 85,000 credits, no lock-in). See what the marketing agents do for social posts, Google reviews and campaigns in <a href="https://aichef.pro/en/restaurant-marketing-ai">AI marketing for restaurants</a>.</p>
+<p>Artificial intelligence has transformed restaurant marketing from guesswork to precision targeting. <strong>AI Chef Pro</strong> (<a href="https://aichef.pro/en" target="_blank" rel="noopener">https://aichef.pro/en</a>) offers more than 80 AI agents built for foodservice professionals, from €25/month (AI Chef Premium Pro, 85,000 credits, no lock-in). See what the marketing agents do for social posts, Google reviews and campaigns in <a href="https://aichef.pro/en/restaurant-marketing-ai">AI marketing for restaurants</a>.</p>
 <h3>Practical AI Applications</h3>
 <ul>
 <li><strong>Menu Optimization:</strong> AI analyzes sales data to identify high-margin items and suggests menu engineering improvements.</li>
@@ -282,7 +282,7 @@ faq:
 <p>Effective restaurant marketing in 2026 requires no single tactic—it&#8217;s the strategic integration of multiple approaches that drives sustainable growth. The 15 tactics covered across both parts of this guide work synergistically: local SEO builds discoverability, social media creates engagement, loyalty programs drive repeat visits, AI tools optimize operations, and offline strategies build community connection.</p>
 <p>Begin with foundational elements (Google Business Profile, basic social presence, review management), then progressively add complexity as your team develops capabilities. Track metrics consistently and adjust based on what resonates with your specific audience.</p>
 <p>The foodservice industry moves quickly, but restaurants that invest strategically in marketing position themselves for long-term success regardless of economic conditions or competitive changes.</p>
-<p><strong>Ready to transform your restaurant&#8217;s marketing?</strong> Explore AI Chef Pro&#8217;s suite of 75+ AI-powered tools designed specifically for foodservice professionals. Start with the AI Chef Premium Pro plan today at <a href="https://aichef.pro/en" target="_blank" rel="noopener">https://aichef.pro/en</a> and discover how artificial intelligence can streamline your marketing efforts while driving real results.</p>
+<p><strong>Ready to transform your restaurant&#8217;s marketing?</strong> Explore AI Chef Pro&#8217;s suite of more than 80 AI-powered tools designed specifically for foodservice professionals. Start with the AI Chef Premium Pro plan today at <a href="https://aichef.pro/en" target="_blank" rel="noopener">https://aichef.pro/en</a> and discover how artificial intelligence can streamline your marketing efforts while driving real results.</p>
 <hr style="margin: 48px 0;" />
 <h2>Related Reading</h2>
 <ul>

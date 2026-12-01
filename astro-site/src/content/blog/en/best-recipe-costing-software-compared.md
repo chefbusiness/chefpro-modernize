@@ -52,10 +52,10 @@ faq:
 <h2>The 10 Best Recipe Costing Software Tools</h2>
 <p>For each tool you’ll find what it does well, what it costs and who it suits best.</p>
 <h3>1. AI Chef Pro</h3>
-<p><strong>AI Chef Pro</strong> is our own platform: a workspace of 75+ AI agents for chefs. Most <strong>recipe costing software</strong> stops at the dish cost. These agents also cover menu engineering, recipe scaling and food cost control.</p>
+<p><strong>AI Chef Pro</strong> is our own platform: a workspace of more than 80 AI agents for chefs. Most <strong>recipe costing software</strong> stops at the dish cost. These agents also cover menu engineering, recipe scaling and food cost control.</p>
 <p>You enter the ingredient prices, the yield and the waste. The agents cost the dish, suggest a menu price and use that cost for menu engineering. The platform works in 7 languages. You can see how it works on our <a href="https://aichef.pro/en/recipe-costing-software">recipe costing software</a> page.</p>
 <ul>
-<li>75+ AI agents for chefs</li>
+<li>more than 80 AI agents for chefs</li>
 <li>Recipe costing and menu engineering in one workspace</li>
 <li><a href="https://aichef.pro/en/blog/ai-food-cost-calculator-reduce-costs">Food cost calculation</a> with yield adjustments</li>
 <li>Menu price suggestions based on your target margin</li>
@@ -233,7 +233,7 @@ faq:
 <td>No</td>
 <td>No</td>
 <td>Not listed</td>
-<td>75+ AI agents</td>
+<td>more than 80 AI agents</td>
 <td>Independent operators</td>
 </tr>
 <tr>
@@ -325,7 +325,7 @@ faq:
 <h2>How to Choose the Right Recipe Costing Software</h2>
 <p>The right tool depends on your size, your team and the problem you’re trying to fix. Here’s a quick guide:</p>
 <ul>
-<li><strong>Small Operations (1-2 locations):</strong> AI Chef Pro’s Premium Pro plan (€25 a month, 85,000 credits) gives you recipe costing plus 75+ other AI agents for the kitchen. If you just want to try costing on a zero budget, CookKeepBook’s standard account is free for unlimited recipes and ingredients.</li>
+<li><strong>Small Operations (1-2 locations):</strong> AI Chef Pro’s Premium Pro plan (€25 a month, 85,000 credits) gives you recipe costing plus more than 80 other AI agents for the kitchen. If you just want to try costing on a zero budget, CookKeepBook’s standard account is free for unlimited recipes and ingredients.</li>
 <li><strong>Mid-Size Operations (3-10 locations):</strong> meez and MarketMan are strong on recipe standards and purchasing. meez quotes on request; MarketMan’s Starter plan is $249 a month. Ask each one what the multi-location plan includes before you compare it with a single-site tool.</li>
 <li><strong>Large/Enterprise Operations (10+ locations):</strong> Galley’s SMB Accelerator starts at $99 a month, but a large group will want the enterprise quote. Kitchen CUT is worth a look for hotel groups and caterers. WISK’s single-venue price is $249 a month, and 11 or more outlets is a quote.</li>
 <li><strong>Bar-Focused Operations:</strong> WISK is built for drinks, with recipe costing, pour tracking and 60+ POS integrations, from $249 a month for a single venue.</li>
