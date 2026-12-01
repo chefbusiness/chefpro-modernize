@@ -161,7 +161,7 @@ faq:
 </table></div>
 <div style="background: #f8f6f0; border-left: 4px solid #f0c040; padding: 24px; margin: 32px 0; text-align: left;">
 <p style="font-size: 18px; font-weight: 700; margin: 0 0 8px 0; color: #1a1a2e;">Building a Virtual Brand?</p>
-<p style="font-size: 15px; margin: 0 0 16px 0; color: #444444;">AI Chef Pro helps you create delivery-optimized menus, calculate food costs instantly, and develop recipes that travel well. more than 80 AI tools from €25/month.</p>
+<p style="font-size: 15px; margin: 0 0 16px 0; color: #444444;">AI Chef Pro helps you create delivery-optimized menus, calculate food costs instantly, and develop recipes that travel well. More than 80 AI tools from €25/month.</p>
 <p><a href="https://aichef.pro/en" target="_blank" rel="noopener" style="display: inline-block; background: #1a1a2e; color: #f0c040; font-weight: 700; font-size: 15px; padding: 12px 28px; border-radius: 6px; text-decoration: none;">Explore All Tools →</a></div>
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Digital product · one-time payment, lifetime access</p><h3 class="mt-2 text-xl font-bold text-foreground">Gastro Pro Prompts eBook</h3><p class="mt-2 text-muted-foreground">300 professional prompts for chefs and owners.</p><a href="/en/digital-products/ai-prompts-for-restaurants?utm_source=blog&amp;utm_medium=banner&amp;utm_content=dark-kitchen-vs-ghost-kitchen-vs-cloud-kitchen" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Get Gastro Pro Prompts eBook for $14</a></aside>

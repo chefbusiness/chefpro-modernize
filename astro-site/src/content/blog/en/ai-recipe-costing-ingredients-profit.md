@@ -77,7 +77,7 @@ imageAlt: "Recipe Costing"
 <p>Before making menu changes, simulate the impact. What happens to margins if you switch to a different protein supplier? How does portion size reduction affect profitability vs. customer satisfaction? The AI runs these calculations instantly, removing guesswork from strategic decisions.</p>
 <div style="background: linear-gradient(135deg, #000000 0%, #333333 100%); padding: 40px; text-align: center; border-radius: 8px; margin: 40px 0;">
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">⚡ From Ingredients to Profit in 3 Steps</h3>
-<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    1. Import recipes • 2. Set target margins • 3. Optimize in real-time<br />    <strong>more than 80 AI tools for complete restaurant management</strong>  </p>
+<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    1. Import recipes • 2. Set target margins • 3. Optimize in real-time<br />    <strong>More than 80 AI tools for complete restaurant management</strong>  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    TRY RECIPE COSTING FROM €25/MONTH →  </a>  </p>
 <p style="color: #888; font-size: 12px; margin-top: 10px;">    Includes Portion Control integration   </p>
 </div>
@@ -197,7 +197,7 @@ imageAlt: "Recipe Costing"
 <p>Yes. AI Chef Pro&#8217;s Premium Pro plan (€25/month, 85,000 credits, no lock-in) lets you test the Recipe Costing and Portion Control apps without a long-term commitment. Most restaurants process their top 5 recipes through the system within the first month and immediately see the value. There is no free trial, and a credit card is required to start.</p>
 <div style="background: linear-gradient(135deg, #000000 0%, #333333 100%); padding: 40px; text-align: center; border-radius: 8px; margin: 40px 0;">
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">🎯 Complete Restaurant Intelligence Platform</h3>
-<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Recipe Costing • Portion Control • Financial Analytics • Menu Engineering<br />    <strong>One platform. more than 80 AI tools. Complete restaurant management.</strong>  </p>
+<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Recipe Costing • Portion Control • Financial Analytics • Menu Engineering<br />    <strong>One platform. More than 80 AI tools. Complete restaurant management.</strong>  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    EXPLORE ALL TOOLS →  </a>  </p>
 <p style="color: #888; font-size: 12px; margin-top: 10px;">    Join 50,000+ hospitality professionals • Start today  </p>
 </div>

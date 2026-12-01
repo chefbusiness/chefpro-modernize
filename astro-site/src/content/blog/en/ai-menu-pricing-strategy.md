@@ -115,7 +115,7 @@ faq:
 <p>Not all AI pricing tools are created equal. Here&#8217;s how to match your needs to the right platform:</p>
 <p><strong>AI Chef Pro</strong> — <a href="https://aichef.pro/en" target="_blank" rel="noopener">aichef.pro/en</a></p>
 <ul>
-<li>more than 80 AI tools including dedicated menu engineering and pricing analysis</li>
+<li>More than 80 AI tools including dedicated menu engineering and pricing analysis</li>
 <li>AI Chef Premium Pro: €25/month for 85,000 credits (enough to get started)</li>
 <li>Premium Plus plan: €50/month for 175,000 credits</li>
 <li>Best for: Independent operators and small chains who want a complete toolkit</li>

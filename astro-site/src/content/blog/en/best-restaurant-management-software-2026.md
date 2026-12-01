@@ -15,7 +15,7 @@ imageAlt: "Restaurant manager using management software on laptop in modern rest
 <p>Our evaluation considers critical factors including POS integration capabilities, inventory management sophistication, labor scheduling tools, reporting and analytics depth, and emerging AI-powered features that are reshaping how restaurants operate.</p>
 <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 8px; padding: 32px 24px; margin: 32px 0; text-align: center; color: #ffffff;">
 <p style="font-size: 22px; font-weight: 700; margin: 0 0 12px 0; color: #f0c040;">Add AI Intelligence to Your Restaurant Software Stack</p>
-<p style="font-size: 16px; margin: 0 0 20px 0; color: #cccccc;">AI Chef Pro works alongside any POS or management platform. more than 80 AI tools for menu engineering, food cost analysis, demand forecasting, and more. Plans from €25/month.</p>
+<p style="font-size: 16px; margin: 0 0 20px 0; color: #cccccc;">AI Chef Pro works alongside any POS or management platform. More than 80 AI tools for menu engineering, food cost analysis, demand forecasting, and more. Plans from €25/month.</p>
 <p><a href="https://aichef.pro/en" target="_blank" rel="noopener" style="display: inline-block; background: #f0c040; color: #1a1a2e; font-weight: 700; font-size: 16px; padding: 14px 32px; border-radius: 6px; text-decoration: none;">Try AI Chef Pro from €25 →</a></div>
 <figure style="margin: 32px 0; text-align: center;"><img decoding="async" src="/blog-assets/en/2026/03/restaurant-pos-system-touchscreen.png" alt="Modern restaurant POS touchscreen" style="max-width: 100%; height: auto; border-radius: 4px;" /><figcaption style="font-size: 14px; color: #666; margin-top: 8px;">Modern POS systems serve as the central hub of restaurant management, connecting orders, inventory, and analytics.</figcaption></figure>
 <h2>What to Look for in Restaurant Management Software</h2>
@@ -334,7 +334,7 @@ imageAlt: "Restaurant manager using management software on laptop in modern rest
 <td>AI-powered</td>
 <td>No</td>
 <td>Yes</td>
-<td>more than 80 AI tools</td>
+<td>More than 80 AI tools</td>
 <td>AI optimization</td>
 </tr>
 </tbody>

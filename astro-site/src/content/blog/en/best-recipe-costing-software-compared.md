@@ -55,7 +55,7 @@ faq:
 <p><strong>AI Chef Pro</strong> is our own platform: a workspace of more than 80 AI agents for chefs. Most <strong>recipe costing software</strong> stops at the dish cost. These agents also cover menu engineering, recipe scaling and food cost control.</p>
 <p>You enter the ingredient prices, the yield and the waste. The agents cost the dish, suggest a menu price and use that cost for menu engineering. The platform works in 7 languages. You can see how it works on our <a href="https://aichef.pro/en/recipe-costing-software">recipe costing software</a> page.</p>
 <ul>
-<li>more than 80 AI agents for chefs</li>
+<li>More than 80 AI agents for chefs</li>
 <li>Recipe costing and menu engineering in one workspace</li>
 <li><a href="https://aichef.pro/en/blog/ai-food-cost-calculator-reduce-costs">Food cost calculation</a> with yield adjustments</li>
 <li>Menu price suggestions based on your target margin</li>
@@ -233,7 +233,7 @@ faq:
 <td>No</td>
 <td>No</td>
 <td>Not listed</td>
-<td>more than 80 AI agents</td>
+<td>More than 80 AI agents</td>
 <td>Independent operators</td>
 </tr>
 <tr>

@@ -193,7 +193,7 @@ imageAlt: "Professional chef using AI tablet to scale recipes in a modern commer
 <tr>
 <td><strong><a href="https://aichef.pro/en" target="_blank" rel="noopener">AI Chef Pro</a></strong></td>
 <td>Professional kitchens seeking comprehensive AI tools</td>
-<td>more than 80 AI tools including recipe scaling, costing, menu planning, and more. AI Chef Premium Pro with 85,000 credits/month.</td>
+<td>More than 80 AI tools including recipe scaling, costing, menu planning, and more. AI Chef Premium Pro with 85,000 credits/month.</td>
 <td>AI Chef Premium Pro from €25/month</td></td>
 </tr>
 <tr>
