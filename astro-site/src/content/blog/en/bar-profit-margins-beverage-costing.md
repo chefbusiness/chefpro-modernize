@@ -28,7 +28,7 @@ faq:
 <p>Whether you&#8217;re opening your first venue or optimizing an established bar, this guide delivers actionable insights backed by real industry data. You&#8217;ll learn how to calculate pour costs with precision, identify the most profitable beverage categories, and implement pricing strategies that balance competitive positioning with healthy margins.</p>
 <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 8px; padding: 32px 24px; margin: 32px 0; text-align: center; color: #ffffff;">
 <p style="font-size: 22px; font-weight: 700; margin: 0 0 12px 0; color: #f0c040;">Optimize Your Bar&#8217;s Pour Costs with AI</p>
-<p style="font-size: 16px; margin: 0 0 20px 0; color: #cccccc;">AI Chef Pro offers 75+ tools including beverage costing, menu engineering, and demand forecasting. AI Chef Premium Pro — €25/month, 85,000 credits.</p>
+<p style="font-size: 16px; margin: 0 0 20px 0; color: #cccccc;">AI Chef Pro offers more than 80 tools including beverage costing, menu engineering, and demand forecasting. AI Chef Premium Pro — €25/month, 85,000 credits.</p>
 <p><a href="https://aichef.pro/en" target="_blank" rel="noopener" style="display: inline-block; background: #f0c040; color: #1a1a2e; font-weight: 700; font-size: 16px; padding: 14px 32px; border-radius: 6px; text-decoration: none;">Try AI Chef Pro from €25 →</a>
 </div>
 <figure style="margin: 32px 0; text-align: center;">

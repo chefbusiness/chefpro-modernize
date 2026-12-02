@@ -18,16 +18,16 @@ const standardsEn: Standard[] = [
 
 export const ABOUT: Record<ParityLang, PageCopy> = {
   en: {
-    title: 'About AI Chef Pro and its 75+ AI agents | John Guerrero',
+    title: 'About AI Chef Pro and its more than 80 AI agents | John Guerrero',
     description:
-      'About AI Chef Pro: 75+ AI agents built by Chef John Guerrero, in kitchens since age 17. Read the story and email info@aichef.pro. A person reads it.',
+      'About AI Chef Pro: more than 80 AI agents built by Chef John Guerrero, in kitchens since age 17. Read the story and email info@aichef.pro. A person reads it.',
     keywords: 'about AI Chef Pro, John Guerrero chef, ChefBusiness, who made AI Chef Pro',
     eyebrow: 'About',
     h1: 'A kitchen tool built by someone who worked a pass',
     lead: 'AI Chef Pro is John Guerrero’s suite for professional kitchens, inside the ChefBusiness group.',
     answerLabel: 'Direct answer',
     answer:
-      'John Guerrero has been in professional kitchens since he was 17 and a gastronomic consultant since 2010. He has 29 years in hospitality and founded the ChefBusiness group. AI Chef Pro is the suite he built for cooks. The English pricing page states 75+ agents, seven languages, and plans from €25 per month: Premium Pro, with 85,000 credits.',
+      'John Guerrero has been in professional kitchens since he was 17 and a gastronomic consultant since 2010. He has 29 years in hospitality and founded the ChefBusiness group. AI Chef Pro is the suite he built for cooks. The English pricing page states more than 80 agents, seven languages, and plans from €25 per month: Premium Pro, with 85,000 credits.',
     homeLabel: 'Home',
     crumb: 'About',
     faqHeading: 'About questions',
@@ -38,7 +38,7 @@ export const ABOUT: Record<ParityLang, PageCopy> = {
       'Gastronomic consultant since 2010',
     ],
     stats: [
-      { big: '75+', label: 'Agents on the English pricing page' },
+      { big: '80+', label: 'Agents on the English pricing page' },
       { big: '7', label: 'Languages, Spanish first' },
       { big: '85,000', label: 'Credits on Premium Pro' },
       { big: '€25', label: 'Monthly plan, no lock-in' },
@@ -62,7 +62,7 @@ export const ABOUT: Record<ParityLang, PageCopy> = {
     faqs: [
       {
         q: 'What is AI Chef Pro?',
-        a: 'A suite of specialized AI agents for hospitality professionals: costing, menus, allergens, content, local search and the daily paperwork of a kitchen. The English pricing page states 75+ agents. Premium Pro is €25 per month with 85,000 credits. Monthly plan, no lock-in.',
+        a: 'A suite of specialized AI agents for hospitality professionals: costing, menus, allergens, content, local search and the daily paperwork of a kitchen. The English pricing page states more than 80 agents. Premium Pro is €25 per month with 85,000 credits. Monthly plan, no lock-in.',
       },
       {
         q: 'Who founded it?',

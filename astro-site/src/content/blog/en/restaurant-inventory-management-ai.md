@@ -117,7 +117,7 @@ imageAlt: "Inventory Management"
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">🎯 Predict. Track. Optimize.</h3>
 <p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Inventory Optimizer + Stock Control = Complete Inventory Intelligence.<br />    Join 50,000+ restaurants saving thousands monthly with AI.  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    START AI CHEF PREMIUM PRO →  </a>  </p>
-<p style="color: #888; font-size: 12px; margin-top: 10px;">    75+ AI tools for restaurant success  </p>
+<p style="color: #888; font-size: 12px; margin-top: 10px;">    more than 80 AI tools for restaurant success  </p>
 </div>
 <h2>Real Results: Restaurants Transforming Inventory with AI</h2>
 <p>Theory is valuable, but real-world results demonstrate the true impact of AI-powered <strong>restaurant inventory management</strong>. Here are three restaurants that achieved dramatic improvements:</p>

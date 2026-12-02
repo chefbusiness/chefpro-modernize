@@ -15,7 +15,7 @@ imageAlt: "Professional chef using AI tablet to scale recipes in a modern commer
 <p>The global recipe app market reached <strong>$5.8 billion in 2024</strong> and is projected to hit <strong>$14 billion by 2033</strong>, driven largely by AI-powered innovations that address the real pain points of professional chefs and restaurant operators.</p>
 <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); border-radius: 8px; padding: 32px 24px; margin: 32px 0; text-align: center; color: #ffffff;">
 <p style="font-size: 22px; font-weight: 700; margin: 0 0 12px 0; color: #f0c040;">Scale Any Recipe in Seconds with AI</p>
-<p style="font-size: 16px; margin: 0 0 20px 0; color: #cccccc;">AI Chef Pro gives you 75+ professional AI tools — recipe scaling, menu costing, inventory planning, and more. Start with the Premium Pro plan (€25/month).</p>
+<p style="font-size: 16px; margin: 0 0 20px 0; color: #cccccc;">AI Chef Pro gives you more than 80 professional AI tools — recipe scaling, menu costing, inventory planning, and more. Start with the Premium Pro plan (€25/month).</p>
 <p><a href="https://aichef.pro/en" target="_blank" rel="noopener" style="display: inline-block; background: #f0c040; color: #1a1a2e; font-weight: 700; font-size: 16px; padding: 14px 32px; border-radius: 6px; text-decoration: none;">Try AI Chef Pro from €25 →</a>
 </div>
 <figure>
@@ -193,7 +193,7 @@ imageAlt: "Professional chef using AI tablet to scale recipes in a modern commer
 <tr>
 <td><strong><a href="https://aichef.pro/en" target="_blank" rel="noopener">AI Chef Pro</a></strong></td>
 <td>Professional kitchens seeking comprehensive AI tools</td>
-<td>75+ AI tools including recipe scaling, costing, menu planning, and more. AI Chef Premium Pro with 85,000 credits/month.</td>
+<td>More than 80 AI tools including recipe scaling, costing, menu planning, and more. AI Chef Premium Pro with 85,000 credits/month.</td>
 <td>AI Chef Premium Pro from €25/month</td></td>
 </tr>
 <tr>
@@ -216,7 +216,7 @@ imageAlt: "Professional chef using AI tablet to scale recipes in a modern commer
 </tr>
 </tbody>
 </table></div>
-<p><strong>AI Chef Pro</strong> stands out for professional kitchens because it offers a comprehensive suite of 75+ AI tools beyond just scaling—including menu costing, prep scheduling, inventory predictions, and supplier communication templates. The Premium Pro plan, €25/month with 85,000 credits and no commitment, is perfect for testing the technology, and the tool integrates seamlessly with existing kitchen workflows.</p>
+<p><strong>AI Chef Pro</strong> stands out for professional kitchens because it offers a comprehensive suite of more than 80 AI tools beyond just scaling—including menu costing, prep scheduling, inventory predictions, and supplier communication templates. The Premium Pro plan, €25/month with 85,000 credits and no commitment, is perfect for testing the technology, and the tool integrates seamlessly with existing kitchen workflows.</p>
 <h2>How to Get Started with AI Recipe Scaling</h2>
 <p>Ready to transform your kitchen&#8217;s approach to recipe scaling? Here&#8217;s your implementation roadmap:</p>
 

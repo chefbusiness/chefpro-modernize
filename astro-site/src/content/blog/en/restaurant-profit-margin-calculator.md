@@ -124,7 +124,7 @@ imageAlt: "Tablet showing restaurant profit margin dashboard with analytics"
 <p></p>
 <div style="background: linear-gradient(135deg, #000000 0%, #333333 100%); padding: 40px; text-align: center; border-radius: 8px; margin: 40px 0;">
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">💰 Start Optimizing Your Profits Today</h3>
-<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    AI Chef Pro: Restaurant profit calculator powered by advanced AI.<br />    ROI Analyzer • Profit Optimizer • Real-time insights • 75+ tools  </p>
+<p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    AI Chef Pro: Restaurant profit calculator powered by advanced AI.<br />    ROI Analyzer • Profit Optimizer • Real-time insights • more than 80 tools  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    CALCULATE YOUR PROFITS →  </a>  </p>
 <p style="color: #888; font-size: 12px; margin-top: 10px;">    From €25/month • No lock-in  </p>
 </div>
@@ -171,5 +171,5 @@ imageAlt: "Tablet showing restaurant profit margin dashboard with analytics"
 <h3 style="color: #ffde59; margin-bottom: 15px; font-size: 24px;">🎯 Your Complete Restaurant Intelligence Platform</h3>
 <p style="color: #ffffff; margin-bottom: 20px; font-size: 16px; line-height: 1.5;">    Profit optimization • Financial analytics • Menu engineering • Waste control<br />    Join 50,000+ hospitality professionals using AI Chef Pro.  </p>
 <p>  <a href="https://aichef.pro/en" style="display: inline-block; background: #ffde59; color: #000000; padding: 15px 40px; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 16px;" target="_blank" rel="noopener">    GET STARTED FROM €25 →  </a>  </p>
-<p style="color: #888; font-size: 12px; margin-top: 10px;">    ROI Analyzer • Profit Optimizer • 75+ AI apps   </p>
+<p style="color: #888; font-size: 12px; margin-top: 10px;">    ROI Analyzer • Profit Optimizer • more than 80 AI apps   </p>
 </div>

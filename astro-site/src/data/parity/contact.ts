@@ -74,7 +74,7 @@ export const CONTACT: Record<ParityLang, PageCopy> = {
     blocks: [],
     ctaTitle: 'See the platform while you decide',
     ctaBody:
-      'Plans start at €25 per month with Premium Pro and its 85,000 credits. The English pricing page includes the 75+ agents. Cancel any time.',
+      'Plans start at €25 per month with Premium Pro and its 85,000 credits. The English pricing page includes more than 80 agents. Cancel any time.',
     ctaPrimary: 'Email info@aichef.pro',
     ctaSecondary: 'See plans and pricing',
   },

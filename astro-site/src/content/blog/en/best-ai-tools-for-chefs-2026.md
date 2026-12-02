@@ -33,7 +33,7 @@ faq:
 
 When a chef asks what AI can do in the kitchen, the real question is which job it takes off the line tonight. Another list of apps doesn’t answer that. AI Chef Pro is built as a set of AI agents, each one around a kitchen job, not a drawer of generic tools.
 
-Plans are on the [pricing page](https://aichef.pro/en/pricing): Premium Pro is €25 a month (85,000 credits), Premium Plus €50 a month (175,000 credits) and Premium Max €95 a month or €950 a year. You get 75+ agents in English. There is no free plan and no free trial.
+Plans are on the [pricing page](https://aichef.pro/en/pricing): Premium Pro is €25 a month (85,000 credits), Premium Plus €50 a month (175,000 credits) and Premium Max €95 a month or €950 a year. You get more than 80 agents in English. There is no free plan and no free trial.
 
 ## What an AI agent for chefs is
 

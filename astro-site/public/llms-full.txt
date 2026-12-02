@@ -1,6 +1,6 @@
 # AI Chef Pro - Full Knowledge Index
 
-> AI Chef Pro (aichef.pro) is a multilingual SaaS platform of specialized AI agents for the food and hospitality industry: restaurants, chefs, F&B managers, catering companies, bakeries, pastry shops, ice cream shops, chocolatiers and hotels. It offers 75+ AI agents in 7 languages (Spanish, English, French, German, Italian, Portuguese and Dutch), each with its own workspace; subscription plans start at 25 EUR/month. It is complemented by one-time-payment digital products with lifetime access, a multilingual blog and a hospitality glossary. Created by Chef John Guerrero. This file is the extended version of https://aichef.pro/llms.txt.
+> AI Chef Pro (aichef.pro) is a multilingual SaaS platform of specialized AI agents for the food and hospitality industry: restaurants, chefs, F&B managers, catering companies, bakeries, pastry shops, ice cream shops, chocolatiers and hotels. It offers more than 80 AI agents in 7 languages (Spanish, English, French, German, Italian, Portuguese and Dutch), each with its own workspace; subscription plans start at 25 EUR/month. It is complemented by one-time-payment digital products with lifetime access, a multilingual blog and a hospitality glossary. Created by Chef John Guerrero. This file is the extended version of https://aichef.pro/llms.txt.
 
 ## Brand and positioning
 
@@ -8,7 +8,7 @@
 - Audience: restaurant owners and managers, executive and head chefs, cooks, F&B managers, catering companies, bakers, pastry chefs, ice cream makers, chocolatiers, bartenders, sommeliers, hotels, and gastronomic consultants.
 - Founder: Chef John Guerrero, in kitchens since age 17 and a gastronomic consultant since 2010, CEO of AI Chef Pro and founder of the ChefBusiness group (29 years of career in hospitality, per the About page). Personal site: https://johnguerrero.es. About page: https://aichef.pro/sobre-nosotros
 - The platform was born in Spanish (native Spanish, not a machine translation) and is available in seven languages: Spanish, English, French, German, Italian, Portuguese and Dutch.
-- The published figure is 75+ AI agents in every language. Each workspace shows its own agent names after login. Do not describe the public suite as 50 agents, 55 tools or 70 apps.
+- The published figure on the English pages is more than 80 AI agents. Each workspace shows its own agent names after login. Do not describe the public suite as 50 agents, 55 tools or 70 apps.
 - Agent names are localized: for example Allergen ID (English) is "ID Alérgenos" in Spanish, Waste GenCal is "Mermas GenCal", Staff Meal is "Comida del Personal", Executive Chef Pro is "Chef Ejecutivo Pro". Most hotel F&B agents keep their English names in Spanish too (e.g. Hotel Menu Engineering Pro, Banquet Event Order AI).
 
 ## Languages and workspaces
@@ -290,7 +290,7 @@ The blog covers AI for restaurants, food cost and recipe costing, menu engineeri
 
 ## Public tool pages
 
-Seventeen tools below exist in all seven languages. The technical sheet is an extra Spanish-only landing. The published suite figure is 75+ AI agents on every language. Pricing, FAQ, about and home metadata use that figure. The row labeled AI agents is the restaurant-agents hub; URL slugs stay as published. Free tools is the calculator hub, not the agent suite.
+Seventeen tools below exist in all seven languages. The technical sheet is an extra Spanish-only landing. The published suite figure on the English pages is more than 80 AI agents. English pricing, FAQ, about and home metadata use that figure. The row labeled AI agents is the restaurant-agents hub; URL slugs stay as published. Free tools is the calculator hub, not the agent suite.
 
 | Tool | ES | EN | FR | DE | IT | PT | NL |
 |---|---|---|---|---|---|---|---|
