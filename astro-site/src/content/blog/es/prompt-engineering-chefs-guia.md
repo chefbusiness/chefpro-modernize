@@ -2,7 +2,7 @@
 title: "Prompt Engineering para Chefs: Guía Práctica de Prompts {year}"
 description: "Domina el prompt engineering para chefs: anatomía de un buen prompt (rol, contexto, tarea, formato), 10 ejemplos antes/después y errores a evitar."
 pubDate: 2026-03-10
-modDate: 2026-08-31
+modDate: 2026-12-03
 category: ai-chef-pro
 image: /blog-assets/2026/02/prompteng-nanobanana.jpg
 imageAlt: "Prompt Engineering para Chefs: Guía Definitiva 2026"
@@ -38,7 +38,7 @@ En 2026, herramientas como ChatGPT y los asistentes culinarios especializados ya
 ## Qué es el prompt engineering aplicado a la cocina profesional
 Un *prompt* es el texto que escribes para que la IA te devuelva una respuesta. *Prompt engineering* significa diseñar ese texto con intención, igual que diseñas una receta. No es programar; es comunicar con precisión. En cocina, un prompt bien armado incluye quién eres (rol), dónde trabajas y qué restricciones tienes (contexto), qué necesitas exactamente (tarea) y cómo quieres recibir la información (formato de salida). Si omites alguna de estas piezas, la IA rellena los huecos con suposiciones genéricas y el resultado no te sirve para la partida del jueves.
 
-Pensar en el prompt como una comanda de cocina te ahorra frustración. Cuando trabajas con [ChatGPT para chefs en español](https://aichef.pro/blog/chef-gpt-espanol), no le pides “ideas para un menú”, le pides “actúa como jefe de cocina de un restaurante de producto en Valencia, con una carta de temporada de abril, sin más de 12 platos, y dame la estructura del menú degustación con porcentaje de coste estimado por pase”. La diferencia entre una respuesta y un insumo de trabajo está en esos detalles.
+Pensar en el prompt como una comanda de cocina te ahorra frustración. Cuando trabajas con [ChatGPT para chefs en español](https://aichef.pro/blog/chef-gpt), no le pides “ideas para un menú”, le pides “actúa como jefe de cocina de un restaurante de producto en Valencia, con una carta de temporada de abril, sin más de 12 platos, y dame la estructura del menú degustación con porcentaje de coste estimado por pase”. La diferencia entre una respuesta y un insumo de trabajo está en esos detalles.
 
 ## La anatomía de un buen prompt: rol, contexto, tarea y formato
 Construir prompts que funcionen en un entorno profesional no requiere magia: se apoya en cuatro componentes fijos y uno opcional que marca la diferencia. Cuando los usas de forma sistemática, la IA deja de divagar y te entrega resultados con el mismo rigor que esperas de tu equipo.

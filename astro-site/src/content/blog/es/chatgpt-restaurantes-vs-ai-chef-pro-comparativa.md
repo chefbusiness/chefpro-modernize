@@ -2,7 +2,7 @@
 title: "ChatGPT para Restaurantes: Cuándo Basta y Cuándo No ({year})"
 description: "¿Sirve ChatGPT para restaurantes? Comparativa honesta tarea por tarea: cuándo basta ChatGPT (con prompts) y cuándo necesitas agentes de IA especializados."
 pubDate: 2026-03-17
-modDate: 2026-09-05
+modDate: 2026-12-03
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/chatgpt-vs-ai-chef-pro-comparativa-restaurantes.jpg
 imageAlt: "Chef profesional comparando ChatGPT con herramientas IA especializadas para restaurantes en portátil"
@@ -77,7 +77,7 @@ Y el escalado de recetas: pasar de 4 a 400 raciones no es solo multiplicar por 1
 
 ## ChatGPT vs suite especializada: comparativa tarea por tarea
 
-Para poner orden, he preparado una tabla con las tareas más habituales en un restaurante. Comparo un ChatGPT genérico, usado con buenos prompts, y una suite de IA especializada como AI Chef Pro, que integra [más de 70 agentes culinarios](https://aichef.pro/blog/chef-gpt-espanol) preconfigurados por función, con español nativo y flujo guiado.
+Para poner orden, he preparado una tabla con las tareas más habituales en un restaurante. Comparo un ChatGPT genérico, usado con buenos prompts, y una suite de IA especializada como AI Chef Pro, que integra [más de 70 agentes culinarios](https://aichef.pro/blog/chef-gpt) preconfigurados por función, con español nativo y flujo guiado.
 
 | Tarea | ChatGPT genérico | Suite especializada (AI Chef Pro) | Veredicto |
 | :--- | :--- | :--- | :--- |

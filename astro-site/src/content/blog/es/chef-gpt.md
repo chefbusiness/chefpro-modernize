@@ -1,16 +1,16 @@
 ---
-title: "ChefGPT.xyz: qué es, reseña y alternativas {year}"
-description: "Reseña del producto ChefGPT.xyz: modos PantryChef, MasterChef y MacrosChef, para quién sirve en casa y qué no cubre en un restaurante. El chef GPT en español es otra guía."
+title: "Chef GPT: qué es y opciones en español"
+description: "Chef GPT es la app ChefGPT.xyz y también un asistente de cocina en español. Modos, para quién sirve en casa o en un restaurante, y prompts para copiar."
 pubDate: 2026-01-30
-modDate: 2026-10-22
+modDate: 2026-12-03
 category: ia-en-gastronomia
 image: /blog-assets/2026/01/chefgpt-vs-aichefpro-1.jpeg
 imageAlt: "Guía Definitiva 2026 | Qué Es, Cómo Funciona y la Mejor Alternativa Profesional"
 lang: es
 wpId: 2552
 faq:
-  - q: "¿Esta página es la reseña de ChefGPT.xyz o un chef GPT en español?"
-    a: "Esta página es la reseña del producto ChefGPT.xyz, la app de recetas para casa con modos como PantryChef y MacrosChef. Si buscas un chef GPT en español (ChatGPT y opciones para cocinar en un restaurante), esa intención está en la otra guía, Chef GPT en español."
+  - q: "¿Chef GPT y ChefGPT.xyz son lo mismo?"
+    a: "Chef GPT se usa para dos cosas. Una es cualquier asistente de cocina con IA, como ChatGPT usado para recetas. La otra es ChefGPT.xyz, la app de recetas para casa con modos como PantryChef y MacrosChef. Aquí están las dos: qué hace la app, para quién sirve en casa y qué opciones hay en español si cocinas en un restaurante."
   - q: "¿Es gratis ChefGPT.xyz?"
     a: "La descarga de ChefGPT.xyz es gratuita y el editor indica que las funciones completas piden una suscripción de pago. Esta página no reproduce la cuota mensual: compruébala en la ficha del editor. Para casa puede bastar. Para un restaurante no cubre escandallos ni fichas técnicas."
   - q: "¿Sirve Chef GPT para un restaurante profesional?"
@@ -23,7 +23,7 @@ faq:
     a: "AI Chef Pro parte del plan Premium Pro: 25 € al mes con 85.000 créditos y sin permanencia. Los planes superiores pasan por 50 €/mes (Plus, 175.000 créditos) y llegan hasta 95 €/mes (Max, créditos ilimitados). También existe la opción Max Anual por 950 €/año, que ofrece el máximo ahorro para uso intensivo."
 ---
 
-Esta página reseña el producto **ChefGPT.xyz**. Si lo que buscas es un chef GPT en español (ChatGPT, envoltorios y la opción de restaurante), ve a la guía [Chef GPT en español](https://aichef.pro/blog/chef-gpt-espanol). Cuando alguien busca "Chef GPT", se encuentra con dos realidades que conviene separar desde el primer momento. Por un lado está la **categoría**: cualquier asistente de cocina basado en inteligencia artificial. Por otro, la **herramienta concreta** ChefGPT.xyz, un generador de recetas pensado para el cocinero doméstico que arrasa en directorios de apps. En esta guía te cuento qué es cada cosa, para quién sirve (y para quién no), y qué alternativas profesionales existen en 2026 si lo tuyo es la hostelería de verdad.
+Cuando alguien busca "Chef GPT", se encuentra con dos realidades que conviene separar desde el primer momento. Por un lado está la **categoría**: cualquier asistente de cocina basado en inteligencia artificial. Por otro, la **herramienta concreta** ChefGPT.xyz, un generador de recetas pensado para el cocinero doméstico que arrasa en directorios de apps. En esta guía te cuento qué es cada cosa, para quién sirve (y para quién no), y qué alternativas profesionales existen en 2026 si lo tuyo es la hostelería de verdad.
 
 ## ¿Qué es Chef GPT? Los dos planos que debes conocer
 
@@ -124,8 +124,6 @@ Si ChefGPT.xyz se queda corto para tu restaurante, catering u obrador, estas son
 | **AI Chef Pro** | Suite profesional para chefs y restaurantes | Español nativo, léxico técnico de cocina | +75 agentes: escandallos, fichas técnicas, alérgenos, food cost, cartas, y más | Premium Pro 25 €/mes (85.000 créditos) / Plus y Max desde 50 €/mes |
 | **Otras apps de recetas con IA** | Principalmente doméstico, algunas con opción premium | Variable, generalmente traducción | Ninguna o muy básicas | Gratis con límites / suscripción desde pocos dólares |
 
-Si quieres una comparativa más detallada entre herramientas en español, tengo un artículo hermano que profundiza en ello: [Chef GPT en español: comparativa completa](https://aichef.pro/blog/chef-gpt-espanol).
-
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Guía Restaurante Casual</h3><p class="mt-2 text-muted-foreground">80 plazas, todo el roadmap para abrir un casual.</p><a href="/guia-restaurante-casual?utm_source=blog&amp;utm_medium=banner&amp;utm_content=chef-gpt" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Guía Restaurante Casual por €65</a></aside>
 
 ### Cómo elegir el asistente de IA adecuado para tu cocina
@@ -141,6 +139,23 @@ La decisión no depende solo del precio, sino de la naturaleza de tu negocio. Es
 | **Cartas multilingües** | Recibes turismo internacional y quieres evitar errores de traducción | AI Chef Pro |
 | **Recetas rápidas para inspirarte** | Cocinas en casa o buscas ideas para un menú informal | ChefGPT.xyz o ChatGPT |
 | **Planes de comidas por macros** | Sigues una dieta fitness o necesitas control nutricional doméstico | ChefGPT.xyz (MacrosChef) |
+
+## Prompts de chef GPT para copiar
+
+Los cinco primeros valen para casa. Los cinco siguientes piden escandallo, ficha, alérgenos o carta.
+
+| Situación | Prompt exacto |
+| :--- | :--- |
+| Cena improvisada con lo que hay en la nevera | Crea una receta de curry tailandés vegetariano usando solo leche de coco, tofu, pimiento rojo, cebolla y arroz basmati. Dame cantidades para 4 personas y tiempo total. |
+| Adaptar receta clásica a dietas especiales | Convierte esta receta de lasaña boloñesa en una versión sin gluten y sin lactosa, manteniendo la textura. Indica sustituciones exactas. |
+| Menú del día económico para restaurante | Soy chef en un restaurante de menú del día en Madrid. Sugiere 5 combinaciones de entrante+principal+postre para una semana de octubre, con producto de temporada y coste ajustado. |
+| Menú infantil para evento | Necesito un menú infantil para 30 niños de 6 a 10 años: 3 platos que gusten, fáciles de preparar en cocina en lote y que incluyan verduras sin que se quejen. |
+| Maridaje para tapeo | Dame una tabla de maridaje para 4 tapas españolas clásicas (croquetas, pulpo a la gallega, tortilla y gambas al ajillo) con vinos y cervezas, explicando por qué funciona cada combinación. |
+| Escandallo de un plato de carta | Calcula el escandallo de un tataki de atún para 10 raciones: atún rojo (200 g/ración, 32 €/kg), aguacate (50 g, 4,50 €/kg), salsa ponzu (30 ml, coste 0,30 €/ración), cebollino (5 g, 0,05 €). Incluye merma del 5% en atún y 10% en aguacate. Dame coste por ración, margen bruto y PVP sugerido con un food cost del 30%. |
+| Ficha técnica completa para APPCC | Genera una ficha técnica para una crema de calabaza y jengibre: ingredientes, gramajes, alérgenos (según Reglamento 1169/2011), valores nutricionales estimados por 100 g, puntos críticos de control (temperatura de mantenimiento >65°C, enfriamiento rápido) y caducidad. |
+| Menú degustación con maridaje y costes | Diseña un menú degustación de 6 pases para un restaurante con estrella Michelin, temática de mar y montaña, que incluya maridaje de vinos. Calcula el coste total de materia prima por persona y sugiere un precio de venta para un margen bruto del 70%. |
+| Gestión de alérgenos en carta | Analiza esta lista de platos: ensalada César, risotto de setas, solomillo con salsa de pimienta, tarta de queso. Indica los 14 alérgenos principales de cada uno y propón modificaciones para eliminar gluten y lactosa en dos de ellos sin perder identidad. |
+| Carta rentable de temporada | Soy dueño de un gastrobar. Crea una carta de primavera con 6 entrantes, 6 principales y 4 postres, usando producto de temporada en España. Para cada plato, estima un food cost objetivo y un precio de venta que garantice un ticket medio de 35-40 €, y sugiere qué platos promocionar para mejorar la rotación. |
 
 ## AI Chef Pro: lo que un cocinero profesional necesita de verdad
 

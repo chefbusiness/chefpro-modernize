@@ -916,6 +916,13 @@ https://blog.aichef.pro/tecnicas-de-coccion-al-vacio-sous-vide https://aichef.pr
 /blog/chile-crisp-condimento-viral-2026 /blog/chili-crisp 301!
 https://blog.aichef.pro/chile-crisp-condimento-viral-2026 https://aichef.pro/blog/chili-crisp 301!
 
+# Consolidación «chef gpt» (2026-12-03). Canónica: /blog/chef-gpt.
+# Va ANTES de la genérica de blog.aichef.pro/:slug.
+/blog/chef-gpt-espanol /blog/chef-gpt 301!
+/blog/chef-gpt-espanol/ /blog/chef-gpt 301!
+https://blog.aichef.pro/chef-gpt-espanol https://aichef.pro/blog/chef-gpt 301!
+https://blog.aichef.pro/chef-gpt-espanol/ https://aichef.pro/blog/chef-gpt 301!
+
 # Genérica: cualquier post A/B/C conserva su slug bajo /blog
 https://blog.aichef.pro/maillard-concepto-y-definicion-2 https://aichef.pro/blog/reaccion-de-maillard 301!
 https://blog.aichef.pro/maillard-concepto-y-definicion-2/ https://aichef.pro/blog/reaccion-de-maillard 301!
