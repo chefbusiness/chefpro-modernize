@@ -2,7 +2,7 @@
 title: "ChatGPT para Restaurantes: 10 Tareas y sus Límites {year}"
 description: "Descubre 10 tareas donde ChatGPT para restaurantes te ahorra tiempo, sus límites reales en cocina profesional y cuándo conviene un agente especializado."
 pubDate: 2026-01-11
-modDate: 2026-08-31
+modDate: 2026-12-03
 category: ia-en-gastronomia
 image: /blog-assets/2025/12/como-usar-chatgpt-en-tu-restaurante-2.jpeg
 imageAlt: "Cómo Usar ChatGPT en Tu Restaurante Cada Día y Ahorrar Tiempo: Guía Completa"
@@ -97,7 +97,7 @@ AI Chef Pro es una plataforma con más de 70 agentes de IA culinarios especializ
 | Curva de aprendizaje / necesidad de prompting experto | Alta si quieres resultados precisos. Requiere saber formular instrucciones detalladas. | Baja. Los agentes ya están preconfigurados para cada tarea de hostelería. |
 | Precio de entrada | Plan gratuito con límites de uso; también dispone de planes de pago. | AI Chef Premium Pro por 25 €/mes con 85.000 créditos; planes superiores desde 50 €/mes. |
 
-Si tu día a día te pide sobre todo ayuda con texto, ChatGPT es más que suficiente. Si necesitas que la IA entre en tus números, tu carta de alérgenos o tus fichas técnicas, un agente especializado como AI Chef Pro empieza a tener sentido económico. Para quien quiera profundizar en las capacidades actuales del modelo aplicado a cocina, recomiendo este artículo sobre <a href="https://aichef.pro/blog/chef-gpt-espanol" target="_blank">ChatGPT en español para cocina</a>.
+Si tu día a día te pide sobre todo ayuda con texto, ChatGPT es más que suficiente. Si necesitas que la IA entre en tus números, tu carta de alérgenos o tus fichas técnicas, un agente especializado como AI Chef Pro empieza a tener sentido económico. Para quien quiera profundizar en las capacidades actuales del modelo aplicado a cocina, recomiendo este artículo sobre <a href="https://aichef.pro/blog/chef-gpt" target="_blank">ChatGPT en español para cocina</a>.
 
 ## Precios: qué cuesta empezar
 

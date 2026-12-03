@@ -79,7 +79,6 @@
 /blog/ceviche-peruano-autentico-tecnica-pro
 /blog/chatgpt-restaurantes-vs-ai-chef-pro-comparativa
 /blog/chef-gpt
-/blog/chef-gpt-espanol
 /blog/chicken-adobo-filipino-receta-plato-nacional
 /blog/chili-crisp
 /blog/chivito-uruguayo-receta-sandwich-nacional

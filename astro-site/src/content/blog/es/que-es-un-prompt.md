@@ -2,7 +2,7 @@
 title: "Qué es un Prompt: Guía para Cocineros con Ejemplos"
 description: "Qué es un prompt y cómo escribir uno bueno para tu cocina: definición clara, anatomía, ejemplos de hostelería antes y después y errores a evitar."
 pubDate: 2024-09-20
-modDate: 2026-08-31
+modDate: 2026-12-03
 category: ia-en-gastronomia
 image: /blog-assets/2024/09/que-es-un-prompt-ai-chef-pro.jpeg
 imageAlt: "qué es un prompt glosario ai chef pro"
@@ -41,7 +41,7 @@ En cocina manejas este concepto todos los días sin llamarlo prompt. Cuando le p
 
 La diferencia fundamental es que la IA no adivina. No tiene intuición de fogón, no sabe si tu restaurante es un gastrobar informal o un fine dining con estrella, no conoce tu carta ni a tus comensales. Solo trabaja con lo que tú le cantas. Si le sueltas un “dame ideas para la carta”, te va a escupir generalidades que no te sirven. Si le dices “tengo una arrocería en Valencia, mi cliente es turista nacional de 40-55 años, necesito 3 ideas de entrantes fríos con producto de temporada de junio que no superen 6 € de coste por ración”, la cosa cambia radicalmente.
 
-Por eso entender qué es un prompt y cómo afinarlo no es un capricho de informáticos: es una habilidad de cocina más, como saber templar un chocolate o calcular el punto de una salsa. Y cuanto mejor la domines, más partido le sacas a herramientas como [ChatGPT en español para chefs](https://aichef.pro/blog/chef-gpt-espanol), que ya hablan tu idioma y entienden de género, de punto de cocción y de gramaje.
+Por eso entender qué es un prompt y cómo afinarlo no es un capricho de informáticos: es una habilidad de cocina más, como saber templar un chocolate o calcular el punto de una salsa. Y cuanto mejor la domines, más partido le sacas a herramientas como [ChatGPT en español para chefs](https://aichef.pro/blog/chef-gpt), que ya hablan tu idioma y entienden de género, de punto de cocción y de gramaje.
 
 ## Cómo funciona un prompt por dentro (sin tecnicismos)
 

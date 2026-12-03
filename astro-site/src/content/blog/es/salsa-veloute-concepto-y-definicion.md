@@ -1,8 +1,8 @@
 ---
-title: "Salsa velouté: cómo se hace y derivadas"
-description: "La velouté es una salsa madre de fondo blanco y roux rubio. Te contamos su elaboración paso a paso, las proporciones según el uso y sus salsas derivadas."
+title: "Velouté: cómo se hace y derivadas"
+description: "La velouté es salsa madre de fondo blanco y roux rubio, sin leche. Proporción según el uso, paso a paso y derivadas como la suprema y la de vino blanco."
 pubDate: 2026-02-18
-modDate: 2026-11-24
+modDate: 2026-12-03
 category: glosario
 image: /blog-assets/2026/05/veloute-destacada.jpg
 imageAlt: "Salsa velouté clara y aterciopelada"

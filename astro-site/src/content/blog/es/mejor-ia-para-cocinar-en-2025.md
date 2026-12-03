@@ -2,7 +2,7 @@
 title: "IA para cocinar: una IA para cocina y una IA para recetas de cocina"
 description: "Pide un plato con lo que tienes en la nevera, afina la técnica, sustituye lo que falta y escala las raciones sin descuadrar la sal."
 pubDate: 2025-09-11
-modDate: 2026-11-22
+modDate: 2026-12-03
 category: ia-en-gastronomia
 image: /blog-assets/2025/09/mejor-ia-para-cocinar-2025-1.jpeg
 imageAlt: "IA para cocinar: recetas de cocina y uso en la cocina con inteligencia artificial"
@@ -123,7 +123,7 @@ Son puntos de partida, no leyes. El ratio que se queda en el plato lo decides pr
 
 ## Un chat generalista o una IA para cocina
 
-Un modelo que sirve para todo te saca de un apuro si estás empezando y el plato es sencillo. En cuanto entras en gramajes, en mise en place, en una técnica con nombre o en la despensa de aquí, se queda corto: habla de tazas cuando necesitas gramos, o te arma una paella que es un arroz con cosas. Si quieres ver cómo se trabaja esto en español y con nuestros ingredientes, aquí está [un chef GPT en español](https://aichef.pro/blog/chef-gpt-espanol).
+Un modelo que sirve para todo te saca de un apuro si estás empezando y el plato es sencillo. En cuanto entras en gramajes, en mise en place, en una técnica con nombre o en la despensa de aquí, se queda corto: habla de tazas cuando necesitas gramos, o te arma una paella que es un arroz con cosas. Si quieres ver cómo se trabaja esto en español y con nuestros ingredientes, aquí está [un chef GPT en español](https://aichef.pro/blog/chef-gpt).
 
 AI Chef Pro es una suite de más de 75 agentes de cocina, en 7 idiomas, con el español como lengua de trabajo. Hay agentes para recetas, para escalar, para maridar, para sustituir y para explicar una técnica. No tienes que empezar explicando qué es un pimentón de la Vera ni qué separa un fondo blanco de uno oscuro.
 
