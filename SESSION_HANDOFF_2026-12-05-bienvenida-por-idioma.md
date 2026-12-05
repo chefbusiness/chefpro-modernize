@@ -44,6 +44,16 @@ Desde hoy lo tienen los **siete idiomas** (ES, EN, FR, IT, DE, PT, NL).
 4. La API key de Resend sigue en texto plano en una nota de memoria: sacarla y rotarla.
 5. Mirar en unos días las primeras altas reales de cada idioma en Resend (automation → Runs).
 
+## GastroLocal → Clautia en el resto del grupo (misma sesión)
+
+Sustituido y verificado en producción también en chefbusiness.co, gastroseo.com, hosply.pro, stratoai.pro,
+elcanaveral.info y en la plantilla de descripciones de `opus-video-scout` (commits firmados en cada repo).
+
+- A decisión de John: la ficha de portfolio de GastroLocal en gastroseo.com (`src/data/portfolio.ts`) y la ficha de
+  proveedor en Hosply (`/proveedor/gastrolocalpro-madrid-234568`, única de su categoría).
+- Trampa: en `gastroseo-astro`, cada texto del pie necesita su traducción EN en `src/i18n/chrome.ts` y en
+  `src/pages/en/about.astro`; si falta, el build falla.
+
 ## Dónde está todo
 
 - Fuentes, encargos (`BRIEF.md`, `AUDITORIA.md`) y scripts: `scripts/productos-digitales/emails/welcome-idiomas/`.
