@@ -26,6 +26,7 @@ Desde hoy lo tienen los **siete idiomas** (ES, EN, FR, IT, DE, PT, NL).
 
 ## Decisiones
 
+- **Correo 10 de FR/IT/DE/PT/NL**: enlaza las versiones en inglés de ChefBusiness, GastroSEO y Timlup; Hosply, en español.
 - **Resend Forge: aparcado** (John). Irreversible, solo región EE. UU., sin fecha de retirada de lo actual.
 - «Más de 100 asistentes» en los correos (cada workspace tiene 116). La web sigue diciendo «75+» / «55+».
 - Nombres de herramientas descritos en genérico; el testimonio de Ana (Sevilla) se traduce pero no se localiza.
@@ -34,7 +35,9 @@ Desde hoy lo tienen los **siete idiomas** (ES, EN, FR, IT, DE, PT, NL).
 
 1. ~~`gastrolocal.pro`~~ HECHO: el dominio ya no resuelve. El correo 10 en español presenta Clautia en su lugar, y en la
    web se cambió el pie (Astro y React), la ficha del grupo y 71 artículos del blog (68 banners retirados, 57
-   menciones pasadas a Clautia). La imagen `blog-assets/2025/11/gastrolocal-aichefpro.jpg` queda sin uso.
+   menciones pasadas a Clautia). En los 68 huecos va ahora el banner de Clautia
+   (`astro-site/public/blog-assets/2026/12/clautia-aichefpro.jpg`, enlace a `clautia.com/es`); la imagen antigua se borró.
+   El banner lleva «CLAUTIA» en texto, no el logotipo oficial: recomponer si John pasa el logo.
 2. FR/IT/DE/PT/NL: el hub de productos digitales aún no tiene ninguna edición en esos idiomas. Cuando se publique
    alguna, actualizar los correos 01, 05 y 09 de ese idioma.
 3. Unificar en la web la cifra de asistentes («75+» / «55+» frente a los 116 reales).
