@@ -124,6 +124,10 @@ La IA te redacta tres publicaciones semanales con el tono de tu panadería: una 
 
 
 
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
+
+
+
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Plan de Negocio: Catering Temático</h3><p class="mt-2 text-muted-foreground">Catering y kit temático para eventos, con 11 entregables.</p><a href="/plan-catering-tematico-eventos?utm_source=blog&amp;utm_medium=banner&amp;utm_content=ia-para-panaderias" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Plan de Negocio: Catering Temático por €45</a></aside>
 
 ## Cómo empezar esta semana: pasos concretos

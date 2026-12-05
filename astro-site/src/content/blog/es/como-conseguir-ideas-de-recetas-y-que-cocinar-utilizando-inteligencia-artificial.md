@@ -179,6 +179,10 @@ wpId: 1770
 
 
 
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
+
+
+
 <h3 class="wp-block-heading">Método 3: Optimización y variaciones de recetas existentes</h3>
 
 
@@ -929,6 +933,10 @@ wpId: 1770
 
 
 <p class="wp-block-paragraph">La IA potencia estas capacidades humanas, no las reemplaza. Para mantener el equilibrio y bienestar en tu equipo, explora nuestro <a href="https://aichef.pro/blog/como-configurar-tu-cuenta-en-ai-chef-pro-paso-a-paso" target="_blank" rel="noopener">Mental Coach</a>, una herramienta diseñada para el bienestar de profesionales culinarios.</p>
+
+
+
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
 
 
 

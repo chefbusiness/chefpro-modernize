@@ -1100,6 +1100,10 @@ wpId: 1871
 
 
 
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
+
+
+
 <h3 class="wp-block-heading">ROI Esperado</h3>
 
 
@@ -1437,6 +1441,10 @@ wpId: 1871
 
 
 <p class="wp-block-paragraph">Para obtener asesoramiento personalizado sobre implementación en tu operación específica, consulta nuestro <a href="https://www.aichef.pro/mentoria-online?utm_source=blog.aichef.pro&#038;utm_medium=cta&#038;utm_campaign=tutoriales&#038;utm_content=analisis-sensorial-asistido-por-ia" target="_blank" rel="noopener">programa de mentoría online</a> donde expertos te guían paso a paso.</p>
+
+
+
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
 
 
 

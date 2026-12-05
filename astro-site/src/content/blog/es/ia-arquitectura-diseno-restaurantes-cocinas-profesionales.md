@@ -110,6 +110,10 @@ Estas cifras no sustituyen un estudio técnico; son solo una brújula para que t
 
 
 
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
+
+
+
 Aquí es donde muchos compañeros tuercen el gesto, porque hemos visto demasiado humo tecnológico. Pero, bien usada, la inteligencia artificial tiene un par de puntos muy concretos donde te quita horas de prueba y error.
 
 Lo que sí puede hacer una herramienta como AI Chef Pro (con más de 70 agentes de IA culinarios en 7 idiomas, español nativo) es ayudarte a pensar antes de mover un tabique:

@@ -143,6 +143,10 @@ El error que más veo: pagar el plan más caro "por si acaso". Haz la prueba con
 
 
 
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
+
+
+
 Toda herramienta de IA para hostelería que se precie ofrece un plan de entrada sin permanencia. Si no lo ofrece, desconfía: o el producto no está maduro o no confían en que vuelvas después de probarlo.
 
 Aquí tienes un checklist práctico para evaluar cualquier IA en menos de media hora:

@@ -123,6 +123,10 @@ En AI Chef Pro tienes un [generador visual de cartas y menús con IA](https://ai
 
 
 
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
+
+
+
 ## Paso 6: Alérgenos, idiomas y código QR
 
 En la Unión Europea, desde hace años es obligatorio declarar los 14 alérgenos principales: gluten, crustáceos, huevos, pescado, cacahuetes, soja, leche, frutos de cáscara, apio, mostaza, sésamo, sulfitos, altramuces y moluscos. La carta debe dejar claro qué alérgenos contiene cada plato o dónde puede consultarlos el cliente. La IA te ayuda a cruzar ingredientes y preparar la tabla de alérgenos de cada plato, con validación final del cocinero, lo que te ahorra errores y tiempo.

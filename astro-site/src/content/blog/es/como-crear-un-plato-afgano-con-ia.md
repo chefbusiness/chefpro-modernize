@@ -164,6 +164,10 @@ wpId: 1786
 
 
 
+<figure class="wp-block-image size-full has-custom-border"><a href="https://clautia.com/es" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1152" height="1354" src="/blog-assets/2026/12/clautia-aichefpro.jpg" alt="Clautia, gestor de redes sociales con IA para restaurantes y negocios de hostelería: redacta, programa y publica en 10 redes, con la ficha de Google Business incluida" /></a></figure>
+
+
+
 <figure class="wp-block-image alignwide size-full has-custom-border"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1290" height="710" data-attachment-id="1797" data-orig-file="/blog-assets/2025/11/Kabuli-Pulao-plato-afgano-con-AI-Chef-Pro-2-scaled.jpg" data-orig-size="2560,1409" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="Kabuli-Pulao-plato-afgano-con-AI-Chef-Pro-2" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2025/11/Kabuli-Pulao-plato-afgano-con-AI-Chef-Pro-2-scaled.jpg" src="/blog-assets/2025/11/Kabuli-Pulao-plato-afgano-con-AI-Chef-Pro-2-scaled.jpg" alt="Kabuli Pulao plato afgano con AI Chef Pro" class="has-border-color has-palette-color-1-border-color wp-image-1797" /></figure>
 
 
