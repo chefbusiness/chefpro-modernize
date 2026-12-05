@@ -103,3 +103,33 @@ envía un agente independiente de John (Grokbot): no cuentan para la cola ni se 
 `broadcast-food-cost-templates-lanzamiento-en.html`, 28-sep 14:00Z. Saludo «Hi everyone,»; pie «You’re receiving this email…
 Unsubscribe». Las ráfagas de la IP del Mac contra Netlify daban «no vivo» en falso: desde el 25-sep `vivo()` reintenta
 3 veces con 8 s de espera (un 404 es definitivo).
+
+## Bienvenida por idioma (alta en Pickaxe → n8n → Resend) — desde el 05-dic-2026
+
+Los 7 idiomas tienen el mismo circuito: el workspace de Pickaxe lanza su webhook «Sign Up», un workflow de n8n
+(«AI Chef Pro - Pickaxe to Resend (XX)», uno por idioma) da de alta el contacto, lo asigna a su segmento **por email**
+y envía el evento `aichef.signup.<lang>`, que arranca la automation «AI Chef Pro - Welcome XX» (10 correos, días
+0, 2, 6, 9, 12, 16, 21, 26, 31, 35). Las URL de los webhooks NO se escriben en este repo (es público).
+
+| Idioma | Segmento | Automation |
+|---|---|---|
+| ES | `b2c581bd-81db-4ded-a174-2b339f7d3cc3` | `019e1999-117f-7321-a3ed-1f320b8b6421` |
+| EN | `d06ed053-4327-4bec-9e3b-25a9ee9f6704` | `01a245de-279c-747d-93da-28dafc2af226` |
+| FR | `14428bf3-e3bf-47b7-a496-b4113a260a98` | `01a245dd-a06d-73cf-b548-d66b8cdf0803` |
+| IT | `4a4ccf02-9238-4dcd-91e9-17e94e2e3d50` | `01a245de-aeb9-7119-b583-04e4e24425e0` |
+| PT | `a0362ca3-7bb6-4b19-bbd2-d611bb11727a` | `01a245df-1361-7798-b0ba-4c424cfdffeb` |
+| DE | `fadefd88-6a03-42ab-949b-3416a32043da` | `01a245e2-3a54-719b-ba4f-7cc7098b791d` |
+| NL | `b5f7530d-3bc2-45b8-abe3-e6bd60ae9858` | `01a245e2-bd9e-763c-b64c-78a29e53a587` |
+
+- Fuentes, encargo de redacción, encargo de auditoría y scripts: `scripts/productos-digitales/emails/welcome-idiomas/`
+  (`subir.py <lang>` sube/actualiza y publica las plantillas, alias `aichef-welcome-<lang>-NN`; `automation.py <lang>`
+  crea la automation). Remitente de los no españoles: `hello@news.aichef.pro`.
+- **Idioma nuevo** = segmento en Resend + clon del workflow de n8n + webhook Sign Up en el workspace de Pickaxe +
+  redactar con `BRIEF.md` (sonnet) + auditar con `AUDITORIA.md` (opus) + `subir.py` + `automation.py` + activar + alta
+  de prueba con `delivered+…@resend.dev`.
+- Gotchas cazados: (1) la API REST de automations pide `steps` + `connections` y claves en snake_case
+  (`event_name`, `reply_to`), no el formato `next` del conector; (2) nombre de plantilla ≤ 50 caracteres; (3) la baja
+  solo funciona con TRES llaves: con una o dos sale el literal (los correos ES estuvieron así hasta el 05-dic-2026);
+  (4) en FR/IT/DE/PT/NL el hub de productos digitales aún no tiene ninguna edición en ese idioma: los correos lo
+  dicen y llevan a las herramientas gratuitas — actualizar los correos 01, 05 y 09 cuando se publique alguna;
+  (5) la API interna de n8n exige la cabecera `browser-id`; una llamada sin ella cierra la sesión.
