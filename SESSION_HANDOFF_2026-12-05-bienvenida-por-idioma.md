@@ -49,8 +49,9 @@ Desde hoy lo tienen los **siete idiomas** (ES, EN, FR, IT, DE, PT, NL).
 Sustituido y verificado en producción también en chefbusiness.co, gastroseo.com, hosply.pro, stratoai.pro,
 elcanaveral.info y en la plantilla de descripciones de `opus-video-scout` (commits firmados en cada repo).
 
-- A decisión de John: la ficha de portfolio de GastroLocal en gastroseo.com (`src/data/portfolio.ts`) y la ficha de
-  proveedor en Hosply (`/proveedor/gastrolocalpro-madrid-234568`, única de su categoría).
+- Retirados después por orden de John: el caso de GastroLocal del portfolio de gastroseo.com (ficha ES y EN, capturas
+  y 301 a `/portfolio/`) y su ficha de proveedor en Hosply, junto con la categoría «Marketing gastronómico», que
+  quedaba vacía (301 a `/categoria`; el pie enlaza «Limpieza e higiene» en su lugar).
 - Trampa: en `gastroseo-astro`, cada texto del pie necesita su traducción EN en `src/i18n/chrome.ts` y en
   `src/pages/en/about.astro`; si falta, el build falla.
 
