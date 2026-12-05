@@ -10,9 +10,9 @@ const brands = [
   },
   {
     icon: MapPin,
-    name: 'GastroLocal',
-    desc: 'Más clientes con Google Maps',
-    href: 'https://gastrolocal.pro',
+    name: 'Clautia',
+    desc: 'Gestor de redes sociales con IA',
+    href: 'https://clautia.com/es',
     color: 'text-green-400 bg-green-400/10',
   },
   {

@@ -587,12 +587,12 @@ export default function ModernFooter() {
               </li>
               <li>
                 <a
-                  href="https://gastrolocal.pro/"
+                  href="https://clautia.com/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  GastroLocal.pro
+                  Clautia.com
                 </a>
               </li>
               <li>

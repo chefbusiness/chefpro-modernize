@@ -570,10 +570,6 @@ wpId: 1901
 
 
 
-<figure class="wp-block-image size-full has-custom-border"><a href="https://gastrolocal.pro" target="_blank" rel=" noreferrer noopener"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1152" height="1354" data-attachment-id="1779" data-orig-file="/blog-assets/2025/11/gastrolocal-aichefpro.jpg" data-orig-size="1152,1354" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="gastrolocal-aichefpro" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2025/11/gastrolocal-aichefpro.jpg" src="/blog-assets/2025/11/gastrolocal-aichefpro.jpg" alt="GastroLocal.pro gestión y optimización de las fichas de google business profile para restaurantes y negocios de hostelería" class="has-border-color has-vivid-green-cyan-border-color wp-image-1779" /></a></figure>
-
-
-
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Guía Restaurante Gastronómico</h3><p class="mt-2 text-muted-foreground">65 plazas, Michelin/Repsol, 20+ entregables.</p><a href="/guia-restaurante-gastronomico?utm_source=blog&amp;utm_medium=banner&amp;utm_content=ia-recuperacion-recetas-historicas-patrimonio-gastronomico" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Guía Restaurante Gastronómico por €85</a></aside>
 
 <h3 class="wp-block-heading">Herramientas Relevantes para la Investigación Gastronómica Histórica</h3>
@@ -948,7 +944,7 @@ wpId: 1901
 
 
 
-<p class="wp-block-paragraph"><strong>GastroLocal: </strong>Más Clientes para tu Restaurante con Google Maps &#8211; <a href="https://gastrolocal.pro" target="_blank" rel="noopener">https://gastrolocal.pro</a> &nbsp;</p>
+<p class="wp-block-paragraph"><strong>Clautia: </strong>Tu gestor de redes sociales con IA, con la ficha de Google Business incluida &#8211; <a href="https://clautia.com/es" target="_blank" rel="noopener">https://clautia.com</a> &nbsp;</p>
 
 
 

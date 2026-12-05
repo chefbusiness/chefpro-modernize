@@ -32,7 +32,9 @@ Desde hoy lo tienen los **siete idiomas** (ES, EN, FR, IT, DE, PT, NL).
 
 ## Pendiente
 
-1. `gastrolocal.pro` no responde: el correo 10 **en español** lo sigue enlazando y habla de «seis marcas».
+1. ~~`gastrolocal.pro`~~ HECHO: el dominio ya no resuelve. El correo 10 en español presenta Clautia en su lugar, y en la
+   web se cambió el pie (Astro y React), la ficha del grupo y 71 artículos del blog (68 banners retirados, 57
+   menciones pasadas a Clautia). La imagen `blog-assets/2025/11/gastrolocal-aichefpro.jpg` queda sin uso.
 2. FR/IT/DE/PT/NL: el hub de productos digitales aún no tiene ninguna edición en esos idiomas. Cuando se publique
    alguna, actualizar los correos 01, 05 y 09 de ese idioma.
 3. Unificar en la web la cifra de asistentes («75+» / «55+» frente a los 116 reales).

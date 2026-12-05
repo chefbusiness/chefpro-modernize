@@ -62,7 +62,7 @@ Si se nombra a John Guerrero con enlace, el enlace es `https://johnguerrero.es`.
      su contenido no encaja, usa las herramientas gratuitas.
    - Enlaces al blog en español (`blog.aichef.pro/...`): en EN sustituye por `https://aichef.pro/en/blog` o
      por la página de usos; en los demás idiomas, por la página de usos o herramientas gratuitas del idioma.
-   - Correo 10 (ecosistema): las otras marcas (chefbusiness.co, gastroseo.com, gastrolocal.pro, hosply.pro,
+   - Correo 10 (ecosistema): las otras marcas (chefbusiness.co, gastroseo.com, clautia.com, hosply.pro,
      timlup.pro) pueden mantenerse, diciendo con honestidad que esas webs están en español (timlup.pro también en
      inglés). Sé breve; el foco es AI Chef Pro.
 6. VERIFICA cada URL final con `curl -s -o /dev/null -w "%{http_code}" -L --max-time 15 <url>`: tiene que dar 200.
