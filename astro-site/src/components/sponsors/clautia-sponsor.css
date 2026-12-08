@@ -55,9 +55,33 @@
 
 /* ---------- OFFER (verified on clautia.com/pricing; see DESIGN.md) ---------- */
 .clautia-sponsor .cs__offer { background: var(--cs-lima); color: var(--cs-ink); }
-:is(.clautia-sponsor,.cs-topbar) .cs__code {
-  display: inline-block; font-family: var(--cs-mono); font-weight: 700; letter-spacing: .06em; color: var(--cs-ink);
-  background: #fff; border: 2px dashed var(--cs-ink); padding: 6px 10px; line-height: 1.1; user-select: all; -webkit-user-select: all; cursor: text;
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) .cs__codebox {
+  display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;
+  max-width: 100%; vertical-align: middle; position: relative;
+}
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) button.cs__code {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; flex: 0 0 auto;
+  margin: 0; appearance: none; -webkit-appearance: none; box-shadow: none; border-radius: 0;
+  font-family: var(--cs-mono, ui-monospace, "SF Mono", Menlo, Consolas, monospace);
+  font-weight: 700; font-size: 1rem; letter-spacing: .06em; text-transform: none; font-style: normal;
+  color: var(--cs-ink, #0f0f0f); background: #fff; border: 2px dashed var(--cs-ink, #0f0f0f);
+  padding: 6px 10px; line-height: 1.1; white-space: nowrap; cursor: pointer;
+  user-select: none; -webkit-user-select: none;
+}
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) button.cs__code:hover { background: #f4f4f2; }
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) button.cs__code:focus { outline: none; }
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) button.cs__code:focus-visible {
+  outline: 2px solid var(--cs-link, #2433ff); outline-offset: 2px;
+}
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) .cs__code-value { white-space: nowrap; }
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) .cs__code-icon { display: block; flex: 0 0 auto; }
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) .cs__copied {
+  font-family: var(--cs-font, inherit); font-size: .75rem; font-weight: 700; letter-spacing: 0;
+  line-height: 1.2; white-space: nowrap; color: var(--cs-ink, #0f0f0f);
+}
+:is(.clautia-sponsor,.cs-topbar,.clautia-sponsor-card-offer) .cs__copied:empty {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden;
+  clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 .clautia-sponsor .cs__offer-label { font-family: var(--cs-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
 
@@ -79,7 +103,8 @@
 .clautia-sponsor--mega .cs__offer { padding: 20px 24px 22px; display: grid; gap: 8px; align-content: center; }
 .clautia-sponsor--mega .cs__offer-big { font-size: 2.75rem; line-height: 1; font-weight: 700; letter-spacing: -.03em; }
 .clautia-sponsor--mega .cs__offer-line { font-size: .95rem; font-weight: 600; line-height: 1.3; }
-.clautia-sponsor--mega .cs__offer .cs__code { justify-self: start; font-size: 1.15rem; margin-top: 4px; }
+.clautia-sponsor--mega .cs__offer .cs__codebox { justify-self: start; margin-top: 4px; }
+.clautia-sponsor--mega .cs__offer button.cs__code { font-size: 1.15rem; }
 .clautia-sponsor--mega .cs__offer-fine { font-size: .78rem; line-height: 1.35; }
 @media (min-width: 900px) {
   .clautia-sponsor--mega { grid-template-columns: minmax(0, 1fr) 300px; }
@@ -102,9 +127,14 @@
 .clautia-sponsor--inline a.cs__link:hover .cs__cta, .clautia-sponsor--inline a.cs__link:focus-visible .cs__cta { background: var(--cs-link); }
 .clautia-sponsor--inline .cs__offer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 12px 20px; font-size: .85rem; line-height: 1.35; }
 .clautia-sponsor--inline .cs__offer-big { font-weight: 700; font-size: 1.25rem; letter-spacing: -.02em; }
-.clautia-sponsor--inline .cs__offer-line { font-weight: 600; flex: 1 1 14em; }
+.clautia-sponsor--inline .cs__offer-line {
+  display: flex; flex-wrap: wrap; align-items: center; column-gap: 12px; row-gap: 8px;
+  font-weight: 600; flex: 1 1 14em; min-width: 0; max-width: 100%;
+}
+.clautia-sponsor--inline .cs__offer-text { flex: 0 0 auto; max-width: 100%; }
+.clautia-sponsor--inline .cs__offer .cs__codebox { flex: 0 0 auto; max-width: 100%; }
 .clautia-sponsor--inline .cs__offer-fine { flex: 1 1 100%; font-size: .75rem; }
-.clautia-sponsor--inline .cs__code { font-size: .95rem; padding: 4px 8px; }
+.clautia-sponsor--inline .cs__offer button.cs__code { font-size: .95rem; padding: 4px 8px; }
 @media (min-width: 640px) {
   .clautia-sponsor--inline a.cs__link { padding: 18px 24px 20px; }
   .clautia-sponsor--inline .cs__row { grid-template-columns: 120px minmax(0, 1fr) auto; gap: 24px; }
@@ -134,8 +164,10 @@
 /* ---------- card mini offer (chefbusiness.co /aliados/ card) ---------- */
 .clautia-sponsor-card-offer { background: #e6ff3d; color: #0f0f0f; margin: 0 0 16px; padding: 10px 12px; font-size: .82rem; line-height: 1.35; }
 .clautia-sponsor-card-offer strong { font-weight: 700; }
-.clautia-sponsor-card-offer .cs__code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 700; letter-spacing: .05em; background: #fff; border: 2px dashed #0f0f0f; padding: 2px 6px; user-select: all; -webkit-user-select: all; }
+.clautia-sponsor-card-offer .cs__card-code-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.clautia-sponsor-card-offer button.cs__code { font-size: .82rem; padding: 4px 8px; }
 .clautia-sponsor-card-offer small { display: block; margin-top: 4px; font-size: .72rem; }
+.cs-topbar .cs-topbar__offer { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; max-width: 100%; vertical-align: middle; }
 
 /* ---------- print / reduced motion ---------- */
 @media print { .clautia-sponsor, .cs-topbar { display: none; } }

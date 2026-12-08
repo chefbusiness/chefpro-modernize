@@ -1,0 +1,118 @@
+---
+/**
+ * Código de la oferta (EARLYBIRD30): botón que copia, fuera del flujo del enlace
+ * cuando el padre lo coloca fuera; si queda dentro de un <a>, el listener en
+ * captura hace preventDefault + stopPropagation para no navegar ni contar el clic.
+ */
+interface Props {
+  code: string;
+  copied: string;
+  label: string;
+  location: string;
+  variant: string;
+}
+const { code, copied, label, location, variant } = Astro.props;
+---
+<span class="cs__codebox">
+  <button
+    type="button"
+    class="cs__code"
+    data-clautia-copy={code}
+    data-clautia-copied={copied}
+    data-clautia-location={location}
+    data-clautia-variant={variant}
+    aria-label={label}
+  >
+    <span class="cs__code-value">{code}</span>
+    <svg class="cs__code-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <rect x="8" y="8" width="12" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"></rect>
+      <path d="M4 16V5.5A1.5 1.5 0 0 1 5.5 4H16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+  </button>
+  <span class="cs__copied" role="status" aria-live="polite" aria-atomic="true"></span>
+</span>
+<script is:inline>
+(function () {
+  if (window.__clautiaCodeCopy) return;
+  window.__clautiaCodeCopy = 1;
+
+  function closestButton(node) {
+    while (node && node !== document) {
+      if (node.tagName === "BUTTON" && node.classList && node.classList.contains("cs__code")) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+
+  function fallbackCopy(text, btn) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "-9999px";
+    document.body.appendChild(ta);
+    try { ta.focus({ preventScroll: true }); } catch (e) { ta.focus(); }
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    if (ok) return true;
+    try {
+      var node = btn.querySelector(".cs__code-value");
+      if (!node || !window.getSelection) return false;
+      var range = document.createRange();
+      range.selectNodeContents(node);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      ok = document.execCommand("copy");
+      sel.removeAllRanges();
+      return ok;
+    } catch (e2) {
+      return false;
+    }
+  }
+
+  function showCopied(btn) {
+    var box = btn.parentNode;
+    var live = box && box.querySelector ? box.querySelector(".cs__copied") : null;
+    if (!live) return;
+    var msg = btn.getAttribute("data-clautia-copied") || "";
+    live.textContent = msg;
+    window.clearTimeout(btn._csTimer);
+    btn._csTimer = window.setTimeout(function () {
+      if (live.textContent === msg) live.textContent = "";
+    }, 2000);
+  }
+
+  function track(btn) {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("event", "clautia_code_copy", {
+      send_to: ["G-7SWN171DEX", "AW-17829651892"],
+      page: location.pathname,
+      location: btn.getAttribute("data-clautia-location"),
+      variant: btn.getAttribute("data-clautia-variant")
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    var btn = closestButton(e.target);
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    var code = btn.getAttribute("data-clautia-copy") || "";
+    function ok() {
+      showCopied(btn);
+      track(btn);
+    }
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+      navigator.clipboard.writeText(code).then(ok, function () {
+        if (fallbackCopy(code, btn)) ok();
+      });
+    } else if (fallbackCopy(code, btn)) {
+      ok();
+    }
+  }, true);
+})();
+</script>
