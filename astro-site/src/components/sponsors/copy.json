@@ -1,0 +1,264 @@
+{
+ "domain": "aichef.pro",
+ "defaultLocale": "es",
+ "clautiaLocale": {
+  "es": "es",
+  "en": "en",
+  "de": "en",
+  "fr": "en",
+  "it": "en",
+  "pt": "en",
+  "nl": "en"
+ },
+ "offer": {
+  "code": "EARLYBIRD30",
+  "until": "2027-02-08"
+ },
+ "locales": {
+  "es": {
+   "ui": {
+    "label": "Patrocinado",
+    "sr_new_tab": "(se abre en una pestaña nueva)",
+    "logo_alt": "Logotipo de Clautia, gestor agéntico de redes sociales",
+    "chips": [
+     "10 redes sociales",
+     "Marcas ilimitadas",
+     "Calendario por marca",
+     "LinkedIn: perfil o Página"
+    ],
+    "card_badge": "Patrocinador",
+    "card_link": "Ver herramienta →"
+   },
+   "offer": {
+    "label": "Oferta de lanzamiento",
+    "big": "−30 %",
+    "line": "los 3 primeros meses en los planes mensuales",
+    "line_code": "los 3 primeros meses en planes mensuales con el código",
+    "short": "los 3 primeros meses",
+    "with_code": "con el código",
+    "fine": "Para la primera suscripción de cada espacio, contratada hasta el 8 de febrero de 2027."
+   },
+   "eyebrow": "Clautia · Para chefs y cocinas",
+   "inline": {
+    "headline": "Del pase a sus redes, con un agente de IA",
+    "body": "Clautia redacta, programa y publica el plato del día en 10 redes; el agente confirma antes de publicar al momento.",
+    "cta": "Conocer Clautia"
+   },
+   "mega": {
+    "headline": "Clautia, el gestor agéntico de redes sociales para su cocina",
+    "body": "El menú degustación, los eventos, el trabajo del equipo: un agente de IA los redacta y programa en 10 redes, para ayudar a llevar tráfico y clientes.",
+    "cta": "Descubrir Clautia"
+   }
+  },
+  "en": {
+   "ui": {
+    "label": "Sponsored",
+    "sr_new_tab": "(opens in a new tab)",
+    "logo_alt": "Clautia logo, the agentic social media manager",
+    "chips": [
+     "10 social networks",
+     "Unlimited brands",
+     "One calendar per brand",
+     "LinkedIn: profile or Page"
+    ],
+    "card_badge": "Sponsor",
+    "card_link": "View tool →"
+   },
+   "offer": {
+    "label": "Launch offer",
+    "big": "−30 %",
+    "line": "off the first 3 months on monthly plans",
+    "line_code": "off the first 3 months on monthly plans with code",
+    "short": "off the first 3 months",
+    "with_code": "with code",
+    "fine": "For each workspace's first subscription, purchased until February 8, 2027."
+   },
+   "eyebrow": "Clautia · For chefs and kitchens",
+   "inline": {
+    "headline": "From the pass to your social media, with an AI agent",
+    "body": "Clautia drafts, schedules and posts today's special to 10 networks; the agent checks with you before publishing right away.",
+    "cta": "Discover Clautia"
+   },
+   "mega": {
+    "headline": "Clautia, the agentic social media manager for your kitchen",
+    "body": "Tasting menus, events, your kitchen team at work: an AI agent drafts and schedules them on 10 networks, to help bring traffic and guests in.",
+    "cta": "See Clautia"
+   }
+  },
+  "de": {
+   "eyebrow": "Clautia · Für Profiküchen",
+   "inline": {
+    "headline": "Vom Pass in Ihre Netzwerke – mit einem KI-Agenten",
+    "body": "Clautia schreibt, plant und postet Ihr Tagesgericht in 10 Netzwerken; vor dem Sofort-Posten fragt der Agent bei Ihnen nach.",
+    "cta": "Clautia entdecken"
+   },
+   "mega": {
+    "headline": "Clautia, der agentische Social-Media-Manager für Ihre Küche",
+    "body": "Degustationsmenü, Events, Ihr Küchenteam in Aktion: Ein KI-Agent verfasst und plant Posts in 10 Netzwerken und hilft, Traffic und Gäste zu gewinnen.",
+    "cta": "Clautia ansehen"
+   },
+   "ui": {
+    "label": "Gesponsert",
+    "sr_new_tab": "(öffnet in einem neuen Tab)",
+    "logo_alt": "Clautia-Logo, der agentische Social-Media-Manager",
+    "chips": [
+     "10 soziale Netzwerke",
+     "Unbegrenzt viele Marken",
+     "Ein Kalender pro Marke",
+     "LinkedIn: Profil oder Seite"
+    ],
+    "card_badge": "Sponsor",
+    "card_link": "Tool ansehen →"
+   },
+   "offer": {
+    "label": "Einführungsangebot",
+    "big": "−30 %",
+    "line": "in den ersten 3 Monaten bei monatlichen Tarifen",
+    "line_code": "in den ersten 3 Monaten bei monatlichen Tarifen mit dem Code",
+    "short": "in den ersten 3 Monaten",
+    "with_code": "mit dem Code",
+    "fine": "Für das erste Abonnement je Workspace, abgeschlossen bis zum 8. Februar 2027."
+   }
+  },
+  "fr": {
+   "eyebrow": "Clautia · Pour chefs et brigades",
+   "inline": {
+    "headline": "Du passe à vos réseaux, avec un agent d’IA",
+    "body": "Clautia rédige, programme et publie le plat du jour sur 10 réseaux ; l’agent vous consulte avant de publier sur-le-champ.",
+    "cta": "Découvrir Clautia"
+   },
+   "mega": {
+    "headline": "Clautia, le gestionnaire agentique de vos réseaux sociaux",
+    "body": "Menu dégustation, événements, brigade à l’œuvre : un agent d’IA les rédige et les programme sur 10 réseaux, pour aider à attirer trafic et clients.",
+    "cta": "Voir Clautia"
+   },
+   "ui": {
+    "label": "Sponsorisé",
+    "sr_new_tab": "(s’ouvre dans un nouvel onglet)",
+    "logo_alt": "Logo de Clautia, le gestionnaire agentique de réseaux sociaux",
+    "chips": [
+     "10 réseaux sociaux",
+     "Marques illimitées",
+     "Un calendrier par marque",
+     "LinkedIn : profil ou Page"
+    ],
+    "card_badge": "Sponsor",
+    "card_link": "Voir l’outil →"
+   },
+   "offer": {
+    "label": "Offre de lancement",
+    "big": "−30 %",
+    "line": "les 3 premiers mois sur les forfaits mensuels",
+    "line_code": "les 3 premiers mois sur les forfaits mensuels avec le code",
+    "short": "les 3 premiers mois",
+    "with_code": "avec le code",
+    "fine": "Pour le premier abonnement de chaque espace, souscrit jusqu’au 8 février 2027."
+   }
+  },
+  "it": {
+   "eyebrow": "Clautia · Per chef e brigate",
+   "inline": {
+    "headline": "Dal pass ai social, con un agente di IA",
+    "body": "Clautia scrive, programma e pubblica il piatto del giorno su 10 social; l’agente chiede conferma prima di pubblicare subito.",
+    "cta": "Visiti Clautia"
+   },
+   "mega": {
+    "headline": "Clautia, il social media manager agentico della sua cucina",
+    "body": "Menù degustazione, eventi, la brigata al lavoro: un agente di IA li scrive e li programma su 10 social, per aiutare a portare traffico e clienti.",
+    "cta": "Scopra Clautia"
+   },
+   "ui": {
+    "label": "Sponsorizzato",
+    "sr_new_tab": "(si apre in una nuova scheda)",
+    "logo_alt": "Logo di Clautia, il social media manager agentico",
+    "chips": [
+     "10 social network",
+     "Brand illimitati",
+     "Un calendario per brand",
+     "LinkedIn: profilo o Pagina"
+    ],
+    "card_badge": "Sponsor",
+    "card_link": "Scopra lo strumento →"
+   },
+   "offer": {
+    "label": "Offerta di lancio",
+    "big": "−30 %",
+    "line": "i primi 3 mesi sui piani mensili",
+    "line_code": "i primi 3 mesi sui piani mensili con il codice",
+    "short": "i primi 3 mesi",
+    "with_code": "con il codice",
+    "fine": "Per il primo abbonamento di ogni spazio, sottoscritto fino all’8 febbraio 2027."
+   }
+  },
+  "pt": {
+   "eyebrow": "Clautia · Para chefs e cozinhas",
+   "inline": {
+    "headline": "Do passe às redes sociais, com um agente de IA",
+    "body": "Clautia redige, agenda e publica o prato do dia em 10 redes; o agente confirma consigo antes de publicar de imediato.",
+    "cta": "Conhecer Clautia"
+   },
+   "mega": {
+    "headline": "Clautia, o gestor agêntico de redes sociais da sua cozinha",
+    "body": "Menu de degustação, eventos, a equipa de cozinha em ação: um agente de IA redige-os e agenda-os em 10 redes, para ajudar a atrair tráfego e clientes.",
+    "cta": "Descobrir Clautia"
+   },
+   "ui": {
+    "label": "Patrocinado",
+    "sr_new_tab": "(abre num novo separador)",
+    "logo_alt": "Logótipo Clautia, gestor agêntico de redes sociais",
+    "chips": [
+     "10 redes sociais",
+     "Marcas ilimitadas",
+     "Calendário por marca",
+     "LinkedIn: perfil ou Página"
+    ],
+    "card_badge": "Patrocinador",
+    "card_link": "Ver ferramenta →"
+   },
+   "offer": {
+    "label": "Oferta de lançamento",
+    "big": "−30 %",
+    "line": "nos 3 primeiros meses nos planos mensais",
+    "line_code": "nos 3 primeiros meses nos planos mensais com o código",
+    "short": "nos 3 primeiros meses",
+    "with_code": "com o código",
+    "fine": "Para a primeira subscrição de cada espaço, contratada até 8 de fevereiro de 2027."
+   }
+  },
+  "nl": {
+   "eyebrow": "Clautia · Voor chefs en keukens",
+   "inline": {
+    "headline": "Van de pass naar uw socials, met een AI-agent",
+    "body": "Clautia schrijft, plant en publiceert de dagschotel op 10 netwerken; de agent vraagt eerst uw akkoord bij direct publiceren.",
+    "cta": "Ontdek Clautia"
+   },
+   "mega": {
+    "headline": "Clautia, de agentische socialmediamanager voor uw keuken",
+    "body": "Proefmenu, evenementen, uw keukenteam aan het werk: een AI-agent schrijft en plant de posts op 10 netwerken en helpt verkeer en klanten te trekken.",
+    "cta": "Bekijk Clautia"
+   },
+   "ui": {
+    "label": "Gesponsord",
+    "sr_new_tab": "(opent in een nieuw tabblad)",
+    "logo_alt": "Logo van Clautia, de agentische socialmediamanager",
+    "chips": [
+     "10 sociale netwerken",
+     "Onbeperkt merken",
+     "Eén kalender per merk",
+     "LinkedIn: profiel of Pagina"
+    ],
+    "card_badge": "Sponsor",
+    "card_link": "Bekijk tool →"
+   },
+   "offer": {
+    "label": "Introductieaanbod",
+    "big": "−30 %",
+    "line": "de eerste 3 maanden op maandabonnementen",
+    "line_code": "de eerste 3 maanden op maandabonnementen met de code",
+    "short": "de eerste 3 maanden",
+    "with_code": "met de code",
+    "fine": "Voor het eerste abonnement van elke workspace, afgesloten tot en met 8 februari 2027."
+   }
+  }
+ }
+}

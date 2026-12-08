@@ -19,6 +19,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import BlogCTA from '../components/blog/BlogCTA.astro';
 import PostCard from '../components/blog/PostCard.astro';
+import ClautiaSponsor from '../components/sponsors/ClautiaSponsor.astro';
 import '../styles/product-banner.css';
 import { LOCALES, SITE, type Locale } from '../i18n/config';
 import { resolveDatePlaceholders } from '../lib/date-placeholders.mjs';
@@ -396,6 +397,8 @@ const schemas: object[] = [
       <div class="blog-prose prose prose-lg max-w-none dark:prose-invert prose-headings:font-bold prose-a:text-primary prose-img:rounded-xl">
         <slot />
       </div>
+
+      <ClautiaSponsor variant="banner" content={slug} locale={lang} />
 
       {howto && (
         <section class="mt-10">

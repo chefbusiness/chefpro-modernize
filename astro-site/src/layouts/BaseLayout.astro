@@ -24,6 +24,10 @@ import WhatsAppFloatingButton from '../components/WhatsAppFloatingButton.astro';
 // (landingPath / libraryPath de los 48), no cada página; `miselup` fuerza on/off.
 // Gate: python3 scripts/astro-migration/miselup-gate.py --base <url>
 import MiselupSideCard from '../components/MiselupSideCard.astro';
+// Clics del banner Clautia → clautia_sponsor_click. Solo actúa si window.gtag
+// existe (GoogleTag lo define). En páginas sin banner el listener no encuentra
+// ningún enlace. GA4: G-7SWN171DEX.
+import ClautiaSponsorTracking from '../components/sponsors/ClautiaSponsorTracking.astro';
 import { PRODUCTOS_ZONA_APP } from '../lib/zona-app';
 // {year} y {month} se resuelven aquí, en el render del build, con la fecha
 // de Europe/Madrid y el idioma de la página. El pase final del build vuelve
@@ -283,5 +287,6 @@ const emittedSchemas = omitGlobalApp
     {whatsapp && <WhatsAppFloatingButton lang={lang} />}
     {mostrarMiselup && <MiselupSideCard placement={miselupPlacement ?? 'landing'} />}
     <CookieConsent lang={lang} />
+    <ClautiaSponsorTracking />
   </body>
 </html>
