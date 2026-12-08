@@ -1,0 +1,5 @@
+---
+/** GA4 click event for every Clautia sponsor link. Include ONCE in the base layout, only on sites that load GA4.
+ *  First-party, inline, no third-party script; does nothing if window.gtag is missing (e.g. consent not given / GA4 off). */
+---
+<script is:inline>if(!window.__clautiaSponsor){window.__clautiaSponsor=1;document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-clautia-sponsor]");if(a&&typeof window.gtag==="function"){window.gtag("event","clautia_sponsor_click",{page:location.pathname,location:a.getAttribute("data-clautia-location"),variant:a.getAttribute("data-clautia-variant")})}})}</script>
