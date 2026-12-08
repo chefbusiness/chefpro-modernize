@@ -36,7 +36,9 @@
     "line_code": "los 3 primeros meses en planes mensuales con el código",
     "short": "los 3 primeros meses",
     "with_code": "con el código",
-    "fine": "Para la primera suscripción de cada espacio, contratada hasta el 8 de febrero de 2027."
+    "fine": "Para la primera suscripción de cada espacio, contratada hasta el 8 de febrero de 2027.",
+    "copied": "¡Copiado!",
+    "copy_aria": "Copiar el código EARLYBIRD30"
    },
    "eyebrow": "Clautia · Para chefs y cocinas",
    "inline": {
@@ -71,7 +73,9 @@
     "line_code": "off the first 3 months on monthly plans with code",
     "short": "off the first 3 months",
     "with_code": "with code",
-    "fine": "For each workspace's first subscription, purchased until February 8, 2027."
+    "fine": "For each workspace's first subscription, purchased until February 8, 2027.",
+    "copied": "Copied!",
+    "copy_aria": "Copy the code EARLYBIRD30"
    },
    "eyebrow": "Clautia · For chefs and kitchens",
    "inline": {
@@ -117,7 +121,9 @@
     "line_code": "in den ersten 3 Monaten bei monatlichen Tarifen mit dem Code",
     "short": "in den ersten 3 Monaten",
     "with_code": "mit dem Code",
-    "fine": "Für das erste Abonnement je Workspace, abgeschlossen bis zum 8. Februar 2027."
+    "fine": "Für das erste Abonnement je Workspace, abgeschlossen bis zum 8. Februar 2027.",
+    "copied": "Kopiert!",
+    "copy_aria": "Code EARLYBIRD30 kopieren"
    }
   },
   "fr": {
@@ -152,7 +158,9 @@
     "line_code": "les 3 premiers mois sur les forfaits mensuels avec le code",
     "short": "les 3 premiers mois",
     "with_code": "avec le code",
-    "fine": "Pour le premier abonnement de chaque espace, souscrit jusqu’au 8 février 2027."
+    "fine": "Pour le premier abonnement de chaque espace, souscrit jusqu’au 8 février 2027.",
+    "copied": "Copié !",
+    "copy_aria": "Copier le code EARLYBIRD30"
    }
   },
   "it": {
@@ -187,7 +195,9 @@
     "line_code": "i primi 3 mesi sui piani mensili con il codice",
     "short": "i primi 3 mesi",
     "with_code": "con il codice",
-    "fine": "Per il primo abbonamento di ogni spazio, sottoscritto fino all’8 febbraio 2027."
+    "fine": "Per il primo abbonamento di ogni spazio, sottoscritto fino all’8 febbraio 2027.",
+    "copied": "Copiato!",
+    "copy_aria": "Copia il codice EARLYBIRD30"
    }
   },
   "pt": {
@@ -222,7 +232,9 @@
     "line_code": "nos 3 primeiros meses nos planos mensais com o código",
     "short": "nos 3 primeiros meses",
     "with_code": "com o código",
-    "fine": "Para a primeira subscrição de cada espaço, contratada até 8 de fevereiro de 2027."
+    "fine": "Para a primeira subscrição de cada espaço, contratada até 8 de fevereiro de 2027.",
+    "copied": "Copiado!",
+    "copy_aria": "Copiar o código EARLYBIRD30"
    }
   },
   "nl": {
@@ -257,7 +269,9 @@
     "line_code": "de eerste 3 maanden op maandabonnementen met de code",
     "short": "de eerste 3 maanden",
     "with_code": "met de code",
-    "fine": "Voor het eerste abonnement van elke workspace, afgesloten tot en met 8 februari 2027."
+    "fine": "Voor het eerste abonnement van elke workspace, afgesloten tot en met 8 februari 2027.",
+    "copied": "Gekopieerd!",
+    "copy_aria": "Kopieer de code EARLYBIRD30"
    }
   }
  }
