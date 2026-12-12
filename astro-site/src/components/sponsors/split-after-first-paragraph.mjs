@@ -222,3 +222,24 @@ function isNameChar(ch) {
   const c = ch.charCodeAt(0);
   return (c >= 65 && c <= 90) || (c >= 97 && c <= 122) || (c >= 48 && c <= 57);
 }
+
+
+/**
+ * Como splitAfterFirstParagraph, pero si justo detrás del primer párrafo viene
+ * un bloque promocional del CMS (un <aside>, p. ej. «Cocina con agentes de IA»),
+ * el megabanner no se pega a él: baja al final del primer párrafo que sigue a
+ * ese bloque. Nunca dos banners seguidos.
+ *
+ * @param {string} html
+ * @returns {{ before: string, after: string, found: boolean }}
+ */
+export function splitIntroAwayFromPromo(html) {
+  const first = splitAfterFirstParagraph(html);
+  if (!first.found) return first;
+  const promo = first.after.match(/^\s*<aside\b[\s\S]*?<\/aside>/i);
+  if (!promo) return first;
+  const rest = first.after.slice(promo[0].length);
+  const next = splitAfterFirstParagraph(rest);
+  if (!next.found) return first;
+  return { before: first.before + promo[0] + next.before, after: next.after, found: true };
+}
