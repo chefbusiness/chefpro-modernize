@@ -45,7 +45,7 @@ const codeBtn = { code: copy.offer.code, copied: copiedMsg, label: copyAria, loc
 const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
 ---
 {variant === "megabanner" && (
-  <aside class="clautia-sponsor clautia-sponsor--mega" aria-label={`${ui.label}: Clautia`}>
+  <aside class="clautia-sponsor clautia-sponsor--mega not-prose" aria-label={`${ui.label}: Clautia`}>
     <a class="cs__link" {...link}>
       <span class="cs__label">{ui.label}</span>
       <div class="cs__row">
@@ -69,7 +69,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
   </aside>
 )}
 {variant === "banner" && (
-  <aside class="clautia-sponsor clautia-sponsor--inline" aria-label={`${ui.label}: Clautia`}>
+  <aside class="clautia-sponsor clautia-sponsor--inline not-prose" aria-label={`${ui.label}: Clautia`}>
     <a class="cs__link" {...link}>
       <span class="cs__label">{ui.label}</span>
       <div class="cs__row">
