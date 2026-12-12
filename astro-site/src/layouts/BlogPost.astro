@@ -20,7 +20,8 @@ import Footer from '../components/Footer.astro';
 import BlogCTA from '../components/blog/BlogCTA.astro';
 import PostCard from '../components/blog/PostCard.astro';
 import ClautiaSponsor from '../components/sponsors/ClautiaSponsor.astro';
-import { splitAfterFirstParagraph } from '../components/sponsors/split-after-first-paragraph.mjs';
+import { splitIntroAwayFromPromo } from '../components/sponsors/split-after-first-paragraph.mjs';
+import { remainderIsShort } from '../components/sponsors/sponsor-spacing.mjs';
 import '../styles/product-banner.css';
 import { LOCALES, SITE, type Locale } from '../i18n/config';
 import { resolveDatePlaceholders } from '../lib/date-placeholders.mjs';
@@ -327,18 +328,19 @@ const schemas: object[] = [
 ];
 
 /**
- * El banner de Clautia se parte en servidor, sobre el HTML ya renderizado:
- * el mismo componente, justo después del primer <p> del cuerpo, y otra vez
- * al final. No hay campo hideSponsorBanner en la colección; si un post lo
- * trajera, las dos piezas se omiten juntas.
+ * El megabanner va tras el primer párrafo y el banner final cierra el artículo.
+ * Si entre los dos queda menos de una pantalla (pocas palabras o pocos bloques),
+ * solo se pinta el del final: dos banners pegados se leen como un duplicado.
+ * No hay campo hideSponsorBanner en la colección; si un post lo trajera, las
+ * dos piezas se omiten juntas.
  */
 const proseClass = 'blog-prose prose prose-lg max-w-none dark:prose-invert prose-headings:font-bold prose-a:text-primary prose-img:rounded-xl';
 const showClautiaSponsor = (post.data as { hideSponsorBanner?: boolean }).hideSponsorBanner !== true;
 const bodyHtml = await Astro.slots.render('default');
 const bodySplit = showClautiaSponsor
-  ? splitAfterFirstParagraph(bodyHtml)
+  ? splitIntroAwayFromPromo(bodyHtml)
   : { before: bodyHtml ?? '', after: '', found: false };
-const showIntroSponsor = showClautiaSponsor && bodySplit.found;
+const showIntroSponsor = showClautiaSponsor && bodySplit.found && !remainderIsShort(bodySplit.after);
 ---
 
 <BaseLayout

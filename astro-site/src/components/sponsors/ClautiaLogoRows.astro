@@ -1,6 +1,7 @@
 ---
 /**
- * Dos filas de logos del patrocinador: agentes (justo bajo el titular) y redes.
+ * Dos filas compactas de logos: agentes y redes, debajo del párrafo.
+ * El nombre del agente va en alt y title; un rótulo visible añadiría una línea.
  * Los SVG viven en public (copiados de clautia.com, sin enlace en caliente).
  * En fondo tinta se usa la variante -dark cuando existe.
  * Grok Bot y Manus traen baldosa clara dentro del SVG: no se recortan.
@@ -57,14 +58,13 @@ const src = (folder: "networks" | "agents", item: Logo) => {
           <img
             class:list={["cs__proof-logo", item.plate && "cs__proof-logo--plate"]}
             src={src("agents", item)}
-            width="40"
-            height="40"
+            width="24"
+            height="24"
             alt={item.alt}
             title={item.alt}
             loading="lazy"
             decoding="async"
           />
-          <span class="cs__proof-name" aria-hidden="true">{item.alt}</span>
         </li>
       ))}
     </ul>
@@ -77,8 +77,8 @@ const src = (folder: "networks" | "agents", item: Logo) => {
           <img
             class="cs__proof-logo"
             src={src("networks", item)}
-            width="40"
-            height="40"
+            width="24"
+            height="24"
             alt={item.alt}
             loading="lazy"
             decoding="async"
