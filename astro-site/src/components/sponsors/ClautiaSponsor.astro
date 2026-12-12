@@ -17,6 +17,7 @@
  */
 import copy from "./copy.json";
 import ClautiaCodeButton from "./ClautiaCodeButton.astro";
+import ClautiaLogoRows from "./ClautiaLogoRows.astro";
 import "./clautia-sponsor.css"; // bundled only on pages that render the component
 type Variant = "megabanner" | "banner" | "tarjeta" | "topbar";
 interface Props { variant: Variant; content: string; locale?: string; override?: { headline?: string; body?: string };
@@ -57,6 +58,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
           <ul class="cs__chips">{ui.chips.map((x: string) => <li>{x}</li>)}</ul>
         </div>
         <span class="cs__cta">{cta} <span aria-hidden="true">→</span></span>
+        <ClautiaLogoRows tone="dark" assetBase={assetBase} networksLabel={ui.networks_label} networksAria={ui.networks_aria} agentsLabel={ui.agents_label} agentsAria={ui.agents_aria} />
       </div>
       <span class="cs__sr">{ui.sr_new_tab}</span>
     </a>
@@ -84,6 +86,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
           <div class="cs__body">{body}</div>
         </div>
         <span class="cs__cta">{cta} <span aria-hidden="true">→</span></span>
+        <ClautiaLogoRows tone="light" assetBase={assetBase} networksLabel={ui.networks_label} networksAria={ui.networks_aria} agentsLabel={ui.agents_label} agentsAria={ui.agents_aria} />
       </div>
       <span class="cs__sr">{ui.sr_new_tab}</span>
     </a>

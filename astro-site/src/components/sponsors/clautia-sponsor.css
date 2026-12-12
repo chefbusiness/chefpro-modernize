@@ -156,6 +156,81 @@
   .clautia-sponsor--inline .cs__offer { padding: 12px 24px; }
 }
 
+/* ---------- LOGO ROWS (networks + AI agents) ----------
+   Full-width row under the CTA, inside the existing grid. The CTA keeps
+   grid-column: 2 and the offer block stays a sibling, so neither is covered. */
+.clautia-sponsor .cs__proof {
+  grid-column: 1 / -1;
+  justify-self: stretch;
+  align-self: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 4px 0 0;
+  padding: 0;
+}
+.clautia-sponsor .cs__proof-label {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  font-family: var(--cs-font);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .01em;
+  line-height: 1.35;
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+.clautia-sponsor--mega .cs__proof-label { color: var(--cs-lima); }
+.clautia-sponsor--inline .cs__proof-label { color: var(--cs-muted); }
+.clautia-sponsor .cs__proof-label + .cs__proof-list { margin-bottom: 6px; }
+.clautia-sponsor .cs__proof-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  align-content: flex-start;
+  gap: 8px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.clautia-sponsor .cs__proof-list li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  margin: 0;
+  padding: 0;
+  line-height: 0;
+  list-style: none;
+}
+.clautia-sponsor img.cs__proof-logo {
+  display: block;
+  width: 22px;
+  height: 22px;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  object-fit: contain;
+  background: transparent;
+}
+@media (min-width: 640px) {
+  .clautia-sponsor .cs__proof { gap: 10px; }
+  .clautia-sponsor .cs__proof-list { gap: 12px; }
+  .clautia-sponsor img.cs__proof-logo { width: 28px; height: 28px; }
+}
+
 /* ---------- ROTATING BUSINESS-TYPE WORD (CSS only) ----------
    All words sit in one grid cell, so the slot stays as wide as the longest word
    (no layout shift). The lima pill is only as wide as the word that is visible.

@@ -1,0 +1,82 @@
+---
+/**
+ * Dos filas de logos del patrocinador: redes y agentes de IA.
+ * Los SVG viven en public (copiados de clautia.com, sin enlace en caliente).
+ * En fondo tinta se usa la variante -dark cuando existe, para que el trazo no desaparezca.
+ */
+interface Logo {
+  alt: string;
+  file: string;
+  dark?: boolean;
+}
+interface Props {
+  tone: "dark" | "light";
+  assetBase: string;
+  networksLabel: string;
+  networksAria: string;
+  agentsLabel: string;
+  agentsAria: string;
+}
+const { tone, assetBase, networksLabel, networksAria, agentsLabel, agentsAria } = Astro.props;
+
+const networks: Logo[] = [
+  { alt: "Instagram", file: "instagram" },
+  { alt: "Facebook", file: "facebook" },
+  { alt: "TikTok", file: "tiktok", dark: true },
+  { alt: "X", file: "x", dark: true },
+  { alt: "LinkedIn", file: "linkedin" },
+  { alt: "YouTube", file: "youtube" },
+  { alt: "Threads", file: "threads", dark: true },
+  { alt: "Bluesky", file: "bluesky" },
+  { alt: "Telegram", file: "telegram" },
+  { alt: "Google Business Profile", file: "google" },
+];
+
+const agents: Logo[] = [
+  { alt: "ChatGPT", file: "openai", dark: true },
+  { alt: "Claude", file: "claude" },
+  { alt: "Claude Code", file: "claude-code" },
+  { alt: "Gemini", file: "gemini" },
+  { alt: "Manus", file: "manus" },
+  { alt: "Grok Bot", file: "grok-bot" },
+];
+
+const src = (folder: "networks" | "agents", item: Logo) => {
+  const name = tone === "dark" && item.dark ? `${item.file}-dark` : item.file;
+  return `${assetBase}/logos/${folder}/${name}.svg`;
+};
+---
+<div class="cs__proof">
+  <p class="cs__proof-label">{networksLabel}</p>
+  <ul class="cs__proof-list" aria-label={networksAria}>
+    {networks.map((item) => (
+      <li>
+        <img
+          class="cs__proof-logo"
+          src={src("networks", item)}
+          width="28"
+          height="28"
+          alt={item.alt}
+          loading="lazy"
+          decoding="async"
+        />
+      </li>
+    ))}
+  </ul>
+  <p class="cs__proof-label">{agentsLabel}</p>
+  <ul class="cs__proof-list" aria-label={agentsAria}>
+    {agents.map((item) => (
+      <li>
+        <img
+          class="cs__proof-logo"
+          src={src("agents", item)}
+          width="28"
+          height="28"
+          alt={item.alt}
+          loading="lazy"
+          decoding="async"
+        />
+      </li>
+    ))}
+  </ul>
+</div>
