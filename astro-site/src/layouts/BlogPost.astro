@@ -20,6 +20,7 @@ import Footer from '../components/Footer.astro';
 import BlogCTA from '../components/blog/BlogCTA.astro';
 import PostCard from '../components/blog/PostCard.astro';
 import ClautiaSponsor from '../components/sponsors/ClautiaSponsor.astro';
+import { splitAfterFirstParagraph } from '../components/sponsors/split-after-first-paragraph.mjs';
 import '../styles/product-banner.css';
 import { LOCALES, SITE, type Locale } from '../i18n/config';
 import { resolveDatePlaceholders } from '../lib/date-placeholders.mjs';
@@ -324,6 +325,20 @@ const schemas: object[] = [
       }]
     : []),
 ];
+
+/**
+ * El banner de Clautia se parte en servidor, sobre el HTML ya renderizado:
+ * el mismo componente, justo después del primer <p> del cuerpo, y otra vez
+ * al final. No hay campo hideSponsorBanner en la colección; si un post lo
+ * trajera, las dos piezas se omiten juntas.
+ */
+const proseClass = 'blog-prose prose prose-lg max-w-none dark:prose-invert prose-headings:font-bold prose-a:text-primary prose-img:rounded-xl';
+const showClautiaSponsor = (post.data as { hideSponsorBanner?: boolean }).hideSponsorBanner !== true;
+const bodyHtml = await Astro.slots.render('default');
+const bodySplit = showClautiaSponsor
+  ? splitAfterFirstParagraph(bodyHtml)
+  : { before: bodyHtml ?? '', after: '', found: false };
+const showIntroSponsor = showClautiaSponsor && bodySplit.found;
 ---
 
 <BaseLayout
@@ -394,11 +409,19 @@ const schemas: object[] = [
         />
       )}
 
-      <div class="blog-prose prose prose-lg max-w-none dark:prose-invert prose-headings:font-bold prose-a:text-primary prose-img:rounded-xl">
-        <slot />
-      </div>
+      <div class={proseClass} set:html={bodySplit.before} />
 
-      <ClautiaSponsor variant="banner" content={slug} locale={lang} />
+      {showIntroSponsor && (
+        <ClautiaSponsor variant="megabanner" content={`${slug}-intro`} locale={lang} />
+      )}
+
+      {bodySplit.after.trim() !== '' && (
+        <div class={proseClass} set:html={bodySplit.after} />
+      )}
+
+      {showClautiaSponsor && (
+        <ClautiaSponsor variant="banner" content={slug} locale={lang} />
+      )}
 
       {howto && (
         <section class="mt-10">
