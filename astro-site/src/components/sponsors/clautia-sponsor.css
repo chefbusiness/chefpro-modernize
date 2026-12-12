@@ -116,7 +116,7 @@
 @media (min-width: 900px) {
   .clautia-sponsor--mega { grid-template-columns: minmax(0, 1fr) 300px; }
   .clautia-sponsor--mega a.cs__link { padding: 22px 36px 32px; gap: 26px; }
-  .clautia-sponsor--mega .cs__row { grid-template-columns: 168px minmax(0, 1fr); gap: 32px; }
+  .clautia-sponsor--mega .cs__row { grid-template-columns: 168px minmax(0, 1fr); gap: 32px; align-items: start; }
   .clautia-sponsor--mega .cs__headline { font-size: 1.7rem; }
   .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
   .clautia-sponsor--mega .cs__offer { padding: 28px 28px; }
@@ -151,18 +151,24 @@
 .clautia-sponsor--inline .cs__offer button.cs__code { font-size: .95rem; padding: 4px 8px; }
 @media (min-width: 640px) {
   .clautia-sponsor--inline a.cs__link { padding: 18px 24px 20px; }
-  .clautia-sponsor--inline .cs__row { grid-template-columns: 120px minmax(0, 1fr) auto; gap: 24px; }
+  .clautia-sponsor--inline .cs__row { grid-template-columns: 120px minmax(0, 1fr) auto; gap: 24px; align-items: start; }
   .clautia-sponsor--inline .cs__cta { width: auto; }
   .clautia-sponsor--inline .cs__offer { padding: 12px 24px; }
 }
 
-/* ---------- LOGO ROWS (networks + AI agents) ----------
-   Full-width row under the CTA, inside the existing grid. The CTA keeps
-   grid-column: 2 and the offer block stays a sibling, so neither is covered. */
+/* ---------- LOGO ROWS (agents under the headline, then networks, then the CTA) ---------- */
 .clautia-sponsor .cs__proof {
-  grid-column: 1 / -1;
-  justify-self: stretch;
-  align-self: start;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  margin: 16px 0 6px;
+  padding: 0;
+}
+.clautia-sponsor .cs__proof-block {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -170,31 +176,29 @@
   width: 100%;
   min-width: 0;
   max-width: 100%;
-  margin: 4px 0 0;
-  padding: 0;
+  container-type: inline-size;
 }
 .clautia-sponsor .cs__proof-label {
   margin: 0;
   padding: 0;
   max-width: 100%;
   font-family: var(--cs-font);
-  font-size: 13px;
-  font-weight: 600;
-  letter-spacing: .01em;
-  line-height: 1.35;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  line-height: 1.3;
   text-transform: none;
   overflow-wrap: break-word;
 }
 .clautia-sponsor--mega .cs__proof-label { color: var(--cs-lima); }
-.clautia-sponsor--inline .cs__proof-label { color: var(--cs-muted); }
-.clautia-sponsor .cs__proof-label + .cs__proof-list { margin-bottom: 6px; }
+.clautia-sponsor--inline .cs__proof-label { color: var(--cs-ink); }
 .clautia-sponsor .cs__proof-list {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-start;
   justify-content: flex-start;
   align-content: flex-start;
-  gap: 8px;
+  gap: 12px 14px;
   width: 100%;
   min-width: 0;
   max-width: 100%;
@@ -212,10 +216,31 @@
   line-height: 0;
   list-style: none;
 }
+.clautia-sponsor .cs__proof-list--agents li {
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  line-height: 1.15;
+  max-width: 6.6rem;
+}
+.clautia-sponsor .cs__proof-name {
+  display: block;
+  max-width: 6.4rem;
+  font-family: var(--cs-font);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: none;
+  overflow-wrap: break-word;
+}
+.clautia-sponsor--mega .cs__proof-name { color: #f4f4f2; }
+.clautia-sponsor--inline .cs__proof-name { color: var(--cs-ink); }
 .clautia-sponsor img.cs__proof-logo {
   display: block;
-  width: 22px;
-  height: 22px;
+  width: 30px;
+  height: 30px;
   max-width: none;
   margin: 0;
   padding: 0;
@@ -225,10 +250,40 @@
   object-fit: contain;
   background: transparent;
 }
+/* Baldosa clara del SVG (Grok Bot, Manus): en fondo blanco el relleno #fff
+   desaparece. Un pozo gris deja ver el rectángulo redondeado, sin recorte circular. */
+.clautia-sponsor--inline img.cs__proof-logo--plate {
+  background: #c2beb6;
+}
+@container (max-width: 540px) {
+  .clautia-sponsor .cs__proof-list--agents {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-items: center;
+    width: 100%;
+  }
+  .clautia-sponsor .cs__proof-list--agents li {
+    max-width: none;
+    width: 100%;
+  }
+}
+@container (max-width: 560px) {
+  .clautia-sponsor .cs__proof-list:not(.cs__proof-list--agents) {
+    display: grid;
+    grid-template-columns: repeat(5, max-content);
+    justify-content: start;
+    width: 100%;
+  }
+}
+@media (min-width: 768px) {
+  .clautia-sponsor .cs__proof { gap: 22px; margin-top: 18px; }
+  .clautia-sponsor .cs__proof-block { gap: 10px; }
+  .clautia-sponsor .cs__proof-list { gap: 14px 16px; }
+  .clautia-sponsor .cs__proof-name { font-size: 13px; }
+  .clautia-sponsor img.cs__proof-logo { width: 40px; height: 40px; }
+}
 @media (min-width: 640px) {
-  .clautia-sponsor .cs__proof { gap: 10px; }
-  .clautia-sponsor .cs__proof-list { gap: 12px; }
-  .clautia-sponsor img.cs__proof-logo { width: 28px; height: 28px; }
+  .clautia-sponsor--inline .cs__cta { align-self: start; }
 }
 
 /* ---------- ROTATING BUSINESS-TYPE WORD (CSS only) ----------

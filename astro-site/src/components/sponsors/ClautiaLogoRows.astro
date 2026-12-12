@@ -1,13 +1,15 @@
 ---
 /**
- * Dos filas de logos del patrocinador: redes y agentes de IA.
+ * Dos filas de logos del patrocinador: agentes (justo bajo el titular) y redes.
  * Los SVG viven en public (copiados de clautia.com, sin enlace en caliente).
- * En fondo tinta se usa la variante -dark cuando existe, para que el trazo no desaparezca.
+ * En fondo tinta se usa la variante -dark cuando existe.
+ * Grok Bot y Manus traen baldosa clara dentro del SVG: no se recortan.
  */
 interface Logo {
   alt: string;
   file: string;
   dark?: boolean;
+  plate?: boolean;
 }
 interface Props {
   tone: "dark" | "light";
@@ -37,8 +39,8 @@ const agents: Logo[] = [
   { alt: "Claude", file: "claude" },
   { alt: "Claude Code", file: "claude-code" },
   { alt: "Gemini", file: "gemini" },
-  { alt: "Manus", file: "manus" },
-  { alt: "Grok Bot", file: "grok-bot" },
+  { alt: "Manus", file: "manus", plate: true },
+  { alt: "Grok Bot", file: "grok-bot", plate: true },
 ];
 
 const src = (folder: "networks" | "agents", item: Logo) => {
@@ -47,36 +49,42 @@ const src = (folder: "networks" | "agents", item: Logo) => {
 };
 ---
 <div class="cs__proof">
-  <p class="cs__proof-label">{networksLabel}</p>
-  <ul class="cs__proof-list" aria-label={networksAria}>
-    {networks.map((item) => (
-      <li>
-        <img
-          class="cs__proof-logo"
-          src={src("networks", item)}
-          width="28"
-          height="28"
-          alt={item.alt}
-          loading="lazy"
-          decoding="async"
-        />
-      </li>
-    ))}
-  </ul>
-  <p class="cs__proof-label">{agentsLabel}</p>
-  <ul class="cs__proof-list" aria-label={agentsAria}>
-    {agents.map((item) => (
-      <li>
-        <img
-          class="cs__proof-logo"
-          src={src("agents", item)}
-          width="28"
-          height="28"
-          alt={item.alt}
-          loading="lazy"
-          decoding="async"
-        />
-      </li>
-    ))}
-  </ul>
+  <div class="cs__proof-block">
+    <p class="cs__proof-label">{agentsLabel}</p>
+    <ul class="cs__proof-list cs__proof-list--agents" aria-label={agentsAria}>
+      {agents.map((item) => (
+        <li>
+          <img
+            class:list={["cs__proof-logo", item.plate && "cs__proof-logo--plate"]}
+            src={src("agents", item)}
+            width="40"
+            height="40"
+            alt={item.alt}
+            title={item.alt}
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="cs__proof-name" aria-hidden="true">{item.alt}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div class="cs__proof-block">
+    <p class="cs__proof-label">{networksLabel}</p>
+    <ul class="cs__proof-list" aria-label={networksAria}>
+      {networks.map((item) => (
+        <li>
+          <img
+            class="cs__proof-logo"
+            src={src("networks", item)}
+            width="40"
+            height="40"
+            alt={item.alt}
+            loading="lazy"
+            decoding="async"
+          />
+        </li>
+      ))}
+    </ul>
+  </div>
 </div>
