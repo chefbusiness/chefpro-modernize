@@ -15,6 +15,7 @@
 // hreflang del propio idioma + x-default apuntando a esa misma URL. Nunca se
 // declara un par ES↔EN que no existe.
 import BaseLayout from './BaseLayout.astro';
+import { blogVideo } from '../lib/blog-video.mjs';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import BlogCTA from '../components/blog/BlogCTA.astro';
@@ -341,6 +342,9 @@ const bodySplit = showClautiaSponsor
   ? splitIntroAwayFromPromo(bodyHtml)
   : { before: bodyHtml ?? '', after: '', found: false };
 const showIntroSponsor = showClautiaSponsor && bodySplit.found && !remainderIsShort(bodySplit.after);
+const player = blogVideo(post.data.video, lang, slug, `${SITE}${urlPath}`, bodySplit);
+const videoJson = player ? JSON.stringify(player.schema).replace(/</g, '\\u003c') : null;
+const parts = ['before', 'after'] as const;
 ---
 
 <BaseLayout
@@ -354,6 +358,7 @@ const showIntroSponsor = showClautiaSponsor && bodySplit.found && !remainderIsSh
 >
   <Fragment slot="head">
     {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+    {videoJson && <script type="application/ld+json" set:html={videoJson} />}
   </Fragment>
 
   <Header lang={lang} />
@@ -411,15 +416,39 @@ const showIntroSponsor = showClautiaSponsor && bodySplit.found && !remainderIsSh
         />
       )}
 
-      <div class={proseClass} set:html={bodySplit.before} />
-
-      {showIntroSponsor && (
-        <ClautiaSponsor variant="megabanner" content={`${slug}-intro`} locale={lang} />
-      )}
-
-      {bodySplit.after.trim() !== '' && (
-        <div class={proseClass} set:html={bodySplit.after} />
-      )}
+      {parts.map((part) => (
+        <>
+          {part === 'after' && showIntroSponsor && (
+            <ClautiaSponsor variant="megabanner" content={`${slug}-intro`} locale={lang} />
+          )}
+          {player && player.part === part ? (
+            <div class={proseClass}>
+              <Fragment set:html={bodySplit[part].slice(0, player.at)} />
+              <figure id="video" class="not-prose my-8">
+                <video
+                  controls
+                  playsinline
+                  preload="none"
+                  width="1920"
+                  height="1080"
+                  class="block aspect-video h-auto w-full rounded-xl bg-black"
+                  poster={player.schema.thumbnailUrl}
+                  aria-label={player.schema.name}
+                >
+                  <source src={player.schema.contentUrl} type="video/mp4" />
+                  <track kind="captions" src={player.track} srclang={player.schema.inLanguage}
+                    label={player.schema.inLanguage} />
+                  <a href={player.schema.contentUrl}>{player.schema.name}</a>
+                </video>
+                <figcaption class="mt-2 text-sm text-muted-foreground">{player.schema.name}</figcaption>
+              </figure>
+              <Fragment set:html={bodySplit[part].slice(player.at)} />
+            </div>
+          ) : (part === 'before' || bodySplit[part].trim() !== '') && (
+            <div class={proseClass} set:html={bodySplit[part]} />
+          )}
+        </>
+      ))}
 
       {showClautiaSponsor && (
         <ClautiaSponsor variant="banner" content={slug} locale={lang} />
