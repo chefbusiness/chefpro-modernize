@@ -3,7 +3,7 @@ title: "Fumet de pescado: qué es y cómo se hace"
 description: "El fumet de pescado es un fondo corto de espinas y aromáticos. Te explicamos en qué se distingue del caldo, las proporciones, el paso a paso y por qué amarga si se cuece de más."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["fumet", "fondos", "pescado"]
 lang: es
 image: /blog-assets/2026/05/fumet-de-pescado-destacada.jpg

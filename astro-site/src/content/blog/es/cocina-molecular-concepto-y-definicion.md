@@ -3,7 +3,7 @@ title: "Cocina molecular: qué es y ejemplos"
 description: "La cocina molecular aplica la ciencia al plato: esferificaciones, espumas y geles. La gastronomía molecular, en cambio, estudia el porqué de la cocina."
 pubDate: 2026-02-12
 modDate: 2026-10-22
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/gastronomia-molecular-aichefpro-1.jpg
 imageAlt: "Cocina Molecular: Concepto y Definición"
 lang: es

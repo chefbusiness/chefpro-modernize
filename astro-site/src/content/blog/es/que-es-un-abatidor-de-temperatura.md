@@ -3,7 +3,7 @@ title: "Abatidor de Temperatura, Un Indispensable de Hoy en las Cocinas Profesio
 description: "Un abatidor de temperatura es un dispositivo fundamental en la cocina profesional, diseñado para enfriar los alimentos de manera rápida y eficiente. Su…"
 pubDate: 2024-12-10
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2024/12/IMG_1453.jpeg
 imageAlt: "Qué es un abatidor de temperatura"
 lang: es

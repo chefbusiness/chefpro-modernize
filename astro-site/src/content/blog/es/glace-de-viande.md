@@ -3,7 +3,7 @@ title: "Glace de viande: qué es y cómo se hace"
 description: "La glace de viande es un fondo oscuro reducido hasta que cubre la cuchara y, en frío, cuaja. Te explicamos el método de Escoffier, por qué gelifica y cómo usarla."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["glace de viande", "fondos", "reduccion"]
 lang: es
 image: /blog-assets/2026/05/glace-de-viande-destacada.jpg
@@ -104,7 +104,7 @@ Sirve para reforzar salsas y jugos, para abrillantar carnes asadas y para tener 
 - [Demi-glace](https://aichef.pro/blog/demi-glace-concepto-y-definicion)
 - [Fumet de pescado](https://aichef.pro/blog/fumet-de-pescado)
 - [Napar una salsa](https://aichef.pro/blog/napar-una-salsa)
-- [El glosario](https://aichef.pro/blog/categoria/glosario)
+- [El glosario](https://aichef.pro/blog/categoria/glosario-culinario)
 
 ## Preguntas frecuentes
 

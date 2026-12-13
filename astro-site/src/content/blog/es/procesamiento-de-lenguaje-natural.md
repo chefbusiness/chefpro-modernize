@@ -3,7 +3,7 @@ title: "¿Qué es el procesamiento de lenguaje natural? PLN"
 description: "El procesamiento de lenguaje natural (PLN) es un campo de la inteligencia artificial que se enfoca en la interacción entre computadoras y lenguaje humano. Su…"
 pubDate: 2024-10-14
 modDate: 2026-08-31
-category: glosario
+category: glosario-ia
 image: /blog-assets/2024/10/procesamiento-de-lenguaje-natural-pnl.jpeg
 imageAlt: "procesamiento de lenguaje natural"
 lang: es

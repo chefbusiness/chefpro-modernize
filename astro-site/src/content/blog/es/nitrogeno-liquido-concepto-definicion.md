@@ -3,7 +3,7 @@ title: "Nitrógeno Líquido: Concepto y Definición"
 description: "Descubre qué es el nitrógeno líquido en gastronomía molecular. Propiedades criogénicas, aplicaciones en helados instantáneos, técnicas de uso y protocolos de…"
 pubDate: 2026-03-22
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/nitrogeno-featured.jpg
 imageAlt: "Nitrógeno Líquido: Concepto y Definición"
 lang: es

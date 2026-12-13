@@ -3,7 +3,7 @@ title: "Beurre manié: qué es y cómo se hace"
 description: "El beurre manié es una pasta cruda de mantequilla y harina, a partes iguales en peso, para dar cuerpo a una salsa al final. Te explicamos la proporción, el paso a paso y en qué se diferencia del roux."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["beurre manie", "salsas", "espesante"]
 lang: es
 image: /blog-assets/2026/05/beurre-manie-destacada.jpg

@@ -3,7 +3,7 @@ title: "Salsas madre de la cocina: la guía completa"
 description: "Las salsas madre de la cocina son preparaciones base de la cocina clásica francesa a partir de las cuales se elaboran, mediante adiciones y modificaciones…"
 pubDate: 2026-05-29
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/05/pillar-salsas-destacada.jpg
 imageAlt: "Las cinco salsas madre de la cocina"
 lang: es

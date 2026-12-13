@@ -455,7 +455,7 @@ export default function ModernFooter() {
               </li>
               <li>
                 <a
-                  href="/blog/categoria/glosario"
+                  href="/blog/categoria/glosario-ia"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-foreground transition-colors"
@@ -465,7 +465,7 @@ export default function ModernFooter() {
               </li>
               <li>
                 <a
-                  href="/blog/categoria/glosario"
+                  href="/blog/categoria/glosario-culinario"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-muted-foreground hover:text-foreground transition-colors"

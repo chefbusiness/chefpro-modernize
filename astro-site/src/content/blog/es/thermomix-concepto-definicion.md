@@ -3,7 +3,7 @@ title: "Thermomix: Concepto y Definición"
 description: "Descubre qué es la Thermomix: historia de 50+ años, modelos desde VM 2000 hasta TM7, funciones, ventajas, desventajas y uso profesional. Guía completa."
 pubDate: 2026-03-10
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/thermomix-featured.jpg
 imageAlt: "Thermomix: Concepto y Definición"
 lang: es

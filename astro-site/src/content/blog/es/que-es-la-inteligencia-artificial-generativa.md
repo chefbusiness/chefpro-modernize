@@ -3,7 +3,7 @@ title: "¿Qué es la Inteligencia Artificial Generativa?"
 description: "La Inteligencia Artificial Generativa (IAG) es un subcampo de la IA que crea contenido nuevo y original basado en patrones aprendidos de datos existentes…"
 pubDate: 2024-09-23
 modDate: 2026-08-31
-category: glosario
+category: glosario-ia
 image: /blog-assets/2024/09/que-es-la-inteligencia-artificial-generativa.jpeg
 imageAlt: "Qué es la inteligencia artificial generativa"
 lang: es

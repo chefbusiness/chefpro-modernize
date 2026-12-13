@@ -3,7 +3,7 @@ title: "Brioche: qué es y en qué se diferencia"
 description: "El brioche es un pan francés de miga suave, corteza dorada y sabor a mantequilla. No es un pan salado ni un pastel: queda entre los dos."
 pubDate: 2026-03-10
 modDate: 2026-10-22
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/brioche-featured.jpg
 imageAlt: "Brioche: Concepto y Definición"
 lang: es

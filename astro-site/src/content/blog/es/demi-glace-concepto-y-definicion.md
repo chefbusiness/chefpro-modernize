@@ -3,7 +3,7 @@ title: "Demi glace: proporción y paso a paso"
 description: "Demi glace con la proporción de Escoffier: salsa española y fondo oscuro a partes iguales, reducción y jerez al final, y en qué se distingue de la glace."
 pubDate: 2026-02-20
 modDate: 2026-12-03
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/05/demi-glace-destacada.jpg
 imageAlt: "Cucharón vertiendo demi-glace oscura y brillante en una sartén"
 lang: es

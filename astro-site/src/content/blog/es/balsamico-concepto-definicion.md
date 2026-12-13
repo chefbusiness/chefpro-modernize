@@ -3,7 +3,7 @@ title: "Balsámico: Concepto y Definición"
 description: "Descubre qué es el vinagre balsámico: historia desde 1046, tipos (Tradizionale DOP, IGP, Condimento), elaboración en barricas de madera 12-25 años, cata y…"
 pubDate: 2026-03-13
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/balsamico-featured.jpg
 imageAlt: "Balsámico: Concepto y Definición"
 lang: es

@@ -3,7 +3,7 @@ title: "Gastrique: qué es y cómo se hace"
 description: "El gastrique es azúcar cocido a caramelo rubio y disuelto con vinagre. Te explicamos la proporción de la salsa romaine de Escoffier, el paso a paso y con qué usarlo."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["gastrique", "vinagre", "salsas"]
 lang: es
 image: /blog-assets/2026/05/gastrique-destacada.jpg
@@ -108,7 +108,7 @@ El gastrique no espesa. Si la salsa está líquida, dale cuerpo primero, reduci�
 - [Demi-glace](https://aichef.pro/blog/demi-glace-concepto-y-definicion)
 - [Beurre blanc](https://aichef.pro/blog/beurre-blanc)
 - [Napar una salsa](https://aichef.pro/blog/napar-una-salsa)
-- [El glosario](https://aichef.pro/blog/categoria/glosario)
+- [El glosario](https://aichef.pro/blog/categoria/glosario-culinario)
 
 ## Preguntas frecuentes
 

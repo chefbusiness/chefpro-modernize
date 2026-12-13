@@ -3,7 +3,7 @@ title: "Qué es el risotto: definición y cómo se hace"
 description: "Qué es el risotto, o qué es un risotto: arroz tostado y cocido despacio con caldo hasta quedar cremoso. Qué arroz usar, la mantecatura y los errores típicos."
 pubDate: 2026-11-03
 modDate: 2026-11-10
-category: glosario
+category: glosario-culinario
 tags: ["risotto", "arroz", "cocina italiana"]
 lang: es
 image: /blog-assets/2026/03/risotto-hongos.jpg

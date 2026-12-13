@@ -3,7 +3,7 @@ title: "Maceración: qué es y en qué se diferencia del marinado"
 description: "La maceración extrae sabor de un sólido en frío, con azúcar o con un líquido, sin cocerlo. En qué no es un marinado ni una infusión, y cómo hacerla."
 pubDate: 2026-03-21
 modDate: 2026-11-10
-category: glosario
+category: glosario-culinario
 tags: ["maceración", "marinado", "cóctel", "pastelería"]
 lang: es
 image: /blog-assets/2026/10/maceracion-fresas-azucar.webp

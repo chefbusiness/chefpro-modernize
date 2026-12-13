@@ -3,7 +3,7 @@ title: "¿Qué es el Aprendizaje Automático o Machine Learning?"
 description: "El aprendizaje automático es un subcampo de la inteligencia artificial que permite a las computadoras aprender y mejorar a partir de datos, sin ser…"
 pubDate: 2024-10-01
 modDate: 2026-08-31
-category: glosario
+category: glosario-ia
 image: /blog-assets/2024/09/que-es-el-machine-learning.jpeg
 imageAlt: "qué es el machine learning"
 lang: es

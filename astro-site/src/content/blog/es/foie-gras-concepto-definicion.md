@@ -3,7 +3,7 @@ title: "Foie Gras: Concepto y Definición"
 description: "Descubre qué es el foie gras: historia desde Egipto 2500 a.C., tipos (entier, bloc, mi-cuit), producción, pato vs ganso, uso en alta cocina y debate ético…"
 pubDate: 2026-03-11
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/foiegras-featured.jpg
 imageAlt: "Foie Gras: Concepto y Definición"
 lang: es

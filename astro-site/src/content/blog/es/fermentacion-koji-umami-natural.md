@@ -3,7 +3,7 @@ title: "Fermentación Koji: El Secreto del Umami Natural"
 description: "El secreto del umami natural que revoluciona la gastronomía. Aprende sobre fermentación koji y sus aplicaciones modernas."
 pubDate: 2026-02-15
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/koji-nanobanana.jpg
 imageAlt: "Fermentación Koji: El Secreto del Umami Natural"
 lang: es

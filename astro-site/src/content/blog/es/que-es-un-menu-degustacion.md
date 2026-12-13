@@ -3,7 +3,7 @@ title: "Qué es un menú degustación: pases, precio y cómo se diseña"
 description: "Qué es un menú degustación, cuántos pases tiene, en qué se diferencia de la carta, cuánto dura y cómo se diseña y se escandalla para ponerle precio."
 pubDate: 2026-11-24
 modDate: 2026-11-24
-category: glosario
+category: glosario-culinario
 tags: ["menú degustación", "alta cocina", "escandallo"]
 translations:
   fr: "menu-degustation"

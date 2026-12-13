@@ -3,7 +3,7 @@ title: "Lecitina de Soja: Concepto y Definición"
 description: "Descubre qué es la lecitina de soja (E-322), sus aplicaciones en cocina molecular, dosificación profesional y técnicas. Guía completa del Glosario Científico…"
 pubDate: 2026-02-09
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/lecitina-de-soja-aichefpro.jpg
 imageAlt: "Lecitina de Soja: Concepto y Definición"
 lang: es

@@ -3,7 +3,7 @@ title: "Gelificación: qué es y cómo se logra"
 description: "La gelificación convierte un líquido en gel con agentes como agar-agar, gelatina o alginato. Conoce sus tipos, la esferificación y los errores más comunes."
 pubDate: 2026-03-19
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/gelificacion-featured.jpg
 imageAlt: "Gelificación: Concepto y Definición"
 lang: es

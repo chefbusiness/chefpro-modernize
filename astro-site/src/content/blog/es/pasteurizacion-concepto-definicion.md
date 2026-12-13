@@ -3,7 +3,7 @@ title: "Pasteurización: Concepto y Definición"
 description: "Descubre qué es la pasteurización: tratamiento térmico que reduce patógenos en alimentos. Tipos (HTST, UHT), efectos en nutrientes y aplicaciones en…"
 pubDate: 2026-03-24
 modDate: 2026-09-05
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/pasteurizacion-featured.jpg
 imageAlt: "Pasteurización: Concepto y Definición"
 lang: es

@@ -3,7 +3,7 @@ title: "Homogeneización: qué es y qué no es pasteurizar"
 description: "La homogeneización, o homogenización, parte las partículas para que la mezcla no se separe. Qué hace en la leche y en una salsa, y por qué no es pasteurizar."
 pubDate: 2026-03-19
 modDate: 2026-11-17
-category: glosario
+category: glosario-culinario
 tags: ["homogeneización", "homogenización", "leche", "emulsión", "helado"]
 lang: es
 image: /blog-assets/2026/10/homogeneizacion-leche-salsa.webp

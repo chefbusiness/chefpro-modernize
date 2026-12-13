@@ -3,7 +3,7 @@ title: "Flambeado: qué es y cómo flambear bien"
 description: "El flambeado consiste en prender el licor añadido a una preparación para realzar su sabor. Aprende a flambear paso a paso, qué bebidas usar y la seguridad."
 pubDate: 2026-03-07
 modDate: 2026-09-05
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/flambeado-featured.jpg
 imageAlt: "Flambeado: Concepto y Definición"
 lang: es

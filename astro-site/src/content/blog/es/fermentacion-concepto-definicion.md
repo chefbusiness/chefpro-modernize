@@ -3,7 +3,7 @@ title: "Fermentación: qué es y qué tipos hay"
 description: "La fermentación es un proceso microbiano anaeróbico que transforma los alimentos. Tipos láctica, alcohólica y acética, y qué aporta en cocina."
 pubDate: 2026-03-18
 modDate: 2026-10-22
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/fermentacion-featured.jpg
 imageAlt: "Fermentación: Concepto y Definición"
 lang: es

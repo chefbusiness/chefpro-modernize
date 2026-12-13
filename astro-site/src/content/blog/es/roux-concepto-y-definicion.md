@@ -3,7 +3,7 @@ title: "Roux: qué es y cómo se hace"
 description: "El roux es harina cocida en grasa antes de añadir el líquido. Te explicamos la proporción de Escoffier, los tres colores y cuánto hace falta para un litro."
 pubDate: 2026-02-17
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/05/roux-destacada.jpg
 imageAlt: "Roux dorado removido en un cazo"
 lang: es

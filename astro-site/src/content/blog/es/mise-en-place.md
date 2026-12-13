@@ -3,7 +3,7 @@ title: "Mise en Place: qué es, significado y cómo se organiza en cocina profes
 description: "Qué es la mise en place, su significado y cómo se organiza en la cocina y la sala de un restaurante: tipos, cronograma, cálculo de cantidades y FAQ."
 pubDate: 2026-02-10
 modDate: 2026-09-06
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/08/mise-en-place-pase-listo-destacada.jpg
 imageAlt: "Pase de una cocina profesional completamente preparado y vacío minutos antes de abrir el servicio"
 lang: es

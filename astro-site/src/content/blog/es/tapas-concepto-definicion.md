@@ -3,7 +3,7 @@ title: "Tapas: Concepto y Definición"
 description: "Descubre qué son las tapas: origen con Alfonso X el Sabio, historia, tapas clásicas (tortilla, bravas, croquetas), regionalismo español y cultura del tapeo…"
 pubDate: 2026-03-13
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/tapas-featured.jpg
 imageAlt: "Tapas: Concepto y Definición"
 lang: es

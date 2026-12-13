@@ -3,7 +3,7 @@ title: "Chili crisp: qué es, cómo se elabora y usos en restauración"
 description: "El chili crisp es un condimento crujiente de aceite de chile. Diferencias con otros aceites, elaboración en dos fases y conservación segura."
 pubDate: 2026-02-11
 modDate: 2026-08-04
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/chile-crips-aichefpro-2.jpg
 imageAlt: "Chili crisp: aceite de chile con tropezones crujientes"
 lang: es

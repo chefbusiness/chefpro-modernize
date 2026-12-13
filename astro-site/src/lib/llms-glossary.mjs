@@ -36,7 +36,7 @@ const TEXT_LANGS = ['en', 'es', 'fr', 'de', 'it', 'pt', 'nl'];
  * BLOG_CATEGORIES_BY_LANG en src/lib/blog.ts. El test lo comprueba.
  */
 export const GLOSSARY_CATEGORY_BY_LANG = {
-  es: 'glosario',
+  es: 'glosario-culinario',
   en: 'glossary',
   fr: 'glossaire',
   de: 'glossar',

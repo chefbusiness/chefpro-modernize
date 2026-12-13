@@ -3,7 +3,7 @@ title: "Emulsión: qué es y cómo se hace una mayonesa que aguante"
 description: "Una emulsión reparte dos líquidos que no se mezclan, como el aceite y el agua, con ayuda de la yema. Te explicamos la mayonesa de Escoffier, por qué se corta y cómo recuperarla."
 pubDate: 2026-03-18
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/05/emulsion-destacada.jpg
 imageAlt: "Mayonesa recién emulsionada en un bol con varillas, junto a aceite, yemas y limón"
 lang: es

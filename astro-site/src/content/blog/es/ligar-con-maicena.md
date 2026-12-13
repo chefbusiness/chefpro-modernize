@@ -3,7 +3,7 @@ title: "Ligar con maicena: qué es y cómo se usa"
 description: "Ligar con maicena es espesar una salsa con almidón desleído en líquido frío. Te explicamos la cantidad, por qué va en frío y qué almidón usar."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["almidon", "fecula", "salsas"]
 lang: es
 image: /blog-assets/2026/05/ligar-con-maicena-destacada.jpg
@@ -106,7 +106,7 @@ Si la salsa ya napa por reducción, no hace falta añadir maicena desleída. Sol
 - [Roux](https://aichef.pro/blog/roux-concepto-y-definicion)
 - [Beurre manié](https://aichef.pro/blog/beurre-manie)
 - [Napar una salsa](https://aichef.pro/blog/napar-una-salsa)
-- [El glosario](https://aichef.pro/blog/categoria/glosario)
+- [El glosario](https://aichef.pro/blog/categoria/glosario-culinario)
 
 ## Preguntas frecuentes
 

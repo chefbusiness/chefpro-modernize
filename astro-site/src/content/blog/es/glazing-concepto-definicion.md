@@ -3,7 +3,7 @@ title: "Glaseado (glazing): qué es y dónde se usa"
 description: "El glazing cubre un alimento con una capa brillante. No es solo de pastelería: en cocina también se aplica a verduras, carnes y pescados."
 pubDate: 2026-03-07
 modDate: 2026-10-22
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/glazing-featured.jpg
 imageAlt: "Glazing: Concepto y Definición"
 lang: es

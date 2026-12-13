@@ -3,7 +3,7 @@ title: "Yuzu kosho: qué es, usos y cómo hacerlo en cocina profesional"
 description: "El yuzu kosho es un condimento japonés a base de chile y cítricos. Explicamos sus variedades, dosis, formulación sin yuzu fresco y conservación."
 pubDate: 2026-02-13
 modDate: 2026-08-04
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/yuzukosho-nanobanana.jpg
 imageAlt: "Tarro abierto de yuzu kosho verde sobre una tabla de madera, con la pasta granulada de cáscara de cítrico y chile a la vista"
 lang: es

@@ -3,7 +3,7 @@ title: "API (Interfaz de Programación): Qué es y Cómo Transforma la Hosteler�
 description: "Descubre qué es una API y cómo transforma la operativa de restaurantes mediante la integración de sistemas. Guía práctica para profesionales de hostelería."
 pubDate: 2026-02-17
 modDate: 2026-09-05
-category: glosario
+category: glosario-ia
 image: /blog-assets/2026/02/api-nanobanana.jpg
 imageAlt: "API (Interfaz de Programación): Qué es y Cómo Transforma la Hostelería"
 lang: es

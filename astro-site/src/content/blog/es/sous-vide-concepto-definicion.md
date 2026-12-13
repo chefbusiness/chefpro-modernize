@@ -3,7 +3,7 @@ title: "Sous vide: qué es, equipo, tiempos y seguridad alimentaria"
 description: "Descubre el origen del sous vide, su funcionamiento, los equipos necesarios y una guía paso a paso con tablas de temperaturas y errores comunes."
 pubDate: 2026-03-12
 modDate: 2026-08-04
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/sousvide-featured.jpg
 imageAlt: "Sous Vide: Concepto y Definición"
 lang: es
