@@ -3,7 +3,7 @@ title: "Qué significa abocar en cocina"
 description: "Abocar es verter un líquido acercando las bocas de dos recipientes y dejar el poso. Qué significan abocado, abocada y abocados, y qué es un vino abocado."
 pubDate: 2024-12-11
 modDate: 2026-11-10
-category: glosario
+category: glosario-culinario
 tags: ["abocar", "abocado", "vino", "fondos"]
 lang: es
 image: /blog-assets/2026/10/abocar-caldo-sedimento.webp

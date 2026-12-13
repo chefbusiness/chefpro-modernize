@@ -52,7 +52,18 @@ const CATEGORIES_ES: BlogCategory[] = [
       'Recetas de cocina profesional plato a plato: platos nacionales, alta cocina y elaboraciones creadas con los recetarios de IA de AI Chef Pro.',
   },
   {
-    slug: 'glosario',
+    // 2026-12-14 — ACPG-16. En la migración de WordPress a Astro los dos
+    // glosarios («Glosario y Léxico AI» y «Glosario y Léxico Científico
+    // Culinario») se fusionaron en 'glosario'. Se separan otra vez: el de IA
+    // vive en 'glosario-ia' y el culinario en 'glosario-culinario'. La URL
+    // antigua /blog/categoria/glosario redirige con 301 a /blog/categoria/glosario-ia.
+    slug: 'glosario-ia',
+    name: 'Glosario de IA',
+    description:
+      'Conceptos de inteligencia artificial explicados con claridad para chefs, restaurantes y hostelería, y también para empresas y servicios de cualquier sector: aprendizaje automático, IA generativa, modelos de lenguaje, agentes de IA y más.',
+  },
+  {
+    slug: 'glosario-culinario',
     name: 'Glosario Culinario',
     description:
       'Léxico científico y técnico de cocina profesional: términos, conceptos y definiciones con rigor.',

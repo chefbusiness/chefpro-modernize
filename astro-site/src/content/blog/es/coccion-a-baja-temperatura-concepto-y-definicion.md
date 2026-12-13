@@ -3,7 +3,7 @@ title: "Cocción a baja temperatura: guía completa para cocineros"
 description: "La cocción a baja temperatura no es solo sous vide. Incluye horno, confitado, baño maría y vapor. Tabla de tiempos y métodos sin roner."
 pubDate: 2026-02-12
 modDate: 2026-08-04
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/ccina-a-baja-temperatura-aichefpro-1.jpg
 imageAlt: "Cocción a baja temperatura: Concepto y Definición"
 lang: es

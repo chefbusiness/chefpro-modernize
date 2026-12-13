@@ -3,7 +3,7 @@ title: "Liofilización: qué es y cómo funciona"
 description: "La liofilización es un secado por congelación y sublimación del hielo que conserva nutrientes y sabor. Fases, usos en cocina y comparación con otros secados."
 pubDate: 2026-03-21
 modDate: 2026-09-05
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/liofilizacion-featured.jpg
 imageAlt: "Liofilización: Concepto y Definición"
 lang: es

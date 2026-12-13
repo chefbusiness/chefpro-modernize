@@ -3,7 +3,7 @@ title: "Ceviche: Concepto y Definición"
 description: "Descubre qué es el ceviche: técnica de marinado peruana donde el ácido cítrico cocina el pescado. Ciencia de la desnaturalización proteica, historia, tipos…"
 pubDate: 2026-03-17
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/ceviche-featured.jpg
 imageAlt: "Ceviche: Concepto y Definición"
 lang: es

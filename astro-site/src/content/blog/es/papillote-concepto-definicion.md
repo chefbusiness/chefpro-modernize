@@ -3,7 +3,7 @@ title: "Papillote: qué es en cocina y cómo se hace"
 description: "El papillote es cocer un alimento en un paquete cerrado, casi siempre de papel de horno. Materiales, el cierre y cómo saber que está hecho."
 pubDate: 2026-03-11
 modDate: 2026-11-07
-category: glosario
+category: glosario-culinario
 tags: ["papillote", "pescado", "cocción"]
 lang: es
 image: /blog-assets/2026/03/papillote-featured.jpg

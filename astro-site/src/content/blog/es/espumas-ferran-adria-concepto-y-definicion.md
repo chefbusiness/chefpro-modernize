@@ -3,7 +3,7 @@ title: "Espumas (técnica Ferran Adrià): Concepto y Definición"
 description: "Técnica revolucionaria de texturas aéreas en gastronomía moderna. Domina las espumas culinarias de Ferran Adrià."
 pubDate: 2026-02-14
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/espumas-concepto-definicion-aichefpro-1.jpeg
 imageAlt: "Espumas (técnica Ferran Adrià): Concepto y Definición"
 lang: es

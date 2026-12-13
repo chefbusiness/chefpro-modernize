@@ -3,7 +3,7 @@ title: "Reducción: qué es en cocina y cómo se hace"
 description: "Una reducción es un líquido cocido destapado hasta que pierde agua y gana sabor. La prueba de la cuchara, los errores habituales y para qué se usa."
 pubDate: 2026-03-24
 modDate: 2026-11-07
-category: glosario
+category: glosario-culinario
 tags: ["reducción", "salsas", "fondos"]
 lang: es
 image: /blog-assets/2026/03/reduccion-featured.jpg

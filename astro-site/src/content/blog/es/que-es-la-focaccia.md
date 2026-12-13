@@ -3,7 +3,7 @@ title: "Qué es la focaccia: origen, masa y cómo se hace"
 description: "Focaccia: qué es y cómo se hace. Pan plano italiano con aceite de oliva y hoyuelos, de origen genovés. Masa, fermentación, horneado y errores típicos."
 pubDate: 2026-11-03
 modDate: 2026-11-10
-category: glosario
+category: glosario-culinario
 tags: ["focaccia", "panadería", "cocina italiana"]
 lang: es
 image: /lovable-uploads/ai-gallery/focaccia-jardin-alta-hidratacion-aichefpro.jpeg

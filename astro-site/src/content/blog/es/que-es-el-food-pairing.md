@@ -3,7 +3,7 @@ title: "¿Qué es el Food Pairing?"
 description: "El food pairing es una técnica culinaria que combina ingredientes según sus perfiles de sabor y compuestos aromáticos para crear combinaciones armoniosas y…"
 pubDate: 2024-09-30
 modDate: 2026-11-25
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2024/09/que-es-el-food-pairing-blog.jpg
 imageAlt: "qué es el foodpairing"
 translations:

@@ -3,7 +3,7 @@ title: "Qué es una mandolina: cortes, cuchillas y seguridad"
 description: "Una mandolina es un utensilio de cuchilla para láminas del mismo grosor. Tipos de cuchilla, el protector, el guante anticorte y cómo usarla."
 pubDate: 2026-03-08
 modDate: 2026-11-07
-category: glosario
+category: glosario-culinario
 tags: ["mandolina", "cortes", "utensilios"]
 lang: es
 image: /blog-assets/2026/03/mandolina-featured.jpg

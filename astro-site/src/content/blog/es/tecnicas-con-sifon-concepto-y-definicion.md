@@ -3,7 +3,7 @@ title: "Técnicas con sifón: Concepto y Definición"
 description: "Uso del sifón para crear espumas y texturas aéreas. Aprende técnicas con sifón en cocina moderna."
 pubDate: 2026-02-15
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/sifon-nanobanana.jpg
 imageAlt: "Técnicas con sifón: Concepto y Definición"
 lang: es

@@ -3,7 +3,7 @@ title: "Ligado con yema: qué es y cómo se hace"
 description: "El ligado con yema espesa una salsa caliente con yemas y nata, sin que el huevo cuaje. Te explicamos la proporción de Escoffier, el templado y el límite de 60 °C."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["yema", "ligado", "salsas"]
 lang: es
 image: /blog-assets/2026/05/ligado-con-yema-destacada.jpg
@@ -112,7 +112,7 @@ Se usa en veloutés, blanquetas, fricasés y salsas de pescado como la normanda,
 - [Emulsión](https://aichef.pro/blog/emulsion-concepto-definicion)
 - [Beurre blanc](https://aichef.pro/blog/beurre-blanc)
 - [Ligar con maicena](https://aichef.pro/blog/ligar-con-maicena)
-- [El glosario](https://aichef.pro/blog/categoria/glosario)
+- [El glosario](https://aichef.pro/blog/categoria/glosario-culinario)
 
 ## Preguntas frecuentes
 

@@ -52,6 +52,8 @@ export const CATALOGUE_BY_LANG = {
 /** Categorías de glosario. El UTM usa la palabra `glosario` en todos los idiomas. */
 export const GLOSSARY_CATEGORIES = new Set([
   'glosario',
+  'glosario-ia',
+  'glosario-culinario',
   'glossary',
   'glossario',
   'glossaire',

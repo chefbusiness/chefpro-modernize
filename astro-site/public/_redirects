@@ -350,8 +350,8 @@ https://blog.aichef.pro/wp-content/* https://aichef.pro/blog 301!
 
 # Archives de categoría WP
 https://blog.aichef.pro/category/ai-chef-pro/* https://aichef.pro/blog/categoria/ai-chef-pro 301!
-https://blog.aichef.pro/category/glosario-y-lexico-ai/* https://aichef.pro/blog/categoria/glosario 301!
-https://blog.aichef.pro/category/glosario-y-lexico-cientifico-culinario/* https://aichef.pro/blog/categoria/glosario 301!
+https://blog.aichef.pro/category/glosario-y-lexico-ai/* https://aichef.pro/blog/categoria/glosario-ia 301!
+https://blog.aichef.pro/category/glosario-y-lexico-cientifico-culinario/* https://aichef.pro/blog/categoria/glosario-culinario 301!
 https://blog.aichef.pro/category/guias-ia-locales/* https://aichef.pro/blog 301!
 https://blog.aichef.pro/category/ia-en-gastronomia/* https://aichef.pro/blog/categoria/ia-en-gastronomia 301!
 https://blog.aichef.pro/category/libreria-de-prompts-blog/* https://aichef.pro/blog/categoria/libreria-de-prompts 301!
@@ -368,10 +368,10 @@ https://blog.aichef.pro/author/* https://aichef.pro/blog 301!
 # 2026-07-28 con la batería del cutover EN, llevaba live desde 8B.5.
 https://blog.aichef.pro/ai-chef-pro https://aichef.pro/blog/categoria/ai-chef-pro 301!
 https://blog.aichef.pro/ai-chef-pro/* https://aichef.pro/blog/categoria/ai-chef-pro 301!
-https://blog.aichef.pro/glosario-y-lexico-ai https://aichef.pro/blog/categoria/glosario 301!
-https://blog.aichef.pro/glosario-y-lexico-ai/* https://aichef.pro/blog/categoria/glosario 301!
-https://blog.aichef.pro/glosario-y-lexico-cientifico-culinario https://aichef.pro/blog/categoria/glosario 301!
-https://blog.aichef.pro/glosario-y-lexico-cientifico-culinario/* https://aichef.pro/blog/categoria/glosario 301!
+https://blog.aichef.pro/glosario-y-lexico-ai https://aichef.pro/blog/categoria/glosario-ia 301!
+https://blog.aichef.pro/glosario-y-lexico-ai/* https://aichef.pro/blog/categoria/glosario-ia 301!
+https://blog.aichef.pro/glosario-y-lexico-cientifico-culinario https://aichef.pro/blog/categoria/glosario-culinario 301!
+https://blog.aichef.pro/glosario-y-lexico-cientifico-culinario/* https://aichef.pro/blog/categoria/glosario-culinario 301!
 https://blog.aichef.pro/guias-ia-locales https://aichef.pro/blog 301!
 https://blog.aichef.pro/guias-ia-locales/* https://aichef.pro/blog 301!
 https://blog.aichef.pro/ia-en-gastronomia https://aichef.pro/blog/categoria/ia-en-gastronomia 301!
@@ -929,3 +929,7 @@ https://blog.aichef.pro/maillard-concepto-y-definicion-2/ https://aichef.pro/blo
 https://blog.aichef.pro/:slug https://aichef.pro/blog/:slug 301!
 # Catch-all (paths de 2+ segmentos no contemplados)
 https://blog.aichef.pro/* https://aichef.pro/blog 301!
+
+# ACPG-16 (2026-12-14): el glosario de IA pasa a /blog/categoria/glosario-ia.
+/blog/categoria/glosario    /blog/categoria/glosario-ia   301!
+/blog/categoria/glosario/   /blog/categoria/glosario-ia   301!

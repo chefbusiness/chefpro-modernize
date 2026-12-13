@@ -3,7 +3,7 @@ title: "Confit: qué es y cómo se cocina en grasa"
 description: "El confit es una cocción lenta en grasa, nacida en Gascuña como método de conservación. Qué cambia en la textura y para qué se usa hoy."
 pubDate: 2026-03-08
 modDate: 2026-10-22
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/confit-de-pato.jpg
 imageAlt: "Confit: Concepto y Definición"
 lang: es

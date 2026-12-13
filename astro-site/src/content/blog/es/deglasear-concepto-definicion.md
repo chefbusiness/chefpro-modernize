@@ -3,7 +3,7 @@ title: "Deglasar: qué es y cómo rescatar el fondo"
 description: "Deglasar es recuperar con un líquido los jugos caramelizados del fondo de la sartén. Para qué sirve y cómo ese fondo se convierte en salsa."
 pubDate: 2026-03-17
 modDate: 2026-11-19
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/deglasear-featured.jpg
 imageAlt: "Sartén con el fondo caramelizado mientras se vierte vino"
 lang: es

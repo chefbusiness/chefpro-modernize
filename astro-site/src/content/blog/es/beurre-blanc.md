@@ -3,7 +3,7 @@ title: "Salsa beurre blanc: qué es y cómo se hace"
 description: "El beurre blanc es una salsa francesa de mantequilla, chalota, vino blanco y vinagre. Te explicamos su origen, las proporciones, el paso a paso y cómo salvarla si se corta."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["beurre blanc", "emulsion", "salsas"]
 lang: es
 image: /blog-assets/2026/05/beurre-blanc-destacada.jpg

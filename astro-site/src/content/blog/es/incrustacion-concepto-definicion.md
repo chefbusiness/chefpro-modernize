@@ -3,7 +3,7 @@ title: "Incrustación: Concepto y Definición"
 description: "Descubre qué es la incrustación: técnica de cocción sellada que preserva sabores. Tipos (sal, masa, barro, hojas), proceso paso a paso y presentación…"
 pubDate: 2026-03-20
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/03/incrustacion-featured.jpg
 imageAlt: "Incrustación: Concepto y Definición"
 lang: es

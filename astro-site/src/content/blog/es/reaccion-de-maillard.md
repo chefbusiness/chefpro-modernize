@@ -3,7 +3,7 @@ title: "Reacción de Maillard: qué es y en qué no es caramelizar"
 description: "La reacción de Maillard dora y aromatiza aminoácidos y azúcares en seco. El agua la frena. No es la caramelización, que solo necesita azúcar."
 pubDate: 2026-03-02
 modDate: 2026-11-17
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/05/maillard-destacada.jpg
 imageAlt: "Reacción de Maillard en carne sellada"
 lang: es

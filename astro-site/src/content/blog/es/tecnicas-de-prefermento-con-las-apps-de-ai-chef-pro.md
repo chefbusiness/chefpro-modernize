@@ -3,7 +3,7 @@ title: "Técnicas de Prefermento en Panadería: Poolish, Biga y Masa Madre con I
 description: "Poolish, biga, masa madre, levain, pâte fermentée, autólisis, tangzhong y yudane: hidratación, levadura, tiempos y temperaturas exactas para tu obrador."
 pubDate: 2026-01-16
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2025/12/prefermentos-aichefpro-4.jpeg
 imageAlt: "Técnicas de Prefermento con las Apps de AI Chef Pro: Fermentus Con AI+ y Panadería Creativa"
 lang: es

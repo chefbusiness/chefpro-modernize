@@ -3,7 +3,7 @@ title: "Curry: qué es, polvo y masala"
 description: "El curry nombra un guiso con salsa especiada y también un polvo comercial. Te explicamos en qué se distingue del masala, de la hoja de curry y de las pastas tailandesas."
 pubDate: 2026-11-05
 modDate: 2026-11-14
-category: glosario
+category: glosario-culinario
 tags: ["curry", "masala", "especias", "cocina india"]
 lang: es
 image: /blog-assets/2026/11/curry-concepto-definicion-destacada.jpg

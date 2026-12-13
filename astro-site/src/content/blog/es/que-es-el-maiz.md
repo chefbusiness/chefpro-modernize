@@ -3,7 +3,7 @@ title: "¿Qué es el Maíz?"
 description: "El maíz es un cereal gramíneo perteneciente a la familia de las Poaceae, fundamental en la nutrición humana y animal. Se caracteriza por sus granos, que…"
 pubDate: 2025-02-17
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2025/02/q_mjjen14uk.jpg
 imageAlt: "green corn plant - Qué es el maíz"
 lang: es

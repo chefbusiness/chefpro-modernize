@@ -3,7 +3,7 @@ title: "Qué es el maridaje: tipos, reglas y ejemplos"
 description: "Qué es el maridaje y por qué se dice así: 4 tipos, reglas básicas, 8 maridajes clásicos, vino y queso, y cómo montar y poner precio al maridaje de un menú."
 pubDate: 2026-11-24
 modDate: 2026-11-25
-category: glosario
+category: glosario-culinario
 tags: ["maridaje", "vino", "sumiller"]
 translations:
   fr: "accord-mets-vins"

@@ -3,7 +3,7 @@ title: "Hidrólisis: qué es y ejemplos en la cocina"
 description: "La hidrólisis es la reacción en la que el agua rompe una molécula. Tipos, ejemplos al cocinar y en qué se distingue de la reacción de Maillard."
 pubDate: 2026-03-20
 modDate: 2026-11-10
-category: glosario
+category: glosario-culinario
 tags: ["hidrólisis", "colágeno", "gelatina"]
 lang: es
 image: /blog-assets/2026/10/hidrolisis-rabo-gelatina.webp

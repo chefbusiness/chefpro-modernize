@@ -3,7 +3,7 @@ title: "Napar una salsa: qué es el punto nappé"
 description: "Napar es cubrir con una salsa que se queda en el alimento. Te explicamos la prueba de la cuchara que usa Escoffier, cómo llegar a ese punto y cómo corregirlo."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["napar", "nappe", "salsas"]
 lang: es
 image: /blog-assets/2026/05/napar-destacada.jpg
@@ -111,7 +111,7 @@ Se aplica sobre todo a las salsas calientes y a algunas frías espesas, como la 
 - [Demi-glace](https://aichef.pro/blog/demi-glace-concepto-y-definicion)
 - [Glace de viande](https://aichef.pro/blog/glace-de-viande)
 - [Roux](https://aichef.pro/blog/roux-concepto-y-definicion)
-- [El glosario](https://aichef.pro/blog/categoria/glosario)
+- [El glosario](https://aichef.pro/blog/categoria/glosario-culinario)
 
 ## Preguntas frecuentes
 

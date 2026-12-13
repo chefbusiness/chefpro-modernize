@@ -3,7 +3,7 @@ title: "Context Window: Concepto y Definición"
 description: "Descubre qué es la ventana de contexto en IA y por qué es crucial para generar recetas largas, menús completos y análisis de costes en hostelería."
 pubDate: 2026-03-02
 modDate: 2026-09-05
-category: glosario
+category: glosario-ia
 image: /blog-assets/2026/03/context-window-concepto-y-definicion_3139_592fd.jpg
 imageAlt: "Context Window: Concepto y Definición"
 lang: es

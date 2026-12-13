@@ -3,7 +3,7 @@ title: "Tipos de Cortes en la Cocina Profesional"
 description: "En la gastronomía profesional, los cortes representan una base esencial de la técnica culinaria, brindando precisión, uniformidad y estética a las…"
 pubDate: 2026-02-11
 modDate: 2026-09-06
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/brunoise-aichefpro.jpg
 imageAlt: "Tipos de Cortes en la Cocina Profesional - Brunoise - AI Chef Pro"
 lang: es

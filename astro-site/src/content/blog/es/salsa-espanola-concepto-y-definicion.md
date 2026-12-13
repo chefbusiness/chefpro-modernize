@@ -3,7 +3,7 @@ title: "Salsa española: qué es y cómo se hace"
 description: "La salsa española es una de las cinco salsas madre francesas y, pese al nombre, no es de España. Descubre su origen, elaboración, derivadas y usos en cocina."
 pubDate: 2026-02-20
 modDate: 2026-11-24
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/05/espanola-destacada.jpg
 imageAlt: "Salsa española oscura en cazo"
 lang: es
@@ -83,4 +83,4 @@ translations:
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Plan de Negocio: Coctelería de Eventos</h3><p class="mt-2 text-muted-foreground">Barra móvil y coctelería para eventos, con 9 entregables.</p><a href="/plan-negocio-cocteleria-eventos?utm_source=blog&amp;utm_medium=banner&amp;utm_content=salsa-espanola-concepto-y-definicion" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Plan de Negocio: Coctelería de Eventos por €55</a></aside>
 
-<p><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Salsa Española", "description": "Para entender qué es la salsa española basta con imaginar la unión profunda entre un fondo oscuro de carne tostada, un roux llevado hasta el punto más moreno, la dulzura caramelizada de la mirepoix y el toque ácido del tomate. Se trata de una de las cinco salsas madre de la cocina clásica, fijada po", "url": "https://aichef.pro/blog/salsa-espanola-concepto-y-definicion", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Glosario gastronómico y léxico culinario — AI Chef Pro", "url": "https://aichef.pro/blog/categoria/glosario"}}</script></p>
+<p><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Salsa Española", "description": "Para entender qué es la salsa española basta con imaginar la unión profunda entre un fondo oscuro de carne tostada, un roux llevado hasta el punto más moreno, la dulzura caramelizada de la mirepoix y el toque ácido del tomate. Se trata de una de las cinco salsas madre de la cocina clásica, fijada po", "url": "https://aichef.pro/blog/salsa-espanola-concepto-y-definicion", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Glosario gastronómico y léxico culinario — AI Chef Pro", "url": "https://aichef.pro/blog/categoria/glosario-culinario"}}</script></p>

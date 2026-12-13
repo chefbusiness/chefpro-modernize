@@ -3,7 +3,7 @@ title: "Montar al burro: qué es y cómo se hace"
 description: "Montar al burro es batir mantequilla fría en una salsa caliente, fuera del hervor, para darle brillo. Te explicamos el nombre, la cantidad de Escoffier y cómo evitar que se separe."
 pubDate: 2026-10-22
 modDate: 2026-10-23
-category: glosario
+category: glosario-culinario
 tags: ["montar al burro", "mantequilla", "salsas"]
 lang: es
 image: /blog-assets/2026/05/montar-al-burro-destacada.jpg
@@ -107,7 +107,7 @@ Si la salsa está líquida, no la montes todavía: redúcela o lígala primero, 
 - [Beurre blanc](https://aichef.pro/blog/beurre-blanc)
 - [Beurre manié](https://aichef.pro/blog/beurre-manie)
 - [Emulsión](https://aichef.pro/blog/emulsion-concepto-definicion)
-- [El glosario](https://aichef.pro/blog/categoria/glosario)
+- [El glosario](https://aichef.pro/blog/categoria/glosario-culinario)
 
 ## Preguntas frecuentes
 

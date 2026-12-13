@@ -3,7 +3,7 @@ title: "Beurre Noisette: Guía Técnica de la Mantequilla Tostada"
 description: "Beurre noisette paso a paso: qué es, ciencia de la reacción de Maillard, diferencias con ghee y clarificada, tabla de puntos de cocción, usos y conservación."
 pubDate: 2026-02-23
 modDate: 2026-08-31
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/02/beurre-noisette-featured.jpg
 imageAlt: "Beurre Noisette (Mantequilla Tostada): Guía Técnica Profesional para Chefs"
 lang: es

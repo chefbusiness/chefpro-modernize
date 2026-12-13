@@ -124,11 +124,11 @@ test('un borrador, una categoría ajena y un slug sin ficha no entran', () => {
   const dir = mkdtempSync(join(tmpdir(), 'llms-glosario-'));
   try {
     writePost(dir, 'es', 'vivo', {
-      category: 'glosario',
+      category: 'glosario-culinario',
       term: 'Vivo',
       translations: { es: 'otro-slug', en: 'borrador', fr: 'no-existe', de: 'otra-categoria' },
     });
-    writePost(dir, 'es', 'borrador', { category: 'glosario', draft: true, term: 'Borrador' });
+    writePost(dir, 'es', 'borrador', { category: 'glosario-culinario', draft: true, term: 'Borrador' });
     writePost(dir, 'en', 'borrador', { category: 'glossary', draft: true, term: 'Draft' });
     writePost(dir, 'de', 'otra-categoria', { category: 'technik-und-rezepte', term: 'No' });
     writePost(dir, 'en', 'mal-categoria', { category: 'glosario', term: 'Mal' });
@@ -184,7 +184,7 @@ test('el YAML del loader admite multilínea, escapes, maps inline y draft boolea
     writeFileSync(join(dir, 'es', 'cafe.md'), [
       '---',
       'title: "caf\\u00e9"',
-      'category: glosario',
+      'category: glosario-culinario',
       'lang: es',
       'description: "x"',
       'translations: { es: cafe, en: cafe-en }',
@@ -212,7 +212,7 @@ test('el YAML del loader admite multilínea, escapes, maps inline y draft boolea
     writeFileSync(join(dir, 'es', 'oculto.md'), [
       '---',
       'title: "Oculto"',
-      'category: glosario',
+      'category: glosario-culinario',
       'lang: es',
       'description: "x"',
       'draft: true',
@@ -224,7 +224,7 @@ test('el YAML del loader admite multilínea, escapes, maps inline y draft boolea
       'title: >',
       '  Título',
       '  plegado',
-      'category: glosario',
+      'category: glosario-culinario',
       'lang: es',
       'description: "x"',
       'draft: false',
@@ -263,7 +263,7 @@ test('el YAML del loader admite multilínea, escapes, maps inline y draft boolea
     writeFileSync(join(dir, 'es', 'malo.md'), [
       '---',
       'title: "Malo"',
-      'category: glosario',
+      'category: glosario-culinario',
       'lang: es',
       'description: "x"',
       'draft: "true"',
@@ -284,7 +284,7 @@ test('añadir una ficha y sincronizar en el chequeo no pide otro generador', () 
     writeFileSync(join(root, 'src/content/blog/es/nuevo.md'), [
       '---',
       'title: "Nuevo"',
-      'category: glosario',
+      'category: glosario-culinario',
       'lang: es',
       'description: "x"',
       'definedTerm:',

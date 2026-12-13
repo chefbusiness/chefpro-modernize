@@ -3,7 +3,7 @@ title: "Salsa holandesa: qué es y cómo emulsionarla"
 description: "La holandesa es una salsa madre de yema y mantequilla clarificada, acabada con zumo de limón. Cómo se monta en caliente y qué textura tiene."
 pubDate: 2026-02-21
 modDate: 2026-10-22
-category: glosario
+category: glosario-culinario
 image: /blog-assets/2026/05/holandesa-destacada.jpg
 imageAlt: "Salsa holandesa emulsionada amarilla"
 lang: es
@@ -98,4 +98,4 @@ wpId: 2737
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Plan de Negocio: Tapas Bar</h3><p class="mt-2 text-muted-foreground">Gastrobar: plan financiero Excel, DOCX y checklist de apertura.</p><a href="/plan-negocio-tapas-bar?utm_source=blog&amp;utm_medium=banner&amp;utm_content=salsa-holandesa-concepto-y-definicion" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Plan de Negocio: Tapas Bar por €35</a></aside>
 
-<p><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Salsa Holandesa", "description": "En cocina, cuando preguntas qué es la salsa holandesa, la respuesta más directa es esta: una salsa madre emulsionada caliente que se construye a partir de yema de huevo y mantequilla clarificada, terminada con un golpe ácido de zumo de limón. La holandesa pertenece al pequeño grupo de las cinco sals", "url": "https://aichef.pro/blog/salsa-holandesa-concepto-y-definicion", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Glosario gastronómico y léxico culinario — AI Chef Pro", "url": "https://aichef.pro/blog/categoria/glosario"}}</script></p>
+<p><script type="application/ld+json">{"@context": "https://schema.org", "@type": "DefinedTerm", "name": "Salsa Holandesa", "description": "En cocina, cuando preguntas qué es la salsa holandesa, la respuesta más directa es esta: una salsa madre emulsionada caliente que se construye a partir de yema de huevo y mantequilla clarificada, terminada con un golpe ácido de zumo de limón. La holandesa pertenece al pequeño grupo de las cinco sals", "url": "https://aichef.pro/blog/salsa-holandesa-concepto-y-definicion", "inDefinedTermSet": {"@type": "DefinedTermSet", "name": "Glosario gastronómico y léxico culinario — AI Chef Pro", "url": "https://aichef.pro/blog/categoria/glosario-culinario"}}</script></p>
