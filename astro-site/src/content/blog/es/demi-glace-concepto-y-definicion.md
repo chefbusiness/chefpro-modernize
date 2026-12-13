@@ -2,7 +2,7 @@
 title: "Demi glace: proporción y paso a paso"
 description: "Demi glace con la proporción de Escoffier: salsa española y fondo oscuro a partes iguales, reducción y jerez al final, y en qué se distingue de la glace."
 pubDate: 2026-02-20
-modDate: 2026-12-03
+modDate: 2026-12-14
 category: glosario-culinario
 image: /blog-assets/2026/05/demi-glace-destacada.jpg
 imageAlt: "Cucharón vertiendo demi-glace oscura y brillante en una sartén"
@@ -87,7 +87,7 @@ Si hierves la salsa después de añadir el jerez, el vino pierde el aroma. Añá
 
 ## En el servicio
 
-Se prepara antes del servicio, en la mise en place, y se mantiene caliente al baño maría, sin que vuelva a hervir. En cada plato se usa a cucharadas, sola o para reforzar un jugo. Si solo le falta brillo, se monta con un poco de mantequilla fría en el momento de servir.
+Se prepara antes del servicio, en la mise en place, y se mantiene caliente al [baño maría](https://aichef.pro/blog/bano-maria), sin que vuelva a hervir. En cada plato se usa a cucharadas, sola o para reforzar un jugo. Si solo le falta brillo, se monta con un poco de mantequilla fría en el momento de servir.
 
 Lo que sobre se enfría rápido, removiendo de vez en cuando para que no haga piel, y se guarda tapado en la nevera hasta 3 o 4 días. También se congela bien en porciones pequeñas, por ejemplo en una cubitera, para sacar solo lo que necesites.
 

@@ -201,13 +201,15 @@ The hospitality glossary is no longer Spanish-only. Each language has its own ca
 
 Glossary hubs: [ES](https://aichef.pro/blog/categoria/glosario-culinario) · [EN](https://aichef.pro/en/blog/category/glossary) · [FR](https://aichef.pro/fr/blog/categorie/glossaire) · [DE](https://aichef.pro/de/blog/kategorie/glossar) · [IT](https://aichef.pro/it/blog/categoria/glossario) · [PT](https://aichef.pro/pt/blog/categoria/glossario) · [NL](https://aichef.pro/nl/blog/categorie/glossarium).
 
-Published entries: 258 posts (es 76, en 28, fr 30, de 30, it 30, pt 32, nl 32), 78 terms. A language is listed only when that glossary post is published.
+Published entries: 279 posts (es 79, en 31, fr 33, de 33, it 33, pt 35, nl 35), 81 terms. A language is listed only when that glossary post is published.
 One-line definitions of these entries are in llms-full.txt.
 
 - ¿Qué es el Maíz?: [es](https://aichef.pro/blog/que-es-el-maiz)
 - Abatidor de Temperatura, Un Indispensable de Hoy en las Cocinas Profesionales: [es](https://aichef.pro/blog/que-es-un-abatidor-de-temperatura)
 - Abocar: [es](https://aichef.pro/blog/que-significa-abocar-en-cocina) [en](https://aichef.pro/en/blog/what-does-abocar-mean-in-cooking) [fr](https://aichef.pro/fr/blog/decanter-en-cuisine) [de](https://aichef.pro/de/blog/dekantieren-kochen) [it](https://aichef.pro/it/blog/decantare-in-cucina) [pt](https://aichef.pro/pt/blog/decantar-na-cozinha) [nl](https://aichef.pro/nl/blog/decanteren-keuken)
 - Aioli o allioli: [es](https://aichef.pro/blog/aioli-concepto-definicion)
+- Al dente: [es](https://aichef.pro/blog/al-dente) [en](https://aichef.pro/en/blog/al-dente) [fr](https://aichef.pro/fr/blog/al-dente) [de](https://aichef.pro/de/blog/al-dente) [it](https://aichef.pro/it/blog/al-dente) [pt](https://aichef.pro/pt/blog/al-dente) [nl](https://aichef.pro/nl/blog/al-dente)
+- Bain-marie: [es](https://aichef.pro/blog/bano-maria) [en](https://aichef.pro/en/blog/bain-marie) [fr](https://aichef.pro/fr/blog/bain-marie) [de](https://aichef.pro/de/blog/wasserbad) [it](https://aichef.pro/it/blog/bagnomaria) [pt](https://aichef.pro/pt/blog/banho-maria) [nl](https://aichef.pro/nl/blog/au-bain-marie)
 - Balsámico: [es](https://aichef.pro/blog/balsamico-concepto-definicion)
 - Bechamel: [es](https://aichef.pro/blog/bechamel-concepto-y-definicion)
 - Beurre blanc: [es](https://aichef.pro/blog/beurre-blanc) [en](https://aichef.pro/en/blog/beurre-blanc) [fr](https://aichef.pro/fr/blog/beurre-blanc) [de](https://aichef.pro/de/blog/beurre-blanc) [it](https://aichef.pro/it/blog/burro-bianco) [pt](https://aichef.pro/pt/blog/beurre-blanc) [nl](https://aichef.pro/nl/blog/beurre-blanc)
@@ -270,6 +272,7 @@ One-line definitions of these entries are in llms-full.txt.
 - Salsa holandesa: [es](https://aichef.pro/blog/salsa-holandesa-concepto-y-definicion)
 - Salsas madre de la cocina: [es](https://aichef.pro/blog/salsas-madre-cocina-guia)
 - Scheda tecnica: [it](https://aichef.pro/it/blog/scheda-tecnica-ricetta) [nl](https://aichef.pro/nl/blog/receptuur)
+- Sofrito: [es](https://aichef.pro/blog/que-es-el-sofrito) [en](https://aichef.pro/en/blog/what-is-sofrito) [fr](https://aichef.pro/fr/blog/sofrito) [de](https://aichef.pro/de/blog/sofrito) [it](https://aichef.pro/it/blog/sofrito) [pt](https://aichef.pro/pt/blog/sofrito) [nl](https://aichef.pro/nl/blog/sofrito)
 - Sous vide: [es](https://aichef.pro/blog/sous-vide-concepto-definicion)
 - Starch slurry: [es](https://aichef.pro/blog/ligar-con-maicena) [en](https://aichef.pro/en/blog/starch-slurry) [fr](https://aichef.pro/fr/blog/liaison-a-la-fecule) [de](https://aichef.pro/de/blog/staerkebrei) [it](https://aichef.pro/it/blog/sospensione-di-amido) [pt](https://aichef.pro/pt/blog/papas-de-amido) [nl](https://aichef.pro/nl/blog/zetmeelpap)
 - Tapas: [es](https://aichef.pro/blog/tapas-concepto-definicion)

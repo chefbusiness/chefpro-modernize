@@ -2,7 +2,7 @@
 title: "Reduktion kochen: was das ist und wie Sie sie führen"
 description: "Eine Reduktion ist Flüssigkeit, die Sie offen einkochen, bis Wasser verdampft und der Geschmack bleibt. Löffelprobe, typische Fehler und wofür sie da ist."
 pubDate: 2026-11-07
-modDate: 2026-11-07
+modDate: 2026-12-14
 category: glossar
 tags: ["Reduktion", "Saucen", "Fonds"]
 lang: de
@@ -90,7 +90,7 @@ Der Löffel entscheidet. Läuft die Flüssigkeit ab und lässt Metall frei, weit
 
 ## An der Ausgabe
 
-Eine Wein- oder Essigreduktion können Sie in der Mise en place machen und die Sauce zur Bestellung fertigstellen. Eine Sauce, die schon mit Butter montiert oder mit Sahne fertig ist, darf im Wasserbad nicht kochen. Sie halten sie heiß, unter dem Sieden, und längen sie, wenn das Warten sie zu fest gemacht hat.
+Eine Wein- oder Essigreduktion können Sie in der Mise en place machen und die Sauce zur Bestellung fertigstellen. Eine Sauce, die schon mit Butter montiert oder mit Sahne fertig ist, darf im [Wasserbad](https://aichef.pro/de/blog/wasserbad) nicht kochen. Sie halten sie heiß, unter dem Sieden, und längen sie, wenn das Warten sie zu fest gemacht hat.
 
 Im Service nappiert eine Reduktion. Sie flutet den Teller nicht. Ein Löffel, der das Fleisch deckt, reicht. Läuft sie an den Rand, war sie dünn. Sitzt sie als Klumpen, war sie zu dick: ein Spritzer heißer Fond öffnet sie.
 

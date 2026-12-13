@@ -2,7 +2,7 @@
 title: "Garen im Pergament: was en papillote ist"
 description: "En papillote heißt Garen im geschlossenen Pergament. Der Fisch gart im eigenen Dampf. So schließen Sie das Päckchen, und woran Sie erkennen, dass es gar ist."
 pubDate: 2026-11-07
-modDate: 2026-11-07
+modDate: 2026-12-14
 category: glossar
 tags: ["en papillote", "Pergament", "Fisch"]
 lang: de
@@ -92,7 +92,7 @@ Garbeutel und Silikonhüllen kopieren den geschlossenen Dampf. Sie funktionieren
 
 **Hähnchen auf der Zeit eines Filets.** Ein dünner Fisch verzeiht ein kurzes Fenster. Eine Brust oder eine Keule muss durch sein. Läuft der Saft noch rosa, ist es nicht gar. Servieren Sie Geflügel nicht «medium», weil die Karte Papillote sagt.
 
-Sous-vide rettet eine Papillote nicht, die nicht schließt. Beides sind geschlossene Garungen, und sie sind nicht dieselbe. Sous-vide ist ein Beutel im Wasser bei gehaltener Temperatur, lange. Papillote ist Papier in einem heißen Ofen, kurz. Ein dickes Stück, das eine genaue Temperatur braucht, gehört ins Wasserbad. Aroma am Tisch, in kurzer Zeit, gehört hierher.
+Sous-vide rettet eine Papillote nicht, die nicht schließt. Beides sind geschlossene Garungen, und sie sind nicht dieselbe. Sous-vide ist ein Beutel im Wasser bei gehaltener Temperatur, lange. Papillote ist Papier in einem heißen Ofen, kurz. Ein dickes Stück, das eine genaue Temperatur braucht, gehört ins [Wasserbad](https://aichef.pro/de/blog/wasserbad). Aroma am Tisch, in kurzer Zeit, gehört hierher.
 
 ## An der Ausgabe
 

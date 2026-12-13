@@ -2,7 +2,7 @@
 title: "Risotto: wat het is en hoe u het maakt"
 description: "Risotto is rijst die in vet wordt geroosterd en langzaam gaar wordt met hete bouillon tot hij romig is. Welke rijst, de mantecatura en de typische fouten."
 pubDate: 2026-11-10
-modDate: 2026-11-10
+modDate: 2026-12-14
 category: glossarium
 tags: ["risotto", "rijst", "Italiaanse keuken"]
 lang: nl
@@ -35,7 +35,7 @@ faq:
 faqInBody: true
 ---
 
-Risotto is een Italiaans rijstgerecht. De rijst wordt in vet geroosterd en langzaam gegaard met hete bouillon, die beetje bij beetje en al roerend wordt toegevoegd. De korrel geeft zetmeel af en het gerecht wordt romig, met de rijst heel en al dente. Het wordt van het vuur afgemaakt met koude boter en kaas: de mantecatura.
+Risotto is een Italiaans rijstgerecht. De rijst wordt in vet geroosterd en langzaam gegaard met hete bouillon, die beetje bij beetje en al roerend wordt toegevoegd. De korrel geeft zetmeel af en het gerecht wordt romig, met de rijst heel en [al dente](https://aichef.pro/nl/blog/al-dente). Het wordt van het vuur afgemaakt met koude boter en kaas: de mantecatura.
 
 <aside class="not-prose my-8 rounded-xl border border-primary/20 bg-primary/5 p-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Koken met AI-agents</p><p class="mt-2 text-foreground">Vraag de AI-agents van AI Chef Pro om risottorecepten, receptkaarten en variaties, afgestemd op jouw keuken.</p><p class="mt-4"><a class="inline-block rounded-lg bg-primary px-5 py-2.5 font-semibold text-primary-foreground" href="https://aichef.pro/nl/use-cases/rol/chef-kok?utm_source=web&amp;utm_medium=glosario&amp;utm_content=risotto">Naar de pagina van de chef-kok</a></p></aside>
 

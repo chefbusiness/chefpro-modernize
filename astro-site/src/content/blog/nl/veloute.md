@@ -2,7 +2,7 @@
 title: "Velouté: de bleke basissaus"
 description: "Velouté is witte fond, gebonden met een blonde roux. De werkwijze, de verhoudingen per gebruik, en de sauzen die eruit komen."
 pubDate: 2026-11-24
-modDate: 2026-11-24
+modDate: 2026-12-14
 category: glossarium
 tags: ["velouté", "witte fond", "roux", "basissaus"]
 lang: nl
@@ -53,7 +53,7 @@ Voor een liter twee dingen en verder niets.
 
 **De fond.** 1 liter witte fond, gevogelte, vis of blank kalf, heet en volledig ontvet. Hij hoort zo helder te zijn als een consommé. Wat in de fond troebel is, ziet u in de saus terug.
 
-U klopt een derde van de hete fond door de warme roux tot hij glad is, dan de rest. U brengt hem tot een zacht koken, zet terug naar een rilling en trekt 20 tot 30 minuten, terwijl u vet en schuim afschept. De saus hoort de bolle kant van een lepel licht te bedekken. Hij hoort niet zo dik te staan als een béchamel. Te dik: verlengen met hete fond. Te dun: een paar minuten erbij. Zeven door een fijne zeef. Op au bain-marie houden. Een paar blokjes koude boter op het oppervlak houden het vel tegen zolang hij wacht.
+U klopt een derde van de hete fond door de warme roux tot hij glad is, dan de rest. U brengt hem tot een zacht koken, zet terug naar een rilling en trekt 20 tot 30 minuten, terwijl u vet en schuim afschept. De saus hoort de bolle kant van een lepel licht te bedekken. Hij hoort niet zo dik te staan als een béchamel. Te dik: verlengen met hete fond. Te dun: een paar minuten erbij. Zeven door een fijne zeef. Op [au bain-marie](https://aichef.pro/nl/blog/au-bain-marie) houden. Een paar blokjes koude boter op het oppervlak houden het vel tegen zolang hij wacht.
 
 <figure><img src="/blog-assets/2026/05/veloute-cuerpo.jpg" alt="Bleke gevogeltefond in een pan, de vloeistof voor een velouté" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:24px 0;" /></figure>
 

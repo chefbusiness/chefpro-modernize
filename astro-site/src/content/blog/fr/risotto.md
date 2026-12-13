@@ -2,7 +2,7 @@
 title: "Risotto : ce que c'est et comment on le fait"
 description: "Le risotto est un riz nacré dans la matière grasse puis cuit lentement au bouillon chaud jusqu'à devenir crémeux. Quel riz choisir, la mantecatura et les erreurs courantes."
 pubDate: 2026-11-10
-modDate: 2026-11-10
+modDate: 2026-12-14
 category: glossaire
 tags: ["risotto", "riz", "cuisine italienne"]
 lang: fr
@@ -35,7 +35,7 @@ faq:
 faqInBody: true
 ---
 
-Le risotto est un plat italien de riz. On nacre le riz dans la matière grasse, puis on le cuit lentement au bouillon chaud, ajouté peu à peu en remuant. Le grain libère son amidon et le plat devient crémeux, avec un riz entier et al dente. On le finit hors du feu avec du beurre froid et du fromage : c'est la mantecatura.
+Le risotto est un plat italien de riz. On nacre le riz dans la matière grasse, puis on le cuit lentement au bouillon chaud, ajouté peu à peu en remuant. Le grain libère son amidon et le plat devient crémeux, avec un riz entier et [al dente](https://aichef.pro/fr/blog/al-dente). On le finit hors du feu avec du beurre froid et du fromage : c'est la mantecatura.
 
 <aside class="not-prose my-8 rounded-xl border border-primary/20 bg-primary/5 p-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Cuisinez avec des agents IA</p><p class="mt-2 text-foreground">Demandez aux agents IA d'AI Chef Pro des recettes de risotto, des fiches techniques et des variantes adaptées à votre cuisine.</p><p class="mt-4"><a class="inline-block rounded-lg bg-primary px-5 py-2.5 font-semibold text-primary-foreground" href="https://aichef.pro/fr/cas-d-usage/role/chef-cuisinier?utm_source=web&amp;utm_medium=glosario&amp;utm_content=risotto">Voir la fiche du chef cuisinier</a></p></aside>
 

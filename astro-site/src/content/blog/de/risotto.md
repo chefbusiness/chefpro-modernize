@@ -2,7 +2,7 @@
 title: "Risotto: was es ist und wie es gemacht wird"
 description: "Risotto ist Reis, der in Fett angeröstet und langsam mit heißer Brühe gegart wird, bis er cremig ist. Welcher Reis, die Mantecatura und die typischen Fehler."
 pubDate: 2026-11-10
-modDate: 2026-11-10
+modDate: 2026-12-14
 category: glossar
 tags: ["Risotto", "Reis", "italienische Küche"]
 lang: de
@@ -35,7 +35,7 @@ faq:
 faqInBody: true
 ---
 
-Risotto ist ein italienisches Reisgericht. Der Reis wird in Fett angeröstet und langsam mit heißer Brühe gegart, die nach und nach unter Rühren dazukommt. Das Korn gibt Stärke ab, das Gericht wird cremig, der Reis bleibt ganz und al dente. Zum Schluss wird es abseits vom Herd mit kalter Butter und Käse gebunden: die Mantecatura.
+Risotto ist ein italienisches Reisgericht. Der Reis wird in Fett angeröstet und langsam mit heißer Brühe gegart, die nach und nach unter Rühren dazukommt. Das Korn gibt Stärke ab, das Gericht wird cremig, der Reis bleibt ganz und [al dente](https://aichef.pro/de/blog/al-dente). Zum Schluss wird es abseits vom Herd mit kalter Butter und Käse gebunden: die Mantecatura.
 
 <aside class="not-prose my-8 rounded-xl border border-primary/20 bg-primary/5 p-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Kochen mit KI-Agenten</p><p class="mt-2 text-foreground">Lass dir von den KI-Agenten von AI Chef Pro Risotto-Rezepte, Rezeptkarten und Varianten für deine Küche erstellen.</p><p class="mt-4"><a class="inline-block rounded-lg bg-primary px-5 py-2.5 font-semibold text-primary-foreground" href="https://aichef.pro/de/anwendungsfaelle/rolle/kuechenchef?utm_source=web&amp;utm_medium=glosario&amp;utm_content=risotto">Zur Seite des Küchenchefs</a></p></aside>
 

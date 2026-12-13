@@ -2,7 +2,7 @@
 title: "Riduzione in cucina: cos'è e come si fa"
 description: "La riduzione è un liquido cotto scoperto finché parte dell'acqua se ne va e il sapore resta. La prova del cucchiaio, gli errori e a cosa serve."
 pubDate: 2026-11-07
-modDate: 2026-11-07
+modDate: 2026-12-14
 category: glossario
 tags: ["riduzione", "salse", "fondi"]
 lang: it
@@ -90,7 +90,7 @@ Decide il cucchiaio. Se il liquido scorre e lascia il metallo nudo, continua. Se
 
 ## Al passe
 
-La riduzione di un vino o di un aceto si può fare in mise en place e la salsa si chiude al momento. Una salsa già mantecata o finita con la panna non deve bollire a bagnomaria. La tieni calda, sotto il sobbollire, e la allunghi se l'attesa l'ha stretta troppo.
+La riduzione di un vino o di un aceto si può fare in mise en place e la salsa si chiude al momento. Una salsa già mantecata o finita con la panna non deve bollire a [bagnomaria](https://aichef.pro/it/blog/bagnomaria). La tieni calda, sotto il sobbollire, e la allunghi se l'attesa l'ha stretta troppo.
 
 In servizio una riduzione serve a nappare, non a coprire il piatto. Un cucchiaio che veste la carne basta. Se arriva al bordo, era liquida. Se resta un grumo, era troppo densa: un filo di fondo caldo la apre.
 
