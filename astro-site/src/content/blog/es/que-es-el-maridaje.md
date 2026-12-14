@@ -11,6 +11,14 @@ translations:
   nl: "wijn-spijscombinatie"
   pt: "harmonizacao-de-vinhos"
 lang: es
+video:
+  name: "¿Qué es el maridaje? Afinidad y contraste con ejemplos"
+  description: "John Guerrero compara el vino con crianza y la carne a la brasa con el cava brut y las croquetas de jamón ibérico. Una prueba práctica para cocina y sala."
+  contentUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/87bca31c-dd65-4ec0-95f6-c1d1667dc12e.mp4"
+  thumbnailUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/fff704a3-1112-4f73-b790-6006a5d27a9e.jpg"
+  uploadDate: "2026-12-14T01:00:55.776Z"
+  durationSeconds: 85.61
+  inLanguage: "es-ES"
 image: /blog-assets/2026/11/maridaje-destacada.jpg
 imageAlt: "Un sumiller sirve vino blanco en una mesa con ostras sobre hielo y un plato de jamón ibérico"
 definedTerm:
