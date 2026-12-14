@@ -7,7 +7,7 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/strip-nul-bytes.mjs",
     "preview": "astro preview",
-    "test": "node src/lib/llms-glossary.mjs && node --experimental-strip-types --test src/lib/date-placeholders.test.mjs src/lib/llms-glossary.test.mjs src/components/sponsors/sponsor-spacing.test.mjs ../src/lib/medicion-compra.test.mjs ../netlify/shared/purchase-measurement.test.mjs"
+    "test": "node src/lib/llms-glossary.mjs && node --experimental-strip-types --test src/lib/blog-video.test.mjs src/lib/date-placeholders.test.mjs src/lib/llms-glossary.test.mjs src/components/sponsors/sponsor-spacing.test.mjs ../src/lib/medicion-compra.test.mjs ../netlify/shared/purchase-measurement.test.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^4.2.0",
