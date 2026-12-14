@@ -10,6 +10,14 @@ translations:
   it: "menu-degustazione"
   pt: "menu-degustacao"
 lang: es
+video:
+  name: "Menú degustación: cómo ordenar los pases y calcular el precio"
+  description: "John Guerrero explica cuándo servir la merluza y la carrillera y calcula el precio de ocho pases con un coste de materia prima de 15 € por persona."
+  contentUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/e4d07529-e0e7-4f7e-aaa5-252751139da5.mp4"
+  thumbnailUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/2f7e28be-c808-41f1-a8ac-7335c77913ce.jpg"
+  uploadDate: "2026-12-14T00:12:59.506Z"
+  durationSeconds: 75
+  inLanguage: "es-ES"
 image: /blog-assets/2026/11/menu-degustacion-destacada.jpg
 imageAlt: "Un cocinero termina con pinzas un pase de menú degustación sobre un plato de cerámica"
 definedTerm:
