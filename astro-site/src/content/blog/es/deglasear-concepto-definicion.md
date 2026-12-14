@@ -2,7 +2,7 @@
 title: "Deglasar: qué es y cómo rescatar el fondo"
 description: "Deglasar es recuperar con un líquido los jugos caramelizados del fondo de la sartén. Para qué sirve y cómo ese fondo se convierte en salsa."
 pubDate: 2026-03-17
-modDate: 2026-11-19
+modDate: 2026-12-14
 category: glosario-culinario
 image: /blog-assets/2026/03/deglasear-featured.jpg
 imageAlt: "Sartén con el fondo caramelizado mientras se vierte vino"
@@ -52,7 +52,7 @@ translations:
 <li><strong>Emulsión:</strong> El líquido se mezcla con las grasas residuales.</li>
 </ul>
 
-<aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Kit de Escandallos Pro</h3><p class="mt-2 text-muted-foreground">Plantillas Excel para escandallar en minutos con food cost real.</p><a href="/kit-escandallos?utm_source=blog&amp;utm_medium=banner&amp;utm_content=deglasear-concepto-definicion" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Kit de Escandallos Pro por €12</a></aside>
+<aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Kit Control de Inventario</h3><p class="mt-2 text-muted-foreground">Inventario, compras, mermas y proveedores.</p><a href="/kit-inventario?utm_source=blog&amp;utm_medium=banner&amp;utm_content=deglasear-concepto-definicion" target="_blank" rel="noopener" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Kit Control de Inventario por €14</a></aside>
 
 <h2>Líquidos para Deglasear</h2>
 <div class="table-scroll"><table style="width: 100%; border-collapse: collapse; margin: 30px 0; border: 1px solid #ddd;">

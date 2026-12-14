@@ -2,7 +2,7 @@
 title: "Cocina molecular: qué es y ejemplos"
 description: "La cocina molecular aplica la ciencia al plato: esferificaciones, espumas y geles. La gastronomía molecular, en cambio, estudia el porqué de la cocina."
 pubDate: 2026-02-12
-modDate: 2026-10-22
+modDate: 2026-12-14
 category: glosario-culinario
 image: /blog-assets/2026/02/gastronomia-molecular-aichefpro-1.jpg
 imageAlt: "Cocina Molecular: Concepto y Definición"
@@ -48,7 +48,7 @@ faq:
 <ul class="wp-block-list"><li>Sifón de cocina (para espumas y aires)</li><li>Balanza de precisión de 0.01 g</li><li>Roner o baño termostático con circulación</li><li>Termómetro láser o de sonda digital</li><li>Válvula de envasado al vacío</li><li>Liofilizador (en obradores de I+D)</li><li>Pipetas y jeringas de dosificación</li></ul>
 <h2 class="wp-block-heading">Aplicaciones Prácticas</h2>
 <h3 class="wp-block-heading">Restauración</h3>
-<aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Kit de Escandallos Pro</h3><p class="mt-2 text-muted-foreground">Plantillas Excel para escandallar en minutos con food cost real.</p><a href="/kit-escandallos?utm_source=blog&amp;utm_medium=banner&amp;utm_content=cocina-molecular-concepto-y-definicion" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Kit de Escandallos Pro por €12</a></aside>
+<aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Kit Control de Inventario</h3><p class="mt-2 text-muted-foreground">Inventario, compras, mermas y proveedores.</p><a href="/kit-inventario?utm_source=blog&amp;utm_medium=banner&amp;utm_content=cocina-molecular-concepto-y-definicion" target="_blank" rel="noopener" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Kit Control de Inventario por €14</a></aside>
 <p class="wp-block-paragraph">En el restaurante, la cocina molecular se traduce en menús degustación donde cada pase busca un impacto multisensorial. Se emplea para crear elementos de sorpresa (un ravioli que desaparece en boca), contrastes térmicos controlados y presentaciones escultóricas que serían imposibles sin hidrocoloides. Además, permite estandarizar elaboraciones complejas, reduciendo la variabilidad del servicio.</p>
 <h3 class="wp-block-heading">Cocina Doméstica</h3>
 <p class="wp-block-paragraph">No hace falta un laboratorio para iniciarse. Con un sifón y una balanza de precisión se pueden elaborar esferificaciones para cócteles, espumas de sabores inesperados (como mojito o remolacha) o gelificaciones de zumos naturales sin azúcares añadidos. Los kits de iniciación y los cursos online han democratizado el acceso a estas técnicas.</p>
