@@ -2,7 +2,7 @@
 title: "Sous vide: qué es, equipo, tiempos y seguridad alimentaria"
 description: "Descubre el origen del sous vide, su funcionamiento, los equipos necesarios y una guía paso a paso con tablas de temperaturas y errores comunes."
 pubDate: 2026-03-12
-modDate: 2026-08-04
+modDate: 2026-12-14
 category: glosario-culinario
 image: /blog-assets/2026/03/sousvide-featured.jpg
 imageAlt: "Sous Vide: Concepto y Definición"
@@ -53,7 +53,7 @@ faq:
 <h2 class="wp-block-heading">El proceso paso a paso</h2>
 <h3 class="wp-block-heading">Preparación y mise en place</h3>
 <p class="wp-block-paragraph">Todo empieza con una buena <a href="https://aichef.pro/blog/mise-en-place">mise en place</a>. Limpia y porciona las piezas, sécalas bien y, si llevan aromáticos, tenlos listos. El grosor uniforme es más importante que el peso: si una parte de la pechuga tiene el doble de espesor, el tiempo de cocción será el que marque el centro de esa zona, y el resto puede quedar recocido. En producción, corta piezas similares para que todas terminen a la vez.</p>
-<aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Kit de Escandallos Pro</h3><p class="mt-2 text-muted-foreground">Plantillas Excel para escandallar en minutos con food cost real.</p><a href="/kit-escandallos?utm_source=blog&amp;utm_medium=banner&amp;utm_content=sous-vide-concepto-definicion" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Kit de Escandallos Pro por €12</a></aside>
+<aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Kit Control de Inventario</h3><p class="mt-2 text-muted-foreground">Inventario, compras, mermas y proveedores.</p><a href="/kit-inventario?utm_source=blog&amp;utm_medium=banner&amp;utm_content=sous-vide-concepto-definicion" target="_blank" rel="noopener" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Kit Control de Inventario por €14</a></aside>
 <h3 class="wp-block-heading">Envasado</h3>
 <p class="wp-block-paragraph">Coloca el alimento en la bolsa con los aromáticos (aceite, mantequilla, hierbas) en cantidad moderada; demasiado líquido puede interferir en el sellado. Si usas envasadora de campana, ajusta el vacío según el producto: un pescado delicado pide menos presión que un trozo de carne. La bolsa debe quedar pegada al alimento sin arrugas. Una bolsa mal sellada o con aire residual flota y genera puntos fríos que arruinan la transferencia térmica. Si flota, abre, revisa y repite.</p>
 <h3 class="wp-block-heading">Cocción</h3>

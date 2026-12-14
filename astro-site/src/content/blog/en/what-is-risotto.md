@@ -2,7 +2,7 @@
 title: "What is risotto? Definition and how it is made"
 description: "What is risotto: rice toasted in fat and cooked slowly with hot stock until creamy. Which rice to use, the mantecatura, and the usual mistakes."
 pubDate: 2026-11-10
-modDate: 2026-11-10
+modDate: 2026-12-14
 category: glossary
 tags: ["risotto", "rice", "Italian cooking"]
 lang: en
@@ -35,7 +35,7 @@ faq:
 faqInBody: true
 ---
 
-Risotto is an Italian rice dish. The rice is toasted in fat and cooked slowly with hot stock, added a little at a time while you stir. The grain releases starch and the dish turns creamy, with each grain whole and al dente. It is finished off the heat with cold butter and cheese, a step called the mantecatura.
+Risotto is an Italian rice dish. The rice is toasted in fat and cooked slowly with hot stock, added a little at a time while you stir. The grain releases starch and the dish turns creamy, with each grain whole and [al dente](https://aichef.pro/en/blog/al-dente). It is finished off the heat with cold butter and cheese, a step called the mantecatura.
 
 <aside class="not-prose my-8 rounded-xl border border-primary/20 bg-primary/5 p-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Cook with AI agents</p><p class="mt-2 text-foreground">Ask the AI Chef Pro agents for risotto recipes, spec sheets, and variations for your kitchen.</p><p class="mt-4"><a class="inline-block rounded-lg bg-primary px-5 py-2.5 font-semibold text-primary-foreground" href="https://aichef.pro/en/use-cases/role/head-chef?utm_source=web&amp;utm_medium=glosario&amp;utm_content=what-is-risotto">See the head chef page</a></p></aside>
 

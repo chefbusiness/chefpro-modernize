@@ -2,7 +2,7 @@
 title: "Redução na cozinha: o que é e como se faz"
 description: "Uma redução é um líquido cozido destapado até perder água e ganhar sabor. A prova da colher, os erros habituais e para que serve."
 pubDate: 2026-11-07
-modDate: 2026-11-07
+modDate: 2026-12-14
 category: glossario
 tags: ["redução", "molhos", "fundos"]
 lang: pt
@@ -90,7 +90,7 @@ A colher manda. Se o líquido escorre e deixa o metal à vista, continue. Se cob
 
 ## No serviço
 
-A redução de um vinho ou de um vinagre pode ficar feita na mise en place e o molho termina-se no momento. Um molho já montado com manteiga ou com natas não deve ferver em banho-maria. Mantém-se quente, abaixo da fervura, e aligeira-se se a espera o engrossou demais.
+A redução de um vinho ou de um vinagre pode ficar feita na mise en place e o molho termina-se no momento. Um molho já montado com manteiga ou com natas não deve ferver em [banho-maria](https://aichef.pro/pt/blog/banho-maria). Mantém-se quente, abaixo da fervura, e aligeira-se se a espera o engrossou demais.
 
 No serviço, uma redução serve para molhar, não para tapar o prato. Uma colher que napa a carne chega. Se escorre até à borda, estava líquida. Se fica um pegão, estava demasiado espessa: um fio de fundo quente abre-a.
 

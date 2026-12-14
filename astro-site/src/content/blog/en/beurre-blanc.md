@@ -2,7 +2,7 @@
 title: "Beurre blanc: what it is and how to make it"
 description: "Beurre blanc is a French sauce of butter, shallot, white wine, and vinegar. Here is where it comes from, the ratios, the method, and how to save it if it breaks."
 pubDate: 2026-10-22
-modDate: 2026-10-23
+modDate: 2026-12-14
 category: glossary
 tags: ["beurre blanc", "emulsion", "sauce"]
 lang: en
@@ -41,7 +41,7 @@ Beurre blanc is a French butter sauce. You reduce minced shallot with white wine
 
 Technically, it is an emulsion. The butterfat breaks into very fine droplets and stays suspended in the small amount of liquid left from the reduction. Hollandaise and béarnaise get their stability from egg yolks. Beurre blanc has no yolk, which is why it is more delicate. If it gets too hot, the butter separates and the sauce breaks. If it cools, it thickens and tastes greasy.
 
-In a restaurant, the reduction is made ahead, during mise en place. The butter goes in shortly before service, and the sauce stays warm over a water bath until you spoon it onto the plate.
+In a restaurant, the reduction is made ahead, during mise en place. The butter goes in shortly before service, and the sauce stays warm over a [water bath](https://aichef.pro/en/blog/bain-marie) until you spoon it onto the plate.
 
 ## Where it comes from
 

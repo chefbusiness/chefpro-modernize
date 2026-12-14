@@ -2,7 +2,7 @@
 title: "Velouté : la sauce mère claire"
 description: "Le velouté est un fond blanc lié d'un roux blond. La marche, les proportions selon l'usage, et les sauces qui en sortent."
 pubDate: 2026-11-24
-modDate: 2026-11-24
+modDate: 2026-12-14
 category: glossaire
 tags: ["velouté", "fond blanc", "roux", "sauce mère"]
 lang: fr
@@ -53,7 +53,7 @@ Pour un litre, deux choses et rien d'autre.
 
 **Le fond.** 1 litre de fond blanc, volaille, poisson ou veau blanc, chaud et parfaitement dégraissé. Il doit être net comme un consommé. Ce qui est trouble dans le fond se voit dans la sauce.
 
-Vous fouettez un tiers du fond chaud dans le roux tiède jusqu'au lisse, puis le reste. Vous portez à une légère ébullition, vous baissez au frémissement, et vous cuisez 20 à 30 minutes en écumant le gras et l'écume. La sauce doit napper légèrement le dos d'une cuiller. Elle ne doit pas tenir aussi épaisse qu'une béchamel. Trop épaisse : vous allongez au fond chaud. Trop légère : quelques minutes de plus. Vous passez au chinois fin. Vous tenez au bain-marie. Quelques dés de beurre froid en surface empêchent la peau pendant l'attente.
+Vous fouettez un tiers du fond chaud dans le roux tiède jusqu'au lisse, puis le reste. Vous portez à une légère ébullition, vous baissez au frémissement, et vous cuisez 20 à 30 minutes en écumant le gras et l'écume. La sauce doit napper légèrement le dos d'une cuiller. Elle ne doit pas tenir aussi épaisse qu'une béchamel. Trop épaisse : vous allongez au fond chaud. Trop légère : quelques minutes de plus. Vous passez au chinois fin. Vous tenez au [bain-marie](https://aichef.pro/fr/blog/bain-marie). Quelques dés de beurre froid en surface empêchent la peau pendant l'attente.
 
 <figure><img src="/blog-assets/2026/05/veloute-cuerpo.jpg" alt="Fond clair de volaille dans une marmite, le liquide d'un velouté" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:24px 0;" /></figure>
 

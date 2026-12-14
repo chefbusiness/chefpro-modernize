@@ -2,7 +2,7 @@
 title: "Curry: qué es, polvo y masala"
 description: "El curry nombra un guiso con salsa especiada y también un polvo comercial. Te explicamos en qué se distingue del masala, de la hoja de curry y de las pastas tailandesas."
 pubDate: 2026-11-05
-modDate: 2026-11-14
+modDate: 2026-12-14
 category: glosario-culinario
 tags: ["curry", "masala", "especias", "cocina india"]
 lang: es
@@ -58,7 +58,7 @@ Esta ficha se queda en la definición y en las confusiones de pase. Las salsas m
 
 Masala significa mezcla. Hay masalas de casa, de región y de plato, y el polvo comercial no es «el masala» con otro nombre. El garam masala (mezcla «caliente», en el sentido aromático de la especia, no necesariamente picante) suele llevar cilantro, comino, pimienta, cardamomo, clavo y canela, y es frecuente que no lleve cúrcuma. El curry en polvo de estilo británico se construyó para acercar, en una despensa europea, el sabor de aquellos guisos: cúrcuma, cilantro, comino, fenogreco, chile y, a veces, jengibre o mostaza. En el comercio, la etiqueta Madras suele indicar más chile que la mezcla suave. Las proporciones cambian de marca a marca.
 
-La hoja de curry no huele a ese bote. Es cítrica, un poco a nuez, y lo habitual es usarla como una hoja de laurel: entera, en la grasa caliente, para que suelte aroma, no molida como si fuera el polvo. En el [masala dosa](https://aichef.pro/blog/masala-dosa-receta-desayuno-india-sur) aparece así, en el relleno de patata, junto al sofrito. Seca pierde fuerza. Si solo tienes el bote amarillo, no estás haciendo el mismo gesto.
+La hoja de curry no huele a ese bote. Es cítrica, un poco a nuez, y lo habitual es usarla como una hoja de laurel: entera, en la grasa caliente, para que suelte aroma, no molida como si fuera el polvo. En el [masala dosa](https://aichef.pro/blog/masala-dosa-receta-desayuno-india-sur) aparece así, en el relleno de patata, junto al [sofrito](https://aichef.pro/blog/que-es-el-sofrito). Seca pierde fuerza. Si solo tienes el bote amarillo, no estás haciendo el mismo gesto.
 
 ## De dónde sale la palabra
 

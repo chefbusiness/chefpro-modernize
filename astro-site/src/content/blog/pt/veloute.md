@@ -2,7 +2,7 @@
 title: "Velouté: o molho-mãe claro"
 description: "O velouté é fundo branco ligado com um roux loiro. A marcha, as doses segundo o uso, e os molhos que saem daqui."
 pubDate: 2026-11-24
-modDate: 2026-11-24
+modDate: 2026-12-14
 category: glossario
 tags: ["velouté", "fundo branco", "roux", "molho-mãe"]
 lang: pt
@@ -53,7 +53,7 @@ Para um litro, duas coisas e mais nada.
 
 **O fundo.** 1 litro de fundo branco, aves, peixe ou vitela branca, quente e bem desengordurado. Tem de estar tão limpo como um consommé. O que está turvo no fundo vê-se no molho.
 
-Incorpora um terço do fundo quente no roux morno até ficar liso, depois o resto. Leva a uma fervura suave, baixa a um fervor e coze 20 ou 30 minutos, a tirar gordura e impurezas. O molho deve velar apenas as costas de uma colher. Não deve ficar tão espesso como um béchamel. Demasiado espesso: alonga com fundo quente. Demasiado líquido: mais uns minutos. Passa por um chinês fino. Mantém em banho-maria. Uns cubos de manteiga fria à superfície travam a pele enquanto espera.
+Incorpora um terço do fundo quente no roux morno até ficar liso, depois o resto. Leva a uma fervura suave, baixa a um fervor e coze 20 ou 30 minutos, a tirar gordura e impurezas. O molho deve velar apenas as costas de uma colher. Não deve ficar tão espesso como um béchamel. Demasiado espesso: alonga com fundo quente. Demasiado líquido: mais uns minutos. Passa por um chinês fino. Mantém em [banho-maria](https://aichef.pro/pt/blog/banho-maria). Uns cubos de manteiga fria à superfície travam a pele enquanto espera.
 
 <figure><img src="/blog-assets/2026/05/veloute-cuerpo.jpg" alt="Fundo claro de aves numa panela, o líquido de um velouté" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:24px 0;" /></figure>
 

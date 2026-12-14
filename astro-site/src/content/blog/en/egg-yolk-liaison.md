@@ -2,7 +2,7 @@
 title: "Egg-yolk liaison: what it is and how to do it"
 description: "An egg-yolk liaison thickens a hot sauce with yolks and cream, without letting the egg set into curds. Here is Escoffier's ratio, how to temper, and the 60°C (140°F) limit."
 pubDate: 2026-10-22
-modDate: 2026-10-23
+modDate: 2026-12-14
 category: glossary
 tags: ["liaison", "egg yolk", "sauce"]
 lang: en
@@ -91,7 +91,7 @@ If the sauce has no flour, a moment at a boil after the liaison is enough to cur
 
 ## During service
 
-Finish the sauce with the yolks close to serving time. Keep it warm over a water bath, below 140°F (60°C) if the butter is already in, and stir now and then so a skin does not form.
+Finish the sauce with the yolks close to serving time. Keep it warm over a [water bath](https://aichef.pro/en/blog/bain-marie), below 140°F (60°C) if the butter is already in, and stir now and then so a skin does not form.
 
 If service is long, thicken the sauce in batches. A sauce with yolk should not sit lukewarm for hours, because that is a food-safety risk, and if it is held too hot it eventually curdles. Cool any leftovers quickly, refrigerate them, and use them the next day, reheating gently without boiling. Do not freeze it, because it separates when thawed.
 

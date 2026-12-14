@@ -2,7 +2,7 @@
 title: "Risotto: o que é e como se faz"
 description: "O risotto é arroz tostado em gordura e cozinhado devagar com caldo quente até ficar cremoso. Que arroz usar, a mantecatura e os erros mais comuns."
 pubDate: 2026-11-10
-modDate: 2026-11-10
+modDate: 2026-12-14
 category: glossario
 tags: ["risotto", "arroz", "cozinha italiana"]
 lang: pt
@@ -35,7 +35,7 @@ faq:
 faqInBody: true
 ---
 
-O risotto é um prato italiano de arroz. O grão é tostado em gordura e cozinhado devagar com caldo quente, acrescentado aos poucos e mexendo. O arroz liberta amido e o prato fica cremoso, com o grão inteiro e al dente. Termina-se fora do lume com manteiga fria e queijo, num passo chamado mantecatura.
+O risotto é um prato italiano de arroz. O grão é tostado em gordura e cozinhado devagar com caldo quente, acrescentado aos poucos e mexendo. O arroz liberta amido e o prato fica cremoso, com o grão inteiro e [al dente](https://aichef.pro/pt/blog/al-dente). Termina-se fora do lume com manteiga fria e queijo, num passo chamado mantecatura.
 
 <aside class="not-prose my-8 rounded-xl border border-primary/20 bg-primary/5 p-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Cozinhe com agentes de IA</p><p class="mt-2 text-foreground">Peça aos agentes de IA do AI Chef Pro receitas de risotto, fichas técnicas e variações adaptadas à sua cozinha.</p><p class="mt-4"><a class="inline-block rounded-lg bg-primary px-5 py-2.5 font-semibold text-primary-foreground" href="https://aichef.pro/pt/casos-uso/funcao/chefe-cozinha?utm_source=web&amp;utm_medium=glosario&amp;utm_content=risotto">Ver a ficha do chefe de cozinha</a></p></aside>
 

@@ -2,7 +2,7 @@
 title: "Risotto: cos'è e come si fa"
 description: "Il risotto è riso tostato nel grasso e cotto piano con brodo caldo fino a diventare cremoso. Quale riso usare, la mantecatura e gli errori tipici."
 pubDate: 2026-11-10
-modDate: 2026-11-10
+modDate: 2026-12-14
 category: glossario
 tags: ["risotto", "riso", "cucina italiana"]
 lang: it
@@ -35,7 +35,7 @@ faq:
 faqInBody: true
 ---
 
-Il risotto è un piatto italiano di riso. Il chicco si tosta nel grasso e si cuoce piano con brodo caldo, aggiunto poco alla volta mescolando. Il riso rilascia amido e il piatto diventa cremoso, con il chicco intero e al dente. Si chiude fuori dal fuoco con burro freddo e formaggio: è la mantecatura.
+Il risotto è un piatto italiano di riso. Il chicco si tosta nel grasso e si cuoce piano con brodo caldo, aggiunto poco alla volta mescolando. Il riso rilascia amido e il piatto diventa cremoso, con il chicco intero e [al dente](https://aichef.pro/it/blog/al-dente). Si chiude fuori dal fuoco con burro freddo e formaggio: è la mantecatura.
 
 <aside class="not-prose my-8 rounded-xl border border-primary/20 bg-primary/5 p-6"><p class="text-sm font-semibold uppercase tracking-wide text-primary">Cucina con gli agenti IA</p><p class="mt-2 text-foreground">Chiedi agli agenti IA di AI Chef Pro ricette di risotto, schede tecniche e varianti adatte alla tua cucina.</p><p class="mt-4"><a class="inline-block rounded-lg bg-primary px-5 py-2.5 font-semibold text-primary-foreground" href="https://aichef.pro/it/casi-uso/ruolo/capo-cuoco?utm_source=web&amp;utm_medium=glosario&amp;utm_content=risotto">Apri la scheda del capo cuoco</a></p></aside>
 

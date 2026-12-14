@@ -2,7 +2,7 @@
 title: "Vellutata: la salsa madre chiara"
 description: "La vellutata è fondo bianco legato con un roux biondo. La marcia, le dosi secondo l'uso, e le salse che ne escono. In francese: velouté."
 pubDate: 2026-11-24
-modDate: 2026-11-24
+modDate: 2026-12-14
 category: glossario
 tags: ["vellutata", "velouté", "fondo bianco", "roux"]
 lang: it
@@ -53,7 +53,7 @@ Per un litro, due cose e nient'altro.
 
 **Il fondo.** 1 litro di fondo bianco, pollame, pesce o vitello bianco, caldo e ben sgrassato. Deve essere pulito come un consommé. Quello che è torbido nel fondo si vede nella salsa.
 
-Incorpori un terzo del fondo caldo nel roux tiepido fino a che è liscio, poi il resto. Porti a un bollore gentile, abbassi a un fremito e cuoci 20 o 30 minuti, schiumando grasso e impurità. La salsa deve velare appena il dorso di un cucchiaio. Non deve stare densa come una besciamella. Troppo densa: allunghi con fondo caldo. Troppo liquida: qualche minuto in più. Passi al colino fine. Tieni a bagnomaria. Qualche dadino di burro freddo in superficie ferma la pelle mentre aspetta.
+Incorpori un terzo del fondo caldo nel roux tiepido fino a che è liscio, poi il resto. Porti a un bollore gentile, abbassi a un fremito e cuoci 20 o 30 minuti, schiumando grasso e impurità. La salsa deve velare appena il dorso di un cucchiaio. Non deve stare densa come una besciamella. Troppo densa: allunghi con fondo caldo. Troppo liquida: qualche minuto in più. Passi al colino fine. Tieni a [bagnomaria](https://aichef.pro/it/blog/bagnomaria). Qualche dadino di burro freddo in superficie ferma la pelle mentre aspetta.
 
 <figure><img src="/blog-assets/2026/05/veloute-cuerpo.jpg" alt="Fondo chiaro di pollame in pentola, il liquido di una vellutata" loading="lazy" style="width:100%;height:auto;border-radius:8px;margin:24px 0;" /></figure>
 

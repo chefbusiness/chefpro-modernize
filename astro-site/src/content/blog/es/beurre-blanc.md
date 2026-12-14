@@ -2,7 +2,7 @@
 title: "Salsa beurre blanc: qué es y cómo se hace"
 description: "El beurre blanc es una salsa francesa de mantequilla, chalota, vino blanco y vinagre. Te explicamos su origen, las proporciones, el paso a paso y cómo salvarla si se corta."
 pubDate: 2026-10-22
-modDate: 2026-10-23
+modDate: 2026-12-14
 category: glosario-culinario
 tags: ["beurre blanc", "emulsion", "salsas"]
 lang: es
@@ -41,7 +41,7 @@ El beurre blanc es una salsa francesa de mantequilla. Se hace reduciendo chalota
 
 Técnicamente es una emulsión: la grasa de la mantequilla queda repartida en gotas muy finas dentro del poco líquido que deja la reducción. A diferencia de la holandesa o la bearnesa, no lleva yema de huevo que la estabilice, y por eso es más delicada. Si se calienta demasiado, la mantequilla se separa y la salsa se corta. Si se enfría, se espesa y queda grasienta.
 
-En un restaurante, la reducción se prepara con antelación, durante la mise en place. La mantequilla se incorpora poco antes del servicio y la salsa se mantiene templada al baño maría hasta el momento de salsear el plato.
+En un restaurante, la reducción se prepara con antelación, durante la mise en place. La mantequilla se incorpora poco antes del servicio y la salsa se mantiene templada al [baño maría](https://aichef.pro/blog/bano-maria) hasta el momento de salsear el plato.
 
 ## Origen
 
