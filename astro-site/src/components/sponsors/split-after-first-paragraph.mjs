@@ -159,7 +159,7 @@ function endOfParagraph(html, from, stack) {
  * @param {number} i
  * @returns {null | { kind: 'text' | 'skip' | 'raw' | 'tag', end: number, name?: string, raw?: string, closing?: boolean, selfClosing?: boolean }}
  */
-function readTag(html, i) {
+export function readTag(html, i) {
   if (i >= html.length) return null;
   if (html.charCodeAt(i) !== 60) {
     let j = i + 1;

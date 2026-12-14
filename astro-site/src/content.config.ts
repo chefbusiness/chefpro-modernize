@@ -6,6 +6,16 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+/** Objetos públicos permanentes. Los enlaces firmados caducan. */
+const mediaUrl = z.string().url().refine((value) => {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && !url.search && !url.hash && !url.username && !url.password;
+  } catch {
+    return false;
+  }
+}, 'Se requiere una URL HTTPS pública y estable, sin credenciales ni parámetros');
+
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: z.object({
@@ -19,6 +29,16 @@ const blog = defineCollection({
     /** Imagen destacada, ruta pública (/blog-assets/YYYY/MM/foo.jpg) */
     image: z.string().optional(),
     imageAlt: z.string().optional(),
+    /** Solo para la ficha y el idioma que declaran el vídeo. */
+    video: z.object({
+      name: z.string().trim().min(1),
+      description: z.string().trim().min(1),
+      contentUrl: mediaUrl,
+      thumbnailUrl: mediaUrl,
+      uploadDate: z.string().datetime({ offset: true }),
+      durationSeconds: z.number().int().positive(),
+      inLanguage: z.string().regex(/^[a-z]{2}(?:-(?:[A-Z]{2}|[0-9]{3}))?$/),
+    }).strict().optional(),
     lang: z.enum(['es', 'en', 'fr', 'de', 'it', 'pt', 'nl']).default('es'),
     /** Trazabilidad del export WP (id numérico del post origen) */
     wpId: z.number().optional(),
