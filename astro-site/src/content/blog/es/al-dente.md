@@ -6,6 +6,14 @@ modDate: 2026-12-14
 category: glosario-culinario
 tags: ["al dente", "pasta", "cocción", "risotto", "técnica"]
 lang: es
+video:
+  name: "Al dente: cómo reconocer el punto de la pasta"
+  description: "John Guerrero explica cómo probar los espaguetis, distinguir un centro crudo y ajustar la cocción en agua al acabado en salsa."
+  contentUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/3a574564-295d-41bf-9cff-f1567a6a4c7b.mp4"
+  thumbnailUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/e5ad0460-6155-420e-b3b4-19052e100138.jpg"
+  uploadDate: "2026-12-14T13:28:40.650Z"
+  durationSeconds: 86
+  inLanguage: "es-ES"
 image: /blog-assets/2026/12/al-dente-destacada.jpg
 imageAlt: "Cocinero sacando una hebra de espagueti del agua con pinzas para comprobar el punto al dente"
 translations:
