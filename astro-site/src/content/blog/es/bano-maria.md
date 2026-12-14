@@ -6,6 +6,14 @@ modDate: 2026-12-14
 category: glosario-culinario
 tags: ["baño maría", "técnicas culinarias", "salsas", "chocolate", "hostelería"]
 lang: es
+video:
+  name: "Baño María para chocolate sin grumos"
+  description: "John Guerrero muestra cómo encajar el bol, controlar el hervor y evitar la humedad al fundir chocolate al baño María."
+  contentUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/5ca328fa-7fcc-4b87-81ea-56caeda88a8e.mp4"
+  thumbnailUrl: "https://6grgq6h6.eu-central.insforge.app/api/storage/buckets/clautia-media/objects/posts/3500c06a-e5f4-4562-b57c-d240e1ef5f3c.jpg"
+  uploadDate: "2026-12-14T14:13:34.036Z"
+  durationSeconds: 85
+  inLanguage: "es-ES"
 image: /blog-assets/2026/12/bano-maria-destacada.jpg
 imageAlt: "Cocinero batiendo un bol metálico sobre un cazo con agua humeante, sin hervor, en un baño maría"
 translations:
