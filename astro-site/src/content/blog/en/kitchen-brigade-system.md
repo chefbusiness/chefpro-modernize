@@ -1,6 +1,6 @@
 ---
-title: "Kitchen Brigade System: Chef Hierarchy and Roles Explained"
-description: "The kitchen brigade system organizes a kitchen into ranks and stations. See the full chef hierarchy table, classical roles and how kitchens adapt it today."
+title: "Kitchen Brigade System: Chef Hierarchy"
+description: "The kitchen brigade system is the hierarchy of ranks and stations Escoffier formalized. See each role, classic vs modern and how small kitchens adapt it."
 pubDate: 2026-10-05
 modDate: 2026-11-14
 category: ai-in-gastronomy
