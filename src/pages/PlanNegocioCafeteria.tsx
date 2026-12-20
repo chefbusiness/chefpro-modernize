@@ -62,7 +62,7 @@ export default function PlanNegocioCafeteria() {
           "review": [
             { "@type": "Review", "author": { "@type": "Person", "name": "Alejandro Ruiz" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "El plan financiero me ayudó a conseguir financiación ICO. El desglose de inversión en máquina de café, horno y mobiliario era exacto." },
             { "@type": "Review", "author": { "@type": "Person", "name": "María López" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "Gracias al checklist no se me pasó ningún trámite. La licencia de actividad inocua fue clave para abrir rápido." },
-            { "@type": "Review", "author": { "@type": "Person", "name": "Carlos Méndez" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "El punto de equilibrio de 53 clientes/día con ticket medio €9,50 es realista. Números que cuadran con el mercado." }
+            { "@type": "Review", "author": { "@type": "Person", "name": "Carlos Méndez" }, "reviewRating": { "@type": "Rating", "ratingValue": "5" }, "reviewBody": "El punto de equilibrio de 84 clientes/día con ticket medio de 9,80 € sin IVA es realista. Números que cuadran con el mercado." }
           ]
         })}</script>
 

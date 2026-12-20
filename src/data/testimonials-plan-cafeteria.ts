@@ -23,7 +23,7 @@ export const planCafeteriaTestimonials = [
   {
     name: 'Carlos Méndez',
     role: 'Inversor Hostelería',
-    text: 'El punto de equilibrio de 53 clientes/día con ticket medio €9,50 es realista. Números que cuadran con el mercado real de cafeterías.',
+    text: 'El punto de equilibrio de 84 clientes/día con ticket medio de 9,80 € sin IVA es realista. Números que cuadran con el mercado real de cafeterías.',
     avatar: avatar3,
   },
   {
