@@ -6,7 +6,7 @@ category: glosario-ia
 tags: [chatgpt, inteligencia artificial, hostelería, prompts]
 lang: es
 image: /blog-assets/2026/12/que-es-chatgpt-destacada.jpg
-imageAlt: "Chef revisando una carta en una cocina profesional moderna junto a una pantalla con un asistente conversacional"
+imageAlt: "Chef usando una tablet que muestra una conversación con bocadillos de chat en una cocina profesional moderna"
 definedTerm:
   name: "ChatGPT"
   description: "ChatGPT es un asistente conversacional de inteligencia artificial creado por OpenAI y basado en modelos de lenguaje grandes de la familia GPT. Permite mantener conversaciones en lenguaje natural para redactar, resumir, traducir, generar ideas y analizar información."

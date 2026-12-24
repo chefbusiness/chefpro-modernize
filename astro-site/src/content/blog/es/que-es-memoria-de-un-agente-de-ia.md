@@ -6,7 +6,7 @@ category: glosario-ia
 tags: [memoria agente ia, agentes de ia, glosario ia, hostelería]
 lang: es
 image: /blog-assets/2026/12/que-es-memoria-de-un-agente-de-ia-destacada.jpg
-imageAlt: "Chef consultando una tableta con fichas técnicas en una cocina profesional moderna"
+imageAlt: "Chef consultando una tablet junto a una libreta y unos recipientes de ingredientes en una cocina profesional moderna"
 definedTerm:
   name: "Memoria de un agente de IA"
   description: "Capacidad de un agente de IA para conservar y recuperar información relevante más allá de un único mensaje, tanto el contexto inmediato de la conversación como hechos, preferencias y procedimientos guardados entre sesiones. Se apoya habitualmente en la ventana de contexto para el corto plazo y en bases de conocimiento o RAG para el largo plazo."

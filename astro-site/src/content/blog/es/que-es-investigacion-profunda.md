@@ -6,7 +6,7 @@ category: glosario-ia
 tags: [glosario-ia, investigacion-profunda, ia-agentica, hosteleria]
 lang: es
 image: /blog-assets/2026/12/que-es-investigacion-profunda-destacada.jpg
-imageAlt: "Chef y responsable de sala revisando informes y datos de mercado en una cocina profesional moderna"
+imageAlt: "Chef pensativo trabajando con un portátil en la mesa de una cocina profesional moderna"
 definedTerm:
   name: "Investigación profunda (deep research)"
   description: "Modalidad agéntica de inteligencia artificial que planifica búsquedas en varios pasos, consulta numerosas fuentes públicas, contrasta la información y redacta un informe estructurado con citas. Se apoya en modelos de razonamiento y herramientas de búsqueda web, y no se limita a responder de memoria en un solo turno."

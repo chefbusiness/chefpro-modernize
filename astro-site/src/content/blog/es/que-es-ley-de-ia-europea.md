@@ -6,7 +6,7 @@ category: glosario-ia
 tags: [ley de ia, ai act, inteligencia artificial, hostelería]
 lang: es
 image: /blog-assets/2026/12/que-es-ley-de-ia-europea-destacada.jpg
-imageAlt: "Chef y equipo revisando una pantalla con un chatbot en una cocina profesional moderna"
+imageAlt: "Chef y compañera revisando gráficos en la pantalla de un portátil en una cocina profesional moderna"
 definedTerm:
   name: "Ley de IA europea (AI Act)"
   description: "Marco legal de la Unión Europea que regula el desarrollo y uso de sistemas de inteligencia artificial según su nivel de riesgo. Convive con el RGPD y se aplica de forma progresiva a proveedores y usuarios de IA."

@@ -6,7 +6,7 @@ category: glosario-ia
 tags: ["sesgo algorítmico", "ética de la ia", "inteligencia artificial", "hostelería"]
 lang: es
 image: /blog-assets/2026/12/que-es-sesgo-algoritmico-destacada.jpg
-imageAlt: "Cocina profesional moderna con un chef revisando datos en una tablet junto a la mesa de trabajo"
+imageAlt: "Dos chefs comparando dos platos mientras revisan un gráfico de barras en una tablet en una cocina profesional moderna"
 definedTerm:
   name: "Sesgo algorítmico"
   description: "Es la tendencia de un sistema de IA a producir resultados sistemáticamente injustos, desequilibrados o erróneos para determinados grupos, productos o situaciones. Nace sobre todo de datos históricos incompletos o cargados de prejuicios, de variables mal elegidas o de una interpretación descuidada de la salida."
