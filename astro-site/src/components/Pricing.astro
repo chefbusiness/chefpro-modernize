@@ -123,18 +123,6 @@ const premiumPlusAnnual: PlanV2 = {
 const monthlyPlans = [premiumPro, premiumPlus, premiumMax];
 const annual = premiumPlusAnnual;
 
-// 2026-12-24 — cifra de agentes en español: «más de 80». Solo en /precios (medium="pricing",
-// lang="es"). Las tarjetas de planes leen pricing.plans.*.features.0 de es.json, clave que
-// comparten la portada ES y las landings ES con el bloque de precios (islands React), así que
-// no se cambia el JSON: aquí se sustituye el texto solo cuando la página es /precios.
-if (lang === 'es' && medium === 'pricing') {
-  for (const plan of [...monthlyPlans, annual]) {
-    plan.features = plan.features.map((f) =>
-      f === '75+ agentes de IA incluidos' ? 'Más de 80 agentes de IA incluidos' : f
-    );
-  }
-}
-
 // Chips de rol → plan. Sólo los 3 mensuales (el anual no es un «rol»).
 const roleChips = [
   { plan: premiumPro, role: t(lang, 'pricing.v2_role_premium_pro'), short: p('premium_pro', 'v2_short') },
