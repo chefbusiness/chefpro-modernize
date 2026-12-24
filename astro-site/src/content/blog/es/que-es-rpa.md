@@ -53,7 +53,7 @@ Un proyecto de RPA no empieza programando, sino observando. El orden habitual es
 
 1. **Documentar la tarea**: alguien describe paso a paso qué hace hoy la persona, con qué programas, qué datos introduce y de dónde los toma.
 2. **Grabar o configurar la secuencia**: el robot se construye indicando qué ventana abrir, qué campo leer, qué botón pulsar y dónde escribir el resultado.
-3. **Definir el disparador**: puede lanzarse a una hora fija, al detectar un archivo nuevo o al recibir una orden desde otro sistema.
+3. **Definir qué lo pone en marcha**: puede lanzarse a una hora fija, al detectar un archivo nuevo o al recibir una orden desde otro sistema.
 4. **Ejecutar y registrar**: el robot trabaja y deja un registro de lo que ha hecho, lo que permite revisar incidencias.
 5. **Avisar de los errores**: cuando algo no encaja, el proceso debe detenerse y avisar a una persona en lugar de continuar a ciegas.
 

@@ -70,7 +70,7 @@ También se critica que la prueba depende mucho del evaluador. Un evaluador expe
 
 ## Test de Turing, chatbots y LLM: parecer humano no es ser fiable
 
-Los [chatbots](https://aichef.pro/blog/que-es-un-chatbot) actuales y los [LLM o modelos de lenguaje grande](https://aichef.pro/blog/llm-large-language-model-cocina) han acercado el test de Turing a la vida cotidiana. Un LLM puede redactar respuestas muy naturales, adaptar el tono y mantener una conversación durante varios mensajes. Esa fluidez impresiona, pero no debe confundirse con precisión.
+Los [chatbots](https://aichef.pro/blog/que-es-un-chatbot) actuales y los [LLM o modelos de lenguaje grandes](https://aichef.pro/blog/llm-large-language-model-cocina) han acercado el test de Turing a la vida cotidiana. Un LLM puede redactar respuestas muy naturales, adaptar el tono y mantener una conversación durante varios mensajes. Esa fluidez impresiona, pero no debe confundirse con precisión.
 
 Un modelo de lenguaje genera texto a partir de patrones aprendidos. Puede producir una respuesta que suene perfecta y, a la vez, contener un dato falso. Es lo que se conoce como [alucinación de la IA](https://aichef.pro/blog/alucinaciones-de-la-ia): una respuesta inventada o incorrecta presentada con apariencia convincente. En una conversación informal puede pasar desapercibido; en una reserva, una carta o una consulta sobre alérgenos, no.
 

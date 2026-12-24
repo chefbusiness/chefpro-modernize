@@ -46,7 +46,7 @@ No existe un único tipo de modelo. Cada uno está diseñado para tareas distint
 | Modelo de imagen | Crea imágenes a partir de una descripción | Bocetos de platos, carteles, ideas visuales |
 | Modelo multimodal | Combina texto, imagen, audio u otros formatos | Analizar una foto y proponer una descripción o detectar información |
 | Modelo predictivo o de clasificación | Estima valores o asigna categorías | Prever demanda, clasificar reseñas o incidencias |
-| Modelo de razonamiento | Encadena pasos para resolver problemas complejos | Planificar escenarios, comparar alternativas, ordenar decisiones |
+| [Modelo de razonamiento](https://aichef.pro/blog/que-es-modelo-de-razonamiento) | Encadena pasos para resolver problemas complejos | Planificar escenarios, comparar alternativas, ordenar decisiones |
 
 Los [modelos de lenguaje o LLM](https://aichef.pro/blog/llm-large-language-model-cocina) son los más conocidos porque trabajan con texto y conversación. Los modelos de imagen transforman una descripción en una imagen. Los modelos de [IA multimodal](https://aichef.pro/blog/que-es-la-ia-multimodal) pueden trabajar con varios formatos a la vez. Los predictivos y de clasificación son clásicos en análisis de datos, y los de razonamiento están orientados a tareas que requieren varios pasos encadenados.
 

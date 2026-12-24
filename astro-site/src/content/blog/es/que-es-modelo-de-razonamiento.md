@@ -23,7 +23,7 @@ faq:
   - q: "¿Puede revisar alérgenos o cuestiones legales sin supervisión?"
     a: "No conviene. Puede preparar borradores, resumir información o detectar incoherencias, pero los alérgenos, la normativa y la seguridad alimentaria exigen contraste con fuentes oficiales, fichas de proveedores y procedimientos internos. La validación final debe hacerla un profesional."
   - q: "¿Cómo puede empezar con AI Chef Pro?"
-    a: "Empiece por una tarea concreta, como revisar un escandallo, preparar un cuadrante o comparar presupuestos. AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en https://aichef.pro y consultar los planes en https://aichef.pro/precios."
+    a: "Empiece por una tarea concreta, como revisar un escandallo, preparar un cuadrante o comparar presupuestos. AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en aichef.pro y consultar los planes en la página de precios."
 ---
 
 Un modelo de razonamiento es un modelo de lenguaje entrenado para dedicar más cálculo a elaborar pasos intermedios —una especie de borrador interno— antes de dar la respuesta final. En lugar de contestar de inmediato, revisa el problema por partes para mejorar la coherencia cuando hay cálculos, comparaciones o decisiones encadenadas. En hostelería se entiende bien con un ejemplo: es el modelo que revisa paso a paso un escandallo o un cuadrante antes de proponer una respuesta. No es infalible, pero trabaja de forma distinta a un modelo rápido.
@@ -82,7 +82,7 @@ Además, el modelo de razonamiento tarda más y suele consumir más tokens, por 
 
 Empiece por una tarea concreta y acotada. Por ejemplo, revisar un escandallo, preparar un cuadrante con restricciones reales o comparar dos presupuestos de proveedores. Explique el objetivo, aporte los datos ordenados y pida que el modelo detalle los cálculos y justifique cada paso. Solicite una tabla o una lista si le ayuda a revisar mejor.
 
-Después, compruebe el resultado. Corrija los datos que falten, ajuste las instrucciones y repita el proceso con casos reales. En el hub de [herramientas de IA para restaurantes](https://aichef.pro/herramientas-ia-para-restaurantes) encontrará ejemplos que puede adaptar a otras áreas de su negocio. AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en https://aichef.pro y consultar los planes en https://aichef.pro/precios.
+Después, compruebe el resultado. Corrija los datos que falten, ajuste las instrucciones y repita el proceso con casos reales. En el hub de [herramientas de IA para restaurantes](https://aichef.pro/herramientas-ia-para-restaurantes) encontrará ejemplos que puede adaptar a otras áreas de su negocio. AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en [aichef.pro](https://aichef.pro) y consultar los planes en [precios](https://aichef.pro/precios).
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Pro Prompts eBook</h3><p class="mt-2 text-muted-foreground">200+ prompts profesionales probados para chefs y propietarios.</p><a href="/pro-prompts-ebook?utm_source=blog&amp;utm_medium=banner&amp;utm_content=que-es-modelo-de-razonamiento" target="_blank" rel="noopener" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Pro Prompts eBook por €9</a></aside>
 
@@ -110,4 +110,4 @@ No conviene. Puede preparar borradores, resumir información o detectar incohere
 
 ### ¿Cómo puede empezar con AI Chef Pro?
 
-Empiece por una tarea concreta, como revisar un escandallo, preparar un cuadrante o comparar presupuestos. AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en https://aichef.pro y consultar los planes en https://aichef.pro/precios.
+Empiece por una tarea concreta, como revisar un escandallo, preparar un cuadrante o comparar presupuestos. AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en aichef.pro y consultar los planes en la página de precios.
