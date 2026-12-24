@@ -140,7 +140,7 @@ faq:
 <li><strong>Stale bread</strong> becomes bread crumbs, croutons, or bread pudding</li>
 </ul>
 <p><strong>Computational menu design:</strong> Advanced AI systems can suggest menu modifications that maximize cross-utilization. Input your current recipes and desired proteins, and the system identifies opportunities to create overlap you might have missed.</p>
-<p><strong>The financial impact:</strong> Cross-utilization doesn&#8217;t just reduce waste—it effectively reduces your food cost per dish. When trim that would become waste instead becomes an ingredient in another dish, you extract more value from every pound purchased.</p>
+<p><strong>The financial impact:</strong> Cross-utilization doesn&#8217;t just reduce waste—it effectively reduces your food cost per dish. When trim that would become waste instead becomes an ingredient in another dish, you extract more value from every pound purchased. For a practical look at measuring shrinkage process by process and repurposing trim, see <a href="https://aichef.pro/en/use-cases/task/reduce-food-waste-with-ai">how to reduce kitchen shrinkage with AI</a>.</p>
 <h3>9. AI-Optimized Ordering Schedules</h3>
 <p>When you order matters as much as how much you order. Even with perfect inventory tracking, if your delivery schedule doesn&#8217;t align with your actual usage patterns, you&#8217;ll either run out of items or receive more than you can use before the next delivery.</p>
 <p>AI-optimized ordering considers:</p>
