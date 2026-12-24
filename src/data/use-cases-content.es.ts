@@ -616,7 +616,7 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ctaSubtitle: 'Empieza con el onboarding de 2 minutos. Premium Pro por 25 € al mes, con 85.000 créditos para usar todos los agentes.',
       seo: {
         title: 'IA para Sous Chef: Mise en Place, Fichas Técnicas y APPCC | AI Chef Pro',
-        description: 'Suite de IA para sous chef en cocina profesional: mise en place, fichas técnicas centralizadas, escandallos, APPCC desde móvil y formación del equipo. Empieza hoy.',
+        description: 'Suite de IA para sous chef en cocina profesional: mise en place, fichas técnicas centralizadas, escandallos, plantillas APPCC y formación del equipo. Empieza hoy.',
         keywords: 'IA sous chef, software sous chef, mise en place cocina IA, APPCC sous chef, fichas técnicas cocina, formación brigada cocina, sous chef España',
         ogImage: 'https://aichef.pro/og/use-cases/sous-chef.jpg',
       },
