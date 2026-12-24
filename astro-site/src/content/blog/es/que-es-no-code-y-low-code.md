@@ -19,7 +19,7 @@ faq:
   - q: "¿Sirven para un restaurante pequeño?"
     a: "Sí, siempre que se apliquen a un proceso concreto y fácil de medir. Un formulario de apertura y cierre, un registro de incidencias o un panel de pedidos puede aportar orden sin montar un sistema complejo."
   - q: "¿Pueden sustituir a un desarrollo a medida?"
-    a: "No siempre. Son útiles para procesos estándar y cambios rápidos; pueden quedarse cortas en proyectos muy específicos, con muchas integraciones o requisitos de seguridad elevados. En esos casos, conviene combinar low-code con desarrollo profesional."
+    a: "No siempre. Son útiles para procesos estándar y cambios rápidos; pueden quedarse cortos en proyectos muy específicos, con muchas integraciones o requisitos de seguridad elevados. En esos casos, conviene combinar low-code con desarrollo profesional."
   - q: "¿Cómo puedo empezar con AI Chef Pro?"
     a: "Empiece por un proceso concreto que quiera ordenar, como un checklist, un registro de incidencias o un panel sencillo. AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores; puede conocer la plataforma en aichef.pro y consultar los planes en la página de precios."
 ---
@@ -66,7 +66,7 @@ Si quiere ver opciones orientadas a restaurantes, puede revisar [herramientas de
 
 ## Límites, riesgos y buenas prácticas
 
-No-code y low-code tienen límites. Pueden quedarse cortas en proyectos muy específicos, con reglas complejas, muchas conexiones o requisitos de seguridad elevados. También crean dependencia de la plataforma elegida: cuanto más se adapta un proceso a una herramienta, más cuesta cambiarla después. Conviene vigilar los costes al crecer, porque un uso pequeño puede volverse caro si se multiplican usuarios, registros o automatizaciones.
+No-code y low-code tienen límites. Pueden quedarse cortos en proyectos muy específicos, con reglas complejas, muchas conexiones o requisitos de seguridad elevados. También crean dependencia de la plataforma elegida: cuanto más se adapta un proceso a una herramienta, más cuesta cambiarla después. Conviene vigilar los costes al crecer, porque un uso pequeño puede volverse caro si se multiplican usuarios, registros o automatizaciones.
 
 La seguridad de los datos es otro punto crítico. No todo debe estar en un formulario abierto o en una hoja compartida sin control. Limite permisos, revise dónde se alojan los datos, defina quién puede verlos y aplique la normativa de protección de datos. En alérgenos, normativa, privacidad/RGPD o seguridad alimentaria, cuente con revisión profesional.
 
@@ -94,7 +94,7 @@ Sí, siempre que se apliquen a un proceso concreto y fácil de medir. Un formula
 
 ### ¿Pueden sustituir a un desarrollo a medida?
 
-No siempre. Son útiles para procesos estándar y cambios rápidos; pueden quedarse cortas en proyectos muy específicos, con muchas integraciones o requisitos de seguridad elevados. En esos casos, conviene combinar low-code con desarrollo profesional.
+No siempre. Son útiles para procesos estándar y cambios rápidos; pueden quedarse cortos en proyectos muy específicos, con muchas integraciones o requisitos de seguridad elevados. En esos casos, conviene combinar low-code con desarrollo profesional.
 
 ### ¿Cómo puedo empezar con AI Chef Pro?
 

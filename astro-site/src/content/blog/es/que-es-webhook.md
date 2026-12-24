@@ -6,7 +6,7 @@ category: glosario-ia
 tags: [webhook, automatización, hostelería, integraciones]
 lang: es
 image: /blog-assets/2026/12/que-es-webhook-destacada.jpg
-imageAlt: "Cocina profesional moderna con un chef revisando avisos de reservas y pedidos en una pantalla"
+imageAlt: "Chef mirando una pantalla de pared con recuadros de colores en una cocina profesional moderna"
 definedTerm:
   name: "Webhook"
   description: "Un webhook es una notificación automática que una aplicación envía a otra por internet cuando ocurre un evento concreto. Permite avisar en tiempo real, por ejemplo, de una reserva nueva, un pedido confirmado o una reseña recién publicada."

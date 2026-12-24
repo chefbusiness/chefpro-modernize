@@ -21,7 +21,7 @@ faq:
   - q: "¿Necesito conocimientos técnicos para usar investigación profunda?"
     a: "No. Se plantea como una conversación: usted describe el encargo con claridad y la herramienta se encarga de organizar las búsquedas. Ayuda indicar el objetivo, el ámbito geográfico, el tipo de local o negocio y qué quiere obtener al final."
   - q: "¿Cómo puedo empezar con AI Chef Pro?"
-    a: "AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en aichef.pro y consultar los planes en la página de precios. Antes de decidir cómo empezar."
+    a: "AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en aichef.pro y consultar los planes en la página de precios. Empiece por un encargo concreto, pida siempre las fuentes y revise las que más le importen."
 ---
 
 Antes de abrir un local o de renovar la carta, cualquier chef o dueño de restaurante se enfrenta a las mismas preguntas: qué ofrece la competencia, qué está pidiendo el cliente, qué proveedor conviene y qué normativa debe revisar. La investigación profunda con IA, conocida también como *deep research*, es una forma de obtener respuestas a esas preguntas que va más allá de preguntar y recibir una respuesta rápida. En lugar de contestar de memoria en un solo turno, la herramienta se organiza, busca, compara y redacta un informe con citas para que usted pueda revisarlo con calma.
@@ -93,4 +93,4 @@ No. Se plantea como una conversación: usted describe el encargo con claridad y 
 
 ### ¿Cómo puedo empezar con AI Chef Pro?
 
-AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en aichef.pro y consultar los planes en la página de precios. Antes de decidir cómo empezar.
+AI Chef Pro reúne más de 80 agentes de IA especializados para hostelería y también para empresas y servicios de otros sectores. Puede conocer la plataforma en aichef.pro y consultar los planes en la página de precios. Empiece por un encargo concreto, pida siempre las fuentes y revise las que más le importen.

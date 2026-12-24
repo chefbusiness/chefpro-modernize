@@ -34,7 +34,7 @@ El primero es el de las prácticas prohibidas, también llamado riesgo inaceptab
 
 El segundo bloque es el de los sistemas de alto riesgo. Son ámbitos sensibles que exigen obligaciones estrictas de supervisión, documentación y calidad de datos. No basta con que la herramienta funcione: hay que poder explicar cómo se usa, qué controles existen y quién responde. La supervisión humana y los registros de funcionamiento cobran aquí especial importancia.
 
-El tercer bloque es el de las obligaciones de transparencia. Por ejemplo, se debe informar cuando una persona interactúa con un chatbot y cuando un contenido se ha generado o manipulado de forma sintética. La idea es que el cliente, el empleado o el usuario no se lleve a engaño sobre quién o qué está detrás de una interacción o de una imagen.
+El tercer bloque es el de las obligaciones de transparencia. Por ejemplo, hay que informar a las personas cuando interactúan con un chatbot, salvo que resulte evidente, y etiquetar ciertos contenidos generados o manipulados con IA, como las ultrafalsificaciones (deepfakes). La idea es que el cliente, el empleado o el usuario no se lleve a engaño sobre quién o qué está detrás de una interacción o de una imagen.
 
 El cuarto bloque es el de los usos de riesgo mínimo, que son muchos de los usos cotidianos. La ley no exige la misma documentación para todas las aplicaciones. Por eso es útil preguntarse qué hace la herramienta, a quién afecta y qué decisión permite tomar.
 
