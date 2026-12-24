@@ -9860,8 +9860,8 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
   },
   "task-appcc-digital-con-ia": {
     "h1": "Come Gestire l'HACCP Digitale con IA",
-    "heroSubtitle": "Sostituisci la carta sparsa con HACCP da smartphone con modelli professionali: temperature, pulizia, tracciabilità, allergeni, parassiti, olio e acqua. Suite di agenti IA gastronomica con base normativa.",
-    "heroTagline": "HACCP professionale da smartphone senza carta",
+    "heroSubtitle": "Sostituisci la carta sparsa con il Pack HACCP scaricabile: 19 registri Excel stampabili in A4 per temperature, pulizia, tracciabilità, allergeni, parassiti, olio e acqua. Suite di agenti IA gastronomica per preparare bozze di schede e procedure, da far rivedere al responsabile.",
+    "heroTagline": "HACCP professionale: Pack scaricabile e stampabile in A4",
     "badge": "Compito: HACCP e sicurezza alimentare",
     "painsTitle": "Quanto Costa Gestire l'HACCP su Carta",
     "pains": [
@@ -9901,7 +9901,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "title": "Pulizia programmata",
-        "description": "Calendario di pulizia profonda per stazione e turno con modelli specifici e firma digitale.",
+        "description": "Calendario di pulizia profonda per stazione e turno con modelli Excel stampabili in A4 e colonne per responsabile e firma manoscritta.",
         "icon": "Calendar"
       },
       {
@@ -9925,7 +9925,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "1. Pack HACCP (€14, modelli Excel scaricabili) — scarichi i 19 registri professionali adattati al tuo tipo di cucina (pasticceria, gelateria, ristorante, ecc.).",
       "2. ID Allergeni — rivede le ricette e i modelli del tuo menu per identificare gli allergeni per piatto. Lo integra nelle schede tecniche e in sala.",
       "3. Cucina Creativa con HACCP integrato — ogni nuova ricetta fornisce procedure HACCP (temperatura critica, conservazione, allergeni, stoccaggio) integrate nella scheda tecnica.",
-      "4. Kit di Attività con HACCP — modelli di turno (apertura, servizio, chiusura) con HACCP integrato. Il team firma digitalmente ogni turno da smartphone."
+      "4. Kit di Attività con HACCP — modelli di turno (apertura, servizio, chiusura) come checklist Excel stampabili in A4, con colonne per responsabile e firma manoscritta."
     ],
     "productsTitle": "Modelli e Kit Consigliati per l'HACCP",
     "productIds": [
@@ -9955,14 +9955,14 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "q": "Genera tracciabilità per audit ISO?",
-        "a": "Sì. HACCP da smartphone con firma digitale + tracciabilità dei prodotti + calendario di pulizia pronti per audit ISO 22000, BRC, IFS, FSSC 22000."
+        "a": "Sì, come supporto documentale. Il Pack HACCP include 19 registri Excel scaricabili e stampabili in A4, da tenere in ordine in vista di audit come ISO 22000, BRC, IFS o FSSC 22000, e gli agenti IA ti aiutano a preparare bozze di schede e procedure da far rivedere al responsabile. Non sostituisce il piano HACCP né garantisce la certificazione. Per la gestione quotidiana dell'HACCP dal cellulare (registri, temperature e avvisi) c'è Miselup: miselup.pro/en/appcc."
       },
       {
         "q": "Come mi aiuta con i cambi normativi?",
         "a": "Sonar Deep Research consulta la normativa aggiornata per paese e regione. Cucina Creativa aggiorna le schede tecniche e le procedure quando cambiano le regole."
       }
     ],
-    "ctaTitle": "Il tuo HACCP professionale da smartphone senza carta.",
+    "ctaTitle": "Il tuo Pack HACCP professionale, scaricabile e stampabile in A4.",
     "ctaSubtitle": "Inizia con l'onboarding di 2 minuti. Premium Pro a 25 € al mese, con 85.000 crediti.",
     "seo": {
       "title": "Come Gestire l'HACCP Digitale con IA: Modelli, Allergeni e Tracciabilità | AI Chef Pro",
@@ -10064,7 +10064,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       ],
       "afterTitle": "Con AI Chef Pro",
       "afterItems": [
-        "HACCP da smartphone con firma digitale",
+        "Pack HACCP con registri Excel stampabili in A4",
         "Revisione dei 14 allergeni, con validazione finale del cuoco con ID Allergeni",
         "Modelli Excel adattati per concetto",
         "Briefing con HACCP integrato nel Kit di Attività",
