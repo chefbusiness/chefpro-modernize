@@ -140,7 +140,7 @@ faq:
 <p><strong>Menu Price: $14.00</strong></p>
 <p><strong>Pour Cost = ($1.53 ÷ $14.00) × 100 = 10.9%</strong></p>
 <p><strong>Gross Margin = 100% &#8211; 10.9% = 89.1%</strong></p>
-<p>This Margarita example demonstrates the profit potential of well-priced cocktails. At a 10.9% pour cost, this drink generates exceptional margins—but this calculation assumes precise portioning with no waste or over-pouring.</p>
+<p>This Margarita example demonstrates the profit potential of well-priced cocktails. At a 10.9% pour cost, this drink generates exceptional margins—but this calculation assumes precise portioning with no waste or over-pouring. To see how AI helps you cost each cocktail with your real spirits prices, read about <a href="https://aichef.pro/en/use-cases/concept/bar-cocktails">AI for cocktail bars</a>.</p>
 <h3>Cost Per Ounce Calculations for Spirits</h3>
 <p>Spirit costing requires understanding bottle economics. Most spirits come in 750ml (25.4 oz) or 1 liter (33.8 oz) bottles. Here&#8217;s how to calculate your cost per ounce:</p>
 <p><strong>Cost per ounce = Bottle price ÷ Ounces in bottle</strong></p>
@@ -156,7 +156,7 @@ faq:
 <p>Beyond individual item calculations, successful bars track overall pour cost weekly using this formula:</p>
 <p><strong>Weekly Pour Cost = (Beginning Inventory + Purchases &#8211; Ending Inventory) ÷ Total Beverage Sales</strong></p>
 <p>This aggregate method reveals patterns over time. A pour cost creeping from 20% to 24% over several weeks signals problems—either in portioning, theft, or pricing—that require immediate attention.</p>
-<p>If your bar shares a P&amp;L with a kitchen, the <a href="https://aichef.pro/en/digital-products/food-cost-menu-engineering-guide">Food Cost + Menu Engineering Guide</a> treats beverage cost as a P&amp;L of its own, with the glass-versus-bottle math, cocktails costed ingredient by ingredient and targets by category, right next to food cost and prime cost.</p><h2>Pricing Strategies for Maximum Bar Profitability</h2>
+<p>If your bar shares a P&amp;L with a kitchen, the <a href="https://aichef.pro/en/digital-products/food-cost-menu-engineering-guide">Food Cost + Menu Engineering Guide</a> treats beverage cost as a P&amp;L of its own, with the glass-versus-bottle math, cocktails costed ingredient by ingredient and targets by category, right next to food cost and prime cost. For the food side, the <a href="https://aichef.pro/en/food-cost-calculator-restaurant">food cost calculator for restaurants</a> works out the cost per portion and the food cost percentage of any dish from its ingredients, quantities and selling price.</p><h2>Pricing Strategies for Maximum Bar Profitability</h2>
 <p>Setting drink prices isn&#8217;t about arbitrarily marking up products—it&#8217;s a strategic decision that balances competitive positioning, target margins, and customer value perception. Here are the primary pricing strategies employed by profitable bars.</p>
 <h3>Cost-Plus Pricing: The Standard 4-5x Markup</h3>
 <p>The most common approach in the bar industry is <strong>cost-plus pricing</strong>, typically applying a 4-5x markup on spirit costs. This method ensures consistent margins across your menu.</p>
