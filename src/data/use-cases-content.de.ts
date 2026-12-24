@@ -3082,9 +3082,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Fünf Outlets ohne System zu managen, war Chaos. Profi Restaurantmanager + Catering AI+ koordinieren für uns die übergreifende Speisekarte, Bankette und Room Service mit integrierter Kalkulation. Die Planung von Hochzeiten mit 120 Personen, die früher eine Woche dauerte, ist jetzt an einem Tag mit professionellem Angebot erledigt. Wir haben die Marge um 5 Punkte gesteigert, indem wir Outlets verknüpft haben, und schließen Premium-Events viel schneller ab.",
-    "testimonialAuthor": "Roberto Castaño",
-    "testimonialRole": "F&B-Direktor, 5-Sterne-Hotel",
     "faqTitle": "Häufige Fragen von F&B-Managern",
     "faqs": [
       {
@@ -10975,8 +10972,8 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
   },
   "task-appcc-digital-con-ia": {
     "h1": "So verwalten Sie digitales APPCC mit KI",
-    "heroSubtitle": "Ersetzen Sie verstreutes Papier durch APPCC vom Handy mit professionellen Vorlagen: Temperaturen, Reinigung, Rückverfolgbarkeit, Allergene, Schädlinge, Öl und Wasser. Suite gastronomischer KI-Agenten mit regulatorischer Grundlage.",
-    "heroTagline": "Professionelles APPCC vom Handy ohne Papier",
+    "heroSubtitle": "Ersetzen Sie verstreutes Papier durch das herunterladbare Pack APPCC: 17 Excel-Protokollvorlagen zum Ausdrucken im A4-Format für Temperaturen, Reinigung, Rückverfolgbarkeit, Allergene, Schädlinge, Öl und Wasser. Eine Suite gastronomischer KI-Agenten erstellt Entwürfe für Formblätter und Verfahrensanweisungen, die anschließend von der verantwortlichen Person geprüft werden.",
+    "heroTagline": "Professionelles APPCC: Pack zum Herunterladen und Ausdrucken im A4-Format",
     "badge": "Aufgabe: APPCC und Lebensmittelsicherheit",
     "painsTitle": "Was die APPCC-Verwaltung auf Papier kostet",
     "pains": [
@@ -11017,7 +11014,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "Calendar",
         "title": "Geplante Reinigung",
-        "description": "Kalender für gründliche Reinigung nach Station und Schicht mit spezifischen Vorlagen und digitaler Signatur."
+        "description": "Kalender für gründliche Reinigung nach Station und Schicht mit Excel-Vorlagen zum Ausdrucken im A4-Format und Spalten für die verantwortliche Person und die handschriftliche Unterschrift."
       },
       {
         "icon": "Sparkles",
@@ -11040,7 +11037,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "1. Pack APPCC (14 €, herunterladbare Excel-Vorlagen) – Sie laden die 17 professionellen Vorlagen herunter, die an Ihre Küchenart angepasst sind (Patisserie, Eisdiele, Restaurant usw.).",
       "2. Allergen-ID – prüft die Rezepte und Vorlagen Ihrer Speisekarte, um Allergene pro Gericht zu identifizieren. Es integriert sie in die technischen Karten und in den Service.",
       "3. Kreativküche mit integriertem APPCC – jedes neue Rezept liefert APPCC-Verfahren (kritische Temperatur, Lagerung, Allergene, Aufbewahrung) integriert in die technische Karte.",
-      "4. Kit de Tareas mit APPCC – Schichtvorlagen (Eröffnung, Service, Schließung) mit integriertem APPCC. Das Team signiert jede Schicht digital vom Handy aus."
+      "4. Kit de Tareas mit APPCC – Schichtvorlagen (Eröffnung, Service, Schließung) als Excel-Checklisten zum Ausdrucken im A4-Format, mit Spalten für die verantwortliche Person und die handschriftliche Unterschrift."
     ],
     "productsTitle": "Empfohlene Vorlagen und Kits für APPCC",
     "productIds": [
@@ -11051,9 +11048,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Pack APPCC + Allergen-ID haben unsere Lebensmittelsicherheit transformiert. Wir sind von verstreutem Papier zu 17 digitalen Vorlagen mit integriertem APPCC pro Schicht und automatischen Allergenen pro Rezept übergegangen. Die Hygienekontrolle läuft einwandfrei und das rechtliche Risiko ist auf null gesunken.",
-    "testimonialAuthor": "Roberto Castaño",
-    "testimonialRole": "F&B Director, 5-Sterne-Hotel mit 4 Outlets",
     "faqTitle": "Häufige Fragen zu APPCC mit KI",
     "faqs": [
       {
@@ -11070,14 +11064,14 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       },
       {
         "q": "Erzeugt es Rückverfolgbarkeit für ISO-Audits?",
-        "a": "Ja. APPCC vom Handy mit digitaler Signatur + Rückverfolgbarkeit von Produkten + Reinigungskalender, bereit für Audits nach ISO 22000, BRC, IFS, FSSC 22000."
+        "a": "Ja, als dokumentarische Unterstützung. Das Pack APPCC enthält 17 herunterladbare Excel-Protokollvorlagen zum Ausdrucken im A4-Format, mit denen Sie Ihre Dokumentation für Audits wie ISO 22000, BRC, IFS oder FSSC 22000 geordnet halten. Zusätzlich helfen Ihnen die KI-Agenten, Entwürfe für Formblätter und Verfahrensanweisungen zu erstellen, die von der verantwortlichen Person geprüft werden. Das Pack ersetzt nicht den APPCC-Plan und garantiert keine Zertifizierung. Für die tägliche APPCC-Verwaltung vom Handy aus (Aufzeichnungen, Temperaturen und Warnmeldungen) gibt es Miselup: miselup.pro/en/appcc."
       },
       {
         "q": "Wie hilft es mir bei regulatorischen Änderungen?",
         "a": "Sonar Deep Research fragt aktuelle Vorschriften nach Land und autonomer Region ab. Kreativküche aktualisiert technische Karten und Verfahren, wenn sich die Normen ändern."
       }
     ],
-    "ctaTitle": "Ihr professionelles APPCC vom Handy aus ohne Papier.",
+    "ctaTitle": "Ihr professionelles Pack APPCC, herunterladbar und im A4-Format druckbar.",
     "ctaSubtitle": "Starten Sie mit dem 2-minütigen Onboarding. Premium Pro für 25 € pro Monat, mit 85.000 Credits.",
     "seo": {
       "title": "So verwalten Sie digitales APPCC mit KI: Vorlagen, Allergene und Rückverfolgbarkeit | AI Chef Pro",
@@ -11179,7 +11173,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       ],
       "afterTitle": "Mit AI Chef Pro",
       "afterItems": [
-        "APPCC vom Handy mit digitaler Signatur",
+        "Pack APPCC mit Excel-Protokollvorlagen zum Ausdrucken im A4-Format",
         "Prüfung der 14 Allergene, mit abschließender Kontrolle durch den Koch mit Allergen-ID",
         "Excel-Vorlagen nach Konzept angepasst",
         "Briefing mit integriertem APPCC im Kit de Tareas",
@@ -11187,7 +11181,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       ]
     },
     "galleryTitle": "Wie digitales APPCC mit KI funktioniert",
-    "gallerySubtitle": "Was Sie mit AI Chef Pro koordinieren: Thermometer, Tablet, Kamera, Reinigung und Team. KI-generierte Bilder als visuelle Referenz des Konzepts.",
+    "gallerySubtitle": "Was Sie mit AI Chef Pro koordinieren: Thermometer, ausgedruckte APPCC-Registrierblätter, Kamera, Reinigung und Team. KI-generierte Bilder als visuelle Referenz des Konzepts.",
     "galleryImages": [
       "/lovable-uploads/ai-gallery/use-case-task-appcc-hero.jpg",
       "/lovable-uploads/ai-gallery/use-case-task-appcc-thermometer.jpg",

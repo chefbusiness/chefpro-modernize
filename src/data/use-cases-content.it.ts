@@ -1431,7 +1431,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "title": "HACCP e tracciabilità",
-        "description": "Pack APPCC con 19 registri: temperature, sprechi, allergeni e tracciabilità dal cellulare del team.",
+        "description": "Pack APPCC scaricabile con 19 registri: temperature, sprechi, allergeni e tracciabilità, in fogli stampabili in formato A4.",
         "icon": "ShieldCheck"
       },
       {
@@ -1455,7 +1455,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "08:00 · Apertura — stampi la mise en place del giorno dal Kit de Tareas e valuti gli ordini ai fornitori con il Kit Inventario.",
       "09:00 · Cucina Creativa — sviluppi un piatto fuori menu per il weekend con prodotto arrivato a buon prezzo. Ricevi ricetta + food cost CSV.",
       "10:30 · Kit de Escandallos Pro — carichi il CSV, applichi i tuoi prezzi reali e verifichi che il food cost sia al 28%.",
-      "12:30 · Servizio — il team registra sprechi e temperature dal cellulare con il Pack APPCC. Tu sei in postazione, non in ufficio.",
+      "12:30 · Servizio — il team annota sprechi e temperature sui fogli del Pack APPCC. Tu sei in postazione, non in ufficio.",
       "15:30 · Briefing breve con la brigata per rivedere il piatto del giorno e regolare la mise.",
       "17:00 · Pro Prompts eBook — chiedi all'agente di generare la scaletta per la formazione di un nuovo cuoco che entra domani.",
       "19:30 · Servizio serale — coordini le uscite con il team supportato dalle schede tecniche centralizzate.",
@@ -1609,7 +1609,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "afterItems": [
         "Ricettario centralizzato con food cost, allergeni, tecnica e storytelling",
         "Food cost con IA, con validazione del cuoco che ricalcola all'istante con qualsiasi cambio di prezzo",
-        "HACCP da cellulare con registri e alert, pronto per l'ispezione",
+        "Pack APPCC scaricabile con registri pronti per l'ispezione; la gestione quotidiana da cellulare, con Miselup (miselup.pro/en/appcc)",
         "Rinnovare il menu in 1-3 giorni con Cucina Creativa + Kit de Escandallos Pro",
         "Manuali di formazione replicabili con scaletta del Pro Prompts eBook"
       ]
@@ -3326,9 +3326,6 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Gestire cinque outlet senza sistema era caos. Manager Ristorante Pro + Catering AI+ ci coordinano menu incrociato, banchetti e room service con food cost integrato. La pianificazione di matrimoni di 120 pax che prima era una settimana ora è un giorno con proposta professionale. Abbiamo aumentato il margine di 5 punti incrociando gli outlet e chiuso eventi premium molto più velocemente.",
-    "testimonialAuthor": "Roberto Castaño",
-    "testimonialRole": "F&B Director, hotel 5 stelle",
     "faqTitle": "Domande Frequenti dei F&B Manager",
     "faqs": [
       {
@@ -5731,7 +5728,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "Scheda tecnica professionale per pezzo con costo ora laboratorio integrato",
         "Sprechi controllati con Sprechi GenCal e modelli specifici",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ catturano traffico stabile",
-        "HACCP da smartphone con registri pronti per l'ispezione"
+        "Pack APPCC scaricabile con registri pronti per l'ispezione"
       ]
     },
     "galleryTitle": "Come Funziona una Panificazione Artigianale",
@@ -5959,7 +5956,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "Sprechi controllati con Sprechi GenCal e modelli specifici",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ catturano traffico stabile",
         "Gastro Calendar pianifica le stagioni chiave con anticipo",
-        "HACCP da smartphone con registri pronti per l'ispezione"
+        "Pack APPCC scaricabile con registri pronti per l'ispezione"
       ]
     },
     "galleryTitle": "Come Funziona una Pasticceria Artigianale",
@@ -7149,7 +7146,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "title": "HACCP e tracciabilità",
-        "description": "Pack APPCC con 19 registri, registri dal cellulare, alert e fogli pronti da stampare in A4 per l'ispezione.",
+        "description": "Pack APPCC scaricabile con 19 registri e fogli A4 pronti da stampare e presentare in caso di ispezione. Per i registri quotidiani da cellulare, con temperature e avvisi, Miselup: miselup.pro/en/appcc.",
         "icon": "ShieldCheck"
       },
       {
@@ -7183,11 +7180,11 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "08:30 · Apertura — checklist del Kit de Tareas Restaurante Casual e controllo inventario in 10 minuti.",
       "10:00 · Ristoranti Casual AI+ — chiedi all'agente suggerimenti per il piatto del giorno con il prodotto che hai in cella.",
       "10:30 · Cucina Creativa + Kit de Escandallos Pro — calcoli il food cost del piatto del giorno con i tuoi prezzi e verifichi il margine.",
-      "12:30 · Servizio di mezzogiorno — cucina, sala e delivery coordinati con modelli. Sprechi registrati dal cellulare con HACCP.",
+      "12:30 · Servizio di mezzogiorno — cucina, sala e delivery coordinati con modelli. Sprechi e controlli HACCP annotati sui fogli del Pack APPCC.",
       "15:30 · Kit Plan Financiero — rivedi i KPI del giorno precedente e rilevi che il food cost del lunedì è salito al 32%, identifichi la causa.",
       "17:00 · MenuDish Local SEO — aggiorni le descrizioni dei 6 piatti top su Google Business e sul web.",
       "18:00 · Kit Inventario — validi gli ordini ai fornitori con confronto prezzi e alert di stock minimo.",
-      "23:30 · Chiusura — HACCP firmato, report giornaliero al proprietario in PDF direttamente dal Kit Plan Financiero."
+      "23:30 · Chiusura — registri HACCP della giornata chiusi, report giornaliero al proprietario in PDF direttamente dal Kit Plan Financiero."
     ],
     "productsTitle": "Modelli e Kit Scaricabili per Ristorante Casual",
     "productIds": [
@@ -7213,7 +7210,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "q": "Sostituisce il mio POS o software di prenotazioni?",
-        "a": "No, integra. Cover Manager o The Fork gestiscono le prenotazioni e il POS gestisce le vendite; AI Chef Pro gestisce costi, personale, HACCP, inventario e SEO locale. I dati sono compatibili tramite Excel."
+        "a": "No, integra. Cover Manager o The Fork gestiscono le prenotazioni e il POS gestisce le vendite; AI Chef Pro ti aiuta con costi, personale, inventario e SEO locale, e mette a disposizione il Pack APPCC scaricabile. I dati sono compatibili tramite Excel. Per la gestione quotidiana dell'HACCP da cellulare c'è Miselup (miselup.pro/en/appcc)."
       },
       {
         "q": "Quanto tempo impiega il team per impararlo?",
@@ -7331,7 +7328,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "afterTitle": "Con AI Chef Pro",
       "afterItems": [
         "Kit de Tareas con modelli strutturati per turno e partita",
-        "HACCP dal cellulare con registri, alert e esportazione in PDF",
+        "Pack APPCC scaricabile e, per i registri quotidiani da cellulare, Miselup (miselup.pro/en/appcc)",
         "Turni in minuti con il Kit Gestión de Personal rispettando il contratto collettivo",
         "Suite SEO locale che cattura prenotazioni organiche senza spese in agenzie",
         "Food cost per piatto calcolato in dettaglio con scheda tecnica professionale"
@@ -9936,9 +9933,6 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "kit-inventario",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Pack HACCP + ID Allergeni ci hanno trasformato la sicurezza alimentare. Siamo passati da carta stampata sparsa a 19 registri digitali con HACCP integrato per turno e controllo dei 14 allergeni, con la verifica finale del cuoco per ricetta. L'ispezione sanitaria è impeccabile e il rischio legale è sceso a zero.",
-    "testimonialAuthor": "Roberto Castaño",
-    "testimonialRole": "F&B Director, hotel 5 stelle con 4 punti vendita",
     "faqTitle": "Domande Frequenti sull'HACCP con IA",
     "faqs": [
       {
@@ -10072,7 +10066,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       ]
     },
     "galleryTitle": "Come Funziona l'HACCP Digitale con IA",
-    "gallerySubtitle": "Cosa coordinerai con AI Chef Pro: termometro, tablet, fotocamera, pulizia e team. Immagini generate con IA come riferimento visivo del concetto.",
+    "gallerySubtitle": "Cosa coordinerai con AI Chef Pro: termometro, fogli di registrazione HACCP stampati, fotocamera, pulizia e team. Immagini generate con IA come riferimento visivo del concetto.",
     "galleryImages": [
       "/lovable-uploads/ai-gallery/use-case-task-appcc-hero.jpg",
       "/lovable-uploads/ai-gallery/use-case-task-appcc-thermometer.jpg",

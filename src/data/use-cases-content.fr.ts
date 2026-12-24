@@ -3082,9 +3082,6 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Gérer cinq points de vente sans système était un chaos. Le Manager de Restaurant Pro + Traiteur IA+ coordonnent notre carte croisée, les banquets et le room service avec un calcul des coûts intégré. La planification des mariages pour 120 pax qui prenait une semaine prend désormais une journée avec une proposition professionnelle. Nous avons augmenté la marge de 5 points en croisant les points de vente et nous remportons des événements premium beaucoup plus rapidement.",
-    "testimonialAuthor": "Roberto Castaño",
-    "testimonialRole": "Directeur F&B, hôtel 5 étoiles",
     "faqTitle": "Questions Fréquentes des F&B Managers",
     "faqs": [
       {
@@ -10975,8 +10972,8 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
   },
   "task-appcc-digital-con-ia": {
     "h1": "Comment gérer l'APPCC numérique avec l'IA",
-    "heroSubtitle": "Remplacez le papier imprimé dispersé par l'APPCC depuis mobile avec des modèles professionnels : températures, nettoyage, traçabilité, allergènes, nuisibles, huile et eau. Suite d'agents IA gastronomique avec base réglementaire.",
-    "heroTagline": "APPCC professionnel depuis mobile, sans papier",
+    "heroSubtitle": "Remplacez les papiers dispersés par le Pack APPCC téléchargeable : 19 registres Excel imprimables en A4 pour les températures, le nettoyage, la traçabilité, les allergènes, les nuisibles, l'huile et l'eau. Suite d'agents IA gastronomique pour préparer des brouillons de fiches et de procédures, à faire valider par le responsable.",
+    "heroTagline": "APPCC professionnel : Pack téléchargeable et imprimable en A4",
     "badge": "Tâche : APPCC et sécurité alimentaire",
     "painsTitle": "Ce que coûte la gestion de l'APPCC sur papier",
     "pains": [
@@ -11017,7 +11014,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       {
         "icon": "Calendar",
         "title": "Nettoyage programmé",
-        "description": "Calendrier de nettoyage en profondeur par poste et service avec modèles spécifiques et signature numérique."
+        "description": "Calendrier de nettoyage en profondeur par poste et service avec modèles Excel imprimables en A4 et colonnes pour le responsable et la signature manuscrite."
       },
       {
         "icon": "Sparkles",
@@ -11040,7 +11037,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       "1. Pack APPCC (€14, modèles Excel téléchargeables) — vous téléchargez les 19 registres professionnels adaptés à votre type de cuisine (pâtisserie, glacerie, restaurant, etc.).",
       "2. ID Allergènes — relit les recettes et modèles de votre carte pour identifier les allergènes par plat. Il l'intègre aux fiches techniques et en salle.",
       "3. Cuisine Créative avec APPCC intégré — chaque nouvelle recette fournit des procédures APPCC (température critique, conservation, allergènes, stockage) intégrées à la fiche technique.",
-      "4. Kit de Tareas con APPCC — modèles de service (ouverture, service, fermeture) avec APPCC intégré. L'équipe signe numériquement chaque service depuis mobile."
+      "4. Kit de Tareas con APPCC — modèles de service (ouverture, service, fermeture) sous forme de checklists Excel imprimables en A4, avec colonnes pour le responsable et la signature manuscrite."
     ],
     "productsTitle": "Modèles et Kits Recommandés pour l'APPCC",
     "productIds": [
@@ -11051,9 +11048,6 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Le Pack APPCC + ID Allergènes ont transformé notre sécurité alimentaire. Nous sommes passés de papier imprimé dispersé à 19 registres numériques avec APPCC intégré par service et relecture des 14 allergènes, le contrôle final vous appartient par recette. L'inspection sanitaire est impeccable et le risque juridique est tombé à zéro.",
-    "testimonialAuthor": "Roberto Castaño",
-    "testimonialRole": "Directeur F&B, hôtel 5 étoiles avec 4 points de vente",
     "faqTitle": "Questions Fréquentes sur l'APPCC avec l'IA",
     "faqs": [
       {
@@ -11070,14 +11064,14 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       },
       {
         "q": "Génère-t-il une traçabilité pour les audits ISO ?",
-        "a": "Oui. APPCC depuis mobile avec signature numérique + traçabilité des produits + calendrier de nettoyage prêts pour les audits ISO 22000, BRC, IFS, FSSC 22000."
+        "a": "Oui, comme support documentaire. Le Pack APPCC comprend 19 registres Excel téléchargeables et imprimables en A4 pour tenir votre documentation en ordre en vue d'audits tels que ISO 22000, BRC, IFS ou FSSC 22000. Les agents IA vous aident en outre à préparer des brouillons de fiches et de procédures, à faire valider par le responsable. Le Pack ne remplace pas le plan APPCC et ne garantit pas la certification. Pour la gestion quotidienne de l'APPCC depuis le mobile (registres, températures et alertes), voir Miselup : miselup.pro/en/appcc."
       },
       {
         "q": "Comment m'aide-t-il avec les changements réglementaires ?",
         "a": "Sonar Deep Research consulte la réglementation à jour par pays et communauté autonome. Cuisine Créative met à jour les fiches techniques et procédures lorsque les normes changent."
       }
     ],
-    "ctaTitle": "Votre APPCC professionnel depuis mobile, sans papier.",
+    "ctaTitle": "Votre Pack APPCC professionnel, téléchargeable et imprimable en A4.",
     "ctaSubtitle": "Commencez avec l'onboarding de 2 minutes. Premium Pro à 25 € par mois, avec 85 000 crédits.",
     "seo": {
       "title": "Comment gérer l'APPCC numérique avec l'IA : Modèles, Allergènes et Traçabilité | AI Chef Pro",
@@ -11179,7 +11173,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       ],
       "afterTitle": "Avec AI Chef Pro",
       "afterItems": [
-        "APPCC depuis mobile avec signature numérique",
+        "Pack APPCC avec registres Excel imprimables en A4",
         "Révision des 14 allergènes, avec validation finale du cuisinier avec ID Allergènes",
         "Modèles Excel adaptés par concept",
         "Briefing avec APPCC intégré au Kit de Tareas",
@@ -11187,7 +11181,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       ]
     },
     "galleryTitle": "Comment fonctionne l'APPCC numérique avec l'IA",
-    "gallerySubtitle": "Ce que vous allez coordonner avec AI Chef Pro : thermomètre, tablette, caméra, nettoyage et équipe. Images générées par IA comme référence visuelle du concept.",
+    "gallerySubtitle": "Ce que vous allez coordonner avec AI Chef Pro : thermomètre, feuilles de registre APPCC imprimées, caméra, nettoyage et équipe. Images générées par IA comme référence visuelle du concept.",
     "galleryImages": [
       "/lovable-uploads/ai-gallery/use-case-task-appcc-hero.jpg",
       "/lovable-uploads/ai-gallery/use-case-task-appcc-thermometer.jpg",

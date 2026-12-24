@@ -10833,8 +10833,8 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
   },
   "task-appcc-digital-con-ia": {
     "h1": "Hoe u digitale APPCC met AI beheert",
-    "heroSubtitle": "Vervang verspreid bedrukt papier door APPCC vanaf mobiel met professionele sjablonen: temperaturen, reiniging, traceerbaarheid, allergenen, ongedierte, olie en water. Suite van gastronomische AI-agenten met regelgevingsbasis.",
-    "heroTagline": "Professionele APPCC vanaf mobiel zonder papier",
+    "heroSubtitle": "Vervang verspreide papieren door het downloadbare Pack HACCP: 17 Excel-registratielijsten om op A4 af te drukken, voor temperaturen, reiniging, traceerbaarheid, allergenen, ongedierte, olie en water. Suite van gastronomische AI-agenten om concepten van formulieren en procedures voor te bereiden, ter controle door de verantwoordelijke.",
+    "heroTagline": "Professionele APPCC: Pack om te downloaden en op A4 af te drukken",
     "badge": "Taak: APPCC en voedselveiligheid",
     "painsTitle": "Wat het kost om APPCC op papier te beheren",
     "pains": [
@@ -10875,7 +10875,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "Calendar",
         "title": "Geplande reiniging",
-        "description": "Kalender voor grondige reiniging per station en dienst met specifieke sjablonen en digitale handtekening."
+        "description": "Kalender voor grondige reiniging per station en dienst met Excel-sjablonen om op A4 af te drukken en kolommen voor de verantwoordelijke en een handgeschreven handtekening."
       },
       {
         "icon": "Sparkles",
@@ -10898,7 +10898,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "1. Pack HACCP (€14, downloadbare Excel-sjablonen) — u downloadt de 17 professionele sjablonen aangepast aan uw type keuken (patisserie, ijssalon, restaurant, enz.).",
       "2. Allergenen ID — kijkt de recepten na en sjablonen van uw menu om allergenen per gerecht te identificeren. Het integreert ze in de technische fiches en de zaal.",
       "3. Creatieve Keuken met geïntegreerde APPCC — elk nieuw recept levert APPCC-procedures (kritische temperatuur, bewaring, allergenen, opslag) geïntegreerd in de technische fiche.",
-      "4. Kit de Tareas met APPCC — dienstsjablonen (opening, service, sluiting) met geïntegreerde APPCC. Het team ondertekent elke dienst digitaal vanaf mobiel."
+      "4. Kit de Tareas met APPCC — dienstsjablonen (opening, service, sluiting) als Excel-checklists om op A4 af te drukken, met kolommen voor de verantwoordelijke en een handgeschreven handtekening."
     ],
     "productsTitle": "Aanbevolen sjablonen en kits voor APPCC",
     "productIds": [
@@ -10925,14 +10925,14 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       },
       {
         "q": "Genereert het traceerbaarheid voor ISO-audits?",
-        "a": "Ja. APPCC vanaf mobiel met digitale handtekening + traceerbaarheid van producten + reinigingskalender klaar voor ISO 22000, BRC, IFS, FSSC 22000-audits."
+        "a": "Ja, als documentaire ondersteuning. Het Pack HACCP bevat 17 downloadbare Excel-registratielijsten om op A4 af te drukken, zodat u uw documentatie op orde houdt met het oog op audits zoals ISO 22000, BRC, IFS of FSSC 22000. Daarnaast helpen de AI-agenten u concepten van formulieren en procedures voor te bereiden, die de verantwoordelijke controleert. Het pack vervangt het APPCC-plan niet en garandeert geen certificering. Voor het dagelijkse APPCC-beheer vanaf mobiel (registraties, temperaturen en meldingen) is er Miselup: miselup.pro/en/appcc."
       },
       {
         "q": "Hoe helpt het u bij wijzigingen in regelgeving?",
         "a": "Sonar Deep Research raadpleegt actuele regelgeving per land en autonome gemeenschap. Creatieve Keuken werkt technische fiches en procedures bij wanneer de normen veranderen."
       }
     ],
-    "ctaTitle": "Uw professionele APPCC vanaf mobiel zonder papier.",
+    "ctaTitle": "Uw professionele Pack HACCP, downloadbaar en op A4 af te drukken.",
     "ctaSubtitle": "Begin met de onboarding van 2 minuten. Premium Pro voor €25 per maand, met 85.000 credits.",
     "seo": {
       "title": "Hoe u digitale APPCC met AI beheert: Sjablonen, Allergenen en Traceerbaarheid | AI Chef Pro",
@@ -11034,7 +11034,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       ],
       "afterTitle": "Met AI Chef Pro",
       "afterItems": [
-        "APPCC vanaf mobiel met digitale handtekening",
+        "Pack HACCP met Excel-registratielijsten om op A4 af te drukken",
         "Controle van de 14 allergenen, met eindcontrole door de kok met Allergenen ID",
         "Excel-sjablonen aangepast per concept",
         "Briefing met APPCC geïntegreerd in Kit de Tareas",
@@ -11042,7 +11042,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       ]
     },
     "galleryTitle": "Hoe digitale APPCC met AI werkt",
-    "gallerySubtitle": "Wat u met AI Chef Pro gaat coördineren: thermometer, tablet, camera, reiniging en team. AI-gegenereerde afbeeldingen als visuele referentie van het concept.",
+    "gallerySubtitle": "Wat u met AI Chef Pro gaat coördineren: thermometer, uitgeprinte HACCP-registratiebladen, camera, reiniging en team. AI-gegenereerde afbeeldingen als visuele referentie van het concept.",
     "galleryImages": [
       "/lovable-uploads/ai-gallery/use-case-task-appcc-hero.jpg",
       "/lovable-uploads/ai-gallery/use-case-task-appcc-thermometer.jpg",
