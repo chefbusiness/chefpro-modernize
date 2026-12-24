@@ -9925,7 +9925,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "1. Pack HACCP (€14, modelli Excel scaricabili) — scarichi i 19 registri professionali adattati al tuo tipo di cucina (pasticceria, gelateria, ristorante, ecc.).",
       "2. ID Allergeni — rivede le ricette e i modelli del tuo menu per identificare gli allergeni per piatto. Lo integra nelle schede tecniche e in sala.",
       "3. Cucina Creativa con HACCP integrato — ogni nuova ricetta fornisce procedure HACCP (temperatura critica, conservazione, allergeni, stoccaggio) integrate nella scheda tecnica.",
-      "4. Kit di Attività con HACCP — modelli di turno (apertura, servizio, chiusura) come checklist Excel stampabili in A4, con colonne per responsabile e firma manoscritta."
+      "4. Kit di Attività con HACCP — modelli di turno (apertura, servizio, chiusura) come checklist Excel stampabile in A4, con colonne per responsabile e firma manoscritta."
     ],
     "productsTitle": "Modelli e Kit Consigliati per l'HACCP",
     "productIds": [
