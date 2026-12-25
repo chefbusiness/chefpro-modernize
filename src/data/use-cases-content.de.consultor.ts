@@ -134,13 +134,13 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     features: [
       { icon: 'ChefHat', title: 'Kreative Küche', description: 'Entwicklung professioneller Gerichte mit detailliertem Rezept + Kalkulations-CSV mit HORECA-Referenzpreisen, bereit zur Personalisierung.' },
       { icon: 'Calculator', title: 'Professionelle Kalkulation', description: 'Kalkulations-Kit Pro: verwaltet Kalkulationen mit realen Kundenpreisen, Schwund und Erträgen, exportiert professionelles PDF.' },
-      { icon: 'BookOpen', title: 'Technische Datenblätter und Handbücher', description: 'Automatische Erstellung technischer Datenblätter mit Allergenen, Mise en place, Tellerfoto und detailliertem Verfahren.' },
+      { icon: 'BookOpen', title: 'Technische Datenblätter und Handbücher', description: 'Erstellung von Entwürfen technischer Datenblätter mit Allergenen, Mise en place, Tellerfoto und detailliertem Verfahren.' },
       { icon: 'Users', title: 'Brigadeschulung', description: 'Personalmanagement-Kit mit Köche-Onboarding, Produktivitätskennzahlen und Dienstplänen unter Beachtung des Tarifvertrags.' },
       { icon: 'Building2', title: 'Multi-Standort-Standardisierung', description: 'Replizierbare Betriebshandbücher: dasselbe Gericht gleich in 1, 5 oder 25 Küchen der Kundengruppe.' },
       { icon: 'ShieldCheck', title: 'HACCP und Rückverfolgbarkeit', description: 'HACCP-Paket mit 17 inspektionsbereiten Vorlagen. Nützlich in Audits und Angeboten für Luxushotels.' },
       { icon: 'Sparkles', title: 'MenuDish Local SEO', description: 'Gerichtebeschreibungen optimiert für lokale SEO in Google Business und auf der Website des Kunden.' },
       { icon: 'BarChart3', title: 'Personalverpflegung', description: 'Generator für Personalmenüs, der dem Kunden Kosten spart und die Brigade motiviert hält.' },
-      { icon: 'MessageSquare', title: 'ID Allergene', description: 'Prüfung der 14 Allergene pro Rezept, mit abschließender Kontrolle durch den Koch, bereit für die europäische Regulierung.' },
+      { icon: 'MessageSquare', title: 'ID Allergene', description: 'Prüfung der 14 Allergene pro Rezept, mit abschließender Kontrolle durch den Koch, als Entwurf für die Karte.' },
     ],
     workflowTitle: 'Ein realer Tag eines Chef-Beraters mit AI Chef Pro',
     workflow: [
@@ -208,7 +208,7 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
       afterTitle: 'Mit AI Chef Pro',
       afterItems: [
         '30 Minuten pro Karte mit Kreativer Küche + Kalkulations-Kit Pro',
-        'Technische Datenblätter mit Allergenen, automatisch generiert und editierbar',
+        'Entwürfe technischer Datenblätter mit Allergenen, editierbar',
         'Druckbare Betriebshandbücher, die das Kundenteam ohne Sie nutzen kann',
         'Professionelle Dienstpläne mit Personalmanagement-Kit unter Beachtung des Tarifvertrags',
         'Mehr abgeschlossene Projekte ohne Einstellungen: Verdreifachen Sie Ihr Volumen als Berater',

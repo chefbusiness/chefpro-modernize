@@ -1671,7 +1671,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "Mattina, 09:00 · Cucina Creativa — brainstorming di 12 piatti per il menu autunnale a partire da prodotto di stagione locale. L'agente ti consegna ricetta dettagliata e un food cost iniziale con prezzi di riferimento di mercato, scaricabile in CSV.",
       "Mattina, 10:30 · Kit de Escandallos Pro — carichi i 12 CSV di Cucina Creativa, sostituisci i prezzi di riferimento con quelli dei tuoi fornitori reali e scarti 4 piatti che non rientrano nel tuo food cost obiettivo (28%).",
       "Mezzogiorno, 12:00 · Food Pairing AI — lavori sull'abbinamento degli 8 finalisti e valuti armonie inaspettate.",
-      "Pomeriggio, 15:00 · ID Allergeni — generi la scheda allergeni per piatto, pronta per la normativa e per la sala.",
+      "Pomeriggio, 15:00 · ID Allergeni — prepari la bozza della scheda allergeni per piatto; dopo la validazione finale del cuoco passa in carta e in sala.",
       "Pomeriggio, 16:30 · Chef Esecutivo Pro — redigi la scheda tecnica completa con procedimento, grammature, impiattamento e storytelling.",
       "Pomeriggio, 18:00 · GastroIMG Gen+ — generi le foto di ogni piatto per il manuale interno e il comunicato stampa.",
       "Pomeriggio, 18:30 · Replichi il manuale alle 5 cucine del gruppo. Ciò che un processo tradizionale chiude in 15-30 giorni, tu lo chiudi in 1-3 giornate a seconda delle dimensioni del menu."
@@ -2895,7 +2895,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "name": "ID Allergeni",
-        "description": "Revisione dei 14 allergeni, con validazione finale del cuoco, per ricetta. Obbligatorio per vendere nel delivery in modo legale.",
+        "description": "Revisione dei 14 allergeni, con validazione finale del cuoco, per ricetta, utile per preparare le informazioni sugli allergeni dei piatti in delivery.",
         "category": "Strumenti e Utility"
       },
       {
@@ -3935,7 +3935,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "title": "ID Allergeni",
-        "description": "Revisione dei 14 allergeni, con validazione finale del cuoco, per piatto, pronta per la normativa e per la sala.",
+        "description": "Revisione dei 14 allergeni per piatto, come bozza per la carta e la sala; la validazione finale spetta al cuoco.",
         "icon": "ShieldCheck"
       }
     ],
@@ -6727,7 +6727,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "name": "ID Allergeni",
-        "description": "Revisione dei 14 allergeni, con validazione finale del cuoco, per ricetta e piatto, pronta per la normativa.",
+        "description": "Revisione dei 14 allergeni per ricetta e piatto, come bozza per la carta; la validazione finale spetta al cuoco.",
         "category": "Strumenti e Utility"
       },
       {
@@ -9752,7 +9752,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "title": "ID Allergeni",
-        "description": "Revisione dei 14 allergeni, con validazione finale del cuoco, per ingrediente e ricetta. Quando cambi un ingrediente, ricalcola all'istante.",
+        "description": "Revisione dei 14 allergeni, con validazione finale del cuoco, per ingrediente e ricetta. Se cambi un ingrediente, ricontrolla la scheda e gli allergeni.",
         "icon": "Sparkles"
       },
       {
@@ -9911,10 +9911,6 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       {
         "value": "100 %",
         "label": "allergeni in revisione, con validazione finale del cuoco"
-      },
-      {
-        "value": "0 %",
-        "label": "rischio legale per allergeni non dichiarati"
       },
       {
         "value": "12+",
@@ -10458,7 +10454,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
     "workflowTitle": "Come Creare Schede Tecniche in 4 Passi",
     "workflow": [
       "1. Cucina Creativa (o il tuo agente creativo) — sviluppi o carichi la ricetta. L'agente IA fornisce ricetta + scheda tecnica completa con tutti i campi professionali.",
-      "2. ID Allergeni — serve per la revisione dei 14 allergeni, con validazione finale del cuoco, per ricetta e li integra nella scheda; quando cambi un ingrediente, ricalcola all'istante.",
+      "2. ID Allergeni — serve per la revisione dei 14 allergeni, con validazione finale del cuoco, per ricetta e li integra nella scheda; se cambi un ingrediente, ricontrolla la scheda e gli allergeni.",
       "3. GastroIMG Gen+ — genera un'immagine di riferimento del piatto impiattato da includere nella scheda come guida visiva per il cuoco.",
       "4. Food Pairing AI + storytelling per la sala — la scheda include abbinamento consigliato e descrizione professionale per il briefing del team."
     ],
@@ -10599,7 +10595,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "28 piatti documentati in un giorno con modello professionale",
         "Revisione dei 14 allergeni, con validazione finale del cuoco con ID Allergeni",
         "Storytelling professionale per il briefing di sala",
-        "I cambi aggiornano scheda e allergeni all'istante",
+        "Se cambi un ingrediente, ricontrolla la scheda e gli allergeni",
         "Modello uniforme pronto per audit e certificazioni"
       ]
     },

@@ -134,7 +134,7 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     features: [
       { icon: 'ChefHat', title: 'Creatieve Keuken', description: 'Professionele gerechtontwikkeling met gedetailleerd recept + kostprijs-CSV met HORECA-referentieprijzen, klaar om te personaliseren.' },
       { icon: 'Calculator', title: 'Professionele kostprijsberekening', description: 'Kostprijs Pro Kit: beheert kostprijsberekening met werkelijke klantprijzen, derving en rendementen, exporteert professionele PDF.' },
-      { icon: 'BookOpen', title: 'Technische fiches en handboeken', description: 'Automatische generatie van technische fiches met allergenen, mise en place, gerechtfoto en gedetailleerde procedure.' },
+      { icon: 'BookOpen', title: 'Technische fiches en handboeken', description: 'Voorbereiding van technische fiches in conceptvorm, met allergenen, mise en place, gerechtfoto en gedetailleerde procedure.' },
       { icon: 'Users', title: 'Brigadetraining', description: 'Personeelsbeheer Kit met onboarding van koks, productiviteitsratios en planningen volgens cao.' },
       { icon: 'Building2', title: 'Standaardisatie multi-vestiging', description: 'Repliceerbare operationele handboeken: hetzelfde gerecht gelijk in 1, 5 of 25 keukens van de klantgroep.' },
       { icon: 'ShieldCheck', title: 'HACCP en traceerbaarheid', description: 'HACCP Pack met 19 registraties klaar voor sanitaire inspectie. Nuttig in audits en voorstellen voor luxe hotels.' },

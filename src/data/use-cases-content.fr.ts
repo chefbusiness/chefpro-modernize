@@ -10231,7 +10231,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
     "workflowTitle": "Comment Créer des Fiches Techniques en 4 Étapes",
     "workflow": [
       "1. Cuisine Créative (ou votre agent créatif) — vous développez ou chargez la recette. L'agent IA livre recette + fiche technique complète avec tous les champs professionnels.",
-      "2. ID Allergènes — sert à la révision des 14 allergènes, avec validation finale du cuisinier, par recette et les intègre à la fiche ; lorsque vous changez un ingrédient, il recalcule instantanément.",
+      "2. ID Allergènes — sert à la révision des 14 allergènes, avec validation finale du cuisinier, par recette et les intègre à la fiche ; si vous changez un ingrédient, revoyez la fiche et les allergènes.",
       "3. GastroIMG Gen+ — génère une image de référence du plat dressé à inclure dans la fiche comme guide visuel du cuisinier.",
       "4. Food Pairing AI + storytelling pour la salle — la fiche inclut un accord mets-vins recommandé et une description professionnelle pour le briefing de l'équipe."
     ],
@@ -10372,7 +10372,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
         "28 plats documentés en une journée avec un modèle professionnel",
         "Révision des 14 allergènes, avec validation finale du cuisinier avec ID Allergènes",
         "Storytelling professionnel pour le briefing de salle",
-        "Les changements mettent à jour la fiche et les allergènes instantanément",
+        "Si vous changez un ingrédient, revoyez la fiche et les allergènes",
         "Modèle uniforme prêt pour l'audit et les certifications"
       ]
     },
@@ -10853,7 +10853,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       {
         "icon": "Sparkles",
         "title": "ID Allergènes",
-        "description": "Révision des 14 allergènes, avec validation finale du cuisinier, par ingrédient et recette. Lorsque vous changez un ingrédient, il recalcule instantanément."
+        "description": "Révision des 14 allergènes, avec validation finale du cuisinier, par ingrédient et recette. Si vous changez un ingrédient, revoyez la fiche et les allergènes."
       },
       {
         "icon": "CheckSquare",

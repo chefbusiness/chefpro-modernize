@@ -176,7 +176,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "name": "Allergenen ID",
         "category": "Tools en Utilities",
-        "description": "Controle van de 14 allergenen, met eindcontrole door de kok, per recept en gerecht, klaar voor regelgeving."
+        "description": "Overzicht van de 14 allergenen per recept en gerecht, als concept voor de kaart; de eindcontrole ligt bij de kok."
       },
       {
         "name": "Personeelsmaaltijden",
@@ -305,7 +305,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "Allergenen ID",
-        "description": "Controle van de 14 allergenen, met eindcontrole door de kok, per gerecht, klaar voor de regelgeving en voor de bediening."
+        "description": "Overzicht van de 14 allergenen per gerecht, als concept voor de kaart en de bediening; de eindcontrole ligt bij de kok."
       }
     ],
     "workflowTitle": "Een Echte Dag van een Manager met AI Chef Pro",
@@ -761,7 +761,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "Ochtend, 09:00 · Creatieve Keuken — u bedenkt 12 gerechten voor de herfstkaart op basis van lokale seizoensproducten. De agent levert een uitgewerkt recept en een eerste kostprijsberekening met referentieprijzen van de markt, te downloaden als CSV.",
       "Ochtend, 10:30 · Kit de Escandallos Pro — u laadt de 12 CSV-bestanden van Creatieve Keuken, vervangt de referentieprijzen door die van uw echte leveranciers en schrapt 4 gerechten die niet passen bij uw streef-foodcost (28 %).",
       "Middag, 12:00 · Food Pairing AI — u werkt de combinaties van de 8 finalisten uit en toetst onverwachte harmonieën.",
-      "Namiddag, 15:00 · Allergenen ID — u maakt de allergenenfiche per gerecht, klaar voor de regelgeving en voor de zaal. De kok geeft de eindcontrole.",
+      "Namiddag, 15:00 · Allergenen ID — u maakt een concept van de allergenenfiche per gerecht; na eindcontrole door de kok gaat die naar de kaart en de zaal.",
       "Namiddag, 16:30 · Executive Chef Pro — u schrijft de volledige technische fiche met werkwijze, grammages, dressing en storytelling.",
       "Namiddag, 18:00 · GastroIMG Gen+ — u maakt de foto's van elk gerecht voor het interne handboek en het persbericht.",
       "Namiddag, 18:30 · U stuurt het handboek naar de 5 keukens van de groep. Wat in een klassiek proces 15 tot 30 dagen duurt, rondt u af in 1 tot 3 werkdagen, afhankelijk van de omvang van de kaart."
@@ -5361,7 +5361,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "name": "Allergenen ID",
         "category": "Tools en hulpprogramma's",
-        "description": "Controle van de 14 allergenen, met eindcontrole door de kok, per recept. Verplicht om legaal in delivery te verkopen."
+        "description": "Controle van de 14 allergenen, met eindcontrole door de kok, per recept, nuttig om de allergeneninformatie van deliverygerechten voor te bereiden."
       },
       {
         "name": "MenuDish Local SEO",
@@ -10233,7 +10233,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
     "workflowTitle": "Technische Fiches in 4 Stappen Maken",
     "workflow": [
       "1. Creatieve Keuken (of uw creatieve agent) — u ontwikkelt of laadt het recept. De AI-agent levert recept + volledige technische fiche met alle professionele velden.",
-      "2. Allergenen ID — dient voor de controle van de 14 allergenen, met eindcontrole door de kok, per recept en integreert ze in de fiche; wanneer u een ingrediënt wijzigt, herberekent het onmiddellijk.",
+      "2. Allergenen ID — dient voor de controle van de 14 allergenen, met eindcontrole door de kok, per recept en integreert ze in de fiche; als u een ingrediënt wijzigt, kijkt u de fiche en de allergenen opnieuw na.",
       "3. GastroIMG Gen+ — genereert een referentieafbeelding van het opgemaakte gerecht om in de fiche op te nemen als visuele gids voor de kok.",
       "4. Food Pairing AI + storytelling voor de bediening — de fiche bevat een aanbevolen pairing en een professionele beschrijving voor de briefing van het team."
     ],
@@ -10374,7 +10374,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "28 gerechten in één dag gedocumenteerd met professioneel sjabloon",
         "Controle van de 14 allergenen, met eindcontrole door de kok met Allergenen ID",
         "Professionele storytelling voor de briefing van de bediening",
-        "Wijzigingen werken fiche en allergenen onmiddellijk bij",
+        "Als u een ingrediënt wijzigt, kijkt u de fiche en de allergenen opnieuw na",
         "Uniform sjabloon klaar voor audits en certificeringen"
       ]
     },
@@ -10855,7 +10855,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "Sparkles",
         "title": "Allergenen ID",
-        "description": "Controle van de 14 allergenen, met eindcontrole door de kok, per ingrediënt en recept. Wanneer u een ingrediënt wijzigt, herberekent het onmiddellijk."
+        "description": "Controle van de 14 allergenen, met eindcontrole door de kok, per ingrediënt en recept. Als u een ingrediënt wijzigt, kijkt u de fiche en de allergenen opnieuw na."
       },
       {
         "icon": "CheckSquare",

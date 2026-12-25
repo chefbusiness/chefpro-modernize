@@ -174,7 +174,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "name": "ID Alergénios",
         "category": "Ferramentas e Utilitários",
-        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por receita e prato, pronta para regulamentação."
+        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por receita e prato, como rascunho para a ementa."
       },
       {
         "name": "Refeição do Pessoal",
@@ -303,7 +303,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "ID Alergénios",
-        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por prato, pronta para regulamentação e para a sala."
+        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por prato, como rascunho para a ementa e para a sala."
       }
     ],
     "workflowTitle": "Um Dia Real de um Gerente com AI Chef Pro",
@@ -759,7 +759,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "Manhã, 09:00 · Culinária Criativa — chuva de ideias de 12 pratos para o menu de outono a partir de produto da época local. O agente entrega-lhe receita detalhada e um escandallo inicial com preços de referência de mercado, descarregável em CSV.",
       "Manhã, 10:30 · Kit de Escandallos Pro — carrega os 12 CSV de Culinária Criativa, substitui os preços de referência pelos dos seus fornecedores reais e descarta 4 pratos que não encaixam no seu food cost objetivo (28 %).",
       "Meio-dia, 12:00 · Food Pairing AI — trabalha o maridagem dos 8 finalistas e valida harmonias inesperadas.",
-      "Tarde, 15:00 · ID Alergénios — gera a ficha de alergénios por prato, pronta para regulamentação e para a sala.",
+      "Tarde, 15:00 · ID Alergénios — gera a ficha de alergénios por prato, como rascunho para a ementa e para a sala; a validação final é do cozinheiro.",
       "Tarde, 16:30 · Chef Executivo Pro — redige a ficha técnica completa com procedimento, gramagens, empratamento e storytelling.",
       "Tarde, 18:00 · GastroIMG Gen+ — gera as fotos de cada prato para o manual interno e a nota de imprensa.",
       "Tarde, 18:30 · Replica o manual às 5 cozinhas do grupo. O que um processo tradicional fecha em 15-30 dias, você fecha em 1-3 jornadas consoante o tamanho da carta."
@@ -5359,7 +5359,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "name": "ID Alergénios",
         "category": "Ferramentas e Utilitários",
-        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por receita. Obrigatório para vender em delivery de forma legal."
+        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por receita, útil para preparar a informação sobre alergénios dos pratos de delivery."
       },
       {
         "name": "MenuDish Local SEO",
@@ -10231,7 +10231,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
     "workflowTitle": "Como Criar Fichas Técnicas em 4 Passos",
     "workflow": [
       "1. Culinária Criativa (ou o seu agente criativo) — desenvolve ou carrega a receita. O agente IA entrega receita + ficha técnica completa com todos os campos profissionais.",
-      "2. ID Alergénios — serve para a revisão dos 14 alergénios, com validação final do cozinheiro, por receita e integra-os na ficha; quando muda um ingrediente, recalcula no instante.",
+      "2. ID Alergénios — serve para a revisão dos 14 alergénios, com validação final do cozinheiro, por receita e integra-os na ficha; se mudar um ingrediente, volte a rever a ficha e os alergénios.",
       "3. GastroIMG Gen+ — gera imagem de referência do prato empratado para incluir na ficha como guia visual do cozinheiro.",
       "4. Food Pairing AI + storytelling para sala — a ficha inclui maridagem recomendada e descrição profissional para briefing da equipa."
     ],
@@ -10372,7 +10372,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "28 pratos documentados num dia com modelo profissional",
         "Revisão dos 14 alergénios, com validação final do cozinheiro com ID Alergénios",
         "Storytelling profissional para briefing de sala",
-        "Mudanças atualizam ficha e alergénios no instante",
+        "Se mudar um ingrediente, volte a rever a ficha e os alergénios",
         "Modelo uniforme pronto para auditoria e certificações"
       ]
     },
@@ -10853,7 +10853,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "icon": "Sparkles",
         "title": "ID Alergénios",
-        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por ingrediente e receita. Quando altera um ingrediente, recalcula instantaneamente."
+        "description": "Revisão dos 14 alergénios, com validação final do cozinheiro, por ingrediente e receita. Se alterar um ingrediente, volte a rever a ficha e os alergénios."
       },
       {
         "icon": "CheckSquare",
@@ -10894,7 +10894,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
     "workflowTitle": "Como Implementar APPCC Digital em 4 Passos",
     "workflow": [
       "1. Pack APPCC (€14, modelos Excel descarregáveis) — descarrega os 19 registos profissionais adaptados ao seu tipo de cozinha (pastelaria, gelataria, restaurante, etc.).",
-      "2. ID Alergénios — analisa automaticamente as receitas e modelos do seu menu para identificar alergénios por prato. Integra-o nas fichas técnicas e na sala.",
+      "2. ID Alergénios — ajuda a rever os alergénios de cada prato da sua ementa, com validação final do cozinheiro, e integra-os nas fichas técnicas e na informação para a sala.",
       "3. Culinária Criativa com APPCC integrado — cada receita nova entrega procedimentos APPCC (temperatura crítica, conservação, alergénios, armazenamento) integrados na ficha técnica.",
       "4. Kit de Tareas con APPCC — modelos de turno (abertura, serviço, fecho) como checklists Excel imprimíveis em A4, com colunas para responsável e assinatura manuscrita."
     ],
@@ -10915,7 +10915,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       },
       {
         "q": "Como revejo os alergénios?",
-        "a": "ID Alergénios identifica alergénios por ingrediente e receita, integra-os em fichas técnicas e modelos APPCC. Quando altera um ingrediente, recalcula instantaneamente."
+        "a": "O ID Alergénios ajuda a rever os alergénios por ingrediente e receita, com validação final do cozinheiro, e integra-os nas fichas técnicas e nos modelos APPCC. Se alterar um ingrediente, volte a rever a ficha e os alergénios."
       },
       {
         "q": "Cobre regulamentação europeia, latino-americana?",
@@ -11011,10 +11011,6 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "value": "100 %",
         "label": "alergénios em revisão, com validação final do cozinheiro"
-      },
-      {
-        "value": "0 %",
-        "label": "risco legal por alergénios não declarados"
       },
       {
         "value": "12+",
