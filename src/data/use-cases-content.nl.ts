@@ -280,7 +280,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "HACCP en traceerbaarheid",
-        "description": "Pack HACCP met 17 registers en afdrukklare A4-bladen, klaar voor inspectie. Voor temperatuuralerts via mobiel: Miselup (miselup.pro/en/appcc)."
+        "description": "Pack HACCP met 19 registers en afdrukklare A4-bladen, klaar voor inspectie. Voor temperatuuralerts via mobiel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "BarChart3",
@@ -10833,7 +10833,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
   },
   "task-appcc-digital-con-ia": {
     "h1": "Hoe u digitale APPCC met AI beheert",
-    "heroSubtitle": "Vervang verspreide papieren door het downloadbare Pack HACCP: 17 Excel-registratielijsten om op A4 af te drukken, voor temperaturen, reiniging, traceerbaarheid, allergenen, ongedierte, olie en water. Suite van gastronomische AI-agenten om concepten van formulieren en procedures voor te bereiden, ter controle door de verantwoordelijke.",
+    "heroSubtitle": "Vervang verspreide papieren door het downloadbare Pack HACCP: 19 Excel-registratielijsten om op A4 af te drukken, voor temperaturen, reiniging, traceerbaarheid, allergenen, ongedierte, olie en water. Suite van gastronomische AI-agenten om concepten van formulieren en procedures voor te bereiden, ter controle door de verantwoordelijke.",
     "heroTagline": "Professionele APPCC: Pack om te downloaden en op A4 af te drukken",
     "badge": "Taak: APPCC en voedselveiligheid",
     "painsTitle": "Wat het kost om APPCC op papier te beheren",
@@ -10850,7 +10850,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "Pack HACCP met Excel-sjablonen",
-        "description": "17 downloadbare Excel-sjablonen: temperaturen, reiniging, traceerbaarheid, allergenen, ongedierte, olie en water."
+        "description": "19 downloadbare Excel-sjablonen: temperaturen, reiniging, traceerbaarheid, allergenen, ongedierte, olie en water."
       },
       {
         "icon": "Sparkles",
@@ -10895,7 +10895,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
     ],
     "workflowTitle": "Hoe implementeert u digitale APPCC in 4 stappen",
     "workflow": [
-      "1. Pack HACCP (€14, downloadbare Excel-sjablonen) — u downloadt de 17 professionele sjablonen aangepast aan uw type keuken (patisserie, ijssalon, restaurant, enz.).",
+      "1. Pack HACCP (€14, downloadbare Excel-sjablonen) — u downloadt de 19 professionele sjablonen aangepast aan uw type keuken (patisserie, ijssalon, restaurant, enz.).",
       "2. Allergenen ID — kijkt de recepten na en sjablonen van uw menu om allergenen per gerecht te identificeren. Het integreert ze in de technische fiches en de zaal.",
       "3. Creatieve Keuken met geïntegreerde APPCC — elk nieuw recept levert APPCC-procedures (kritische temperatuur, bewaring, allergenen, opslag) geïntegreerd in de technische fiche.",
       "4. Kit de Tareas met APPCC — dienstsjablonen (opening, service, sluiting) als Excel-checklists om op A4 af te drukken, met kolommen voor de verantwoordelijke en een handgeschreven handtekening."
@@ -10921,11 +10921,11 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       },
       {
         "q": "Deckt u Europese en Latijns-Amerikaanse regelgeving?",
-        "a": "Ja. Pack HACCP dekt Europese regelgeving (EU 852/2004 + 178/2002 + 1169/2011 allergenen) en aanpassingen voor Latijns-Amerika. Sonar Deep Research maakt het mogelijk om specifieke regelgeving per land te raadplegen."
+        "a": "Het Pack HACCP helpt de registraties en de allergenencontrole voor te bereiden (EU-verordeningen 852/2004, 178/2002 en 1169/2011), met aanpassingen voor Latijns-Amerika; de verantwoordelijkheid voor de naleving ligt bij de zaak. Sonar Deep Research maakt het mogelijk om specifieke regelgeving per land te raadplegen."
       },
       {
         "q": "Genereert het traceerbaarheid voor ISO-audits?",
-        "a": "Ja, als documentaire ondersteuning. Het Pack HACCP bevat 17 downloadbare Excel-registratielijsten om op A4 af te drukken, zodat u uw documentatie op orde houdt met het oog op audits zoals ISO 22000, BRC, IFS of FSSC 22000. Daarnaast helpen de AI-agenten u concepten van formulieren en procedures voor te bereiden, die de verantwoordelijke controleert. Het pack vervangt het APPCC-plan niet en garandeert geen certificering. Voor het dagelijkse APPCC-beheer vanaf mobiel (registraties, temperaturen en meldingen) is er Miselup: miselup.pro/en/appcc."
+        "a": "Ja, als documentaire ondersteuning. Het Pack HACCP bevat 19 downloadbare Excel-registratielijsten om op A4 af te drukken, zodat u uw documentatie op orde houdt met het oog op audits zoals ISO 22000, BRC, IFS of FSSC 22000. Daarnaast helpen de AI-agenten u concepten van formulieren en procedures voor te bereiden, die de verantwoordelijke controleert. Het pack vervangt het APPCC-plan niet en garandeert geen certificering. Voor het dagelijkse APPCC-beheer vanaf mobiel (registraties, temperaturen en meldingen) is er Miselup: miselup.pro/en/appcc."
       },
       {
         "q": "Hoe helpt het u bij wijzigingen in regelgeving?",
@@ -11013,10 +11013,6 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "value": "100 %",
         "label": "14 allergenen nagekeken, met uw eindcontrole"
-      },
-      {
-        "value": "0 %",
-        "label": "juridisch risico door niet-vermelde allergenen"
       },
       {
         "value": "12+",

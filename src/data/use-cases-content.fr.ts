@@ -174,7 +174,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       {
         "name": "ID Allergènes",
         "category": "Outils et Utilitaires",
-        "description": "Révision des 14 allergènes, avec validation finale du cuisinier, par recette et plat, prête pour la réglementation."
+        "description": "Révision des 14 allergènes par recette et plat, comme brouillon pour la carte ; la validation finale revient au cuisinier."
       },
       {
         "name": "Repas du Personnel",
@@ -303,7 +303,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "ID Allergènes",
-        "description": "Révision des 14 allergènes, avec validation finale du cuisinier, par plat, prête pour la réglementation et pour la salle."
+        "description": "Révision des 14 allergènes par plat, comme brouillon pour la carte et la salle ; la validation finale revient au cuisinier."
       }
     ],
     "workflowTitle": "Une journée réelle d'un manager avec AI Chef Pro",
@@ -759,7 +759,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       "Matin, 09:00 · Cuisine Créative — brainstorming de 12 plats pour le menu d'automne à partir de produits de saison locaux. L'agent vous remet une recette détaillée et une fiche de coût initiale avec des prix de référence du marché, téléchargeable en CSV.",
       "Matin, 10:30 · Kit de Escandallos Pro — vous chargez les 12 CSV de Cuisine Créative, remplacez les prix de référence par ceux de vos fournisseurs réels et écartez 4 plats qui ne correspondent pas à votre food cost cible (28 %).",
       "Midi, 12:00 · Food Pairing AI — vous travaillez les accords des 8 finalistes et validez des harmonies inattendues.",
-      "Après-midi, 15:00 · ID Allergènes — vous générez la fiche d'allergènes par plat, prête pour la réglementation et pour la salle.",
+      "Après-midi, 15:00 · ID Allergènes — vous préparez le brouillon de la fiche d'allergènes par plat ; après validation finale du cuisinier, elle passe à la carte et à la salle.",
       "Après-midi, 16:30 · Chef Exécutif Pro — vous rédigez la fiche technique complète avec procédure, grammages, dressage et storytelling.",
       "Après-midi, 18:00 · GastroIMG Gen+ — vous générez les photos de chaque plat pour le manuel interne et le communiqué de presse.",
       "Après-midi, 18:30 · Vous répliquez le manuel aux 5 cuisines du groupe. Ce qu'un processus traditionnel boucle en 15-30 jours, vous le bouclez en 1-3 journées selon la taille de la carte."
@@ -5359,7 +5359,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       {
         "name": "ID Allergènes",
         "category": "Outils et Utilitaires",
-        "description": "Révision des 14 allergènes, avec validation finale du cuisinier, par recette. Obligatoire pour vendre en livraison en toute légalité."
+        "description": "Révision des 14 allergènes, avec validation finale du cuisinier, par recette, utile pour préparer l'information sur les allergènes de vos plats en livraison."
       },
       {
         "name": "MenuDish Local SEO",
@@ -10919,7 +10919,7 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       },
       {
         "q": "Couvre-t-il la réglementation européenne, latino-américaine ?",
-        "a": "Oui. Le Pack APPCC couvre la réglementation européenne (UE 852/2004 + 178/2002 + 1169/2011 allergènes) et les adaptations pour l'Amérique latine. Sonar Deep Research permet de consulter la réglementation spécifique par pays."
+        "a": "Le Pack APPCC aide à préparer les registres et la révision des allergènes (règlements UE 852/2004, 178/2002 et 1169/2011), avec des adaptations pour l'Amérique latine ; la responsabilité de la conformité incombe à l'établissement. Sonar Deep Research permet de consulter la réglementation spécifique par pays."
       },
       {
         "q": "Génère-t-il une traçabilité pour les audits ISO ?",
@@ -11011,10 +11011,6 @@ export const USE_CASES_CONTENT_FR: Record<string, UseCaseContent> = {
       {
         "value": "100 %",
         "label": "allergènes en révision, avec validation finale du cuisinier"
-      },
-      {
-        "value": "0 %",
-        "label": "risque juridique pour allergènes non déclarés"
       },
       {
         "value": "12+",

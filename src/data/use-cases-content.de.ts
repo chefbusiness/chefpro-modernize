@@ -278,7 +278,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC und Rückverfolgbarkeit",
-        "description": "Pack APPCC mit 17 Aufzeichnungen und druckfertigen A4-Blättern, bereit für Inspektionen. Für Temperaturwarnungen vom Handy: Miselup (miselup.pro/en/appcc)."
+        "description": "Pack APPCC mit 19 Aufzeichnungen und druckfertigen A4-Blättern, bereit für Inspektionen. Für Temperaturwarnungen vom Handy: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "BarChart3",
@@ -3786,7 +3786,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung pro Cut und Beilage."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Cut und Beilage; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -4006,7 +4006,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung pro Geschmack: Milchprodukte, Nüsse, Gluten."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Geschmack: Milchprodukte, Nüsse, Gluten; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -4241,7 +4241,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung pro Stück: Gluten, Milchprodukte, Nüsse, Ei."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Stück: Gluten, Milchprodukte, Nüsse, Ei; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -5945,7 +5945,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "Allergen-ID",
-        "description": "Automatische Identifizierung, entscheidend für Veranstaltungen mit unterschiedlichen Ernährungsprofilen."
+        "description": "Entwurf zur Prüfung der 14 Allergene, entscheidend für Veranstaltungen mit unterschiedlichen Ernährungsprofilen; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "icon": "Search",
@@ -8303,7 +8303,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung: Gluten, Nüsse, Soja, Sesam (frei von tierischen Produkten)."
+        "description": "Entwurf zur Prüfung der 14 Allergene: Gluten, Nüsse, Soja, Sesam (frei von tierischen Produkten); die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -8743,7 +8743,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung für pflanzliche Alternativen und Konditorei."
+        "description": "Entwurf zur Prüfung der 14 Allergene für pflanzliche Alternativen und Konditorei; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -9418,7 +9418,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung pro Gericht."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Gericht; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -10831,7 +10831,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
   },
   "task-appcc-digital-con-ia": {
     "h1": "So verwalten Sie digitales APPCC mit KI",
-    "heroSubtitle": "Ersetzen Sie verstreutes Papier durch das herunterladbare Pack APPCC: 17 Excel-Protokollvorlagen zum Ausdrucken im A4-Format für Temperaturen, Reinigung, Rückverfolgbarkeit, Allergene, Schädlinge, Öl und Wasser. Eine Suite gastronomischer KI-Agenten erstellt Entwürfe für Formblätter und Verfahrensanweisungen, die anschließend von der verantwortlichen Person geprüft werden.",
+    "heroSubtitle": "Ersetzen Sie verstreutes Papier durch das herunterladbare Pack APPCC: 19 Excel-Protokollvorlagen zum Ausdrucken im A4-Format für Temperaturen, Reinigung, Rückverfolgbarkeit, Allergene, Schädlinge, Öl und Wasser. Eine Suite gastronomischer KI-Agenten erstellt Entwürfe für Formblätter und Verfahrensanweisungen, die anschließend von der verantwortlichen Person geprüft werden.",
     "heroTagline": "Professionelles APPCC: Pack zum Herunterladen und Ausdrucken im A4-Format",
     "badge": "Aufgabe: APPCC und Lebensmittelsicherheit",
     "painsTitle": "Was die APPCC-Verwaltung auf Papier kostet",
@@ -10848,7 +10848,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "Pack APPCC mit Excel-Vorlagen",
-        "description": "17 herunterladbare Excel-Vorlagen: Temperaturen, Reinigung, Rückverfolgbarkeit, Allergene, Schädlinge, Öl und Wasser."
+        "description": "19 herunterladbare Excel-Vorlagen: Temperaturen, Reinigung, Rückverfolgbarkeit, Allergene, Schädlinge, Öl und Wasser."
       },
       {
         "icon": "Sparkles",
@@ -10893,7 +10893,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
     ],
     "workflowTitle": "So implementieren Sie digitales APPCC in 4 Schritten",
     "workflow": [
-      "1. Pack APPCC (14 €, herunterladbare Excel-Vorlagen) – Sie laden die 17 professionellen Vorlagen herunter, die an Ihre Küchenart angepasst sind (Patisserie, Eisdiele, Restaurant usw.).",
+      "1. Pack APPCC (14 €, herunterladbare Excel-Vorlagen) – Sie laden die 19 professionellen Vorlagen herunter, die an Ihre Küchenart angepasst sind (Patisserie, Eisdiele, Restaurant usw.).",
       "2. Allergen-ID – prüft die Rezepte und Vorlagen Ihrer Speisekarte, um Allergene pro Gericht zu identifizieren. Es integriert sie in die technischen Karten und in den Service.",
       "3. Kreativküche mit integriertem APPCC – jedes neue Rezept liefert APPCC-Verfahren (kritische Temperatur, Lagerung, Allergene, Aufbewahrung) integriert in die technische Karte.",
       "4. Kit de Tareas mit APPCC – Schichtvorlagen (Eröffnung, Service, Schließung) als Excel-Checklisten zum Ausdrucken im A4-Format, mit Spalten für die verantwortliche Person und die handschriftliche Unterschrift."
@@ -10923,7 +10923,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       },
       {
         "q": "Erzeugt es Rückverfolgbarkeit für ISO-Audits?",
-        "a": "Ja, als dokumentarische Unterstützung. Das Pack APPCC enthält 17 herunterladbare Excel-Protokollvorlagen zum Ausdrucken im A4-Format, mit denen Sie Ihre Dokumentation für Audits wie ISO 22000, BRC, IFS oder FSSC 22000 geordnet halten. Zusätzlich helfen Ihnen die KI-Agenten, Entwürfe für Formblätter und Verfahrensanweisungen zu erstellen, die von der verantwortlichen Person geprüft werden. Das Pack ersetzt nicht den APPCC-Plan und garantiert keine Zertifizierung. Für die tägliche APPCC-Verwaltung vom Handy aus (Aufzeichnungen, Temperaturen und Warnmeldungen) gibt es Miselup: miselup.pro/en/appcc."
+        "a": "Ja, als dokumentarische Unterstützung. Das Pack APPCC enthält 19 herunterladbare Excel-Protokollvorlagen zum Ausdrucken im A4-Format, mit denen Sie Ihre Dokumentation für Audits wie ISO 22000, BRC, IFS oder FSSC 22000 geordnet halten. Zusätzlich helfen Ihnen die KI-Agenten, Entwürfe für Formblätter und Verfahrensanweisungen zu erstellen, die von der verantwortlichen Person geprüft werden. Das Pack ersetzt nicht den APPCC-Plan und garantiert keine Zertifizierung. Für die tägliche APPCC-Verwaltung vom Handy aus (Aufzeichnungen, Temperaturen und Warnmeldungen) gibt es Miselup: miselup.pro/en/appcc."
       },
       {
         "q": "Wie hilft es mir bei regulatorischen Änderungen?",
