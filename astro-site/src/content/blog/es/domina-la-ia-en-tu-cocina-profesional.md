@@ -405,7 +405,7 @@ wpId: 1394
 
 
 <ul class="wp-block-list">
-<li><strong>Análisis automático de recetas:</strong> Identificación completa de alérgenos potenciales</li>
+<li><strong>Ayuda para revisar recetas:</strong> Lista orientativa de alérgenos potenciales, que el equipo contrasta con las etiquetas de los proveedores</li>
 
 
 

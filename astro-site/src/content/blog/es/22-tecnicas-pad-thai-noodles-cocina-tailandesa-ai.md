@@ -710,7 +710,7 @@ wpId: 2141
 
 
 
-<p class="wp-block-paragraph">Para identificar correctamente los alérgenos en cada tipo de noodle y garantizar la seguridad alimentaria de tus comensales, utiliza la herramienta <a href="https://aichef.pro/blog/alergenos" target="_blank">ID Alérgenos de AI Chef Pro</a>.</p>
+<p class="wp-block-paragraph">Para ayudarte a revisar los alérgenos de cada tipo de noodle, puedes usar <a href="https://aichef.pro/blog/alergenos" target="_blank">ID Alérgenos de AI Chef Pro</a> y contrastar el resultado con las etiquetas de tus proveedores.</p>
 
 
 

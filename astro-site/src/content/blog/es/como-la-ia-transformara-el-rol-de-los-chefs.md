@@ -314,7 +314,7 @@ wpId: 2238
 
 
 
-<p class="wp-block-paragraph"><strong>Nivel 1 &#8211; Adaptación dietética:</strong> Ajuste automático de recetas para restricciones alimentarias, alergias e intolerancias. La herramienta <a href="https://aichef.pro/blog/alergenos" target="_blank" rel="noopener">ID Alérgenos de AI Chef Pro</a> permite identificar y gestionar estos riesgos de forma sistemática.</p>
+<p class="wp-block-paragraph"><strong>Nivel 1 &#8211; Adaptación dietética:</strong> Propuestas de ajuste de recetas para restricciones alimentarias, alergias e intolerancias, que el equipo revisa. <a href="https://aichef.pro/blog/alergenos" target="_blank" rel="noopener">ID Alérgenos de AI Chef Pro</a> ayuda a revisar los alérgenos de cada receta.</p>
 
 
 

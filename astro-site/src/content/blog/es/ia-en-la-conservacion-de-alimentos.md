@@ -34,7 +34,7 @@ wpId: 1880
 
 
 
-<p class="wp-block-paragraph">Descubre cómo la inteligencia artificial puede revolucionar tu gestión de ingredientes. <strong>AI Chef Pro</strong> integra herramientas especializadas como <strong>Mermas GenCal</strong> para optimizar rendimientos y <strong>ID Alérgenos</strong> para garantizar la seguridad alimentaria.</p>
+<p class="wp-block-paragraph">Descubre cómo la inteligencia artificial puede revolucionar tu gestión de ingredientes. <strong>AI Chef Pro</strong> integra herramientas especializadas como <strong>Mermas GenCal</strong> para optimizar rendimientos y <strong>ID Alérgenos</strong> para ayudar a revisar los alérgenos de cada receta.</p>
 
 
 

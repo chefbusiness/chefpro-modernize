@@ -12,7 +12,7 @@ translations:
   en: prompt-library-allergen-identification
 faq:
   - q: "¿Puede analizar la carta completa de un restaurante y devolver una lista de alérgenos por plato?"
-    a: "Sí, el agente ID Alérgenos revisa cada elaboración y desglosa los alérgenos presentes según el Reglamento UE 1169/2011. Genera una tabla detallada por plato indicando nivel de riesgo, origen y posibles trazas, lista para cumplir con la obligación de información al consumidor."
+    a: "Sí, el agente ID Alérgenos revisa cada elaboración y desglosa los alérgenos presentes según el Reglamento UE 1169/2011. Genera una tabla detallada por plato indicando nivel de riesgo, origen y posibles trazas, que sirve de borrador para preparar la información al consumidor y que conviene revisar antes de publicarla."
   - q: "¿Cómo evalúa el riesgo de contacto cruzado en nuestra cocina?"
     a: "El agente identifica puntos críticos en flujos de trabajo, equipos y almacenamiento que puedan generar contacto cruzado. Proporciona recomendaciones de manipulación, limpieza y segregación de utensilios, así como medidas preventivas para evitar la contaminación inadvertida durante la preparación y el servicio."
   - q: "¿Interpreta correctamente aditivos y denominaciones técnicas en etiquetas de productos industriales?"
@@ -20,7 +20,7 @@ faq:
   - q: "¿Propone sustituciones seguras si un ingrediente resulta alergénico?"
     a: "Cuando se detecta un alérgeno, el agente sugiere alternativas inocuas que mantengan funcionalidad y perfil organoléptico. Por ejemplo, sustituye frutos secos por semillas, lácteos por bebidas vegetales sin alérgenos, o propone mezclas de especias libres de mostaza o apio."
   - q: "¿Verifica que nuestro etiquetado y las fichas de alérgenos cumplan la normativa?"
-    a: "Revisa minuciosamente las fichas técnicas y los carteles informativos confrontándolos con el Reglamento UE 1169/2011 y la legislación complementaria. Señala omisiones, formatos incorrectos y garantiza que la declaración de alérgenos sea completa, destacada y accesible para el cliente."
+    a: "Revisa minuciosamente las fichas técnicas y los carteles informativos confrontándolos con el Reglamento UE 1169/2011 y la legislación complementaria. Señala omisiones y formatos incorrectos, y ayuda a comprobar que la declaración de alérgenos sea completa, destacada y accesible para el cliente."
   - q: "¿Qué contiene la tabla de alérgenos que genera para cada ingrediente?"
     a: "La tabla incluye el nombre del ingrediente, los 14 alérgenos de declaración obligatoria con indicación de presencia o trazas, nivel de riesgo (alto/medio/bajo), origen del riesgo, pautas de almacenamiento y manipulación para evitar contaminación, y alternativas seguras cuando corresponda. Es exportable a CSV o PDF."
   - q: "¿Detecta alérgenos ocultos en salsas, caldos y mezclas de especias?"
