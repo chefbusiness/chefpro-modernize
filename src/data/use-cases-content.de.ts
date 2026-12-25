@@ -174,7 +174,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Rezept und Gericht, bereit für die Regulierung."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Rezept und Gericht; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Mitarbeiteressen AI",
@@ -303,7 +303,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "Allergen-ID",
-        "description": "Prüfung der 14 Allergene je Gericht, mit abschließender Kontrolle durch den Koch, bereit für Vorschriften und den Service."
+        "description": "Prüfung der 14 Allergene je Gericht, mit abschließender Kontrolle durch den Koch, als Entwurf für die Karte und den Service."
       }
     ],
     "workflowTitle": "Ein echter Tag eines Managers mit AI Chef Pro",
@@ -627,7 +627,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Rezept, vereinheitlicht in allen Einheiten."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Rezept, vereinheitlicht in allen Einheiten; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "BlogPost SEO Gen+",
@@ -759,7 +759,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "Vormittag, 09:00 · Kreativküche – Ideenfindung für 12 Gerichte für die Herbstkarte auf Basis lokaler saisonaler Produkte. Der Agent liefert Ihnen ein detailliertes Rezept und eine erste Kalkulation mit Referenzmarktpreisen, als CSV herunterladbar.",
       "Vormittag, 10:30 · Kit de Escandallos Pro – Sie laden die 12 CSVs von Kreativküche hoch, ersetzen die Referenzpreise durch die Ihrer tatsächlichen Lieferanten und verwerfen 4 Gerichte, die nicht zu Ihrem Ziel-Food-Cost (28 %) passen.",
       "Mittag, 12:00 · Food Pairing AI – Sie arbeiten an der Kombination der 8 Finalisten und validieren unerwartete Harmonien.",
-      "Nachmittag, 15:00 · Allergen-ID – Sie generieren das Allergenblatt pro Gericht, bereit für Regulierung und Service.",
+      "Nachmittag, 15:00 · Allergen-ID – Sie generieren das Allergenblatt pro Gericht, als Entwurf für die Karte und den Service, nach Prüfung durch den Koch.",
       "Nachmittag, 16:30 · Executive Chef Pro – Sie verfassen das vollständige technische Rezeptblatt mit Verfahren, Grammagen, Anrichten und Storytelling.",
       "Nachmittag, 18:00 · GastroIMG Gen+ – Sie generieren die Fotos jedes Gerichts für das interne Handbuch und die Pressemitteilung.",
       "Nachmittag, 18:30 · Sie replizieren das Handbuch an die 5 Küchen der Gruppe. Was ein traditioneller Prozess in 15–30 Tagen abschließt, schließen Sie in 1–3 Arbeitstagen, je nach Umfang der Karte."
@@ -1094,7 +1094,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Rezept und Gericht."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Rezept und Gericht; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Mitarbeiteressen AI",
@@ -1986,7 +1986,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Drink: Sulfite, Milchprodukte, Nüsse, Gluten."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Drink: Sulfite, Milchprodukte, Nüsse, Gluten; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -2781,7 +2781,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "Allergen-ID",
-        "description": "Automatische Identifizierung von Allergenen pro Kunde: entscheidend, wenn Sie mit Familien mit spezifischen Unverträglichkeiten arbeiten."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Kunde: entscheidend, wenn Sie mit Familien mit spezifischen Unverträglichkeiten arbeiten; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "icon": "Calendar",
@@ -2876,7 +2876,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Kunde und Rezept."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Kunde und Rezept; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Conversor Ing",
@@ -3331,7 +3331,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Hilfsprogramme",
-        "description": "Automatische Identifizierung von Allergenen zur Kommunikation an den Gast."
+        "description": "Entwurf zur Prüfung der 14 Allergene zur Kommunikation an den Gast; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Mental Coach",
@@ -4680,7 +4680,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Rezept."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Rezept; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Mitarbeiteressen AI",
@@ -4910,7 +4910,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Hilfsprogramme",
-        "description": "Automatische Identifizierung von Allergenen pro Pizza und Gericht."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Pizza und Gericht; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "MenuDish Local SEO",
@@ -5130,7 +5130,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Hilfsprogramme",
-        "description": "Automatische Identifizierung von Allergenen pro Burger und Sauce."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Burger und Sauce; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "MenuDish Local SEO",
@@ -5359,7 +5359,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Dienstprogramme",
-        "description": "Automatische Identifizierung von Allergenen pro Rezept. Obligatorisch für den legalen Verkauf im Lieferservice."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Rezept; die abschließende Kontrolle liegt beim Koch. Nützlich, um die Allergeninformationen Ihrer Gerichte im Lieferservice vorzubereiten."
       },
       {
         "name": "MenuDish Local SEO",
@@ -5821,7 +5821,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Toolkit",
-        "description": "Automatische Identifizierung von Allergien in Cocktails und Tapas."
+        "description": "Entwurf zur Prüfung der 14 Allergene in Cocktails und Tapas; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Lebensmittelabfälle AI",
@@ -6280,7 +6280,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Rezept, entscheidend in internationalen Hotels."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Rezept, entscheidend in internationalen Hotels; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Lebensmittelabfälle AI",
@@ -6490,7 +6490,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Sorte: Milchprodukte, Nüsse, Gluten, Ei."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Sorte: Milchprodukte, Nüsse, Gluten, Ei; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -7623,7 +7623,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen: Fisch, Meeresfrüchte, Gluten, Milchprodukte."
+        "description": "Entwurf zur Prüfung der 14 Allergene: Fisch, Meeresfrüchte, Gluten, Milchprodukte; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -7848,7 +7848,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen: Fisch, Meeresfrüchte, Soja, Gluten, Sesam."
+        "description": "Entwurf zur Prüfung der 14 Allergene: Fisch, Meeresfrüchte, Soja, Gluten, Sesam; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -8078,7 +8078,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen: Fisch, Meeresfrüchte, Soja, Gluten, Sesam, Nüsse."
+        "description": "Entwurf zur Prüfung der 14 Allergene: Fisch, Meeresfrüchte, Soja, Gluten, Sesam, Nüsse; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -8528,7 +8528,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Schnitt und Beilage."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Schnitt und Beilage; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "GastroIMG Gen+",
@@ -9874,7 +9874,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Werkzeuge und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Zutat."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Zutat; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Sosa Ingredients AI",
@@ -10372,7 +10372,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "28 Gerichte an einem Tag mit professioneller Vorlage dokumentiert",
         "Prüfung der 14 Allergene, mit abschließender Kontrolle durch den Koch mit Allergen-ID",
         "Professionelles Storytelling für das Service-Briefing",
-        "Änderungen aktualisieren Rezeptblatt und Allergene sofort",
+        "Bei Änderungen: Rezeptblatt und Allergene erneut prüfen",
         "Einheitliche Vorlage, bereit für Audits und Zertifizierungen"
       ]
     },
@@ -10853,7 +10853,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "Sparkles",
         "title": "Allergen-ID",
-        "description": "Automatische Identifizierung von Allergenen nach Zutat und Rezept. Wenn Sie eine Zutat ändern, wird sofort neu berechnet."
+        "description": "Entwurf zur Prüfung der 14 Allergene nach Zutat und Rezept; die abschließende Kontrolle liegt beim Koch. Wenn Sie eine Zutat ändern, prüfen Sie Rezeptblatt und Allergene erneut."
       },
       {
         "icon": "CheckSquare",
@@ -10945,7 +10945,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "name": "Allergen-ID",
         "category": "Tools und Utilities",
-        "description": "Automatische Identifizierung von Allergenen pro Rezept."
+        "description": "Entwurf zur Prüfung der 14 Allergene pro Rezept; die abschließende Kontrolle liegt beim Koch."
       },
       {
         "name": "Kreativküche",
@@ -11011,10 +11011,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "value": "100 %",
         "label": "Allergene in Prüfung, mit abschließender Kontrolle durch den Koch"
-      },
-      {
-        "value": "0 %",
-        "label": "rechtliches Risiko durch nicht deklarierte Allergene"
       },
       {
         "value": "12+",

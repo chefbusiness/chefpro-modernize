@@ -73,7 +73,7 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
         { name: 'Keyword Discovery AI+', category: 'Contenidos y RRSS', description: 'Investigación de palabras clave gastronómicas locales por zona postal.' },
         { name: 'Cocina Creativa', category: 'Creatividad Culinaria', description: 'Desarrollo de platos profesionales con receta + escandallo inicial CSV (precios de referencia) listo para el Kit de Escandallos Pro.' },
         { name: 'Mermas GenCal', category: 'Herramientas y Utilities', description: 'Datos precisos de mermas y rendimientos por ingrediente, esenciales para el escandallo realista.' },
-        { name: 'ID Alérgenos', category: 'Herramientas y Utilities', description: 'Revisión de los 14 alérgenos con validación final del cocinero por receta y plato, lista para regulación.' },
+        { name: 'ID Alérgenos', category: 'Herramientas y Utilities', description: 'Revisión de los 14 alérgenos por receta y plato, como borrador para la carta; la validación final es del cocinero.' },
         { name: 'Comida de Personal', category: 'Gastro Profile Pro', description: 'Generador de menús de staff que ahorra coste manteniendo motivado al equipo.' },
         { name: 'Mental Coach', category: 'Herramientas y Utilities', description: 'Coaching psicológico para hosteleros: estrés, equipos y decisiones difíciles.' },
         { name: 'Gastro Calendar', category: 'Contenidos y RRSS', description: 'Calendario gastronómico con fechas clave, ideas y hashtags para redes y blog.' },
@@ -138,7 +138,7 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
         { icon: 'CheckSquare', title: 'Tareas recurrentes por turno', description: 'Plantillas listas por concepto: apertura, cierre, partida y servicio en un único kit por tipo de negocio.' },
         { icon: 'Users', title: 'Comida de Personal', description: 'Generador de menús de staff que ahorra coste manteniendo al equipo motivado y bien alimentado.' },
         { icon: 'MessageSquare', title: 'Mental Coach', description: 'Coaching psicológico para gestionar conversaciones difíciles, estrés y motivación del equipo.' },
-        { icon: 'ShieldCheck', title: 'ID Alérgenos', description: 'Revisión de los 14 alérgenos con validación final del cocinero por plato, lista para regulación y para la sala.' },
+        { icon: 'ShieldCheck', title: 'ID Alérgenos', description: 'Revisión de los 14 alérgenos por plato, como borrador para la carta y la sala; la validación final es del cocinero.' },
       ],
       workflowTitle: 'Un Día Real de un Gerente con AI Chef Pro',
       workflow: [
@@ -359,7 +359,7 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
         'Mañana, 09:00 · Cocina Creativa — lluvia de ideas de 12 platos para el menú de otoño a partir de producto de temporada local. El agente te entrega receta detallada y un escandallo inicial con precios de referencia de mercado, descargable en CSV.',
         'Mañana, 10:30 · Kit de Escandallos Pro — cargas los 12 CSV de Cocina Creativa, sustituyes los precios de referencia por los de tus proveedores reales y descartas 4 platos que no cuadran con tu food cost objetivo (28 %).',
         'Mediodía, 12:00 · Food Pairing AI — trabajas el maridaje de los 8 finalistas y validas armonías inesperadas.',
-        'Tarde, 15:00 · ID Alérgenos — generas la ficha de alérgenos por plato, lista para regulación y para sala.',
+        'Tarde, 15:00 · ID Alérgenos — preparas el borrador de la ficha de alérgenos por plato; tras la validación final del cocinero, pasa a la carta y a la sala.',
         'Tarde, 16:30 · Chef Ejecutivo Pro — redactas la ficha técnica completa con procedimiento, gramajes, emplatado y storytelling.',
         'Tarde, 18:00 · GastroIMG Gen+ — generas las fotos de cada plato para el manual interno y la nota de prensa.',
         'Tarde, 18:30 · Replicas el manual a las 5 cocinas del grupo. Lo que un proceso tradicional cierra en 15-30 días, tú lo cierras en 1-3 jornadas según el tamaño de la carta.',
@@ -2540,7 +2540,7 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
         { name: 'Casual Restaurants AI+', category: 'Conceptos de Negocio', description: 'Bistrós, gastrobares, tapas y mediterráneo virtual: todo el espectro casual.' },
         { name: 'Cocina Italiana, Mexicana, Japonesa, Tailandesa…', category: 'Recetarios por país', description: '27 recetarios de IA para crear marcas virtuales temáticas con base profesional. Cada receta llega con escandallo inicial en CSV listo para el Kit de Escandallos Pro.' },
         { name: 'Mermas GenCal', category: 'Herramientas y Utilities', description: 'Datos precisos de mermas y rendimientos. Crítico para un escandallo realista en delivery.' },
-        { name: 'ID Alérgenos', category: 'Herramientas y Utilities', description: 'Revisión de los 14 alérgenos con validación final del cocinero por receta. Obligatorio para vender en delivery de forma legal.' },
+        { name: 'ID Alérgenos', category: 'Herramientas y Utilities', description: 'Revisión de los 14 alérgenos con validación final del cocinero por receta, útil para preparar la información de alérgenos de tus platos de delivery.' },
         { name: 'MenuDish Local SEO', category: 'Contenidos y RRSS', description: 'Descripciones optimizadas para SEO por plato, listas para el blog y para las plataformas.' },
         { name: 'BlogPost SEO Gen+', category: 'Contenidos y RRSS', description: 'Posts de blog que captan tráfico orgánico local hacia tus marcas virtuales.' },
         { name: 'Keyword Discovery AI+', category: 'Contenidos y RRSS', description: 'Investigación de palabras clave gastronómicas por zona postal.' },
@@ -5181,7 +5181,7 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       faqs: [
         { q: '¿Sirve para cualquier tipo de establecimiento?', a: 'Sí. Pack APPCC adapta plantillas a restaurante, cafetería, pastelería, heladería, chocolatería, pizzería, dark kitchen, bar, catering, hotel.' },
         { q: '¿Cómo reviso los alérgenos?', a: 'ID Alérgenos sirve para la revisión de los 14 alérgenos por ingrediente y receta, con validación final del cocinero, en las fichas técnicas y en las plantillas APPCC. Si cambias un ingrediente, vuelves a revisar.' },
-        { q: '¿Cubre regulación europea, latinoamericana?', a: 'Sí. Pack APPCC cubre regulación europea (EU 852/2004 + 178/2002 + 1169/2011 alérgenos) y adaptaciones a Latam. Sonar Deep Research permite consultar regulación específica por país.' },
+        { q: '¿Cubre regulación europea, latinoamericana?', a: 'El Pack Plantillas APPCC ayuda a preparar los registros y la revisión de alérgenos (Reglamentos UE 852/2004, 178/2002 y 1169/2011), con adaptaciones a Latam; la responsabilidad del cumplimiento es del establecimiento. Sonar Deep Research permite consultar regulación específica por país.' },
         { q: '¿Genera trazabilidad para auditorías ISO?', a: 'Sí, como apoyo documental. El Pack Plantillas APPCC incluye 19 registros Excel descargables e imprimibles en A4 para llevar la documentación en orden de cara a auditorías como ISO 22000, BRC, IFS o FSSC 22000. Además, los agentes de IA te ayudan a preparar borradores de fichas y procedimientos que revisa el responsable. No sustituye el plan APPCC ni garantiza la certificación. Para la gestión diaria del APPCC desde el móvil (registros, temperaturas y alertas) está Miselup: miselup.pro/appcc.' },
         { q: '¿Cómo me ayuda con cambios regulatorios?', a: 'Sonar Deep Research consulta regulación actualizada por país y comunidad autónoma. Cocina Creativa actualiza fichas técnicas y procedimientos cuando cambian las normas.' },
       ],
@@ -5213,7 +5213,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       metrics: [
         { value: 'ISO', label: 'plantillas listas para 22000, BRC, IFS' },
         { value: '100 %', label: 'alérgenos en revisión, con validación final del cocinero' },
-        { value: '0 %', label: 'riesgo legal por alérgenos no declarados' },
         { value: '12+', label: 'agentes para tu APPCC' },
       ],
       beforeAfter: {

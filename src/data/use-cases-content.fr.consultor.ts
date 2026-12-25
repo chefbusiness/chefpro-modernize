@@ -134,7 +134,7 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     features: [
       { icon: 'ChefHat', title: 'Cuisine Créative', description: 'Développement de plats professionnels avec recette détaillée + fiche de coût CSV avec prix de référence CHR, prête à personnaliser.' },
       { icon: 'Calculator', title: 'Fiches de coût professionnelles', description: 'Kit Escandallos Pro : gère les fiches de coût avec les prix réels du client, pertes et rendements, exporte un PDF professionnel.' },
-      { icon: 'BookOpen', title: 'Fiches techniques et manuels', description: 'Génération automatique de fiches techniques avec allergènes, mise en place, photo du plat et procédure détaillée.' },
+      { icon: 'BookOpen', title: 'Fiches techniques et manuels', description: 'Préparation de brouillons de fiches techniques avec allergènes, mise en place, photo du plat et procédure détaillée.' },
       { icon: 'Users', title: 'Formation des brigades', description: 'Kit Gestion de Personal avec onboarding des cuisiniers, ratios de productivité et plannings respectant la convention collective.' },
       { icon: 'Building2', title: 'Standardisation multi-sites', description: 'Manuels opérationnels réplicables : le même plat sort à l\'identique dans 1, 5 ou 25 cuisines du groupe client.' },
       { icon: 'ShieldCheck', title: 'HACCP et traçabilité', description: 'Pack APPCC avec 19 registres prêts pour l\'inspection sanitaire. Utile dans les audits et les propositions pour hôtels de luxe.' },
@@ -208,7 +208,7 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
       afterTitle: 'Avec AI Chef Pro',
       afterItems: [
         '30 minutes par carte avec Cuisine Créative + Kit Escandallos Pro',
-        'Fiches techniques avec allergènes générées automatiquement et éditables',
+        'Brouillons de fiches techniques avec allergènes, modifiables',
         'Manuels opérationnels imprimables que l\'équipe du client peut utiliser sans vous',
         'Plannings professionnels avec Kit Gestion de Personal respectant la convention',
         'Plus de projets bouclés sans embaucher : triplez votre volume en tant que consultant',
