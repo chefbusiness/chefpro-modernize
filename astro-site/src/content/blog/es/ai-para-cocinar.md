@@ -849,7 +849,7 @@ wpId: 1550
 
 
 
-<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 75 agentes, agrupados por el trabajo de cocina.</p>
+<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 80 agentes, agrupados por el trabajo de cocina.</p>
 
 
 
@@ -1069,7 +1069,7 @@ wpId: 1550
 
 
 
-<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 75 agentes de cocina. El plan de entrada es AI Chef Premium Pro: 25 € al mes y 85.000 créditos, en <a href="https://aichef.pro/precios">la página de precios</a>.</p>
+<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 80 agentes de cocina. El plan de entrada es AI Chef Premium Pro: 25 € al mes y 85.000 créditos, en <a href="https://aichef.pro/precios">la página de precios</a>.</p>
 
 
 
@@ -1255,7 +1255,7 @@ wpId: 1550
 
 
 
-<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 75 agentes para el trabajo de cocina. Cada uno se usa cuando lo pides.</p>
+<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 80 agentes para el trabajo de cocina. Cada uno se usa cuando lo pides.</p>
 
 
 
