@@ -51,7 +51,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "HACCP en voedselveiligheid",
-        "description": "Pack HACCP met 19 registraties klaar voor inspectie, registraties vanaf mobiel en afdrukklare A4-bladen."
+        "description": "Pack HACCP met 19 registraties klaar voor inspectie, afdrukklare A4-bladen en kolommen voor verantwoordelijke en handtekening. Voor dagelijkse registraties vanaf mobiel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Users",
@@ -280,7 +280,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "HACCP en traceerbaarheid",
-        "description": "Pack HACCP met 17 registers, temperatuuralerts via mobiel en export die klaar is voor inspectie."
+        "description": "Pack HACCP met 17 registers en afdrukklare A4-bladen, klaar voor inspectie. Voor temperatuuralerts via mobiel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "BarChart3",
@@ -313,7 +313,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "08:30 · Opening — u print de checklist voor de dienst vanuit de Kit de Tareas en controleert in 10 minuten de voorraad.",
       "09:30 · Pro Restaurant Manager — de agent vat de incidenten van de vorige dag en de openstaande acties voor u samen.",
       "10:30 · Kit Inventario — u valideert bestellingen bij leveranciers met een prijsvergelijking en meldingen bij minimale voorraad.",
-      "12:30 · Middagservice — het team registreert verlies en temperaturen via de mobiele telefoon met de Pack HACCP.",
+      "12:30 · Middagservice — het team noteert verlies en temperaturen op de bladen van het Pack HACCP.",
       "15:30 · Rooster voor volgende week — u opent de Kit Gestión de Personal en sluit het rooster in 20 minuten af met inachtneming van de cao.",
       "17:00 · Personeelsmaaltijden — u genereert het personeelsmenu voor de komende week met ingrediënten die u al op voorraad heeft.",
       "19:00 · Moeilijk gesprek — u gebruikt Mentale Coach om het gesprek voor te bereiden met een kok die herhaaldelijk te laat komt.",
@@ -453,7 +453,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "afterTitle": "Met AI Chef Pro",
       "afterItems": [
         "2 uur per week roosters afsluiten met een professioneel sjabloon met inachtneming van de cao",
-        "HACCP via mobiel met registers, temperaturen en meldingen, klaar voor inspectie",
+        "Pack HACCP met registers en temperaturen, klaar voor inspectie; voor meldingen via mobiel: Miselup (miselup.pro/en/appcc)",
         "Rapportage aan de eigenaar in PDF rechtstreeks vanuit de Kit financieel plan voor restaurants, met duidelijke dashboards",
         "Systematische controle van verlies met nauwkeurige gegevens en voorraadmeldingen",
         "Personeelsmaaltijden gegenereerd met AI, met respect voor de doelstelling op kosten en teammotivatie"
@@ -976,7 +976,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC en traceerbaarheid",
-        "description": "Pack HACCP met 19 registraties: temperaturen, verliezen, allergenen en traceerbaarheid vanaf de mobiel van het team."
+        "description": "Pack HACCP met 19 registraties: temperaturen, verliezen, allergenen en traceerbaarheid op afdrukklare A4-bladen. Voor dagelijkse registraties vanaf mobiel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Beaker",
@@ -999,7 +999,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "08:00 · Opening — u print de mise en place van de dag vanuit het Kit de Tareas en valideert bestellingen bij leveranciers met het Kit Inventario.",
       "09:00 · Creatieve Keuken — u ontwikkelt een gerecht buiten de kaart voor het weekend met product dat goed geprijsd was. U ontvangt recept + kostprijsberekening CSV.",
       "10:30 · Kit de Escandallos Pro — u laadt de CSV, past uw reële prijzen toe en valideert dat de foodcost klopt op 28 %.",
-      "12:30 · Service — het team registreert verliezen en temperaturen vanaf de mobiel met het Pack HACCP. U bent in de keuken, niet op kantoor.",
+      "12:30 · Service — het team noteert verliezen en temperaturen op de bladen van het Pack HACCP. U bent in de keuken, niet op kantoor.",
       "15:30 · Korte briefing met de brigade om het gerecht van de dag door te nemen en de mise aan te passen.",
       "17:00 · Pro Prompts eBook — u vraagt de agent om het script te genereren voor de training van een nieuwe kok die morgen begint.",
       "19:30 · Avondservice — u coördineert de service met het team, ondersteund door de gecentraliseerde technische fiches.",
@@ -1150,7 +1150,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "afterItems": [
         "Gecentraliseerd receptenboek met kostprijsberekening, allergenen, techniek en storytelling",
         "Een nieuwe kostprijsberekening als een prijs verandert; de kok controleert het cijfer",
-        "APPCC vanaf mobiel met registraties en meldingen, klaar voor inspectie",
+        "Pack APPCC met registraties, klaar voor inspectie; voor meldingen via mobiel: Miselup (miselup.pro/en/appcc)",
         "Menukaart vernieuwen in 1-3 dagen met Creatieve Keuken + Kit de Escandallos Pro",
         "Herbruikbare trainingshandleidingen met script van het Pro Prompts eBook"
       ]
@@ -1194,8 +1194,8 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       },
       {
         "icon": "ShieldCheck",
-        "title": "APPCC vanaf de mobiel",
-        "description": "Pack HACCP met registraties, temperatuuralarmen en PDF-export. Het team registreert vanaf de mobiel zonder papierwerk."
+        "title": "APPCC-sjablonen om af te drukken",
+        "description": "Pack HACCP met registraties en afdrukklare A4-bladen met kolommen voor verantwoordelijke en handtekening. Voor dagelijkse registraties en temperatuuralarmen vanaf mobiel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Calculator",
@@ -1227,7 +1227,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
     "workflow": [
       "07:30 · Opening – u opent het Kit de Tareas en controleert de mise en place van de dag. U tekent de kritieke voorraad met het Kit Inventario.",
       "08:30 · Korte briefing met de brigade – u doorloopt de gangen van de dag met gecentraliseerde technische fiches in de hand.",
-      "12:00 · Middagservice – u superviseert de partijen, het team registreert verliezen en temperaturen vanaf de mobiel met het Pack HACCP.",
+      "12:00 · Middagservice – u superviseert de partijen, het team noteert verliezen en temperaturen op de bladen van het Pack HACCP.",
       "15:30 · Creatieve Keuken – de chef-kok vraagt u om een speciaal gerecht voor zaterdag. U genereert gerecht + kostprijs-CSV in 20 minuten.",
       "16:00 · Kit de Escandallos Pro – u laadt de CSV met uw werkelijke prijzen, valideert dat de foodcost op 28% klopt en exporteert het technische fiche.",
       "17:30 · Personeelsmaaltijden – u bereidt het personeelsmenu voor de komende week, rekening houdend met de doelkost en de voorraad in de koeling.",
@@ -1250,8 +1250,8 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "a": "Ja. Er zijn specifieke Kits de Tareas per concept (casual, gastronomisch, dark kitchen, hotel, pizzeria, hamburgerrestaurant, patisserie, bar, catering, ijssalon, chocolaterie, creatief restaurant, privé chef) en ze kunnen allemaal worden aangepast aan de stijl van uw keuken."
       },
       {
-        "q": "Werkt het vanaf de mobiel voor teamregistraties?",
-        "a": "Ja. De APPCC-registraties, verliezen, temperaturen en taakcontroles worden vanaf de mobiel van het personeel gedaan zonder iets te installeren. Aan het einde van de dag wordt het geëxporteerd naar PDF voor de chef-kok of de eigenaar."
+        "q": "Hoe houdt het team de APPCC-registraties bij?",
+        "a": "Het team noteert APPCC-registraties, verliezen en temperaturen op de afgedrukte bladen van het Pack APPCC, met kolommen voor verantwoordelijke en handtekening, en vinkt taken af op de afgedrukte checklists van de Kit de Tareas. Voor dagelijkse registraties vanaf mobiel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "q": "Is het ingewikkeld voor het team om te gebruiken?",
@@ -1274,7 +1274,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
     "ctaSubtitle": "Start met de onboarding van 2 minuten. Premium Pro voor €25 per maand, met 85.000 credits om alle agenten te gebruiken.",
     "seo": {
       "title": "AI voor Sous Chef: Mise en Place, Technische Fiches en APPCC | AI Chef Pro",
-      "description": "AI-suite voor sous chef in de professionele keuken: mise en place, gecentraliseerde technische fiches, kostprijsberekeningen, APPCC vanaf de mobiel en teamopleiding. Begin vandaag.",
+      "description": "AI-suite voor sous chef in de professionele keuken: mise en place, gecentraliseerde technische fiches, kostprijsberekeningen, APPCC-sjablonen en teamopleiding. Begin vandaag.",
       "keywords": "AI sous chef, software sous chef, mise en place keuken AI, APPCC sous chef, technische fiches keuken, opleiding keukenbrigade, sous chef Spanje",
       "ogImage": "https://aichef.pro/og/use-cases/sous-chef.jpg"
     },
@@ -1368,7 +1368,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "afterTitle": "Met AI Chef Pro",
       "afterItems": [
         "Mise en place elke dag afdrukbaar met het Kit de Tareas gestructureerd per partij",
-        "APPCC vanaf de mobiel met registraties, alarmen en PDF-export bij afsluiting",
+        "Pack APPCC met registraties om af te drukken; voor alarmen en PDF-export bij afsluiting via mobiel: Miselup (miselup.pro/en/appcc)",
         "Gecentraliseerde technische fiches toegankelijk vanaf de mobiel tijdens de service",
         "Gedocumenteerde procedures – de standaard blijft behouden, zelfs als het team verandert",
         "Herhaalbare opleiding met script van het Pro Prompts eBook en handleidingen van de Executive Chef Pro"
@@ -1592,7 +1592,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "afterTitle": "Met AI Chef Pro",
       "afterItems": [
         "Menu afronden met gevalideerde marge in 30 minuten met Catering AI+ en Kit de Escandallos Pro",
-        "APPCC aangepast aan product dat reist, met registraties vanaf mobiel en traceerbaarheid per evenement",
+        "APPCC aangepast aan product dat reist, met registraties van het Pack APPCC en traceerbaarheid per evenement",
         "Productie opgeschaald met Calcula Pax, verliezen gecontroleerd met Mermas GenCal",
         "Commerciële voorstellen met foto's van GastroIMG Gen+ en professionele technische fiches",
         "Gecentraliseerde en herbruikbare brief voor productie, transport, opbouw en service"
@@ -2274,7 +2274,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Professionele kostprijsberekening per pizza met gevalideerde marge en foodcost %",
         "Gecontroleerde verliezen met Mermas GenCal en specifieke sjablonen",
         "GastroIMG Gen+ + InstaFlow + MenuDish Local SEO trekken lokale klanten en delivery aan",
-        "APPCC vanaf mobiel met registraties klaar voor inspectie"
+        "Pack APPCC met registraties klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe een authentieke pizzeria werkt",
@@ -2499,7 +2499,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Professionele kostenberekening per stuk met geïntegreerd uurtarief van de bakkerij",
         "Gecontroleerde verspilling met Mermas GenCal en specifieke sjablonen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ trekken stabiel verkeer aan",
-        "HACCP via de mobiele telefoon met registers klaar voor inspectie"
+        "Pack HACCP met registers klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe een Ambachtelijke Bakkerij Werkt",
@@ -2725,7 +2725,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Professionele kostprijs per bonbon met bijwerkbare cacao en geïntegreerd uurtarief",
         "Verliezen gecontroleerd met Mermas GenCal en specifieke sjablonen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ trekken stabiel verkeer en opdrachten aan",
-        "APPCC vanaf mobiel met registraties klaar voor inspectie"
+        "Pack APPCC met registraties klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe een chocolaterie-atelier werkt",
@@ -3174,7 +3174,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Banketten in één dag doorgerekend met professioneel voorstel",
         "Verliezen gecontroleerd met Mermas GenCal bij ontbijt en banketten",
         "Consistente branding met GastroIMG Gen+ + InstaFlow AI Pro",
-        "APPCC vanaf mobiel voor meerdere outlets met registraties klaar voor inspectie"
+        "Pack APPCC voor meerdere outlets met registraties klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe de F&B van een hotel werkt",
@@ -4347,7 +4347,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC en traceerbaarheid",
-        "description": "Pack HACCP met 19 registraties, registraties via mobiel, meldingen en afdrukklare A4-bladen voor de inspectie."
+        "description": "Pack HACCP met 19 registraties en afdrukklare A4-bladen voor de inspectie. Voor registraties en meldingen via mobiel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Users",
@@ -4380,7 +4380,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "08:30 · Opening — checklist van de Kit de Tareas Restaurante Casual en voorraadcontrole in 10 minuten.",
       "10:00 · Casual Restaurants AI+ — u vraagt de agent om suggesties voor de dagschotel met producten die u op voorraad heeft.",
       "10:30 · Creatieve Keuken + Kit de Escandallos Pro — u calculeert de dagschotel met uw prijzen en valideert de marge.",
-      "12:30 · Middagdienst — keuken, bediening en delivery gecoördineerd met sjablonen. Verliezen geregistreerd via de mobiel met APPCC.",
+      "12:30 · Middagdienst — keuken, bediening en delivery gecoördineerd met sjablonen. Verliezen genoteerd op de bladen van het Pack APPCC.",
       "15:30 · Kit financieel plan voor restaurants — u bekijkt de KPI's van de vorige dag en ontdekt dat de foodcost op maandag is gestegen naar 32%, u identificeert de oorzaak.",
       "17:00 · MenuDish Local SEO — u werkt de beschrijvingen van de 6 topgerechten bij in Google Business en op de website.",
       "18:00 · Kit Inventario — u valideert bestellingen bij leveranciers met prijsvergelijking en meldingen voor minimale voorraad.",
@@ -4525,7 +4525,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "afterTitle": "Met AI Chef Pro",
       "afterItems": [
         "Kit de Tareas met gestructureerde sjablonen per dienst en post",
-        "APPCC via mobiel met registraties, meldingen en export naar PDF",
+        "Pack APPCC met registraties om af te drukken; voor meldingen en export naar PDF via mobiel: Miselup (miselup.pro/en/appcc)",
         "Roosters in minuten met de Kit Gestión de Personal, met respect voor de cao",
         "Lokale SEO-suite die organische reserveringen oplevert zonder uitgaven aan bureaus",
         "Foodcost per gerecht tot in detail berekend met professionele kostprijsberekening"
@@ -4753,7 +4753,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Professionele kostprijs in elke drank en gerecht met echte marge",
         "InstaFlow AI Pro met editorial kalender en optimaliseerde captions",
         "Pinterest Pins Gen dat stabiele organische traffic en hoge conversie krijgt",
-        "APPCC via mobiel met registraties klaar for inspectie"
+        "Pack APPCC met registraties klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe een Moderne Brunchcafé Werkt",
@@ -5654,7 +5654,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Verliezen gecontroleerd met Mermas GenCal en specifieke sjablonen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ trekken stabiel verkeer aan",
         "Gastro Calendar plant belangrijke seizoenen vooraf",
-        "HACCP vanaf mobiel met registraties klaar voor inspectie"
+        "Pack HACCP met registraties klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe een ambachtelijke patisserie werkt",
@@ -6325,7 +6325,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
       "afterTitle": "Met AI Chef Pro",
       "afterItems": [
         "Kit de Tareas Hotel met specifieke templates per outlet, alles gecoördineerd in één systeem",
-        "HACCP geconsolideerd in dashboard: registers vanaf mobiel, klaar voor inspectie en voor corporate",
+        "HACCP geconsolideerd in dashboard met registers uit het Pack HACCP, klaar voor inspectie en voor corporate; voor dagelijkse registraties via mobiel: Miselup (miselup.pro/en/appcc)",
         "Banketten geïntegreerd met Catering AI+ dat de productie van de reguliere F&B respecteert",
         "Rapportage aan de directeur en corporate in PDF rechtstreeks vanuit de Kit financieel plan voor restaurants",
         "Roosters met Kit Gestión de Personal: 24/7-diensten met respect voor de cao zonder verschuivingen"
@@ -6553,7 +6553,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Uitval gecontroleerd met Mermas GenCal en specifieke ijssalon-sjablonen",
         "GastroIMG Gen+ + InstaFlow AI Pro genereren stabiele en professionele visuele content",
         "Gastro Calendar plant pieken en dalen met ijstaarten, semifreddo's en lepeldesserts",
-        "APPCC vanaf mobiel met registraties klaar voor inspectie"
+        "Pack APPCC met registraties klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe een Ambachtelijke IJssalon Werkt",
@@ -6778,7 +6778,7 @@ export const USE_CASES_CONTENT_NL: Record<string, UseCaseContent> = {
         "Verliezen beheerd met Mermas GenCal en specifieke chocolaterie-sjablonen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ trekken stabiel verkeer en opdrachten aan",
         "Gastro Calendar plant Kerst en Valentijnsdag met 8-12 weken vooruit",
-        "HACCP vanaf mobiel met registraties klaar voor inspectie"
+        "Pack HACCP met registraties klaar voor inspectie"
       ]
     },
     "galleryTitle": "Hoe een ambachtelijke chocolaterie werkt",

@@ -49,7 +49,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "HACCP und Lebensmittelsicherheit",
-        "description": "Pack APPCC mit 19 Vorlagen bereit für Inspektionen, mobile Erfassung und druckfertige A4-Blätter."
+        "description": "Pack APPCC mit 19 Vorlagen, druckfertigen A4-Blättern und Spalten für Verantwortliche und Unterschrift, bereit für Inspektionen. Für die tägliche mobile Erfassung: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Users",
@@ -281,7 +281,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC und Rückverfolgbarkeit",
-        "description": "Pack APPCC mit 17 Aufzeichnungen, Temperaturwarnungen vom Handy und Export bereit für Inspektionen."
+        "description": "Pack APPCC mit 17 Aufzeichnungen und druckfertigen A4-Blättern, bereit für Inspektionen. Für Temperaturwarnungen vom Handy: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "BarChart3",
@@ -314,7 +314,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "08:30 · Eröffnung – Sie drucken die Schicht-Checkliste aus dem Kit de Tareas und prüfen das Inventar in 10 Minuten.",
       "09:30 · Profi Restaurantmanager – der Agent fasst die Vorfälle des Vortags und die offenen Aufgaben zusammen.",
       "10:30 · Kit Inventario – Sie validieren Bestellungen bei Lieferanten mit Preisvergleich und Mindestbestandswarnungen.",
-      "12:30 · Mittagsservice – das Team erfasst Lebensmittelabfälle und Temperaturen vom Handy aus mit dem Pack APPCC.",
+      "12:30 · Mittagsservice – das Team trägt Lebensmittelabfälle und Temperaturen in die Blätter des Pack APPCC ein.",
       "15:30 · Dienstplan für die nächste Woche – Sie öffnen das Kit Gestión de Personal und schließen den Dienstplan in 20 Minuten unter Einhaltung des Tarifvertrags.",
       "17:00 · Mitarbeiteressen AI – Sie generieren das Personalmenü für die nächste Woche mit Zutaten, die Sie bereits auf Lager haben.",
       "19:00 · Schwieriges Gespräch – Sie nutzen Mental Coach, um das Gespräch mit einem Koch vorzubereiten, der wiederholt zu spät kommt.",
@@ -457,7 +457,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "afterTitle": "Mit AI Chef Pro",
       "afterItems": [
         "2 Stunden pro Woche für Dienstpläne mit professioneller Vorlage unter Einhaltung des Tarifvertrags",
-        "APPCC vom Handy mit Aufzeichnungen, Temperaturen und Warnungen, bereit für Inspektionen",
+        "Pack APPCC mit Aufzeichnungen und Temperaturen bereit für Inspektionen; für Warnungen vom Handy: Miselup (miselup.pro/en/appcc)",
         "Reporting an den Eigentümer als PDF direkt aus dem Kit Plan Financiero, mit klaren Dashboards",
         "Systematische Kontrolle der Lebensmittelabfälle mit präzisen Daten und Bestandswarnungen",
         "KI-generiertes Mitarbeiteressen unter Einhaltung des Zielkostenrahmens und mit motiviertem Team"
@@ -986,7 +986,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "HACCP und Rückverfolgbarkeit",
-        "description": "Pack APPCC mit 19 Vorlagen: Temperaturen, Lebensmittelabfälle, Allergene und Rückverfolgbarkeit über das Handy des Teams."
+        "description": "Pack APPCC mit 19 Vorlagen: Temperaturen, Lebensmittelabfälle, Allergene und Rückverfolgbarkeit auf druckfertigen A4-Blättern. Für die tägliche Erfassung über das Handy: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Beaker",
@@ -1009,7 +1009,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "08:00 · Eröffnung – Sie drucken die Mise en Place des Tages aus dem Kit de Tareas und validieren Bestellungen bei Lieferanten mit dem Kit Inventario.",
       "09:00 · Kreativküche – Sie entwickeln ein Gericht außerhalb der Karte für das Wochenende mit Produkten zu günstigem Preis. Sie erhalten Rezept + Kalkulation als CSV.",
       "10:30 · Kit de Escandallos Pro – Sie laden die CSV, wenden Ihre realen Preise an und prüfen, dass der Wareneinsatz bei 28 % stimmt.",
-      "12:30 · Service – das Team erfasst Lebensmittelabfälle und Temperaturen vom Handy aus mit dem Pack APPCC. Sie stehen an der Station, nicht im Büro.",
+      "12:30 · Service – das Team trägt Lebensmittelabfälle und Temperaturen in die Blätter des Pack APPCC ein. Sie stehen an der Station, nicht im Büro.",
       "15:30 · Kurzes Briefing mit der Brigade, um das Tagesgericht zu besprechen und die Mise en Place anzupassen.",
       "17:00 · Pro Prompts eBook – Sie bitten den Agenten, Ihnen das Skript für die Schulung eines neuen Kochs zu erstellen, der morgen anfängt.",
       "19:30 · Abendservice – Sie koordinieren die Serviceabläufe mit dem Team, gestützt auf die zentralisierten Rezeptblätter.",
@@ -1163,7 +1163,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "afterItems": [
         "Zentralisierte Rezeptsammlung mit Kalkulation, Allergenen, Technik und Storytelling",
         "Kalkulation mit KI: bei einem neuen Preis legen Sie eine neue Version an, und der Koch prüft sie",
-        "HACCP vom Handy mit Aufzeichnungen und Warnungen, bereit für Inspektionen",
+        "Pack HACCP mit Aufzeichnungen bereit für Inspektionen; für Warnungen vom Handy: Miselup (miselup.pro/en/appcc)",
         "Kartenerneuerung in 1-3 Tagen mit Kreativküche + Kit de Escandallos Pro",
         "Replizierbare Schulungshandbücher mit dem Skript aus dem Pro Prompts eBook"
       ]
@@ -1207,8 +1207,8 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       },
       {
         "icon": "ShieldCheck",
-        "title": "APPCC vom Handy aus",
-        "description": "Pack APPCC mit Protokollen, Temperaturalarmen und PDF-Export. Das Team erfasst alles vom Handy aus, ohne Papierkram."
+        "title": "APPCC-Vorlagen zum Ausdrucken",
+        "description": "Pack APPCC mit Protokollen und druckfertigen A4-Blättern mit Spalten für Verantwortliche und Unterschrift. Für die tägliche Erfassung und Temperaturalarme vom Handy: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Calculator",
@@ -1240,7 +1240,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
     "workflow": [
       "07:30 · Eröffnung – Sie öffnen das Kit de Tareas und überprüfen die Mise en Place des Tages. Sie zeichnen das kritische Inventar mit dem Kit Inventario ab.",
       "08:30 · Kurzes Briefing mit der Brigade – Sie besprechen die Tagesstationen mit den zentralisierten Rezepturen in der Hand.",
-      "12:00 · Mittagsservice – Sie überwachen die Stationen, das Team erfasst Ausschuss und Temperaturen vom Handy aus mit dem Pack APPCC.",
+      "12:00 · Mittagsservice – Sie überwachen die Stationen, das Team trägt Ausschuss und Temperaturen in die Blätter des Pack APPCC ein.",
       "15:30 · Kreativküche – Der Küchenchef bittet Sie um ein Gericht außerhalb der Karte für Samstag. Sie generieren Gericht + CSV-Kalkulation in 20 Minuten.",
       "16:00 · Kit de Escandallos Pro – Sie laden die CSV mit Ihren realen Preisen, validieren, dass die Food-Cost bei 28 % stimmt, und exportieren das Rezeptblatt.",
       "17:30 · Mitarbeiteressen AI – Sie bereiten das Personalmenü für die nächste Woche vor, unter Berücksichtigung von Zielkosten und Lagerbestand.",
@@ -1266,8 +1266,8 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "a": "Ja. Es gibt spezifische Kit de Tareas für jedes Konzept (Casual, Gourmet, Dark Kitchen, Hotel, Pizzeria, Burgerladen, Konditorei, Bar, Catering, Eisdiele, Schokoladenmanufaktur, kreatives Restaurant, Privatkoch) und alle lassen sich an den Stil Ihrer Küche anpassen."
       },
       {
-        "q": "Funktioniert es vom Handy aus für die Erfassungen des Teams?",
-        "a": "Ja. Die APPCC-Protokolle, Ausschuss, Temperaturen und Aufgaben-Checks werden vom Handy des Teams aus erfasst, ohne Installation. Am Ende des Tages wird ein PDF für den Küchenchef oder den Eigentümer exportiert."
+        "q": "Wie erfasst das Team die APPCC-Protokolle?",
+        "a": "Das Team trägt APPCC-Protokolle, Ausschuss und Temperaturen in die gedruckten Blätter des Pack APPCC ein (mit Spalten für Verantwortliche und Unterschrift) und hakt Aufgaben auf den gedruckten Checklisten des Kit de Tareas ab. Für die tägliche Erfassung vom Handy: Miselup (miselup.pro/en/appcc)."
       },
       {
         "q": "Ist es für das Team schwierig zu bedienen?",
@@ -1290,7 +1290,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
     "ctaSubtitle": "Starten Sie mit dem 2-minütigen Onboarding. Premium Pro für 25 € pro Monat, mit 85.000 Credits für die Nutzung aller Agenten.",
     "seo": {
       "title": "KI für Sous Chef: Mise en Place, Rezepturen und APPCC | AI Chef Pro",
-      "description": "KI-Suite für Sous Chefs in der Profiküche: Mise en Place, zentralisierte Rezepturen, Kalkulationen, APPCC vom Handy und Team-Schulung. Starten Sie noch heute.",
+      "description": "KI-Suite für Sous Chefs in der Profiküche: Mise en Place, zentralisierte Rezepturen, Kalkulationen, APPCC-Vorlagen und Team-Schulung. Starten Sie noch heute.",
       "keywords": "KI Sous Chef, Software Sous Chef, Mise en Place Küche KI, APPCC Sous Chef, Rezepturen Küche, Küchenbrigade Schulung, Sous Chef Spanien",
       "ogImage": "https://aichef.pro/og/use-cases/sous-chef.jpg"
     },
@@ -1384,7 +1384,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "afterTitle": "Mit AI Chef Pro",
       "afterItems": [
         "Täglich druckbare Mise en Place mit dem Kit de Tareas, strukturiert nach Station",
-        "APPCC vom Handy mit Protokollen, Alarmen und PDF-Export zum Abschluss",
+        "Pack APPCC mit Protokollen zum Ausdrucken; für Alarme und PDF-Export zum Abschluss vom Handy: Miselup (miselup.pro/en/appcc)",
         "Zentralisierte Rezepturen, während des Service vom Handy aus zugänglich",
         "Dokumentierte Abläufe – der Standard bleibt erhalten, auch wenn sich das Team ändert",
         "Reproduzierbare Schulung mit Skript aus dem Pro Prompts eBook und Handbüchern des Executive Chef Pro"
@@ -1611,7 +1611,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "afterTitle": "Mit AI Chef Pro",
       "afterItems": [
         "Menü mit validierter Marge in 30 Minuten abschließen mit Catering AI+ und Kit de Escandallos Pro",
-        "APPCC angepasst an reisende Produkte mit Protokollen vom Handy und Rückverfolgbarkeit pro Event",
+        "APPCC angepasst an reisende Produkte mit Protokollen des Pack APPCC und Rückverfolgbarkeit pro Event",
         "Produktion skaliert mit Calcula Pax, Abfälle kontrolliert mit Lebensmittelabfälle AI",
         "Kommerzielle Angebote mit GastroIMG Gen+ Fotos und professionellen technischen Datenblättern",
         "Zentralisiertes und reproduzierbares Briefing für Produktion, Transport, Aufbau und Service"
@@ -2302,7 +2302,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Professionelle Kalkulation pro Pizza mit validiertem Gewinn und Food-Cost-Prozentsatz",
         "Kontrollierte Lebensmittelabfälle mit Lebensmittelabfälle AI und spezifischen Vorlagen",
         "GastroIMG Gen+ + InstaFlow + MenuDish Local SEO ziehen lokale Kunden und Delivery an",
-        "APPCC vom Handy mit Registern, bereit für Inspektionen"
+        "Pack APPCC mit Registern, bereit für Inspektionen"
       ]
     },
     "galleryTitle": "So funktioniert eine authentische Pizzeria",
@@ -2530,7 +2530,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Professionelle Stückkalkulation mit integriertem Backstuben-Stundensatz",
         "Kontrollierter Ausschuss mit Lebensmittelabfälle AI und spezifischen Vorlagen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ gewinnen stabilen Traffic",
-        "APPCC vom Handy mit prüfungsbereiten Aufzeichnungen"
+        "Pack APPCC mit prüfungsbereiten Aufzeichnungen"
       ]
     },
     "galleryTitle": "So funktioniert eine handwerkliche Bäckerei",
@@ -2759,7 +2759,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Professionelle Kalkulation pro Praline mit aktualisierbarem Kakao und integrierten Stundenkosten",
         "Kontrollierte Abfälle mit Lebensmittelabfälle AI und spezifischen Vorlagen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ erfassen stabilen Traffic und Aufträge",
-        "APPCC vom Handy mit prüfungsbereiten Aufzeichnungen"
+        "Pack APPCC mit prüfungsbereiten Aufzeichnungen"
       ]
     },
     "galleryTitle": "So funktioniert ein Schokoladen-Atelier",
@@ -3211,7 +3211,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Bankette in einem Tag kalkuliert, mit professionellem Angebot",
         "Lebensmittelabfälle kontrolliert mit Lebensmittelabfälle AI bei Frühstück und Banketten",
         "Konsistentes Branding mit GastroIMG Gen+ + InstaFlow AI Pro",
-        "APPCC mobil für alle Outlets, mit Aufzeichnungen bereit für Inspektionen"
+        "Pack APPCC für alle Outlets, mit Aufzeichnungen bereit für Inspektionen"
       ]
     },
     "galleryTitle": "So funktioniert das F&B eines Hotels",
@@ -4399,7 +4399,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "HACCP und Rückverfolgbarkeit",
-        "description": "Pack APPCC mit 19 Vorlagen, mobilen Erfassungen, Warnmeldungen und druckfertigen A4-Blättern für die Inspektion."
+        "description": "Pack APPCC mit 19 Vorlagen und druckfertigen A4-Blättern für die Inspektion. Für mobile Erfassungen und Warnmeldungen: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Users",
@@ -4432,7 +4432,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "08:30 · Eröffnung – Checkliste des Kit de Tareas Restaurante Casual und Inventurkontrolle in 10 Minuten.",
       "10:00 · Casual Restaurants AI+ – Sie bitten den Agenten um Vorschläge für das Tagesgericht mit Produkten, die Sie auf Lager haben.",
       "10:30 · Kreativküche + Kit de Escandallos Pro – Sie kalkulieren das Tagesgericht mit Ihren Preisen und prüfen die Marge.",
-      "12:30 · Mittagsservice – Küche, Service und Lieferung mit Vorlagen koordiniert. Lebensmittelabfälle werden vom Handy aus mit HACCP erfasst.",
+      "12:30 · Mittagsservice – Küche, Service und Lieferung mit Vorlagen koordiniert. Lebensmittelabfälle werden in die Blätter des Pack HACCP eingetragen.",
       "15:30 · Kit Plan Financiero – Sie prüfen die KPIs des Vortags und stellen fest, dass der Food Cost am Montag auf 32 % gestiegen ist. Sie identifizieren die Ursache.",
       "17:00 · MenuDish Local SEO – Sie aktualisieren die Beschreibungen der 6 Top-Gerichte in Google Business und auf der Website.",
       "18:00 · Kit Inventario – Sie prüfen Lieferantenbestellungen mit Preisvergleich und Mindestbestandswarnungen.",
@@ -4580,7 +4580,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "afterTitle": "Mit AI Chef Pro",
       "afterItems": [
         "Kit de Tareas mit strukturierten Vorlagen nach Schicht und Station",
-        "HACCP vom Handy aus mit Erfassungen, Warnmeldungen und PDF-Export",
+        "Pack HACCP mit Erfassungsblättern zum Ausdrucken; für Warnmeldungen und PDF-Export vom Handy: Miselup (miselup.pro/en/appcc)",
         "Dienstpläne in Minuten mit dem Kit Gestión de Personal unter Berücksichtigung des Tarifvertrags",
         "Lokale SEO-Suite, die organische Buchungen ohne Agenturkosten generiert",
         "Food Cost pro Gericht detailliert berechnet mit professioneller Rezeptkalkulation"
@@ -4811,7 +4811,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Professionelle Kalkulation für jedes Getränk und Gericht mit echter Marge",
         "InstaFlow AI Pro mit Redaktionskalender und optimierten Captions",
         "Pinterest Pins Gen gewinnt stabilen organischen Traffic mit hoher Konversion",
-        "HACCP vom Handy mit inspektionsbereiten Aufzeichnungen"
+        "Pack HACCP mit inspektionsbereiten Aufzeichnungen"
       ]
     },
     "galleryTitle": "So funktioniert ein modernes Brunch-Café",
@@ -5724,7 +5724,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Kontrollierte Lebensmittelabfälle mit Lebensmittelabfälle AI und spezifischen Vorlagen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ generieren stabilen Traffic",
         "Gastro Calendar plant wichtige Saisons rechtzeitig",
-        "APPCC mobil mit prüfungsbereiten Aufzeichnungen"
+        "Pack APPCC mit prüfungsbereiten Aufzeichnungen"
       ]
     },
     "galleryTitle": "So funktioniert eine handwerkliche Konditorei",
@@ -6404,7 +6404,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "afterTitle": "Mit AI Chef Pro",
       "afterItems": [
         "Kit de Tareas Hotel mit spezifischen Vorlagen pro Outlet, alles in einem einzigen System koordiniert",
-        "APPCC im Dashboard konsolidiert: Registrierungen vom Handy, bereit für Inspektion und Zentrale",
+        "APPCC im Dashboard konsolidiert mit Registrierungen aus dem Pack APPCC, bereit für Inspektion und Zentrale; für die tägliche Erfassung vom Handy: Miselup (miselup.pro/en/appcc)",
         "Bankette mit Catering AI+ integriert, das die Produktion des regulären F&B-Betriebs respektiert",
         "Reporting an den Direktor und die Zentrale direkt als PDF aus dem Kit Plan Financiero",
         "Dienstpläne mit Kit Gestión de Personal: 24/7-Schichten unter Einhaltung des Tarifvertrags ohne Abweichungen"
@@ -6635,7 +6635,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Verluste kontrolliert mit Lebensmittelabfälle AI und spezifischen Eisdielen-Vorlagen",
         "GastroIMG Gen+ + InstaFlow AI Pro erzeugen stabilen und professionellen visuellen Inhalt",
         "Gastro Calendar plant Spitzen und Täler mit Eistorten, Halbgefrorenem und Löffeldesserts",
-        "APPCC vom Handy mit Protokollen, die für Inspektionen bereit sind"
+        "Pack APPCC mit Protokollen, die für Inspektionen bereit sind"
       ]
     },
     "galleryTitle": "Wie eine handwerkliche Eisdiele funktioniert",
@@ -6863,7 +6863,7 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
         "Kontrollierte Verluste mit Lebensmittelabfälle AI und spezifischen Schokoladenmanufaktur-Vorlagen",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ gewinnen stabilen Traffic und Aufträge",
         "Gastro Calendar plant Weihnachten und Valentinstag mit 8–12 Wochen Vorlauf",
-        "APPCC vom Handy mit prüfungsbereiten Aufzeichnungen"
+        "Pack APPCC mit prüfungsbereiten Aufzeichnungen"
       ]
     },
     "galleryTitle": "So funktioniert eine handwerkliche Schokoladenmanufaktur",

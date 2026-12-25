@@ -49,7 +49,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC e segurança alimentar",
-        "description": "Pack APPCC com 19 registos prontos para inspeção, registos desde o telemóvel e folhas prontas a imprimir em A4."
+        "description": "Pack APPCC com 19 registos prontos para inspeção, folhas prontas a imprimir em A4 e colunas para responsável e assinatura manuscrita. Para os registos diários a partir do telemóvel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Users",
@@ -281,7 +281,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC e rastreabilidade",
-        "description": "Pack APPCC com 19 registos, alertas de temperatura a partir do telemóvel e folhas prontas para inspeção."
+        "description": "Pack APPCC com 19 registos e folhas prontas para inspeção, com colunas para responsável e assinatura manuscrita. Para alertas de temperatura a partir do telemóvel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "BarChart3",
@@ -314,7 +314,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "08:30 · Abertura — imprime a checklist do turno a partir do Kit de Tareas e revê o inventário em 10 minutos.",
       "09:30 · Gerente Restaurante Pro — o agente resume-lhe as incidências do dia anterior e as ações pendentes.",
       "10:30 · Kit Inventario — valida pedidos a fornecedores com comparação de preços e alertas de stock mínimo.",
-      "12:30 · Serviço de meio-dia — a equipa regista mermas e temperaturas a partir do telemóvel com o Pack APPCC.",
+      "12:30 · Serviço de meio-dia — a equipa anota mermas e temperaturas nas folhas do Pack APPCC.",
       "15:30 · Quadrante da próxima semana — abre o Kit Gestión de Personal e fecha o quadrante em 20 minutos respeitando o acordo.",
       "17:00 · Refeição do Pessoal — gera o menu do staff da próxima semana com ingredientes que já tem na câmara.",
       "19:00 · Conversa difícil — usa o Coach Mental para preparar a conversa com um cozinheiro que chega atrasado repetidamente.",
@@ -457,7 +457,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "afterTitle": "Com AI Chef Pro",
       "afterItems": [
         "2 horas semanais a fechar quadrantes com modelo profissional respeitando o acordo",
-        "APPCC a partir do telemóvel com registos, temperaturas e alertas pronto para inspeção",
+        "Pack APPCC com registos e temperaturas pronto para inspeção; para alertas a partir do telemóvel: Miselup (miselup.pro/en/appcc)",
         "Reporting ao proprietário em PDF direto do Kit Plan Financiero, com dashboards claros",
         "Controlo sistemático de mermas com dados precisos e alertas de stock",
         "Refeição do pessoal gerada com IA respeitando custo objetivo e motivação da equipa"
@@ -986,7 +986,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC e rastreabilidade",
-        "description": "Pack APPCC com 19 registos: temperaturas, quebras, alergénios e rastreabilidade a partir do telemóvel da equipa."
+        "description": "Pack APPCC com 19 registos: temperaturas, quebras, alergénios e rastreabilidade em folhas prontas a imprimir em A4. Para os registos diários a partir do telemóvel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Beaker",
@@ -1009,7 +1009,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "08:00 · Abertura — imprime a mise en place do dia a partir do Kit de Tareas e valida encomendas a fornecedores com o Kit Inventario.",
       "09:00 · Culinária Criativa — desenvolve um prato fora da ementa para o fim de semana com produto que chegou a bom preço. Recebe receita + ficha técnica CSV.",
       "10:30 · Kit de Escandallos Pro — carrega o CSV, aplica os seus preços reais e valida que o food cost fecha nos 28 %.",
-      "12:30 · Serviço — a equipa regista quebras e temperaturas a partir do telemóvel com o Pack APPCC. Você está na cozinha, não no escritório.",
+      "12:30 · Serviço — a equipa anota quebras e temperaturas nas folhas do Pack APPCC. Você está na cozinha, não no escritório.",
       "15:30 · Briefing curto com a brigada para rever o prato do dia e ajustar a mise.",
       "17:00 · Pro Prompts eBook — pede ao agente para gerar o guião da formação de um novo cozinheiro que entra amanhã.",
       "19:30 · Serviço noturno — coordena os serviços com a equipa apoiado nas fichas técnicas centralizadas.",
@@ -1163,7 +1163,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "afterItems": [
         "Livro de receitas centralizado com ficha técnica, alergénios, técnica e storytelling",
         "Escandallo com IA que recalcula instantaneamente com qualquer alteração de preço",
-        "APPCC a partir do telemóvel com registos e alertas, pronto para inspeção",
+        "Pack APPCC com registos prontos para inspeção; para alertas a partir do telemóvel: Miselup (miselup.pro/en/appcc)",
         "Renove a ementa em 1-3 dias com Culinária Criativa + Kit de Escandallos Pro",
         "Manuais de formação replicáveis com o guião do Pro Prompts eBook"
       ]
@@ -1207,8 +1207,8 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       },
       {
         "icon": "ShieldCheck",
-        "title": "APPCC a partir do telemóvel",
-        "description": "Pack APPCC com registos, alertas de temperatura e exportação para PDF. A equipa regista a partir do telemóvel sem papelada."
+        "title": "Pack APPCC descarregável",
+        "description": "Pack APPCC com registos e folhas prontas a imprimir em A4, com colunas para responsável e assinatura manuscrita. Para os registos diários e os alertas de temperatura a partir do telemóvel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Calculator",
@@ -1240,7 +1240,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
     "workflow": [
       "07:30 · Abertura — abre o Kit de Tareas e revê o mise en place do dia. Assina o inventário crítico com o Kit Inventario.",
       "08:30 · Briefing breve com a brigada — repassa os passes do dia com fichas técnicas centralizadas em mãos.",
-      "12:00 · Serviço de meio-dia — supervisiona partidas, a equipa regista mermas e temperaturas a partir do telemóvel com o Pack APPCC.",
+      "12:00 · Serviço de meio-dia — supervisiona partidas, a equipa anota mermas e temperaturas nas folhas do Pack APPCC.",
       "15:30 · Culinária Criativa — o chefe de cozinha pede-lhe um prato fora da carta para o sábado. Gera prato + escandallo CSV em 20 minutos.",
       "16:00 · Kit de Escandallos Pro — carrega o CSV com os seus preços reais, valida que o food cost bate aos 28 % e exporta a ficha técnica.",
       "17:30 · Refeição do Pessoal — prepara o menu do staff da próxima semana respeitando o custo objetivo e o stock da câmara.",
@@ -1266,8 +1266,8 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "a": "Sim. Existem Kits de Tareas específicos por conceito (casual, gastronómico, dark kitchen, hotel, pizzaria, hamburgueria, pastelaria, bar, catering, gelataria, chocolataria, restaurante criativo, chef privado) e todos podem ser personalizados ao estilo da sua cozinha."
       },
       {
-        "q": "Funciona a partir do telemóvel para registos da equipa?",
-        "a": "Sim. Os registos APPCC, mermas, temperaturas e check de tarefas são feitos a partir do telemóvel do staff sem instalar nada. No final do dia exporta-se para PDF para o chefe de cozinha ou o proprietário."
+        "q": "Como é que a equipa faz os registos APPCC?",
+        "a": "A equipa preenche os registos APPCC e anota as mermas e as temperaturas nas folhas impressas do Pack APPCC, com colunas para responsável e assinatura manuscrita, e marca as tarefas nas checklists impressas do Kit de Tareas. Para os registos diários a partir do telemóvel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "q": "É complicado de usar para a equipa?",
@@ -1290,7 +1290,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
     "ctaSubtitle": "Comece com o onboarding de 2 minutos. Premium Pro por 25 € por mês, com 85.000 créditos para usar todos os agentes.",
     "seo": {
       "title": "IA para Sous Chef: Mise en Place, Fichas Técnicas e APPCC | AI Chef Pro",
-      "description": "Suite de IA para sous chef em cozinha profissional: mise en place, fichas técnicas centralizadas, escandallos, APPCC a partir do telemóvel e formação da equipa. Comece hoje.",
+      "description": "Suite de IA para sous chef em cozinha profissional: mise en place, fichas técnicas centralizadas, escandallos, modelos APPCC e formação da equipa. Comece hoje.",
       "keywords": "IA sous chef, software sous chef, mise en place cozinha IA, APPCC sous chef, fichas técnicas cozinha, formação brigada cozinha, sous chef Espanha",
       "ogImage": "https://aichef.pro/og/use-cases/sous-chef.jpg"
     },
@@ -1384,7 +1384,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "afterTitle": "Com AI Chef Pro",
       "afterItems": [
         "Mise en place imprimível todos os dias com o Kit de Tareas estruturado por partida",
-        "APPCC a partir do telemóvel com registos, alertas e exportação para PDF no encerramento",
+        "Pack APPCC com registos para imprimir; para alertas e exportação para PDF no encerramento a partir do telemóvel: Miselup (miselup.pro/en/appcc)",
         "Fichas técnicas centralizadas acessíveis a partir do telemóvel durante o serviço",
         "Procedimentos documentados — o padrão mantém-se mesmo que a equipa mude",
         "Formação replicável com guião do Pro Prompts eBook e manuais do Chef Executivo Pro"
@@ -1611,7 +1611,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "afterTitle": "Com AI Chef Pro",
       "afterItems": [
         "Fechar menu com margem validada em 30 minutos com Catering AI+ e Kit de Escandallos Pro",
-        "APPCC adaptado a produto que viaja com registos a partir do telemóvel e rastreabilidade por evento",
+        "APPCC adaptado a produto que viaja com registos do Pack APPCC e rastreabilidade por evento",
         "Produção escalada com Calcula Pax, mermas controladas com Mermas Genéricas",
         "Propostas comerciais com fotos GastroIMG Gen+ e fichas técnicas profissionais",
         "Briefing centralizado e replicável para produção, transporte, montagem e serviço"
@@ -2302,7 +2302,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Escandallo profissional por pizza com margem validada e food cost %",
         "Mermas controladas com Mermas Genéricas e modelos específicos",
         "GastroIMG Gen+ + InstaFlow + MenuDish Local SEO captam clientes locais e delivery",
-        "APPCC a partir do telemóvel com registos prontos para inspeção"
+        "Pack APPCC descarregável com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona uma Pizzaria Autêntica",
@@ -2530,7 +2530,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Ficha de custo profissional por peça com custo hora de oficina integrado",
         "Quebras controladas com Mermas Genéricas e modelos específicos",
         "Gerador de Pins Pinterest + InstaFlow + GastroIMG Gen+ captam tráfego estável",
-        "APPCC a partir do telemóvel com registos prontos para inspeção"
+        "Pack APPCC descarregável com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona uma Padaria Artesanal",
@@ -2759,7 +2759,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Escandallo profissional por bombom com cacau atualizável e custo hora integrado",
         "Mermas controladas com Mermas Genéricas e modelos específicos",
         "Gerador de Pins Pinterest + InstaFlow + GastroIMG Gen+ captam tráfego estável e pedidos",
-        "APPCC desde o telemóvel com registos prontos para inspeção"
+        "Pack APPCC descarregável com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona um Atelier de Chocolataria",
@@ -3211,7 +3211,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Banquetes escandallados em um dia com proposta profissional",
         "Mermas controladas com Mermas Genéricas no breakfast e banquetes",
         "Branding coerente com GastroIMG Gen+ + InstaFlow AI Pro",
-        "APPCC a partir do telemóvel multi-outlet com registos prontos para inspeção"
+        "Pack APPCC descarregável multi-outlet com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona o F&B de um Hotel",
@@ -4399,7 +4399,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       {
         "icon": "ShieldCheck",
         "title": "APPCC e rastreabilidade",
-        "description": "Pack APPCC com 19 registos, registos a partir do telemóvel, alertas e folhas prontas a imprimir em A4 para a inspeção."
+        "description": "Pack APPCC com 19 registos e folhas prontas a imprimir em A4 para a inspeção. Para os registos diários e os alertas a partir do telemóvel: Miselup (miselup.pro/en/appcc)."
       },
       {
         "icon": "Users",
@@ -4432,7 +4432,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "08:30 · Abertura — checklist do Kit de Tareas Restaurante Casual e controlo de inventário em 10 minutos.",
       "10:00 · Restaurantes Casuais AI+ — pede ao agente sugestões de prato do dia com produto que tem na câmara.",
       "10:30 · Culinária Criativa + Kit de Escandallos Pro — faz o escandallo do prato do dia com os seus preços e valida a margem.",
-      "12:30 · Serviço de meio-dia — cozinha, sala e delivery coordenados com modelos. Mermas registadas a partir do telemóvel com APPCC.",
+      "12:30 · Serviço de meio-dia — cozinha, sala e delivery coordenados com modelos. Mermas anotadas nas folhas do Pack APPCC.",
       "15:30 · Kit Plan Financiero — revê KPIs do dia anterior e deteta que o food cost de segunda subiu para 32 %, identifica a causa.",
       "17:00 · MenuDish Local SEO — atualiza as descrições dos 6 pratos top no Google Business e no site.",
       "18:00 · Kit Inventario — valida pedidos a fornecedores com comparação de preços e alertas de stock mínimo.",
@@ -4580,7 +4580,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "afterTitle": "Com AI Chef Pro",
       "afterItems": [
         "Kit de Tareas com modelos estruturados por turno e partida",
-        "APPCC a partir do telemóvel com registos, alertas e exportação para PDF",
+        "Pack APPCC com registos para imprimir; para alertas e exportação para PDF a partir do telemóvel: Miselup (miselup.pro/en/appcc)",
         "Quadrantes em minutos com o Kit Gestión de Personal respeitando convenção",
         "Suite de SEO local a captar reservas orgânicas sem gasto em agências",
         "Food cost por prato calculado ao detalhe com escandallo profissional"
@@ -4811,7 +4811,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Escandallo profissional em cada bebida e prato com margem real",
         "InstaFlow AI Pro com calendário editorial e captions otimizadas",
         "Gerador de Pins Pinterest a captar tráfego orgânico estável e de alta conversão",
-        "APPCC a partir do telemóvel com registos prontos para inspeção"
+        "Pack APPCC descarregável com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona uma Cafetaria de Brunch Moderna",
@@ -5724,7 +5724,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Quebras controladas com Mermas Genéricas e modelos específicos",
         "Gerador de Pins Pinterest + InstaFlow + GastroIMG Gen+ captam tráfego estável",
         "Gastro Calendar planeia épocas-chave com antecedência",
-        "APPCC desde o telemóvel com registos prontos para inspeção"
+        "Pack APPCC descarregável com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona uma Pastelaria Artesanal",
@@ -6404,7 +6404,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
       "afterTitle": "Com AI Chef Pro",
       "afterItems": [
         "Kit de Tareas Hotel com modelos específicos por outlet, tudo coordenado num único sistema",
-        "APPCC consolidado em dashboard: registos desde o telemóvel, pronto para inspeção e para corporate",
+        "APPCC consolidado em dashboard com registos do Pack APPCC, pronto para inspeção e para corporate; para os registos diários a partir do telemóvel: Miselup (miselup.pro/en/appcc)",
         "Banquetes integrados com Catering AI+ que respeita produção do F&B regular",
         "Reporting ao diretor e corporate em PDF direto desde o Kit Plan Financiero",
         "Quadrantes com Kit Gestión de Personal: turnos 24/7 respeitando o acordo coletivo sem desalinhamentos"
@@ -6635,7 +6635,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Quebras controladas com Mermas Genéricas e modelos específicos de gelataria",
         "GastroIMG Gen+ + InstaFlow AI Pro geram conteúdo visual estável e profissional",
         "Gastro Calendar planeia picos e períodos de baixa com tartes geladas, semifrios e sobremesas de colher",
-        "APPCC desde o telemóvel com registos prontos para inspeção"
+        "Pack APPCC descarregável com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona uma Gelataria Artesanal",
@@ -6863,7 +6863,7 @@ export const USE_CASES_CONTENT_PT: Record<string, UseCaseContent> = {
         "Quebras controladas com Mermas Genéricas e modelos específicos de chocolataria",
         "Gerador de Pins Pinterest + InstaFlow + GastroIMG Gen+ captam tráfego estável e pedidos",
         "Gastro Calendar planeia o Natal e o Dia dos Namorados com 8-12 semanas de antecedência",
-        "APPCC a partir do telemóvel com registos prontos para inspeção"
+        "Pack APPCC descarregável com registos prontos para inspeção"
       ]
     },
     "galleryTitle": "Como Funciona uma Chocolataria Artesanal",
