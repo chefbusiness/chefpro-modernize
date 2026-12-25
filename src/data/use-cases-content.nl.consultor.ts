@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Gidsen voor Gastronomische Adviseurs',
     productIds: ['kit-plan-financiero', 'guia-restaurante-gastronomico', 'pack-appcc', 'kit-escandallos', 'kit-gestion-personal', 'pro-prompts-ebook'],
-    testimonialQuote: 'Vroeger besteedde ik 60 % van elk project aan het voorbereiden van Excel en sjablonen vanaf nul. Met AI Chef Pro breng ik dat terug tot 15 % en wijd ik de rest aan data-interpretatie en klantontmoetingen. Ik ben van 3 naar 6 projecten per kwartaal gegaan zonder iemand aan te nemen.',
-    testimonialAuthor: 'Alejandro Sastre',
-    testimonialRole: 'Onafhankelijk gastronomisch adviseur, Madrid',
     faqTitle: 'Veelgestelde Vragen van Gastronomische Adviseurs',
     faqs: [
       { q: 'Wat kost een horeca adviseur of restaurant consultant in Nederland en België?', a: 'In Nederland fakturen een zelfstandige horeca adviseur of restaurant consultant typisch tussen 95–200 €/uur of 700–1.500 €/dag. Projectopdrachten (opening, repositionering, due diligence) variëren tussen 4.500 € en 30.000 € afhankelijk van scope. Maandelijkse retainers voor horeca-ketens en hotelgroepen lopen van 1.800 € tot 5.500 €/maand. In België (Vlaanderen) zijn tarieven 10-15 % lager. Referentiebureaus: Horeca Adviesbureau (NL, KHN partner), Horeca-advies.nl, Kanters Horeca Advies, Horeca Optima (BE). AI Chef Pro reduceert de administratieve tijd met 50-70 % en verdubbelt het aantal jaarlijkse opdrachten.' },
@@ -158,9 +155,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Kits voor Chef-Consultants',
     productIds: ['kit-escandallos', 'guia-restaurante-gastronomico', 'kit-tareas-restaurante-creativo', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-    testimonialQuote: 'Vroeger besteedde ik 4 uur aan het uitrekenen van de kostprijs van elke klantkaart. Nu levert Creatieve Keuken CSV met referentieprijzen en sluit de Kostprijs Pro Kit dat af in 30 minuten met de werkelijke klantprijzen. Ik heb het aantal projecten per jaar verdrievoudigd.',
-    testimonialAuthor: 'David Hernández',
-    testimonialRole: 'Chef Consultant, ex-2 Michelinsterren',
     faqTitle: 'Veelgestelde Vragen van Chef-Consultants',
     faqs: [
       { q: 'Wat kost een chef consultant of culinair adviseur per dag in Nederland?', a: 'In Nederland fakturen een zelfstandige chef consultant of culinair adviseur tussen 110–250 €/uur of 800–2.000 €/dag, afhankelijk van ervaring en reputatie. Projecten zoals menuontwikkeling + technische fiches + brigade-training kosten typisch 5.000–25.000 €. Maandelijkse retainers voor hotels of restaurantgroepen lopen van 2.500 € tot 7.000 €/maand. Chef consultants met Michelin-sterren of werkervaring in topfomules (Sergio Herman, Ron Blaauw, Jonnie Boer) commanderen tarieven aan de bovenkant. AI Chef Pro stelt een chef consultant in staat om jaarlijks 3-4 keer meer opdrachten af te leveren zonder personeel aan te nemen.' },
@@ -271,9 +265,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Kits voor IJssalon Adviseurs',
     productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger balanceerde ik mengsels met handmatige Excel en deed ik 2 dagen over het afsluiten van een seizoenskaart van de klant. Nu levert Creatieve Keuken Pro 12 kloppende smaken in 20 minuten en sluit ik de kostprijsberekening af in 1 uur. Ik ben van 5 ijssalons per jaar adviseren naar 12 gegaan.',
-    testimonialAuthor: 'Sara Buendía',
-    testimonialRole: 'Maître-ijsbereider consultant, Italiaanse school',
     faqTitle: 'Veelgestelde Vragen van IJssalon Adviseurs',
     faqs: [
       { q: 'Wat kost het om een ijssalon te starten in Nederland of België?', a: 'Eén geloofwaardig bedrag bestaat niet, en een dichtgetimmerde bandbreedte is de snelste manier om een klant op het verkeerde been te zetten. Drie variabelen wegen zwaarder dan het totaal zelf. Ten eerste: produceert u in de zaak of in een aparte werkplaats? Dat verandert oppervlakte, vergunning en logistiek. Ten tweede het niveau van de koudelijn: ijsbereider, pasteurisator en schokkoeler bestaan nieuw, gereviseerd tweedehands of in operational lease, en tussen die drie routes zit een orde van grootte verschil zonder dat de productkwaliteit verandert. Ten derde de seizoensgevoeligheid van de locatie, die bepaalt hoeveel werkkapitaal u nodig hebt om het winterdal door te komen; precies de post die in geen enkele online bandbreedte staat. Het werk van de adviseur is geen bandbreedte geven, maar het pessimistische, het realistische en het optimistische scenario bouwen met de cijfers van de klant. Kit financieel plan voor restaurants (39 €) doet exact dat, met cash flow, resultatenrekening, scenario\'s en ratio\'s; en zodra de ijssalon open is legt Tareas: Heladería (12 €) de routine van werkplaats, ijsbereider en vitrine vast.' },
@@ -384,9 +375,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Kits voor Chocolatier Adviseurs',
     productIds: ['kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger besteedde ik twee weken aan elke nieuwe chocolate shop: tempereercurves, technische fiches, kostprijsberekeningen met cacaoprijzen die elke maand veranderen. Nu levert Creatieve Keuken Pro 15 campagnebonbons met recept en procedure in 30 minuten, en de kostprijsberekening wordt in een ander uur bijgewerkt. Drievoudige capaciteit als consultant.',
-    testimonialAuthor: 'Núria Ribé',
-    testimonialRole: 'Chocolatier consultant, ex-MOF Chocolaterie',
     faqTitle: 'Veelgestelde Vragen van Chocolatier Adviseurs',
     faqs: [
       { q: 'Hoe word je chocolatier en welke opleiding heb je nodig?', a: 'Om chocolatier te worden in Nederland of Vlaanderen: (1) BBL-opleiding Banketbakker met specialisatie chocolade (3 jaar, niveau 2-4 MBO), of (2) gespecialiseerde cursussen via Bakery Institute (NL) of Syntra (BE, Vlaanderen), of (3) interne stage bij gevestigde chocolatiers (3-7 jaar). Internationale certificaties verkrijgbaar via Callebaut Chocolate Academy (Wieze, BE — wereldwijd referentiecentrum) of The Chocolate Life. Voor zelfstandig ondernemer chocolatier: ZZP-registratie KvK, BTW-aansluiting, VBO-licentie als nodig. De titel "Meester-chocolatier" wordt erkend na 8-10 jaar praktijkervaring en herkenning door beroepsverenigingen.' },
@@ -497,9 +485,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Kits voor Banketbakker Adviseurs',
     productIds: ['kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger adviseerde ik 4 restaurants per jaar over hun dessertkaart omdat elk project 3 weken kostprijsberekening en technische fiches kostte. Met AI Chef Pro adviseer ik er 10 per jaar met dezelfde technische diepgang en een betere presentatie aan de klant.',
-    testimonialAuthor: 'Lorena Castaño',
-    testimonialRole: 'Banketbakker consultant, haute cuisine',
     faqTitle: 'Veelgestelde Vragen van Banketbakker Adviseurs',
     faqs: [
       { q: 'Wat verdient een banketbakker en heb je een diploma nodig voor een banketbakkerij?', a: 'Een banketbakker in loondienst in Nederland verdient tussen 2.100–3.500 €/maand brutto bij standaard banketbakkerijen en 3.500–5.500 €/maand bij topbanketbakkerijen of hotels. Een zelfstandige banketbakker met eigen banketbakkerij genereert 35.000–150.000 €/jaar nettowinst. Voor een eigen banketbakkerij: (1) MBO BBL Banketbakker (niveau 2-4, 3 jaar) is gewenst maar niet wettelijk verplicht in NL, (2) KvK-registratie en BTW-nummer, (3) HACCP-systeem en NVWA-melding, (4) hygiënekeuring lokaal. De NBOV (Nederlandse Brood- en Banketbakkers Ondernemersvereniging) is de autoriteit van de sector en biedt training, kwaliteitslabels en consulting.' },
@@ -610,9 +595,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Kits voor Pizza Chef Adviseurs',
     productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger adviseerde ik 3 pizzeria’s per jaar omdat elk project 2 weken kostprijsberekening, fermentatiehandboek en teamtraining vereiste. Met AI Chef Pro heb ik dit jaar 9 pizzeria’s geadviseerd zonder aan technische diepgang in te boeten. Mijn klant ontvangt dezelfde kwaliteit als eerder in de helft van de tijd.',
-    testimonialAuthor: 'Giuseppe Riva',
-    testimonialRole: 'Maître pizzaiolo consultant, Napolitaanse school',
     faqTitle: 'Veelgestelde Vragen van Pizza Chef Adviseurs',
     faqs: [
       { q: 'Wat kost het om een pizzeria te starten in Nederland?', a: 'De bandbreedtes die online rondgaan zijn geen basis voor een beslissing. Wat de investering werkelijk beweegt is de oven, want hout, gas en elektrisch veranderen prijs, verbouwing, afzuiging en zelfs de vergunningen; de staat van het pand, waar afzuiging en de elektra- of gasaansluiting de post zijn die ontspoort als er eerder geen horeca zat; en het bedieningsmodel, want zaalbediening, afhaal en bezorging vragen noch dezelfde vierkante meters noch dezelfde koeling. Gaat het project voor AVPN-certificering (Associazione Verace Pizza Napoletana), dan is de houtgestookte oven geen keuze meer maar een eis. Bouw, voordat u het geld van de klant vastlegt, het pessimistische, het realistische en het optimistische scenario met zijn eigen cijfers in plaats van met een landelijk gemiddelde: Kit financieel plan voor restaurants (39 €) levert cash flow, resultatenrekening, scenario\'s en ratio\'s klaar voor de bank, en Tareas: Pizzería (12 €) dekt vanaf de opening de dagelijkse gang van zaken, van mise en place tot bediening en bezorging.' },
@@ -723,9 +705,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Kits voor Barista Adviseurs',
     productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger besteedde ik weken aan extractiekalibratie voor elke nieuwe klant en raakten mijn technische fiches verloren in losse vellen. Met AI Chef Pro lever ik een afgedrukt barhandboek, een kloppende kostprijsberekening en training klaar voor het team van de klant. Ik heb de specialty coffee shop-projecten per jaar verdubbeld.',
-    testimonialAuthor: 'Daniela Hyldgaard',
-    testimonialRole: 'Barista consultant, Q-Grader gecertificeerd',
     faqTitle: 'Veelgestelde Vragen van Barista Adviseurs',
     faqs: [
       { q: 'Hoeveel verdient een barista en wat is SCA-certificering?', a: 'Een barista in loondienst in Nederland verdient tussen 1.500–2.500 €/maand brutto bij standaard koffiezaken en 2.200–3.500 €/maand bij specialty coffee shops. Head Barista of Specialty Coffee Master in premium locaties verdient 3.000–5.000 €/maand. Een zelfstandige barista consultant fakturen 70–200 €/uur of 500–1.500 €/dag. SCA-certificering (Specialty Coffee Association — wereldwijd referentiecertificaat) bestaat uit Coffee Skills Program met niveaus Foundation, Intermediate en Professional (350–800 € per niveau). Avanceerde certificaten Q-Grader (sensorische analyse) en Authorized SCA Trainer kosten 1.500–3.000 €. NL-referenties: First Coffee Academy, Stooker Specialty Coffee, OR Coffee Academy (BE).' },
@@ -836,9 +815,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Gidsen voor Sommelier Adviseurs',
     productIds: ['kit-tareas-restaurante-creativo', 'guia-restaurante-gastronomico', 'kit-escandallos', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger adviseerde ik 4 restaurants per jaar over hun wijnprogramma omdat elke audit 3 weken kostte. Met AI Chef Pro adviseer ik er 10 per jaar met dezelfde technische diepgang. Mijn klant ontvangt een nieuwe kaart, zaaltraining en HACCP van de kelder in hetzelfde project.',
-    testimonialAuthor: 'Carmen Vilaplana',
-    testimonialRole: 'Sommelier consultant, Master of Wine kandidaat',
     faqTitle: 'Veelgestelde Vragen van Sommelier Adviseurs',
     faqs: [
       { q: 'Wat is het verschil tussen sommelier, vinoloog en wijnadviseur in Nederland?', a: 'In Nederland en België bestaan drie verwante professionele titels met verschillende focus: (1) Sommelier — wijnprofessional in restaurantbediening (kaartontwerp, aanbevelingen, harmonisatie, kelderbeheer) — opleiding via WSET Diploma of Court of Master Sommeliers; (2) Vinoloog — academische wijnspecialist met focus op wijngaard, vinificatie en wetenschappelijke analyse — opleiding 2-4 jaar via Wageningen Universiteit of vergelijkbaar; (3) Wijnadviseur — commerciële wijnspecialist met focus op retail/horeca-advies, meestal certificering via QualiVino of WSET Level 2-3. Voor restaurant-advies is sommelier de standaard; voor productie en analyse vinoloog/oenoloog. AI Chef Pro werkt voor de drie profielen.' },
@@ -949,9 +925,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Kits voor Bartender Adviseurs',
     productIds: ['kit-tareas-bar', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger adviseerde ik 5 bars per jaar omdat elk project 3 weken technische fiches, beverage cost en bartraining kostte. Met AI Chef Pro adviseer ik er 12 per jaar met dezelfde technische diepgang. Luxe hotelprojecten zijn nu twee keer zo rendabel omdat het team cocktails levert met de consistentie die de klant eist.',
-    testimonialAuthor: 'Andrés Pomerol',
-    testimonialRole: 'Bartender consultant, World’s 50 Best Bars-prijs',
     faqTitle: 'Veelgestelde Vragen van Bartender Adviseurs',
     faqs: [
       { q: 'Wat doet een cocktail consultant en hoe maak je een goede cocktailkaart?', a: 'Een cocktail consultant ontwerpt cocktailkaarten afgestemd op het concept en ticketniveau van de bar, bouwt beverage cost-modellen per drink, ontwikkelt het bar-programma (signature drinks, batch prep, mise-en-place protocollen, glaswerk-specificaties), traint de bartender-team (techniek, snelheid van service, gastvrijheid) en begeleidt opening of repositionering. Een goede cocktailkaart balanceert vier variabelen: (1) beverage cost per cocktail 18-25 % van PVP, (2) mix klassiekers (40 %) + signature drinks (40 %) + low-ABV/zonder alcohol (20 %), (3) bereidingstijd max 3-4 min per cocktail, (4) hergebruik van mise-en-place. NL-referenties: De Cocktail Consultant, Cocktail Creators, Bols Cocktail Academy.' },
@@ -1062,9 +1035,6 @@ export const USE_CASES_CONTENT_NL_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Sjablonen en Gidsen voor Bakker Adviseurs',
     productIds: ['guia-panaderia-obrador', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Vroeger adviseerde ik 3 bakkerijen per jaar omdat elk project 4 weken kostte: catalogus, kostprijsberekening, werkplaatshandboeken, HACCP en training. Met AI Chef Pro adviseer ik er 8 per jaar met dezelfde technische diepgang. Bakery café-projecten voor hotels zijn nu dubbel zo rendabel.',
-    testimonialAuthor: 'Ramón Pueyo',
-    testimonialRole: 'Bakker consultant, ex-Beste Bakker van Spanje',
     faqTitle: 'Veelgestelde Vragen van Bakker Adviseurs',
     faqs: [
       { q: 'Hoeveel kost het om een bakkerij te starten of over te nemen in Nederland?', a: 'Geen enkele referentiebandbreedte overleeft het contact met een echt project, omdat de drie variabelen die het totaal bepalen sterker bewegen dan het totaal zelf. De eerste is de oven: dekoven, rekkenoven of heteluchtoven veranderen prijs, verbruik, capaciteit en verbouwing, en een gereviseerd tweedehands toestel kost een fractie van een nieuw. De tweede is de staat van het pand, waar de elektra- of gasaansluiting en de afzuiging de post zijn die ontspoort als er eerder geen bakkerij zat. De derde is het model: voor derden produceren is niet hetzelfde bedrijf als over de eigen toonbank verkopen, wat winkelruimte, vitrine, vergunning en personeel toevoegt. Wat een project beslist is het scenariomodel op uw vierkante meters, uw oven en uw werkelijke productie. Guía Panadería con Obrador (65 €) heeft dat klaar: capaciteit van de werkplaats, openingskosten per bewerkbare post, vergunningen en registratie stap voor stap en een financieel plan over drie jaar. Een bestaande bakkerij overnemen blijft de andere route, en de NBOV begeleidt die overnames omdat veel ambachtelijke bakkers met pensioen gaan. Formeel: NVWA, HACCP, lokale vergunning en KvK.' },

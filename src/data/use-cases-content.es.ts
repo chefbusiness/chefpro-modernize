@@ -45,9 +45,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Propietarios',
       productIds: ['kit-plan-financiero', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-      testimonialQuote: 'Antes pasaba 6 horas a la semana solo cuadrando números entre Excel y servilletas. Con AI Chef Pro lo cierro en una hora con dashboards profesionales. He recuperado el control financiero de mis dos locales y el margen subió 3 puntos en el primer trimestre.',
-      testimonialAuthor: 'Carlos Méndez',
-      testimonialRole: 'Propietario, grupo de bistrós mediterráneos (2 locales)',
       faqTitle: 'Preguntas Frecuentes de Propietarios',
       faqs: [
         { q: '¿Qué tamaño de restaurante encaja con AI Chef Pro?', a: 'Desde un único local familiar hasta grupos con más de 10 restaurantes. Las plantillas escalan al volumen y los planes se ajustan al uso real. Hay clientes con 1 local y otros con 25 unidades activas.' },
@@ -156,9 +153,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Gerentes',
       productIds: ['kit-gestion-personal', 'kit-inventario', 'pack-appcc', 'kit-tareas', 'kit-escandallos', 'kit-plan-financiero'],
-      testimonialQuote: 'Antes pasaba 8 horas a la semana solo cuadrando turnos y pedidos a proveedores. Ahora lo cierro en 2 horas con el Kit Gestión de Personal y el Kit Inventario. AI Chef Pro me ha devuelto tiempo para estar en sala con el equipo, que es donde un gerente debe estar.',
-      testimonialAuthor: 'Marta Ruiz',
-      testimonialRole: 'Gerente, restaurante casual de 80 plazas',
       faqTitle: 'Preguntas Frecuentes de Gerentes',
       faqs: [
         { q: '¿Funciona si gestiono 1 local o si llevo varios?', a: 'En ambos casos. Las plantillas escalan al volumen y puedes consolidar el reporting de varios locales en un único dashboard. Hay clientes con 1 local y otros con más de 10 unidades activas.' },
@@ -266,9 +260,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Grupos de Restauración',
       productIds: ['kit-plan-financiero', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'kit-tareas'],
-      testimonialQuote: 'Gestionamos 7 locales y antes cada uno trabajaba diferente: distintos Excel, distintos manuales, distintos APPCC. Con AI Chef Pro tenemos el mismo estándar en todos y reporting consolidado en una sola vista. Detectar el local con problemas pasó de tardar 2 semanas a tardar 1 día.',
-      testimonialAuthor: 'Javier Ortega',
-      testimonialRole: 'Director de Operaciones, grupo de restauración con 7 locales',
       faqTitle: 'Preguntas Frecuentes de Directores de Operaciones',
       faqs: [
         { q: '¿Cuántos locales soporta AI Chef Pro?', a: 'Sin límite real. Hay clientes con 1 local y otros con más de 25 unidades activas. Los planes empresa escalan por usos y desbloquean dashboards consolidados, onboarding personalizado y soporte prioritario.' },
@@ -375,9 +366,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Chefs Ejecutivos',
       productIds: ['manual-chef-ejecutivo', 'kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-plan-financiero', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Antes me llevaba entre 15 y 20 días cerrar una carta nueva entre lluvia de ideas, pruebas, escandallos, fichas técnicas y comunicación interna. Con AI Chef Pro lo hago en 2 o 3 días según el tamaño de la carta y si es reingeniería completa o parcial. La diferencia no es solo de tiempo: el equipo recibe documentación profesional y replicable, no apuntes manuscritos.',
-      testimonialAuthor: 'Diego Saavedra',
-      testimonialRole: 'Chef Ejecutivo, grupo de 5 restaurantes mediterráneos',
       faqTitle: 'Preguntas Frecuentes de Chefs Ejecutivos',
       faqs: [
         { q: '¿Los agentes de IA de AI Chef Pro entienden cocina profesional o son chatbots generalistas?', a: 'Son agentes especializados. Cocina Creativa, Food Pairing AI, Fermentus Con AI+ y Chef Ejecutivo Pro están entrenados con conocimiento gastronómico profesional: técnicas, escandallo real, rentabilidad, gramajes y cortes. No son ChatGPT genérico: son herramientas diseñadas para alguien que ya sabe cocinar.' },
@@ -489,9 +477,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Jefes de Cocina',
       productIds: ['manual-chef-ejecutivo', 'kit-escandallos', 'pack-appcc', 'kit-tareas', 'pro-prompts-ebook', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'El Kit de Escandallos y el Pack APPCC me han quitado 5 horas de papeleo a la semana. Pero lo que más uso es Cocina Creativa para platos fuera de carta del fin de semana: en una mañana cierro receta, escandallo y ficha técnica. Antes era una semana entera.',
-      testimonialAuthor: 'Lucía Romero',
-      testimonialRole: 'Jefa de Cocina, restaurante mediterráneo de 70 plazas',
       faqTitle: 'Preguntas Frecuentes de Jefes de Cocina',
       faqs: [
         { q: '¿Tengo que ser experto en Excel?', a: 'No. Las plantillas del Kit de Escandallos Pro y del Pack APPCC tienen fórmulas precargadas, solo introduces datos. Hay vídeo tutorial de 5 minutos para arrancar.' },
@@ -600,9 +585,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Sous Chefs',
       productIds: ['manual-chef-ejecutivo', 'kit-tareas', 'kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Ser sous chef es estar en mil sitios a la vez. Las listas de mise en place del Kit de Tareas y los registros APPCC desde móvil me han organizado el caos. Cuando el jefe de cocina no está, todo sigue funcionando porque los procedimientos están documentados.',
-      testimonialAuthor: 'Nicolás Vega',
-      testimonialRole: 'Sous Chef, restaurante de 100 plazas',
       faqTitle: 'Preguntas Frecuentes de Sous Chefs',
       faqs: [
         { q: '¿Las plantillas se adaptan al estilo de mi cocina?', a: 'Sí. Hay Kits de Tareas específicos por concepto (casual, gastronómico, dark kitchen, hotel, pizzería, hamburguesería, pastelería, bar, catering, heladería, chocolatería, restaurante creativo, chef privado) y todos se pueden personalizar al estilo de tu cocina.' },
@@ -710,9 +692,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Chefs de Catering',
       productIds: ['manual-chef-ejecutivo', 'kit-tareas-catering', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-inventario'],
-      testimonialQuote: 'Los escandallos por evento me ahorran horas. Cierro un menú de 200 invitados con margen validado en 30 minutos. Antes era media tarde con calculadora y servilletas. Y lo de tener APPCC adaptado a evento fuera de local nos ha quitado un dolor de cabeza enorme con clientes corporativos.',
-      testimonialAuthor: 'Andrea Costa',
-      testimonialRole: 'Chef de Catering, especialista en eventos corporativos y bodas',
       faqTitle: 'Preguntas Frecuentes de Chefs de Catering',
       faqs: [
         { q: '¿Sirve para cualquier tamaño de catering?', a: 'Sí. Desde caterings boutique de 50 invitados al mes hasta empresas con más de 1000 servicios al mes y eventos de 2000 comensales.' },
@@ -820,9 +799,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Empresas de Catering',
       productIds: ['kit-plan-financiero', 'kit-escandallos', 'pack-appcc', 'kit-tareas-catering', 'kit-gestion-personal', 'kit-inventario'],
-      testimonialQuote: 'AI Chef Pro me ha dado control financiero real. Sé exactamente en qué eventos gano dinero y en cuáles no, y eso me ha permitido decir no a clientes que no eran rentables. El primer trimestre subimos 4 puntos de margen sin tocar precios. Solo ajustando menús y rechazando eventos malos.',
-      testimonialAuthor: 'Roberto Iglesias',
-      testimonialRole: 'Propietario, empresa de catering corporativo (2M€ facturación anual)',
       faqTitle: 'Preguntas Frecuentes de Propietarios de Catering',
       faqs: [
         { q: '¿Sirve para catering boutique de menos de 5 empleados?', a: 'Sí. Es ideal para boutique porque consolida operativa, finanzas, marketing y propuestas a clientes en una sola herramienta. Cliente típico empieza con 1 plan personal y crece a empresa.' },
@@ -931,9 +907,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Coctelería',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'AI Chef Pro me ha cambiado la forma de cerrar cartas de cocktails. Antes era una semana de servilletas y calculadora; ahora es un día con escandallo profesional, ficha técnica con storytelling y maridaje validado, lista para que mi equipo la replique. Subimos margen 5 puntos y triplicamos engagement en Instagram con GastroIMG.',
-      testimonialAuthor: 'Hugo Vázquez',
-      testimonialRole: 'Bartender, cocktail bar de autor',
       faqTitle: 'Preguntas Frecuentes de Bartenders',
       faqs: [
         { q: '¿Sirve para coctelería clásica, de autor o casual?', a: 'Para las tres. Bar & Lounge AI+ entiende desde clásicos del IBA hasta vanguardia: shrubs, infusiones, fermentados, espumas, ahumados controlados, técnica avanzada de barra.' },
@@ -1041,9 +1014,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Pizzería',
       productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Hicimos escandallo pizza a pizza y descubrimos que 4 estaban en pérdidas a pesar de venderse bien. Las rediseñamos con Cocina Italiana simplificando toppings sin perder identidad y subimos margen 4 puntos sin tocar precio. Fermentus nos cambió la masa: hidratación 70 %, fermentación 48 horas, alveolado perfecto.',
-      testimonialAuthor: 'Giovanni Russo',
-      testimonialRole: 'Pizzaiolo y propietario, pizzería napoletana',
       faqTitle: 'Preguntas Frecuentes de Pizzeros',
       faqs: [
         { q: '¿Sirve para pizza napoletana, romana, in pala o americana?', a: 'Para las cuatro. Cocina Italiana y Fermentus cubren todo el espectro de masas (alveolado, hidratación, fermentaciones), técnicas de horneado (leña, eléctrico, gas) y estilos italianos y americanos.' },
@@ -1151,9 +1121,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Panadería',
       productIds: ['guia-panaderia-obrador', 'kit-tareas-panaderia', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Pasamos de hojas sueltas a sistema. Sabemos exactamente qué pieza rinde y cuál no incluyendo el coste hora de obrador. La merma cayó 30 % en 3 meses y descubrimos que dos panes históricos no eran rentables sin coste hora — los rediseñamos simplificando el proceso sin perder calidad y subimos margen 5 puntos.',
-      testimonialAuthor: 'Ana Iglesias',
-      testimonialRole: 'Panadera artesanal, obrador propio',
       faqTitle: 'Preguntas Frecuentes de Panaderos',
       faqs: [
         { q: '¿Cubre técnica de masa madre profesional?', a: 'Sí. Panadería Creativa y Fermentus razonan como panadero profesional: refrescos con porcentaje de inóculo, hidrataciones por tipo de pan, fermentaciones controladas en frío 24-48 horas, balance de cepas. No recetas de YouTube.' },
@@ -1262,9 +1229,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Chocolatería',
       productIds: ['guia-chocolateria-obrador', 'kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Producir 12 000 bombones para Navidad sin sistema era caos. Con Chocolatería Creativa para diseño, Sosa Ingredients Agent para cobertura técnica, Kit de Escandallos Pro para margen real con cacao actualizado y Gastro Calendar para planificación estacional, salvamos la temporada y subimos margen 7 puntos. Las cajas corporativas se cierran en una llamada con propuesta profesional.',
-      testimonialAuthor: 'Mónica Salazar',
-      testimonialRole: 'Maestra chocolatera y propietaria',
       faqTitle: 'Preguntas Frecuentes de Chocolateros',
       faqs: [
         { q: '¿Cubre técnica de temperado profesional y curvas de cristalización?', a: 'Sí. Chocolatería Creativa razona como chocolatero profesional: temperado de cobertura por curvas (45-27-31 °C para cobertura negra), técnica de tabling en mármol, sembrado, micro-ondas con manteca de cacao adicional. No recetas de YouTube.' },
@@ -1372,9 +1336,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Chef Privado',
       productIds: ['kit-tareas-chef-privado', 'kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario'],
-      testimonialQuote: 'Chef Privado Pro me ha cambiado la propuesta comercial. Ahora cada cliente recibe un menú personalizado con escandallo profesional y storytelling, y la captación por Instagram con GastroIMG Gen+ se ha multiplicado. Cierro propuestas en una llamada porque entrego ficha técnica + factura el mismo día. Subimos ticket medio 35 % por cena.',
-      testimonialAuthor: 'Andrea Gómez',
-      testimonialRole: 'Chef privada freelance, Madrid + costa',
       faqTitle: 'Preguntas Frecuentes de Chefs Privados',
       faqs: [
         { q: '¿Sirve para chef privado freelance, agencia de personal chef o catering íntimo?', a: 'Para los tres. Chef Privado Pro razona como personal chef profesional, sirve tanto para freelance que diseña su propuesta como para agencias con varios chefs.' },
@@ -1589,9 +1550,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Maître',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'pro-prompts-ebook', 'kit-inventario'],
-      testimonialQuote: 'Gerente de Restaurante Pro + Bar & Lounge AI+ + Food Pairing AI me han subido el nivel del equipo de sala completamente. El briefing diario con storytelling generado de cada plato y maridaje validado científicamente es ahora profesional. Los clientes notan la diferencia: subimos ticket medio 20 % y el ratio de recurrentes premium creció 40 % en seis meses.',
-      testimonialAuthor: 'Sofía Vega',
-      testimonialRole: 'Maître y Jefa de Sala, restaurante fine dining',
       faqTitle: 'Preguntas Frecuentes de Maîtres',
       faqs: [
         { q: '¿Sirve para fine dining, restaurante de autor, gastronómico Michelin o restaurante premium?', a: 'Para los cuatro. Gerente de Restaurante Pro + Bar & Lounge AI+ cubren desde restaurante premium hasta gastronómico Michelin con servicio impecable, gueridón, descorche profesional y storytelling.' },
@@ -1699,9 +1657,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Sommelier',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'pro-prompts-ebook', 'kit-gestion-personal'],
-      testimonialQuote: 'Bar & Lounge AI+ + Food Pairing AI me cambiaron la propuesta. Cada maridaje del menú degustación tiene ahora base científica documentada que el equipo de sala comunica al cliente con profesionalidad. La gestión de bodega con escandallo por copa nos subió el margen de vinos 6 puntos. Las catas privadas para VIPs se cierran en una llamada con propuesta profesional.',
-      testimonialAuthor: 'Eduardo Lara',
-      testimonialRole: 'Head Sommelier, restaurante con 1 estrella Michelin',
       faqTitle: 'Preguntas Frecuentes de Sommeliers',
       faqs: [
         { q: '¿Sirve para sommelier de fine dining, restaurante gastronómico, vinoteca o hotel?', a: 'Para los cuatro. Bar & Lounge AI+ cubre desde sommelier de restaurante premium hasta head sommelier de gastronómico Michelin, vinoteca con bodega curada o hotel con multi-outlet.' },
@@ -1809,9 +1764,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Maestro Asador',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Cocina Argentina + Cocina Creativa me han subido el nivel. Mi equipo replica ahora el punto de cocción con criterio técnico documentado, los escandallos de cortes premium reflejan la merma del dry-aged y subimos margen 5 puntos. La planificación del Día del Padre con Gastro Calendar nos triplicó la facturación.',
-      testimonialAuthor: 'Pedro Aguirre',
-      testimonialRole: 'Maestro asador, asador premium con dry-aged',
       faqTitle: 'Preguntas Frecuentes de Maestros Asadores',
       faqs: [
         { q: '¿Sirve para parrilla argentina, churrascaria, asador premium o steakhouse?', a: 'Para los cuatro. Cocina Argentina + Cocina Brasileña + Cocina Creativa cubren desde parrilla tradicional hasta steakhouse con dry-aged.' },
@@ -1919,9 +1871,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Maestro Heladero',
       productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Heladería Creativa nos cambió la cocina. Balanceamos azúcares y sólidos con criterio técnico, los escandallos por bola con pistacho premium reflejan margen real. Pastelería Creativa nos abrió las tartas heladas que rentabilizan el invierno. Subimos 5 puntos.',
-      testimonialAuthor: 'Federico Riva',
-      testimonialRole: 'Maestro gelatiere, gelatería artesanal premium',
       faqTitle: 'Preguntas Frecuentes de Maestros Heladeros',
       faqs: [
         { q: '¿Sirve para gelatería italiana, heladería artesanal o cadena con varios puntos?', a: 'Para las tres. Heladería Creativa razona como maestro heladero profesional con balance técnico documentado.' },
@@ -2029,9 +1978,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Repostero',
       productIds: ['guia-pasteleria-obrador', 'kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Pastelería Creativa + Sosa Ingredients Agent me cambiaron la propuesta. Mis postres signature tienen ahora técnica documentada que mi equipo replica con consistencia, los escandallos con coste hora obrador me dieron 6 puntos más de margen y los pedidos de tartas a medida se cierran en una llamada con propuesta profesional.',
-      testimonialAuthor: 'Eva Mata',
-      testimonialRole: 'Chef pâtissière, pastelería de autor',
       faqTitle: 'Preguntas Frecuentes de Reposteros',
       faqs: [
         { q: '¿Sirve para repostero de restaurante, pastelero artesanal o chef pâtissier de hotel?', a: 'Para los tres. Pastelería Creativa cubre desde pastelería artesanal hasta alta repostería de restaurante con técnica francesa avanzada.' },
@@ -2139,9 +2085,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Restaurante Casual',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'kit-plan-financiero'],
-      testimonialQuote: 'Tenemos 80 plazas y rotación alta de personal. El Kit de Tareas Restaurante Casual y el Pack APPCC nos han ordenado toda la operativa. Vamos como un reloj suizo y el food cost bajó 3 puntos en el primer trimestre solo por escandallar bien.',
-      testimonialAuthor: 'Sandra López',
-      testimonialRole: 'Gerente, restaurante casual mediterráneo de 80 plazas',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Casuales',
       faqs: [
         { q: '¿Funciona para restaurantes de 30, 80 o 150 plazas?', a: 'Sí. Las plantillas escalan al volumen y los planes se adaptan al uso real. Hay clientes desde 30 plazas hasta cadenas de 25 unidades.' },
@@ -2250,9 +2193,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Cafeterías',
       productIds: ['guia-pasteleria-obrador', 'guia-churreria-chocolateria', 'kit-tareas-cafeteria', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-      testimonialQuote: 'Tenemos brunch los fines de semana y café de especialidad entre semana. El Kit de Tareas Cafetería y la generación de contenido para Instagram me han devuelto las tardes. Pinterest Pins Gen ha sido un descubrimiento: nos ha traído tráfico orgánico que nunca había visto.',
-      testimonialAuthor: 'Marcos Rivera',
-      testimonialRole: 'Propietario, coffee shop de especialidad y brunch',
       faqTitle: 'Preguntas Frecuentes de Coffee Shops',
       faqs: [
         { q: '¿Sirve para café de especialidad o solo cafetería casual?', a: 'Sirve para ambos. Hay plantillas adaptables tanto a coffee shops de especialidad (V60, espresso de origen, latte art) como a cafeterías casuales y brunch.' },
@@ -2360,9 +2300,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Pizzería',
       productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Hicimos escandallo pizza a pizza con el Kit de Escandallos Pro y descubrimos que 4 variantes estaban en pérdidas porque pesaba demasiado mozzarella. Ajustamos gramaje y precio. El margen del local subió 4 puntos en 2 meses sin tocar la calidad.',
-      testimonialAuthor: 'Giovanni Russo',
-      testimonialRole: 'Pizzaiolo y propietario, pizzería napoletana',
       faqTitle: 'Preguntas Frecuentes de Pizzerías',
       faqs: [
         { q: '¿Sirve para pizza napoletana, romana, americana o detroit?', a: 'Para todas. Cocina Italiana y Fermentus Con AI+ cubren el espectro completo de masas, hidrataciones, fermentaciones y técnicas de cada estilo.' },
@@ -2469,9 +2406,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Hamburguesería',
       productIds: ['kit-tareas-hamburgueseria', 'plan-negocio-hamburgueseria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Bajamos el food cost del 36 % al 31 % en 60 días con escandallos precisos y control sistemático de mermas. La inversión en AI Chef Pro se pagó en una semana solo con eso. La foto IA para Glovo subió nuestro ranking del puesto 8 al 3.',
-      testimonialAuthor: 'Pablo Hernández',
-      testimonialRole: 'Propietario, hamburguesería gourmet con 2 marcas en delivery',
       faqTitle: 'Preguntas Frecuentes de Hamburgueserías',
       faqs: [
         { q: '¿Funciona para hamburguesería gourmet, smash o casual?', a: 'Para todas. Burger Pro AI+ cubre el espectro completo: gourmet, smash burger, fast food, plant-based y temáticas.' },
@@ -2579,9 +2513,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas, Kits y Guías Descargables para Dark Kitchen',
       productIds: ['guia-dark-kitchen', 'kit-tareas-dark-kitchen', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'kit-inventario'],
-      testimonialQuote: 'Operamos 4 marcas virtuales en una cocina. Sin escandallos por marca y por plataforma, estábamos perdiendo margen sin saber dónde. AI Chef Pro nos lo resolvió en una semana: detectamos que una marca tenía un food cost del 41 % en Glovo. La rediseñamos y subimos 7 puntos de margen sin tocar el precio.',
-      testimonialAuthor: 'Iván Domínguez',
-      testimonialRole: 'Operador, dark kitchen con 4 marcas virtuales',
       faqTitle: 'Preguntas Frecuentes de Operadores de Dark Kitchen',
       faqs: [
         { q: '¿Funciona para 1 marca o para varias en la misma cocina?', a: 'Para ambas. Está pensado de raíz para multi-marca: escandallo independiente por marca, KPIs separados y listas de tareas que coordinan la producción de varias marcas en la misma partida.' },
@@ -2693,9 +2624,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Pastelería',
       productIds: ['guia-pasteleria-obrador', 'kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Los escandallos por pieza con coste hora de obrador me han abierto los ojos. Descubrí que algunas elaboraciones complejas no eran rentables a pesar de venderse bien. Las rediseñamos con Pastelería Creativa simplificando proceso sin perder calidad y subimos margen 6 puntos.',
-      testimonialAuthor: 'Eva Mata',
-      testimonialRole: 'Propietaria, pastelería artesanal con obrador propio',
       faqTitle: 'Preguntas Frecuentes de Pastelerías',
       faqs: [
         { q: '¿Sirve para obrador artesanal pequeño o grande?', a: 'Para ambos. Las plantillas escalan desde obrador familiar de 2 personas hasta producción industrial. Hay clientes con uno y con seis pasteleros.' },
@@ -2803,9 +2731,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Bar y Coctelería',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Tener cada cocktail escandallado y la carta lista en una mañana ha cambiado mi forma de trabajar. Antes era con calculadora, servilleta y mucha intuición. Ahora con Bar & Lounge AI+ y el Kit de Escandallos Pro saco una carta nueva con margen validado en 2 horas.',
-      testimonialAuthor: 'Hugo Vázquez',
-      testimonialRole: 'Bartender y propietario, cocktail bar de autor',
       faqTitle: 'Preguntas Frecuentes de Bartenders y Cocteleros',
       faqs: [
         { q: '¿Sirve para coctelería de autor o casual?', a: 'Para ambas. Bar & Lounge AI+ + Food Pairing AI cubren desde cocktails clásicos a coctelería de vanguardia con técnica profesional.' },
@@ -2913,9 +2838,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Catering',
       productIds: ['kit-tareas-catering', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'kit-inventario', 'pro-prompts-ebook'],
-      testimonialQuote: 'Cerramos eventos en un tercio del tiempo. Los escandallos por evento ajustan al detalle por número de invitados, las plantillas de logística son oro y las propuestas con fotografía profesional cierran contratos corporativos que antes se nos escapaban. Margen +5 puntos en el primer trimestre solo por mejor escandallo.',
-      testimonialAuthor: 'Sara Pérez',
-      testimonialRole: 'Empresa de catering corporativo y bodas (200 eventos al año)',
       faqTitle: 'Preguntas Frecuentes de Empresas de Catering',
       faqs: [
         { q: '¿Sirve para catering boutique o grande?', a: 'Para ambos. Desde caterings boutique de 50 invitados al mes hasta empresas con más de 1000 servicios al mes y eventos de 2000 comensales.' },
@@ -3023,9 +2945,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Hoteles',
       productIds: ['kit-tareas-hotel', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'kit-plan-financiero'],
-      testimonialQuote: 'Coordinar 6 puntos de venta de F&B en un hotel de 200 habitaciones era una pesadilla constante. AI Chef Pro nos lo ha ordenado todo. El Kit de Tareas Hotel es oro y el reporting al director del hotel es ahora automático en PDF. Hemos subido el RevPASH del restaurante un 12 % en 4 meses solo por tener mejor control.',
-      testimonialAuthor: 'Cristina Núñez',
-      testimonialRole: 'F&B Manager, hotel 4 estrellas con 200 habitaciones',
       faqTitle: 'Preguntas Frecuentes de F&B Managers',
       faqs: [
         { q: '¿Funciona para hotel boutique o gran cadena?', a: 'Ambos. Las plantillas escalan desde hoteles de 30 habitaciones hasta cadenas con cientos de propiedades. Hay onboarding empresa para cadenas grandes.' },
@@ -3133,9 +3052,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Heladería',
       productIds: ['guia-chocolateria-obrador', 'kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Pasamos de hojas sueltas a sistema. Con Heladería Creativa balanceamos azúcares y sólidos con criterio técnico, y el Kit de Escandallos Pro me confirma el margen real por bola y por kg con los precios actuales de fruta. La merma cayó 40 % en 3 meses y descubrimos que dos sabores históricos no eran rentables.',
-      testimonialAuthor: 'Laura Costa',
-      testimonialRole: 'Propietaria, heladería artesanal con obrador propio',
       faqTitle: 'Preguntas Frecuentes de Heladerías',
       faqs: [
         { q: '¿Sirve para heladería pequeña, gelatería italiana o cadena?', a: 'Para las tres. Las plantillas escalan desde heladería familiar de un solo punto hasta cadena con varios locales y obrador centralizado. La metodología es la misma: receta balanceada → escandallo CSV → margen real.' },
@@ -3243,9 +3159,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Chocolatería',
       productIds: ['guia-chocolateria-obrador', 'guia-churreria-chocolateria', 'kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Producir 12 000 bombones para Navidad sin sistema era caos. Con Chocolatería Creativa para diseño, Kit de Escandallos Pro para margen real con cacao actualizado y Gastro Calendar para planificación estacional, salvamos la temporada y subimos margen 7 puntos. Lo de las cajas corporativas ahora se cierra en una llamada con propuesta profesional.',
-      testimonialAuthor: 'Mónica Salazar',
-      testimonialRole: 'Maestra chocolatera y propietaria',
       faqTitle: 'Preguntas Frecuentes de Chocolaterías',
       faqs: [
         { q: '¿Sirve para chocolatería artesanal pequeña o cadena?', a: 'Para ambas. Las plantillas escalan desde obrador familiar de 2 personas hasta producción para varios puntos de venta. La metodología es la misma: receta → escandallo CSV → margen real con coste hora obrador.' },
@@ -3353,9 +3266,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Descargables para Restaurante Creativo',
       productIds: ['kit-tareas-restaurante-creativo', 'kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario'],
-      testimonialQuote: 'Cambio la carta cada 6 semanas y antes era una semana de papeleo de cierre solo entre escandallos, fichas y storytelling. Ahora con AI Chef Pro ese cierre se hace en 2 días: Cocina Creativa propone, Fermentus me da soporte de I+D, Sonar Deep Research aporta tendencias, y el Kit de Escandallos Pro cierra el margen. Es literalmente como tener un equipo de I+D extra.',
-      testimonialAuthor: 'Adrián Lago',
-      testimonialRole: 'Chef y propietario, restaurante de autor con 30 plazas',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Creativos',
       faqs: [
         { q: '¿La IA entiende técnica de autor avanzada?', a: 'Sí. Cocina Creativa, Fermentus Con AI+, Food Pairing AI, VegChef y los recetarios por país están entrenados con conocimiento profesional: técnicas como esferificaciones, fermentaciones largas, cocciones controladas, gelificaciones, espumas, deshidratados y procesos de vanguardia.' },
@@ -3464,9 +3374,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas, Kits y Guías Descargables para Alta Gastronomía',
       productIds: ['guia-restaurante-gastronomico', 'kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario'],
-      testimonialQuote: 'Tener escandallo, ficha técnica, fermentos documentados y comunicación con guías en un solo sistema nos ha ordenado el caos creativo de cualquier alta cocina. La Guía Restaurante Gastronómico fue clave en la apertura del segundo proyecto: business plan profesional que sostiene la candidatura. Premiación reciente con datos en la mano.',
-      testimonialAuthor: 'David Aramburu',
-      testimonialRole: 'Chef ejecutivo, restaurante gastronómico con reconocimiento Michelin/Repsol',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Gastronómicos',
       faqs: [
         { q: '¿Sirve para restaurante con estrella Michelin o aspirante?', a: 'Para ambos. Las plantillas y los agentes están pensados para alta exigencia: estandarización rigurosa, fichas técnicas premium, escandallo profesional y comunicación con guías.' },
@@ -3575,9 +3482,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Restaurante Mexicano',
       productIds: ['guia-restaurante-mexicano', 'kit-tareas-taqueria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Hicimos escandallo taco a taco y descubrimos que tres signature estaban en pérdidas a pesar de ser los más vendidos. Los rediseñamos con Cocina Mexicana ajustando la marinada y el rendimiento de la carne, sin tocar precio, y subimos margen 5 puntos. La planificación de Día de Muertos con Gastro Calendar nos triplicó la facturación de esa semana.',
-      testimonialAuthor: 'María José Hernández',
-      testimonialRole: 'Chef y propietaria, restaurante mexicano contemporáneo',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Mexicanos',
       faqs: [
         { q: '¿Sirve para taquería casual, restaurante mexicano contemporáneo o cocina regional?', a: 'Para los tres. Cocina Mexicana cubre desde taquería tradicional hasta alta cocina mexicana de autor, pasando por cocina regional (Oaxaca, Yucatán, Puebla, Michoacán) con técnica auténtica.' },
@@ -3685,9 +3589,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Restaurante Peruano',
       productIds: ['guia-restaurante-peruano', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Cocina Peruana nos cambió la cocina. La leche de tigre tiene ahora balance técnico documentado, los cebiches salen iguales en cualquier turno, y los escandallos con pescado fresco al precio del día funcionan en tiempo real. La preparación del menú especial de 28 de julio con Gastro Calendar nos triplicó la facturación.',
-      testimonialAuthor: 'Carlos Fernández',
-      testimonialRole: 'Chef y propietario, cevichería peruana contemporánea',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Peruanos',
       faqs: [
         { q: '¿Sirve para cevichería casual, restaurante peruano contemporáneo o cocina regional?', a: 'Para los tres. Cocina Peruana cubre desde cebichería tradicional hasta alta cocina de autor, pasando por cocina regional (criolla, costeña, andina, amazónica) con técnica auténtica.' },
@@ -3795,9 +3696,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Restaurante Japonés',
       productIds: ['guia-restaurante-japones', 'plan-negocio-sushi-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Cocina Japonesa nos ha cambiado la operativa. El balance del shari es ahora consistente, el tonkotsu sale igual cada día, y el omakase tiene escandallo profesional con margen validado pieza a pieza. Fermentus nos ayudó a montar el programa de miso casero que diferencia totalmente nuestra propuesta.',
-      testimonialAuthor: 'Hiroshi Tanaka',
-      testimonialRole: 'Itamae y propietario, restaurante japonés contemporáneo',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Japoneses',
       faqs: [
         { q: '¿Sirve para sushi bar, ramen-ya, izakaya o kaiseki?', a: 'Para todos. Cocina Japonesa cubre desde sushi tradicional hasta alta cocina kaiseki, pasando por ramen-ya, robata y izakaya con técnica auténtica.' },
@@ -3905,9 +3803,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Restaurante Nikkei',
       productIds: ['guia-restaurante-nikkei', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Cocina Japonesa + Cocina Peruana cruzando agentes nos cambió la propuesta. Los tiraditos tienen ahora balance técnico documentado, el omakase nikkei sale con escandallo validado pieza a pieza, y el programa de miso casero con ají panca de Fermentus nos diferencia totalmente. Subimos margen 7 puntos.',
-      testimonialAuthor: 'Yui Sato',
-      testimonialRole: 'Chef y propietaria, restaurante nikkei de autor',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Nikkei',
       faqs: [
         { q: '¿Sirve para nikkei contemporáneo, sushi bar nikkei o cevichería con técnica japonesa?', a: 'Para los tres. Cocina Japonesa + Cocina Peruana se complementan para cubrir desde sushi nikkei hasta tiraditos con leche de tigre fusionada con yuzu o ponzu.' },
@@ -4015,9 +3910,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Restaurante Plant-Based',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'VegChef + Fermentus nos han cambiado la propuesta. Conseguimos umami profundo sin atajos industriales gracias al miso casero y al koji vegetal, y los escandallos por bowl con tempeh marinado nos confirman que el plant-based puede tener margen alto. Subimos 6 puntos y la captación por Instagram con GastroIMG es x3.',
-      testimonialAuthor: 'Lucía Ferrer',
-      testimonialRole: 'Chef y propietaria, restaurante plant-based de autor',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Plant-Based',
       faqs: [
         { q: '¿Sirve para casual healthy bowls, vegan fine dining o cocina plant-based de autor?', a: 'Para los tres. VegChef cubre desde bowls casuales hasta alta cocina vegana, pasando por hamburgueserías plant-based, cocina con técnica avanzada y postres veganos profesionales.' },
@@ -4125,9 +4017,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Asador',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Hicimos escandallo corte a corte y descubrimos que el T-bone que más vendíamos en realidad estaba en pérdidas por la merma del dry-aged que no calculábamos. Lo rediseñamos con Cocina Creativa ajustando porción y guarniciones, sin tocar precio, y subimos margen 5 puntos. La planificación del Día del Padre con Gastro Calendar nos triplicó la facturación de esa semana.',
-      testimonialAuthor: 'Pedro Aguirre',
-      testimonialRole: 'Maestro asador y propietario, asador premium',
       faqTitle: 'Preguntas Frecuentes de Asadores',
       faqs: [
         { q: '¿Sirve para asador casual, parrilla argentina, churrascaria brasileña o steakhouse premium?', a: 'Para los cuatro. Cocina Creativa + Cocina Argentina + Cocina Brasileña cubren desde asador casual hasta steakhouse premium con cortes dry-aged, pasando por parrilla argentina tradicional y churrascaria brasileña con espadas.' },
@@ -4235,9 +4124,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Coffee Shop',
       productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Cocina Creativa + Pastelería Creativa nos cambiaron la propuesta. Lanzamos signatures estacionales con escandallo profesional, la repostería propia subió 30% del ticket medio y la formación de baristas es ahora consistente. Captación local con MenuDish + GastroIMG Gen+ se duplicó en 4 meses.',
-      testimonialAuthor: 'Marta Esteve',
-      testimonialRole: 'Propietaria, specialty coffee third-wave',
       faqTitle: 'Preguntas Frecuentes de Coffee Shops',
       faqs: [
         { q: '¿Sirve para coffee shop casual, specialty coffee third-wave o roastery con tienda?', a: 'Para los tres. Cocina Creativa cubre desde signatures simples hasta carta de specialty con métodos de filtrado avanzados.' },
@@ -4345,9 +4231,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Sushi Bar',
       productIds: ['guia-restaurante-japones', 'plan-negocio-sushi-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Cocina Japonesa nos cambió la operativa. El balance del shari es ahora consistente, el omakase tiene escandallo profesional con margen validado pieza a pieza. La captación de clientes premium con GastroIMG Gen+ subió 40% en 6 meses.',
-      testimonialAuthor: 'Akio Yamamoto',
-      testimonialRole: 'Itamae y propietario, sushi bar contemporáneo',
       faqTitle: 'Preguntas Frecuentes de Sushi Bars',
       faqs: [
         { q: '¿Sirve para sushi bar casual o omakase premium?', a: 'Para los dos. Cocina Japonesa cubre desde sushi tradicional hasta omakase de autor.' },
@@ -4455,9 +4338,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Gastrobar',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Cocina Española + Bar & Lounge AI+ nos subieron el nivel. Las tapas signature tienen ahora escandallo profesional con margen validado, los maridajes con vinos por copa son consistentes y subimos ticket medio 15% en 4 meses. La captación local con MenuDish + GastroIMG es x2.',
-      testimonialAuthor: 'Iñaki Etxeberria',
-      testimonialRole: 'Propietario, gastrobar contemporáneo en Donostia',
       faqTitle: 'Preguntas Frecuentes de Gastrobares',
       faqs: [
         { q: '¿Sirve para gastrobar casual, tapas bar tradicional, pintxos vascos o vinoteca con tapas?', a: 'Para los cuatro. Cocina Española + Casual Restaurants AI+ cubren desde tapas tradicionales hasta gastrobares contemporáneos.' },
@@ -4565,9 +4445,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Food Truck',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Food Truck AI+ + Cocina Creativa nos cambiaron la operativa. La carta es más compacta, los escandallos por plato reflejan margen real con compra ajustada al volumen del evento, y la captación con InstaFlow + GastroIMG nos triplicó las reservas para eventos privados en 6 meses.',
-      testimonialAuthor: 'Marcos Bermúdez',
-      testimonialRole: 'Propietario, food truck artesanal',
       faqTitle: 'Preguntas Frecuentes de Food Trucks',
       faqs: [
         { q: '¿Sirve para food truck casual, gourmet o cocina móvil para eventos privados?', a: 'Para los tres. Food Truck AI+ cubre desde casual hasta gourmet, pasando por cocina móvil para bodas y eventos corporativos.' },
@@ -4675,9 +4552,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Restaurante Italiano',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Cocina Italiana + Bar & Lounge AI+ nos cambiaron el restaurante. Pasta fresca consistente, salsas tradicionales con balance técnico, maridajes con vinos italianos por copa documentados. Subimos margen 5 puntos y los clientes recurrentes crecieron 30 % en 6 meses.',
-      testimonialAuthor: 'Lorenzo Bianchi',
-      testimonialRole: 'Chef y propietario, trattoría contemporánea',
       faqTitle: 'Preguntas Frecuentes de Restaurantes Italianos',
       faqs: [
         { q: '¿Sirve para trattoría casual, ristorante contemporáneo o cocina regional italiana?', a: 'Para los tres. Cocina Italiana cubre desde trattoría tradicional hasta alta cocina italiana de autor con técnica regional auténtica.' },
@@ -4781,9 +4655,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Escandallos',
       productIds: ['kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'kit-inventario', 'kit-tareas', 'kit-plan-financiero'],
-      testimonialQuote: 'Lo que antes era una semana de calculadora ahora son 30 minutos. Cocina Creativa entrega el escandallo CSV, Mermas GenCal lo enriquece con datos reales y el Kit de Escandallos Pro me da margen validado. Renovamos la carta de 28 platos en un solo día y subimos margen 6 puntos descubriendo platos en pérdidas que no sabíamos.',
-      testimonialAuthor: 'Pablo Ruiz',
-      testimonialRole: 'Chef y propietario, restaurante casual con 4 puntos',
       faqTitle: 'Preguntas Frecuentes sobre Escandallos con IA',
       faqs: [
         { q: '¿Sirve para cualquier tipo de cocina?', a: 'Sí. El flujo es el mismo para cocina creativa, pastelería, heladería, chocolatería, pizzería, cocina mexicana, peruana, japonesa, italiana, plant-based o cualquier concepto. Solo cambia el agente creativo de partida.' },
@@ -4888,9 +4759,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Menú Degustación',
       productIds: ['kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'guia-restaurante-gastronomico', 'kit-tareas', 'kit-plan-financiero'],
-      testimonialQuote: 'Cocina Creativa + Food Pairing AI nos cambiaron el desarrollo de menús degustación. La secuencia de 9 pases sale ya con balance técnico documentado, los maridajes con vinos por copa son consistentes y el escandallo total con Kit de Escandallos Pro nos da margen validado. Lo que antes era una semana es ahora un día.',
-      testimonialAuthor: 'Joan Mestre',
-      testimonialRole: 'Chef ejecutivo, restaurante con 1 estrella Michelin',
       faqTitle: 'Preguntas Frecuentes sobre Menú Degustación con IA',
       faqs: [
         { q: '¿Sirve para Michelin, restaurante de autor o casual con menú degustación?', a: 'Para los tres. Cocina Creativa razona como chef profesional: balance técnico, secuencia coherente, narrativa del menú adaptada al nivel.' },
@@ -5000,9 +4868,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Fichas Técnicas',
       productIds: ['kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-tareas', 'guia-restaurante-gastronomico'],
-      testimonialQuote: 'Documentar 28 platos con ficha técnica profesional nos llevaba 2 semanas. Cocina Creativa entrega ya cada ficha completa en minutos: ingredientes, técnica, revisión de los 14 alérgenos con validación final del cocinero, coste y storytelling para sala. Ahora cualquier cocinero replica con consistencia y cuando inspeccionan tenemos todo trazado.',
-      testimonialAuthor: 'Carla Mendoza',
-      testimonialRole: 'Jefa de cocina, restaurante casual con 3 puntos',
       faqTitle: 'Preguntas Frecuentes sobre Fichas Técnicas con IA',
       faqs: [
         { q: '¿Qué incluye una ficha técnica profesional?', a: 'Ingredientes con gramaje exacto, técnica paso a paso, revisión de los 14 alérgenos con validación final del cocinero, food cost %, coste por porción, conservación, presentación, maridaje sugerido y descripción para sala.' },
@@ -5106,9 +4971,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Maridajes',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Food Pairing AI me cambió la forma de cerrar maridajes. Cada plato del menú degustación ahora tiene maridaje fundamentado científicamente que mi equipo de sala comunica con base profesional. Subimos margen 6 puntos en bodega y los clientes recurrentes premium crecieron 35 % en 6 meses.',
-      testimonialAuthor: 'Eduardo Lara',
-      testimonialRole: 'Head Sommelier, restaurante con 1 estrella Michelin',
       faqTitle: 'Preguntas Frecuentes sobre Maridajes con IA',
       faqs: [
         { q: '¿Sirve para cualquier estilo de restaurante?', a: 'Sí. Food Pairing AI cubre desde casual hasta fine dining Michelin, pasando por gastrobares, vinotecas y restaurantes étnicos.' },
@@ -5212,9 +5074,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Reducir Mermas',
       productIds: ['kit-escandallos', 'kit-inventario', 'pack-appcc', 'pro-prompts-ebook', 'kit-tareas', 'kit-gestion-personal'],
-      testimonialQuote: 'Mermas GenCal + Cocina Creativa nos cambiaron la operativa. Pasamos de mermas estimadas (asumíamos 12-15%) a datos reales del 22-28% en algunos procesos. Reorganizamos despiece y aprovechamiento con técnica documentada y bajamos mermas 35% en 4 meses. El escandallo ahora refleja el coste real, no el ideal.',
-      testimonialAuthor: 'Sofía Cano',
-      testimonialRole: 'Sous chef, restaurante casual con compromiso zero-waste',
       faqTitle: 'Preguntas Frecuentes sobre Reducir Mermas con IA',
       faqs: [
         { q: '¿Sirve para cualquier tipo de cocina?', a: 'Sí. Mermas GenCal cubre datos por proceso por tipo de cocina: parrilla, sushi, pasta, pan, helado, chocolate, salsa, marinada. Cada cocina tiene mermas distintas.' },
@@ -5422,9 +5281,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Carta Estacional',
       productIds: ['kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-tareas', 'kit-plan-financiero'],
-      testimonialQuote: 'Gastro Calendar + Cocina Creativa nos cambiaron el cierre de cartas estacionales. Lo que antes era una semana es ahora un día con escandallo profesional, producto local trazado y storytelling de productores para sala. Subimos margen 6 puntos y la captación con Pinterest Pins Gen para producto de temporada se duplicó.',
-      testimonialAuthor: 'Marina Lozano',
-      testimonialRole: 'Chef ejecutiva, restaurante de autor con producto local',
       faqTitle: 'Preguntas Frecuentes sobre Carta Estacional con IA',
       faqs: [
         { q: '¿Sirve para hemisferio norte y sur?', a: 'Sí. Gastro Calendar adapta producto local y temporada por hemisferio y región. Lo que es otoño en España es primavera en Argentina.' },
@@ -5528,9 +5384,6 @@ export const USE_CASES_CONTENT_ES: Record<string, UseCaseContent> = {
       ],
       productsTitle: 'Plantillas y Kits Recomendados para Fotografía Gastronómica',
       productIds: ['pro-prompts-ebook', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-tareas', 'kit-gestion-personal'],
-      testimonialQuote: 'GastroIMG Gen+ me cambió el flujo de fotografía. Antes hacía sesiones de food styling sin criterio claro, ahora genero la imagen de referencia profesional con IA, valido paleta y composición con el equipo, y después hago la foto definitiva con mi plato real. Las sesiones bajan 70 % en tiempo y la consistencia visual de Instagram + Glovo + web es ahora profesional.',
-      testimonialAuthor: 'Carmen Vera',
-      testimonialRole: 'Chef y propietaria, restaurante con presencia digital fuerte',
       faqTitle: 'Preguntas Frecuentes sobre Fotografía Gastronómica con IA',
       faqs: [
         { q: '¿Es la imagen IA la foto definitiva del plato?', a: 'No. La imagen IA es de referencia visual para validar emplatado, paleta, vajilla y composición antes de cocinar. La foto definitiva del escandallo, carta o ficha técnica la haces tú con tu plato real emplatado.' },

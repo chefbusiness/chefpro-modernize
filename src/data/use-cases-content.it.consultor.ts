@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Guide per Consulenti Gastronomici',
     productIds: ['kit-plan-financiero', 'guia-restaurante-gastronomico', 'pack-appcc', 'kit-escandallos', 'kit-gestion-personal', 'pro-prompts-ebook'],
-    testimonialQuote: 'Prima passavo il 60% di ogni progetto preparando Excel e modelli da zero. Con AI Chef Pro lo abbasso al 15% e dedico il resto a interpretare dati e incontrare il cliente. Sono passato da 3 a 6 progetti a trimestre senza assumere nessuno.',
-    testimonialAuthor: 'Alejandro Sastre',
-    testimonialRole: 'Consulente gastronomico indipendente, Madrid',
     faqTitle: 'Domande Frequenti dei Consulenti Gastronomici',
     faqs: [
       { q: 'Quanto costa un consulente di ristorazione in Italia?', a: 'In Italia gli onorari di un consulente di ristorazione indipendente si collocano tra 80–180 €/ora e 600–1.500 €/giorno per prestazioni in presenza. I progetti a forfait (apertura, riposizionamento, due diligence) costano tra 4.000 € e 28.000 € a seconda dell\'ambito. I retainer mensili per gruppi della ristorazione e catene HORECA vanno da 1.800 € a 5.000 €/mese. Le agenzie di riferimento (HORECA Consulting, Ristoratore TOP, Consulente Ristorazione) applicano tariffe del segmento alto. AI Chef Pro riduce il tempo amministrativo del consulente del 50-70 %, permettendo di raddoppiare il numero di mandati annuali.' },
@@ -158,9 +155,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Kit per Chef Consulenti',
     productIds: ['kit-escandallos', 'guia-restaurante-gastronomico', 'kit-tareas-restaurante-creativo', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-    testimonialQuote: 'Prima passavo 4 ore a scandagliare ogni carta del cliente. Ora Cucina Creativa consegna CSV con prezzi di riferimento e il Kit Escandallos Pro lo chiude in 30 minuti con i prezzi reali del cliente. Ho moltiplicato per tre i progetti l\'anno.',
-    testimonialAuthor: 'David Hernández',
-    testimonialRole: 'Chef Consulente, ex-2 stelle Michelin',
     faqTitle: 'Domande Frequenti degli Chef Consulenti',
     faqs: [
       { q: 'Quanto guadagna uno chef consulente in Italia?', a: 'Uno chef consulente indipendente in Italia fattura tra 100–220 €/ora o 700–1.800 €/giorno a seconda di esperienza e notorietà. I progetti a forfait (menu + schede tecniche + formazione brigata) vanno da 5.000 € a 25.000 €. Chef stellati Michelin o ex-grandi maison (Bottura, Cracco, Cannavacciuolo, Crippa) commandano cifre nettamente superiori. I retainer mensili per gruppi della ristorazione e hotel di lusso vanno da 2.500 € a 7.000 €/mese. AI Chef Pro permette allo chef consulente di triplicare il numero di mandati annuali senza assumere personale.' },
@@ -271,9 +265,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Kit per Gelatieri Consulenti',
     productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima bilanciavo le miscele con Excel manuale e impiegavo 2 giorni per chiudere una carta stagionale del cliente. Ora Cucina Creativa Pro consegna 12 gusti a posto in 20 minuti e chiudo lo scandaglio in 1 ora. Sono passata dall\'assistere 5 gelaterie l\'anno a 12.',
-    testimonialAuthor: 'Sara Buendía',
-    testimonialRole: 'Maestra gelatiera consulente, scuola italiana',
     faqTitle: 'Domande Frequenti dei Gelatieri Consulenti',
     faqs: [
       { q: 'Quanto costa aprire una gelateria artigianale in Italia?', a: 'Una cifra unica onesta non esiste, e una forbice chiusa è il modo più rapido per portare fuori strada un cliente. Tre variabili pesano più del totale stesso. La prima: produci in negozio o in un laboratorio separato? Cambiano superficie, licenza e logistica. La seconda: il livello della catena del freddo. Mantecatore, pastorizzatore e abbattitore esistono nuovi, usati revisionati o in noleggio operativo, e fra queste tre strade c\'è un ordine di grandezza di differenza senza toccare la qualità del prodotto. La terza: la stagionalità della posizione, che decide quanta liquidità serve per attraversare il vuoto invernale, ed è proprio la voce che le forbici trovate online non includono mai. Il lavoro del consulente non è dare una forbice: è costruire lo scenario pessimistico, quello realistico e quello ottimistico con i numeri del cliente. Kit Plan Financiero (39 €) fa esattamente questo, con cash flow, conto economico, scenari e indici; e a gelateria aperta Tareas: Heladería (12 €) mette per iscritto la routine di laboratorio, mantecatore e vetrina. Sul piano formale restano SAB, SCIA al SUAP e iscrizione CCIAA come artigiano gelatiere.' },
@@ -384,9 +375,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Kit per Cioccolatieri Consulenti',
     productIds: ['kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima passavo due settimane con ogni chocolate shop nuovo: curve di temperaggio, schede tecniche, scandagli con prezzi di cacao che cambiano ogni mese. Ora Cucina Creativa Pro consegna 15 praline di campagna con ricetta e procedura in 30 minuti, e lo scandaglio si aggiorna in un\'altra ora. Triplico la capacità come consulente.',
-    testimonialAuthor: 'Núria Ribé',
-    testimonialRole: 'Cioccolatiera consulente, ex-MOF Cioccolateria',
     faqTitle: 'Domande Frequenti dei Cioccolatieri Consulenti',
     faqs: [
       { q: 'Quanto costa aprire una cioccolateria artigianale in Italia?', a: 'La risposta onesta è che dipende da tre decisioni che prendi prima di aprire un catalogo di macchinari. La prima: se lavori con copertura già pronta o monti una linea bean-to-bar completa, perché tostare, decorticare, raffinare e concare è un altro mestiere, con un altro CAPEX e altri obblighi normativi. La seconda: se c\'è negozio su strada oppure solo laboratorio, perché non condividono né le opere, né la licenza, né il personale. La terza: come climatizzi, perché il cioccolato richiede temperatura e umidità controllate dodici mesi l\'anno, e questo significa impianti, consumi e manutenzione, non un dettaglio. A questo si aggiunge che il prezzo del cacao è in movimento da un paio d\'anni, quindi né le scorte iniziali né il costo di produzione sono cifre stabili. Se il tuo cliente vuole aprire, Cómo Montar una Chocolatería Boutique & Atelier (65 €) porta il modello per scenari: capacità e clima del laboratorio, calcolatore di CAPEX con colonne per boutique, cioccolata in tazza e bean-to-bar, sensibilità al prezzo del cacao e piano finanziario a tre anni. Restano poi i requisiti aggiuntivi per le denominazioni regionali protette, come il cioccolato di Modica o il gianduiotto di Torino.' },
@@ -497,9 +485,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Kit per Pasticcieri Consulenti',
     productIds: ['kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima assistevo 4 ristoranti l\'anno sulla carta dei dessert perché ogni progetto mi portava via 3 settimane di scandaglio e schede tecniche. Con AI Chef Pro ne assisto 10 l\'anno consegnando la stessa profondità tecnica e una presentazione migliore al cliente.',
-    testimonialAuthor: 'Lorena Castaño',
-    testimonialRole: 'Pasticciera consulente, alta cucina',
     faqTitle: 'Domande Frequenti dei Pasticcieri Consulenti',
     faqs: [
       { q: 'Quanto costa aprire una pasticceria professionale in Italia?', a: 'Non esiste una cifra di riferimento utile, e diffida di chi te la dà chiusa: l\'investimento di un laboratorio dipende da tre cose che cambiano il totale per intero. La prima è lo stato del locale, perché se vanno rifatti impianto elettrico, scarichi e aspirazione le opere si mangiano metà del budget. La seconda è il livello degli impianti: nuovo, usato revisionato o noleggio operativo cambiano l\'esborso iniziale senza cambiare la capacità produttiva. La terza è se il laboratorio vende al pubblico o produce solo per terzi, perché un punto vendita aggiunge licenza, sala, vetrina e personale al banco. Quello che puoi fare prima di firmare un finanziamento è costruire il modello per scenari con i numeri del progetto. Se il tuo cliente apre, Cómo Montar una Pastelería (65 €) porta quel modello per iscritto: capacità del laboratorio, costo di apertura per voci modificabili, licenze e registrazione sanitaria in albero decisionale e piano finanziario a tre anni, più un business plan di esempio già compilato. Sul piano formale in Italia restano SAB, SCIA al SUAP, iscrizione CCIAA e codice ATECO corretto.' },
@@ -610,9 +595,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Kit per Pizzaioli Consulenti',
     productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima assistevo 3 pizzerie l\'anno perché ogni progetto richiedeva 2 settimane di scandaglio, manuale di lievitazione e formazione del team. Con AI Chef Pro ho assistito 9 pizzerie quest\'anno senza perdere profondità tecnica. Il mio cliente riceve la stessa qualità di prima nella metà del tempo.',
-    testimonialAuthor: 'Giuseppe Riva',
-    testimonialRole: 'Maestro pizzaiolo consulente, scuola napoletana',
     faqTitle: 'Domande Frequenti dei Pizzaioli Consulenti',
     faqs: [
       { q: 'Quanto costa aprire una pizzeria in Italia?', a: 'La forbice che circola online non serve a decidere nulla. Quello che muove davvero l\'investimento è il forno, perché legna, gas ed elettrico cambiano prezzo, opere, canna fumaria e persino le pratiche; lo stato del locale, dove aspirazione e allaccio sono la voce che esplode quando il posto non era un ristorante; e il modello di sala, perché tavoli, asporto e delivery non richiedono né gli stessi metri né lo stesso freddo. E se il progetto punta alla certificazione AVPN (Associazione Verace Pizza Napoletana), il forno a legna smette di essere un\'opzione e diventa un obbligo di disciplinare. Prima di impegnare i soldi del cliente, costruisci i tre scenari con i suoi numeri invece che con una media nazionale: Kit Plan Financiero (39 €) porta cash flow, conto economico, scenari e indici pronti da presentare in banca, e Tareas: Pizzería (12 €) copre la gestione quotidiana a locale aperto, dalla mise en place al servizio e al delivery.' },
@@ -723,9 +705,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Kit per Barista Consulenti',
     productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima passavo settimane a calibrare l\'estrazione per ogni nuovo cliente e le mie schede tecniche andavano perse in fogli sparsi. Con AI Chef Pro consegno un manuale del bancone stampato, scandaglio a posto e formazione pronta per il team del cliente. Ho raddoppiato i progetti di specialty coffee shop l\'anno.',
-    testimonialAuthor: 'Daniela Hyldgaard',
-    testimonialRole: 'Barista consulente, Q-Grader certificata',
     faqTitle: 'Domande Frequenti dei Barista Consulenti',
     faqs: [
       { q: 'Quanto costa aprire un bar o una caffetteria specialty coffee in Italia?', a: 'Dipende da tre cose, e nessuna è la macchina espresso. La prima è lo stato del locale e la sua licenza, perché un bar senza cucina e uno con laboratorio di pasticceria non si costruiscono né si autorizzano allo stesso modo. La seconda è il livello della linea caffè: macchina, macinini e attrezzatura filtro esistono in fascia d\'ingresso, in alta gamma e in noleggio operativo, e il salto fra queste è enorme senza cambiare una sola voce di carta. La terza è se torrefai tu, perché una torrefazione interna è un secondo mestiere dentro il primo, con il suo spazio, la sua normativa e il suo cliente B2B. Invece di una forbice chiusa, quello su cui un cliente può lavorare è il modello per scenari costruito sui metri, sulla rotazione e sullo scontrino medio reali. Plan de Negocio: Cafetería (29 €) lo porta in Excel: investimento iniziale per voci modificabili, previsione mese per mese e checklist di apertura. Restano obbligatorie SAB e SCIA al SUAP.' },
@@ -836,9 +815,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Guide per Sommelier Consulenti',
     productIds: ['kit-tareas-restaurante-creativo', 'guia-restaurante-gastronomico', 'kit-escandallos', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima assistevo 4 ristoranti l\'anno sul loro programma vini perché ogni audit mi portava via 3 settimane. Con AI Chef Pro ne assisto 10 l\'anno consegnando la stessa profondità tecnica. Il mio cliente riceve carta nuova, formazione di sala e HACCP di cantina nello stesso progetto.',
-    testimonialAuthor: 'Carmen Vilaplana',
-    testimonialRole: 'Sommelier consulente, candidata Master of Wine',
     faqTitle: 'Domande Frequenti dei Sommelier Consulenti',
     faqs: [
       { q: 'Quanto guadagna un sommelier professionista in Italia?', a: 'Un sommelier dipendente in Italia guadagna in media 1.800–3.200 €/mese netti, con picchi a 4.500–6.500 €/mese in ristoranti stellati Michelin e hotel di lusso. Un sommelier consulente indipendente fattura tra 100–250 €/ora o 600–1.800 €/giorno per consulenze. La creazione completa di una carta dei vini (ricerca + selezione + descrizioni + abbinamenti + formazione sala) costa 3.000–9.000 €. I retainer mensili per ristoranti gastronomici e hotel di lusso vanno da 2.000–6.000 €/mese. Sommelier AIS Professionisti, Master Sommelier (Court of Master Sommeliers) e Master of Wine commandano tariffe nettamente superiori.' },
@@ -949,9 +925,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Kit per Bartender Consulenti',
     productIds: ['kit-tareas-bar', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima assistevo 5 bar l\'anno perché ogni progetto richiedeva 3 settimane di schede tecniche, beverage cost e formazione di bancone. Con AI Chef Pro ne assisto 12 l\'anno con la stessa profondità tecnica. I progetti di hotel di lusso sono ora due volte più redditizi perché il team consegna cocktail con la consistenza che il cliente esige.',
-    testimonialAuthor: 'Andrés Pomerol',
-    testimonialRole: 'Bartender consulente, premio World’s 50 Best Bars',
     faqTitle: 'Domande Frequenti dei Bartender Consulenti',
     faqs: [
       { q: 'Qual è la differenza tra barman, bartender e mixologist?', a: 'In Italia, questi tre termini designano livelli di specializzazione diversi. Il barman è il termine classico per il professionista dietro al bancone (caffetteria, alcolici, ambiente). Il bartender è l\'anglicismo contemporaneo, utilizzato soprattutto in cocktail bar premium e hotel internazionali. Il mixologist (o mixologo) è lo specialista della creazione di cocktail d\'autore con approccio culinario: infusioni, fermentazioni, chiarificazioni, batch cocktail. Il bartender consulente o mixology consultant è la figura premium target per AI Chef Pro: progetta carte signature e forma team in bar d\'autore e hotel di lusso. Riferimenti italiani: Nonsolococktails (Mattia Pastori), Drink Factory.' },
@@ -1062,9 +1035,6 @@ export const USE_CASES_CONTENT_IT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelli e Guide per Panettieri Consulenti',
     productIds: ['guia-panaderia-obrador', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Prima assistevo 3 panetterie l\'anno perché ogni progetto richiedeva 4 settimane: catalogo, scandaglio, manuali di laboratorio, HACCP e formazione. Con AI Chef Pro ne assisto 8 l\'anno con la stessa profondità tecnica. I progetti di bakery café per hotel sono ora doppiamente redditizi.',
-    testimonialAuthor: 'Ramón Pueyo',
-    testimonialRole: 'Panettiere consulente, ex-Miglior Panettiere di Spagna',
     faqTitle: 'Domande Frequenti dei Panettieri Consulenti',
     faqs: [
       { q: 'Quanto costa aprire un panificio artigianale in Italia?', a: 'Nessuna forbice di riferimento regge davanti a un progetto reale, perché le tre variabili che decidono il totale si muovono più del totale. La prima è il forno: a platea, a piani, rotativo o a convezione cambiano prezzo, consumi, capacità e opere, e un usato revisionato costa una frazione del nuovo. La seconda è lo stato del locale, dove allaccio elettrico o gas e aspirazione sono la voce che esplode quando il posto non era un panificio. La terza è il modello: produrre per terzi non è lo stesso mestiere che vendere al banco, che aggiunge superficie di vendita, vetrina, licenza e personale. Quello che decide un progetto è il modello per scenari costruito sui tuoi metri, sul tuo forno e sulla tua produzione reale. Guía Panadería con Obrador (65 €) lo porta già fatto: capacità del laboratorio, costo di apertura per voci modificabili, licenze e registrazione sanitaria passo per passo e piano finanziario a tre anni. Sul piano formale resta il codice ATECO corretto per la produzione di pane.' },

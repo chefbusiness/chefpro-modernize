@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Leitfäden für Gastronomie-Berater',
     productIds: ['kit-plan-financiero', 'guia-restaurante-gastronomico', 'pack-appcc', 'kit-escandallos', 'kit-gestion-personal', 'pro-prompts-ebook'],
-    testimonialQuote: 'Früher verbrachte ich 60 % jedes Projekts damit, Excel und Vorlagen von Grund auf vorzubereiten. Mit AI Chef Pro reduziere ich das auf 15 % und widme den Rest der Datenauswertung und Kundenmeetings. Ich bin von 3 auf 6 Projekte pro Quartal gewachsen, ohne jemanden einzustellen.',
-    testimonialAuthor: 'Alejandro Sastre',
-    testimonialRole: 'Selbstständiger Gastronomie-Berater, Madrid',
     faqTitle: 'Häufig gestellte Fragen von Gastronomie-Beratern',
     faqs: [
       { q: 'Was kostet eine Gastronomieberatung in Deutschland?', a: 'Laut DEHOGA und HOGARAT liegen die Honorare einer professionellen Gastronomieberatung in Deutschland zwischen 150–200 €/Stunde und 1.200–1.600 €/Tag. Projektbezogene Engagements (Eröffnung, Repositionierung, Due Diligence) werden zwischen 5.000 € und 35.000 € abgerechnet. Monatliche Retainer für KMU-Gastronomie kosten 2.500–6.000 €/Monat. Wichtig: KMU (Klein- und mittelständische Unternehmen) können BAFA-Förderung beantragen, die 50–70 % der Beratungskosten erstattet (max. 3.500 €). Die Referenzkanzleien DIEHOGA Gastroberatung, Consult-Gastro und Grimm Consulting nutzen diese Tarifstruktur.' },
@@ -158,9 +155,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Kits für Chef-Berater',
     productIds: ['kit-escandallos', 'guia-restaurante-gastronomico', 'kit-tareas-restaurante-creativo', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-    testimonialQuote: 'Früher verbrachte ich 4 Stunden mit der Kalkulation jeder Kundenkarte. Jetzt liefert Kreative Küche CSV mit Referenzpreisen, und das Kalkulations-Kit Pro schließt sie in 30 Minuten mit den realen Preisen des Kunden ab. Ich habe meine Projekte pro Jahr verdreifacht.',
-    testimonialAuthor: 'David Hernández',
-    testimonialRole: 'Chef-Berater, ehemals 2 Michelin-Sterne',
     faqTitle: 'Häufig gestellte Fragen von Chef-Beratern',
     faqs: [
       { q: 'Wie wird ein Koch zum beratenden Chef oder Küchenchef-Coach?', a: 'Der Weg vom Koch zum beratenden Chef (Chef-Berater) in Deutschland verläuft typisch über: (1) Ausbildung zum Koch (3 Jahre, IHK-zertifiziert), (2) mehrjährige Praxis als Küchenchef in renommierten Häusern, (3) eventuell Küchenmeister-Prüfung (IHK Meisterbrief Küche), (4) Spezialisierung durch Kitchen Coaching, Konzeptentwicklung oder Menu Engineering. Etablierte Chef-Berater in DACH wie Grimm Consulting oder Karsten Bessai kombinieren Operations-Erfahrung mit Beratungsmethodik. Selbstständige Anmeldung als Freiberufler oder Gewerbe ist erforderlich; BAFA-Förderung verfügbar für KMU-Kunden.' },
@@ -271,9 +265,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Kits für Eisdiele-Berater',
     productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher balancierte ich Mischungen mit manuellem Excel und brauchte 2 Tage, um eine saisonale Kundenkarte abzuschließen. Jetzt liefert Kreative Küche Pro 12 ausgewogene Sorten in 20 Minuten, und ich schließe die Kalkulation in 1 Stunde ab. Ich bin von 5 auf 12 beratene Eisdielen pro Jahr gewachsen.',
-    testimonialAuthor: 'Sara Buendía',
-    testimonialRole: 'Meister-Eismacherin und Beraterin, italienische Schule',
     faqTitle: 'Häufig gestellte Fragen von Eisdiele-Beratern',
     faqs: [
       { q: 'Was kostet es, eine Eisdiele oder Gelateria in Deutschland zu eröffnen?', a: 'Eine einzige belastbare Zahl gibt es nicht, und eine geschlossene Spanne führt Ihren Kunden schneller in die Irre als eine fehlende Angabe. Drei Variablen bewegen die Summe stärker als die Summe selbst. Erstens: produzieren Sie im Laden oder in einer separaten Produktionsküche? Das ändert Fläche, Genehmigung und Logistik. Zweitens die Kältelinie: Eismaschine, Pasteurisierer und Schockkühler gibt es neu, generalüberholt oder im Leasing, und zwischen diesen drei Wegen liegt eine Größenordnung, ohne dass sich die Produktqualität ändert. Drittens die Saisonalität des Standorts, die entscheidet, wie viel Liquidität Sie brauchen, um das Winterloch zu überstehen; genau diese Position taucht in keiner Online-Spanne auf. Die Aufgabe des Beraters ist keine Spanne, sondern das pessimistische, das realistische und das optimistische Szenario mit den Zahlen des Kunden. Kit Plan Financiero (39 €) leistet genau das, mit Cashflow, GuV, Szenarien und Kennzahlen; und wenn die Eisdiele läuft, schreibt Tareas: Heladería (12 €) die Routine von Produktion, Eismaschine und Vitrine fest.' },
@@ -384,9 +375,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Kits für Chocolatier-Berater',
     productIds: ['kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher verbrachte ich zwei Wochen mit jedem neuen Chocolate Shop: Temperierkurven, technische Datenblätter, Kalkulationen mit monatlich schwankenden Kakaopreisen. Jetzt liefert Kreative Küche Pro 15 Kampagnen-Pralinen mit Rezept und Verfahren in 30 Minuten, und die Kalkulation wird in einer weiteren Stunde aktualisiert. Dreifache Kapazität als Berater.',
-    testimonialAuthor: 'Núria Ribé',
-    testimonialRole: 'Chocolatier-Beraterin, ehemalige MOF Chocolaterie',
     faqTitle: 'Häufig gestellte Fragen von Chocolatier-Beratern',
     faqs: [
       { q: 'Was macht ein Chocolatier-Berater und wie wird man Chocolatier?', a: 'Ein Chocolatier-Berater entwickelt Pralinen- und Tafel-Kollektionen, validiert die Bean-to-Bar-Produktionskette (Kakaobeschaffung nach Herkunft, Röstprofil pro Charge, Conchieren, Refinieren, Temperier-Parameter), führt Kostenanalysen für Premium-Couverture durch, gestaltet die Display-Strategie für Chocolate Shops, prüft HACCP-Konformität und schult das interne Chocolatier-Team. In Deutschland erfolgt die Chocolatier-Ausbildung typisch über die Konditor-Lehre (3 Jahre, IHK) mit Schwerpunkt Schokolade, oder über Spezialakademien wie die Bakery Institute. Internationale Referenzen: Louvigny Consulting, Chocoaching.' },
@@ -497,9 +485,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Kits für Konditor-Berater',
     productIds: ['kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher beriet ich 4 Restaurants pro Jahr bei Dessertkarten, weil jedes Projekt mich 3 Wochen Kalkulation und technische Datenblätter kostete. Mit AI Chef Pro berate ich 10 pro Jahr mit derselben technischen Tiefe und besserer Präsentation für den Kunden.',
-    testimonialAuthor: 'Lorena Castaño',
-    testimonialRole: 'Konditor-Beraterin, Haute Cuisine',
     faqTitle: 'Häufig gestellte Fragen von Konditor-Beratern',
     faqs: [
       { q: 'Was verdient ein Konditormeister oder Patisserie-Berater?', a: 'Ein angestellter Konditormeister in Deutschland verdient zwischen 3.200–4.800 €/Monat brutto. Ein selbstständiger Konditor-Berater oder Patisserie-Consultant fakturiert 100–220 €/Stunde oder 700–1.800 €/Tag. Projektbezogene Engagements (Dessertkartenentwicklung + Kalkulation + Brigade-Schulung) kosten 5.000–22.000 €. Monatliche Retainer für Hotels oder Restaurantgruppen gehen von 2.000–6.000 €/Monat. Top-Konditoren mit Konditormeister-Titel oder internationaler Reputation kommandieren das obere Ende. AI Chef Pro ermöglicht es einem Konditor-Berater, die Jahresanzahl seiner Mandate zu verdoppeln.' },
@@ -610,9 +595,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Kits für Pizza-Berater',
     productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher beriet ich 3 Pizzerien pro Jahr, weil jedes Projekt 2 Wochen Kalkulation, Gärungshandbuch und Teamschulung erforderte. Mit AI Chef Pro habe ich dieses Jahr 9 Pizzerien beraten, ohne technische Tiefe zu verlieren. Mein Kunde erhält dieselbe Qualität wie zuvor in der halben Zeit.',
-    testimonialAuthor: 'Giuseppe Riva',
-    testimonialRole: 'Pizzaiolo-Meister und Berater, neapolitanische Schule',
     faqTitle: 'Häufig gestellte Fragen von Pizza-Beratern',
     faqs: [
       { q: 'Wie viel kostet die Eröffnung einer Pizzeria in Deutschland?', a: 'Die Spannen, die online kursieren, taugen nicht als Entscheidungsgrundlage. Was die Investition wirklich bewegt, ist der Ofen, denn Holz, Gas und Elektro ändern Preis, Umbau, Abluft und sogar die Genehmigungen; der Zustand der Fläche, wo Abluft und Hausanschluss die Position sind, die entgleist, wenn dort vorher kein Gastronomiebetrieb war; und das Servicemodell, denn Restaurantbetrieb, Abholung und Lieferung brauchen weder dieselbe Fläche noch dieselbe Kühltechnik. Strebt das Projekt die AVPN-Zertifizierung an (Associazione Verace Pizza Napoletana), ist der Holzofen keine Option mehr, sondern Vorschrift. Bevor Sie das Geld des Kunden binden, rechnen Sie das pessimistische, das realistische und das optimistische Szenario mit seinen Zahlen durch statt mit einem Durchschnittswert: Kit Plan Financiero (39 €) bringt Cashflow, GuV, Szenarien und Kennzahlen bankfertig mit, und Tareas: Pizzería (12 €) deckt ab Eröffnung den Betrieb ab, von der Vorbereitung über den Service bis zur Lieferung.' },
@@ -723,9 +705,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Kits für Barista-Berater',
     productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher verbrachte ich Wochen mit der Extraktionskalibrierung für jeden neuen Kunden, und meine technischen Datenblätter gingen auf losen Blättern verloren. Mit AI Chef Pro liefere ich ein gedrucktes Thekenhandbuch, ausbalancierte Kalkulation und sofort einsatzbereite Schulung für das Kundenteam. Ich habe meine Specialty-Coffee-Shop-Projekte pro Jahr verdoppelt.',
-    testimonialAuthor: 'Daniela Hyldgaard',
-    testimonialRole: 'Barista-Beraterin, Q-Grader-zertifiziert',
     faqTitle: 'Häufig gestellte Fragen von Barista-Beratern',
     faqs: [
       { q: 'Wie viel kostet es, ein Specialty Coffee Shop oder Café in Deutschland zu eröffnen?', a: 'Es hängt von drei Dingen ab, und keines davon ist die Espressomaschine. Erstens vom Zustand der Fläche und ihrer Genehmigung: ein Café ohne Küche und eines mit eigener Backstube werden weder gleich gebaut noch gleich genehmigt. Zweitens vom Niveau der Kaffeelinie, denn Maschine, Mühlen und Filterausstattung gibt es als Einstiegsklasse, als Oberklasse und im Leasing, und der Sprung dazwischen ist enorm, ohne dass sich eine einzige Position auf der Karte ändert. Drittens davon, ob Sie selbst rösten, denn eine eigene Rösterei ist ein zweites Geschäft im ersten, mit eigener Fläche, eigener Regulierung und eigenem B2B-Kunden. Statt einer geschlossenen Spanne ist das Szenariomodell auf der tatsächlichen Fläche, Frequenz und Bonhöhe das, womit ein Kunde arbeiten kann. Plan de Negocio: Cafetería (29 €) liefert genau das in Excel: Anfangsinvestition nach editierbaren Positionen, Monatsprognose und Eröffnungs-Checkliste.' },
@@ -836,9 +815,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Leitfäden für Sommelier-Berater',
     productIds: ['kit-tareas-restaurante-creativo', 'guia-restaurante-gastronomico', 'kit-escandallos', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher beriet ich 4 Restaurants pro Jahr bei ihrem Weinprogramm, weil jedes Audit mich 3 Wochen kostete. Mit AI Chef Pro berate ich 10 pro Jahr mit derselben technischen Tiefe. Mein Kunde erhält neue Karte, Saalschulung und Keller-HACCP im selben Projekt.',
-    testimonialAuthor: 'Carmen Vilaplana',
-    testimonialRole: 'Sommelier-Beraterin, Master-of-Wine-Kandidatin',
     faqTitle: 'Häufig gestellte Fragen von Sommelier-Beratern',
     faqs: [
       { q: 'Was verdient ein Sommelier oder Weinberater in Deutschland?', a: 'Laut Jobted und Sommelier-Union Deutschland verdient ein angestellter Sommelier in Deutschland im Durchschnitt 28.600 €/Jahr brutto, mit Spitzenwerten bis 55.000 €/Jahr in Sterne-Restaurants und Luxushotels. Selbstständige Sommelier-Berater fakturieren 120–300 €/Stunde oder 700–2.000 €/Tag für Beratung. Die komplette Erstellung einer Weinkarte (Recherche + Auswahl + Beschreibungen + Service-Schulung) kostet 3.500–9.000 €. Master Sommelier-Titel oder Master of Wine-Kandidaten kommandieren signifikant höhere Tarife. Monatliche Retainer für Gourmetrestaurants gehen von 2.500–7.000 €/Monat.' },
@@ -949,9 +925,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Kits für Bartender-Berater',
     productIds: ['kit-tareas-bar', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher beriet ich 5 Bars pro Jahr, weil jedes Projekt 3 Wochen technische Datenblätter, Beverage Cost und Theken-Schulung erforderte. Mit AI Chef Pro berate ich 12 pro Jahr mit derselben technischen Tiefe. Die Luxushotel-Projekte sind jetzt zweimal rentabler, weil das Team Cocktails mit der vom Kunden geforderten Konsistenz liefert.',
-    testimonialAuthor: 'Andrés Pomerol',
-    testimonialRole: 'Bartender-Berater, World’s 50 Best Bars Preisträger',
     faqTitle: 'Häufig gestellte Fragen von Bartender-Beratern',
     faqs: [
       { q: 'Was macht ein Barkeeper oder Bartender und wie wird man einer?', a: 'In Deutschland ist "Barkeeper" der offizielle Berufsterminus (Wikipedia DE bestätigt dies), während "Bartender" zunehmend als Anglizismus für premium Cocktail-Bars verwendet wird. Beide Berufe arbeiten hinter der Bar: Getränkeservice, Ambiente, Kassenführung, Mise-en-place, eventuell auch Cocktail-Kreation. Die Ausbildung erfolgt typisch über (1) Restaurantfach-Ausbildung mit Schwerpunkt Bar (3 Jahre, IHK), oder (2) spezialisierte Barschulen wie Barschule München, BarMedic Academy oder Drink Factory (3–12 Monate). Internationale Zertifikate wie BarSmart, USBG oder IBA bringen einen Premium-Tarif für Beratung.' },
@@ -1062,9 +1035,6 @@ export const USE_CASES_CONTENT_DE_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Vorlagen und Leitfäden für Bäcker-Berater',
     productIds: ['guia-panaderia-obrador', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Früher beriet ich 3 Bäckereien pro Jahr, weil jedes Projekt 4 Wochen erforderte: Katalog, Kalkulation, Backstubenhandbücher, HACCP und Schulung. Mit AI Chef Pro berate ich 8 pro Jahr mit derselben technischen Tiefe. Die Bakery-Café-Projekte für Hotels sind jetzt doppelt rentabel.',
-    testimonialAuthor: 'Ramón Pueyo',
-    testimonialRole: 'Bäcker-Berater, Ex-Bester Bäcker Spaniens',
     faqTitle: 'Häufig gestellte Fragen von Bäcker-Beratern',
     faqs: [
       { q: 'Wie eröffne ich eine Bäckerei in Deutschland und was kostet es?', a: 'Keine Referenzspanne übersteht den Kontakt mit einem echten Projekt, weil die drei Variablen, die die Summe bestimmen, stärker schwanken als die Summe selbst. Die erste ist der Ofen: Etagen-, Stikken- oder Umluftofen ändern Preis, Verbrauch, Kapazität und Umbau, und ein generalüberholtes Gebrauchtgerät kostet einen Bruchteil des Neupreises. Die zweite ist der Zustand der Fläche, wo Hausanschluss und Abluft die Position sind, die entgleist, wenn dort vorher keine Bäckerei war. Die dritte ist das Modell: für Dritte produzieren ist nicht dasselbe wie über die eigene Theke verkaufen, was Verkaufsraum, Vitrine, Genehmigung und Personal hinzufügt. Rechtlich kommt in Deutschland hinzu, dass für eine eigene Bäckerei der Bäckermeister-Brief der Handwerkskammer erforderlich ist. Was ein Projekt entscheidet, ist das Szenariomodell mit Ihren Quadratmetern, Ihrem Ofen und Ihrer realen Produktion. Guía Panadería con Obrador (65 €) bringt es fertig mit: Kapazität der Backstube, Eröffnungskosten nach editierbaren Positionen, Genehmigungen und Lebensmittelregistrierung Schritt für Schritt und ein Finanzplan über drei Jahre.' },

@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Guides for Gastronomy Consultants',
     productIds: ['kit-plan-financiero', 'guia-restaurante-gastronomico', 'pack-appcc', 'kit-escandallos', 'kit-gestion-personal', 'pro-prompts-ebook'],
-    testimonialQuote: 'I used to spend 60% of every project preparing Excel sheets and templates from scratch. With AI Chef Pro that\'s down to 15%, and I devote the rest to interpreting data and meeting clients. I\'ve gone from 3 to 6 projects per quarter without hiring anyone.',
-    testimonialAuthor: 'Alejandro Sastre',
-    testimonialRole: 'Independent gastronomy consultant, Madrid',
     faqTitle: 'Frequently Asked Questions from Gastronomy Consultants',
     faqs: [
       { q: 'How much does a restaurant consultant charge per hour or per project?', a: 'In the US and UK, independent restaurant and F&B consultants typically charge $100–300/hour or $1,000–3,000/day. Project-based engagements (concept, menu, opening) range from $5,000 to $50,000 depending on scope, with retainer arrangements at $3,000–10,000/month. Top firms like Aaron Allen and Synergy Restaurant Consultants charge premium rates. AI Chef Pro reduces administrative time by 50–70 %, allowing solo consultants to handle more projects without raising rates or hiring.' },
@@ -158,9 +155,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Kits for Consultant Chefs',
     productIds: ['kit-escandallos', 'guia-restaurante-gastronomico', 'kit-tareas-restaurante-creativo', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-    testimonialQuote: 'I used to spend 4 hours costing every client menu. Now Creative Kitchen delivers a CSV with reference prices and the Food Cost Kit Pro closes it in 30 minutes with the client\'s real prices. I\'ve tripled the projects I take on per year.',
-    testimonialAuthor: 'David Hernández',
-    testimonialRole: 'Consultant Chef, former 2-star Michelin',
     faqTitle: 'Frequently Asked Questions from Consultant Chefs',
     faqs: [
       { q: 'How much does a chef consultant charge or make?', a: 'According to PayScale and ZipRecruiter, chef consultants in the US earn between $40 and $120 per hour as employees and $100–300/hour as independent freelancers. Day rates range from $800 to $2,500/day, and project-based engagements (menu development + technical sheets + brigade training) typically run $5,000–25,000. Michelin-starred or celebrity-backed chef consultants exceed these figures significantly. AI Chef Pro allows a chef consultant to scale capacity without hiring — going from 3–4 projects per year to 9–12 while maintaining technical depth.' },
@@ -271,9 +265,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Kits for Gelato Consultants',
     productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to balance mixes by hand and it took me 2 days to close a seasonal menu for a client. Now Creative Kitchen Pro delivers 12 balanced flavors in 20 minutes and I close the costing in 1 hour. I went from advising 5 ice cream shops a year to 12.',
-    testimonialAuthor: 'Sara Buendía',
-    testimonialRole: 'Master gelato consultant, Italian school',
     faqTitle: 'Frequently Asked Questions from Gelato Consultants',
     faqs: [
       { q: 'How much does it cost to open a gelato shop or ice cream business?', a: 'There is no single credible number, and a closed range is the fastest way to mislead a client. Three variables move the total more than the total itself. First, whether production happens on site or in a separate lab, because that changes floor area, licensing and logistics. Second, the cold chain: batch freezer, pasteurizer and blast chiller all exist new, serviced second-hand or on lease, and the gap between those three routes is an order of magnitude without touching product quality. Third, the seasonality of the site, which decides how much working capital the business needs to get through the winter trough, and that is the line item the online ranges never include. A consultant\'s job is not to quote a range: it is to build the pessimistic, realistic and optimistic scenario on the client\'s own numbers, and the Restaurant Financial Plan Kit Pro gives you the cash flow, P&L and ratios to do it. Ice Cream Shop Checklists Kit Pro then covers the operational side once the shop opens, with lab, batch freezer and display routines already written down.' },
@@ -384,9 +375,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Kits for Chocolatier Consultants',
     productIds: ['guia-chocolateria-obrador', 'kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to spend two weeks with every new chocolate shop: tempering curves, technical sheets, costing with cacao prices shifting monthly. Now Creative Kitchen Pro delivers 15 holiday bonbons with recipe and procedure in 30 minutes, and the costing updates in another hour. Triple the consulting capacity.',
-    testimonialAuthor: 'Núria Ribé',
-    testimonialRole: 'Chocolatier consultant, former MOF Chocolaterie',
     faqTitle: 'Frequently Asked Questions from Chocolatier Consultants',
     faqs: [
       { q: 'What does a chocolate consultant or chocolatier consultant do?', a: 'A chocolate consultant designs bonbon and tablet collections, validates the bean-to-bar production chain (cacao sourcing by origin, roasting profile by batch, conching, refining, tempering parameters), runs cost analysis on premium couverture and cacao butter, designs the retail display strategy for chocolate shops, audits HACCP compliance, and trains the in-house chocolatier team. Senior consultants serve luxury hotels, specialist patisseries, chocolate-brand startups and bean-to-bar entrepreneurs. AI Chef Pro accelerates documentation of tempering curves and pricing for premium cacao by up to 90 %.' },
@@ -497,9 +485,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Kits for Pastry Consultants',
     productIds: ['kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to advise 4 restaurants a year on dessert menus because every project took 3 weeks of costing and technical sheets. With AI Chef Pro I advise 10 a year with the same technical depth and a better client-facing presentation.',
-    testimonialAuthor: 'Lorena Castaño',
-    testimonialRole: 'Pastry consultant, fine dining',
     faqTitle: 'Frequently Asked Questions from Pastry Consultants',
     faqs: [
       { q: 'How much do pastry consultants charge?', a: 'Independent pastry chef consultants in the US/UK typically charge $80–250/hour or $600–1,800/day. Project-based engagements (dessert menu development + technical sheets + lab training) run $4,000–20,000 depending on scope. Senior pastry consultants serving Michelin restaurants or luxury hotel groups command the upper range. Retainers for restaurant groups or hotel chains range from $2,000 to $6,000/month. AI Chef Pro lets a solo pastry consultant double or triple their annual project count without compromising technical depth — going from 4 to 10+ engagements per year.' },
@@ -610,9 +595,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Kits for Pizza Consultants',
     productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to advise 3 pizzerias a year because every project took 2 weeks of costing, fermentation manuals, and team training. With AI Chef Pro I\'ve advised 9 pizzerias this year without losing technical depth. My client receives the same quality as before in half the time.',
-    testimonialAuthor: 'Giuseppe Riva',
-    testimonialRole: 'Master pizzaiolo consultant, Neapolitan school',
     faqTitle: 'Frequently Asked Questions from Pizza Consultants',
     faqs: [
       { q: 'How much does it cost to open a pizza shop or pizzeria?', a: 'The ranges you find online are not a basis for a decision. What actually moves the investment is the oven, because wood, gas and electric change price, build-out, extraction and even the permits; the condition of the unit, where ventilation and the electrical or gas supply are what run away when the site was not a restaurant before; and the service model, since dine-in, takeaway and delivery need neither the same floor area nor the same refrigeration. If the project is going for AVPN certification (Associazione Verace Pizza Napoletana), the wood-fired oven stops being an option and becomes a requirement. Before you commit a client\'s money, build the pessimistic, realistic and optimistic scenario on their own figures rather than on a national average; the Restaurant Financial Plan Kit Pro brings the cash flow, P&L, scenarios, ratios and a lender summary to take to the bank. Tasks: Pizzeria then covers the day-to-day once the doors open: prep, mise, service and delivery already written down.' },
@@ -723,9 +705,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Kits for Barista Consultants',
     productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to spend weeks calibrating extraction for each new client and my technical sheets ended up on loose paper. With AI Chef Pro I deliver a printed bar manual, balanced costing, and training ready for the client\'s team. I\'ve doubled the specialty coffee shop projects per year.',
-    testimonialAuthor: 'Daniela Hyldgaard',
-    testimonialRole: 'Barista consultant, Q-Grader certified',
     faqTitle: 'Frequently Asked Questions from Barista Consultants',
     faqs: [
       { q: 'How much does it cost to open a coffee shop or specialty coffee bar?', a: 'It depends on three things, and none of them is the espresso machine. First, the condition of the unit and its licence, because a coffee bar with no kitchen and one with its own pastry lab are neither built nor permitted the same way. Second, the level of the coffee line: machine, grinders and brew kit exist in entry level, in high end and on lease, and the jump between them is huge without changing a single item on the menu. Third, whether you roast, because an in-house roastery is a second business inside the first, with its own space, its own regulation and its own B2B customer. Instead of a closed range, what a client can actually act on is a scenario model built on the real floor area, footfall and average ticket. Coffee Shop Business Plan Kit ($39) brings exactly that: a Word business plan plus an Excel model with startup costs by editable line item, a 12-month cash flow forecast and an opening checklist.' },
@@ -836,9 +815,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Guides for Sommelier Consultants',
     productIds: ['kit-tareas-restaurante-creativo', 'guia-restaurante-gastronomico', 'kit-escandallos', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to advise 4 restaurants a year on their wine program because every audit took 3 weeks. With AI Chef Pro I advise 10 a year with the same technical depth. My client gets a new list, floor training, and cellar HACCP in the same engagement.',
-    testimonialAuthor: 'Carmen Vilaplana',
-    testimonialRole: 'Sommelier consultant, Master of Wine candidate',
     faqTitle: 'Frequently Asked Questions from Sommelier Consultants',
     faqs: [
       { q: 'How much does a sommelier charge to create a wine list?', a: 'Independent sommelier consultants in the US/UK typically charge $300–1,000/day for wine list creation work, or $1,500–5,000 for a complete wine list build (research + selection + descriptions + pairing notes + staff training session). Hourly rates run $150–400/hour. Master Sommeliers (Court of Master Sommeliers diploma holders) and Master of Wine candidates command the upper end. Monthly retainers for fine dining venues or luxury hotels range $2,500–7,500/month. AI Chef Pro reduces the wine list audit and rebuild cycle from 3 weeks to 1 week.' },
@@ -949,9 +925,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Kits for Bartender Consultants',
     productIds: ['kit-tareas-bar', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to advise 5 bars a year because every project required 3 weeks of technical sheets, beverage cost, and bar training. With AI Chef Pro I advise 12 a year with the same technical depth. Luxury hotel projects are now twice as profitable because the team delivers cocktails with the consistency the client demands.',
-    testimonialAuthor: 'Andrés Pomerol',
-    testimonialRole: 'Bartender consultant, World\'s 50 Best Bars award',
     faqTitle: 'Frequently Asked Questions from Bartender Consultants',
     faqs: [
       { q: 'How much does a bar consultant or cocktail consultant charge?', a: 'According to ZipRecruiter and industry sources, bar consultants in the US/UK charge $25–96/hour as freelancers, with senior consultants and award-winning bartenders (World\'s 50 Best Bars alumni) commanding $200–500/hour. Project-based engagements (cocktail menu design + bar program development + team training + opening prep) run $5,000–35,000 depending on scope. Monthly retainers for hospitality groups go from $2,000 to $6,000/month. AI Chef Pro halves the menu and costing cycle time for an independent bartender consultant.' },
@@ -1062,9 +1035,6 @@ export const USE_CASES_CONTENT_EN_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Templates and Guides for Baker Consultants',
     productIds: ['guia-panaderia-obrador', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'I used to advise 3 bakeries a year because every project required 4 weeks: catalog, costing, lab manuals, HACCP, and training. With AI Chef Pro I advise 8 a year with the same technical depth. Bakery café projects for hotels are now twice as profitable.',
-    testimonialAuthor: 'Ramón Pueyo',
-    testimonialRole: 'Baker consultant, former Best Baker of Spain',
     faqTitle: 'Frequently Asked Questions from Baker Consultants',
     faqs: [
       { q: 'How much does it cost to start a bakery?', a: 'No reference range survives contact with a real project, because the three variables that decide the total move more than the total does. The first is the oven: deck, rack or convection change price, energy use, capacity and build-out, and a serviced second-hand unit costs a fraction of a new one. The second is the condition of the unit, where the electrical or gas supply and the extraction are the line item that runs away when the site was not a bakery before. The third is the model, because producing wholesale for third parties is not the same business as selling over your own counter, which adds retail space, display, a licence and front-of-house staff. What decides a project is the scenario model built on your square metres, your oven and your real output. Guide: Bakery with Production Room (€65) has it done: production capacity, opening cost by editable line item, licensing and food-business registration step by step, and a three-year financial plan.' },

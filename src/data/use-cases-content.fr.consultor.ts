@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Guides pour Consultants Gastronomiques',
     productIds: ['kit-plan-financiero', 'guia-restaurante-gastronomico', 'pack-appcc', 'kit-escandallos', 'kit-gestion-personal', 'pro-prompts-ebook'],
-    testimonialQuote: 'Avant, je passais 60 % de chaque projet à préparer Excel et modèles depuis zéro. Avec AI Chef Pro, je descends à 15 % et je consacre le reste à interpréter les données et rencontrer le client. Je suis passé de 3 à 6 projets par trimestre sans embaucher personne.',
-    testimonialAuthor: 'Alejandro Sastre',
-    testimonialRole: 'Consultant gastronomique indépendant, Madrid',
     faqTitle: 'Questions Fréquentes des Consultants Gastronomiques',
     faqs: [
       { q: 'Quel est le tarif d\'un consultant en restauration en France ?', a: 'En France, les honoraires d\'un consultant en restauration indépendant se situent entre 80–180 €/heure pour des missions ponctuelles et 600–1 500 €/jour pour des prestations en présentiel. Les projets clé en main (ouverture, repositionnement, due diligence) se facturent entre 4 000 € et 30 000 € selon le périmètre. Les retainers mensuels pour groupes CHR vont de 1 500 € à 5 000 €/mois. Les cabinets de référence (RestHoDev, Vulpes Consulting) appliquent les tarifs supérieurs. AI Chef Pro réduit le temps administratif du consultant de 50 à 70 %, permettant de doubler le nombre de missions annuelles.' },
@@ -158,9 +155,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Kits pour Chefs Consultants',
     productIds: ['kit-escandallos', 'guia-restaurante-gastronomico', 'kit-tareas-restaurante-creativo', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-    testimonialQuote: 'Avant, je passais 4 heures à faire les fiches de coût de chaque carte du client. Aujourd\'hui Cuisine Créative fournit le CSV avec prix de référence et le Kit Escandallos Pro le boucle en 30 minutes avec les prix réels du client. J\'ai multiplié par trois les projets à l\'année.',
-    testimonialAuthor: 'David Hernández',
-    testimonialRole: 'Chef Consultant, ex-2 étoiles Michelin',
     faqTitle: 'Questions Fréquentes des Chefs Consultants',
     faqs: [
       { q: 'Combien gagne un chef consultant en France ?', a: 'Un chef consultant indépendant facture en France entre 100–200 €/heure ou 700–1 800 €/jour selon expérience et notoriété. Les projets cadrés (carte + fiches techniques + formation de brigade) vont de 5 000 € à 25 000 €. Les chefs étoilés Michelin ou ex-grandes maisons (Robuchon, Ducasse, Bocuse) dépassent largement ces fourchettes. Les retainers mensuels pour groupes CHR et hôtels de luxe vont de 2 500 € à 6 000 €/mois. AI Chef Pro permet au chef consultant de tripler le nombre de missions annuelles sans recruter, en livrant carte + fiches de coût + manuel opérationnel en 1–2 jours au lieu de 2–3 semaines.' },
@@ -271,9 +265,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Kits pour Glaciers Consultants',
     productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, j\'équilibrais les mix en Excel manuel et je mettais 2 jours à boucler une carte de saison du client. Aujourd\'hui Cuisine Créative Pro fournit 12 parfums calés en 20 minutes et je boucle la fiche de coût en 1 heure. Je suis passée de 5 glaceries conseillées par an à 12.',
-    testimonialAuthor: 'Sara Buendía',
-    testimonialRole: 'Maître glacière consultante, école italienne',
     faqTitle: 'Questions Fréquentes des Glaciers Consultants',
     faqs: [
       { q: 'Combien coûte l\'ouverture d\'une glacerie artisanale en France ?', a: 'Il n\'existe pas de chiffre unique honnête, et une fourchette fermée est le meilleur moyen d\'induire un client en erreur. Trois variables pèsent plus lourd que le total lui-même. D\'abord, produisez-vous sur place ou dans un laboratoire séparé : cela change la surface, la licence et la logistique. Ensuite, le niveau de la chaîne du froid : turbine, pasteurisateur et cellule de refroidissement existent en neuf, en occasion révisée ou en location financière, et l\'écart entre ces trois voies est d\'un ordre de grandeur sans toucher à la qualité du produit. Enfin, la saisonnalité de l\'emplacement, qui décide de la trésorerie nécessaire pour traverser le creux hivernal : c\'est le poste que les fourchettes en ligne n\'incluent jamais. Le rôle du consultant n\'est pas de donner une fourchette, mais de construire les scénarios pessimiste, réaliste et optimiste avec les chiffres du client. Kit Plan Financiero (39 €) fait exactement cela, avec cash flow, compte de résultat, scénarios et ratios ; et une fois la glacerie ouverte, Tareas: Heladería (12 €) met par écrit la routine de laboratoire, de turbine et de vitrine.' },
@@ -384,9 +375,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Kits pour Chocolatiers Consultants',
     productIds: ['kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, je passais deux semaines avec chaque nouveau chocolate shop : courbes de tempérage, fiches techniques, fiches de coût avec des prix de cacao qui changent chaque mois. Aujourd\'hui Cuisine Créative Pro fournit 15 bonbons de campagne avec recette et procédure en 30 minutes, et la fiche de coût se met à jour en une autre heure. Triple capacité en tant que consultante.',
-    testimonialAuthor: 'Núria Ribé',
-    testimonialRole: 'Chocolatière consultante, ex-MOF Chocolaterie',
     faqTitle: 'Questions Fréquentes des Chocolatiers Consultants',
     faqs: [
       { q: 'Comment devenir chocolatier consultant en France ?', a: 'Devenir chocolatier consultant en France passe généralement par : (1) CAP Chocolatier-Confiseur ou Mention Complémentaire Chocolatier-Confiseur (2 ans), (2) BTM Chocolatier-Confiseur, (3) expérience prolongée dans des maisons reconnues (Patrick Roger, Pierre Hermé, Jean-Paul Hévin, Maison Pralus), (4) reconnaissance de pairs (concours, médias spécialisés), idéalement décrocher le titre de MOF Chocolatier-Confiseur (Meilleur Ouvrier de France — concours quadriennal organisé par le ministère du Travail). Les références actuelles du consulting incluent Louvigny Consulting et Chocoaching de François Gimenez.' },
@@ -497,9 +485,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Kits pour Pâtissiers Consultants',
     productIds: ['kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, je conseillais 4 restaurants par an sur leur carte de desserts parce que chaque projet me prenait 3 semaines de fiches de coût et de fiches techniques. Avec AI Chef Pro, je conseille 10 par an en livrant la même profondeur technique et une meilleure présentation au client.',
-    testimonialAuthor: 'Lorena Castaño',
-    testimonialRole: 'Pâtissière consultante, haute cuisine',
     faqTitle: 'Questions Fréquentes des Pâtissiers Consultants',
     faqs: [
       { q: 'Quel est le tarif d\'un consultant pâtissier en France ?', a: 'Un consultant pâtissier indépendant facture en France entre 90–200 €/heure ou 600–1 800 €/jour selon expertise. Les projets cadrés (carte des desserts + fiches de coût + formation de brigade) vont de 4 000 € à 22 000 €. Les pâtissiers consultants reconnus (MOF Pâtissier, ex-grandes maisons type Ducasse, Pic, Pierre Hermé) commandent les fourchettes supérieures. Les retainers mensuels pour restaurants étoilés ou hôtels de luxe vont de 2 000 € à 6 000 €/mois. AI Chef Pro permet au pâtissier consultant de doubler ou tripler le nombre de missions annuelles sans dégrader la profondeur technique.' },
@@ -610,9 +595,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Kits pour Pizzaïolos Consultants',
     productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, je conseillais 3 pizzerias par an parce que chaque projet exigeait 2 semaines de fiche de coût, manuel de fermentation et formation d\'équipe. Avec AI Chef Pro, j\'ai conseillé 9 pizzerias cette année sans perdre en profondeur technique. Mon client reçoit la même qualité qu\'avant en deux fois moins de temps.',
-    testimonialAuthor: 'Giuseppe Riva',
-    testimonialRole: 'Maître pizzaïolo consultant, école napolitaine',
     faqTitle: 'Questions Fréquentes des Pizzaïolos Consultants',
     faqs: [
       { q: 'Quel budget pour ouvrir une pizzeria artisanale en France ?', a: 'La fourchette qui circule en ligne ne permet aucune décision. Ce qui fait réellement bouger l\'investissement, c\'est le four, parce que le bois, le gaz et l\'électrique changent le prix, les travaux, l\'extraction et jusqu\'aux démarches ; l\'état du local, où l\'extraction et le raccordement sont le poste qui s\'emballe quand l\'endroit n\'était pas un restaurant ; et le modèle de salle, car le service à table, la vente à emporter et la livraison ne demandent ni la même surface ni le même froid. Et si le projet vise la certification AVPN (Associazione Verace Pizza Napoletana), le four à bois cesse d\'être une option pour devenir une obligation. Avant d\'engager l\'argent du client, construisez les trois scénarios avec ses chiffres plutôt qu\'avec une moyenne nationale : Kit Plan Financiero (39 €) apporte cash flow, compte de résultat, scénarios et ratios prêts à présenter à une banque, et Tareas: Pizzería (12 €) couvre l\'exploitation une fois ouvert, de la mise en place au service et à la livraison.' },
@@ -723,9 +705,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Kits pour Baristas Consultants',
     productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, je passais des semaines à calibrer l\'extraction pour chaque nouveau client et mes fiches techniques se perdaient dans des feuilles éparses. Avec AI Chef Pro, je livre un manuel de comptoir imprimé, une fiche de coût calée et une formation prête pour l\'équipe du client. J\'ai doublé les projets de specialty coffee shop par an.',
-    testimonialAuthor: 'Daniela Hyldgaard',
-    testimonialRole: 'Barista consultante, Q-Grader certifiée',
     faqTitle: 'Questions Fréquentes des Baristas Consultants',
     faqs: [
       { q: 'Qu\'est-ce qu\'un café de spécialité (specialty coffee) ?', a: 'Un café de spécialité (specialty coffee selon la SCA — Specialty Coffee Association) est un café noté 80 points ou plus sur 100 dans le protocole de cupping SCA, avec traçabilité complète (ferme d\'origine, lot, variété, méthode de traitement, altitude) et préparation rigoureuse (extraction calibrée, ratio café/eau précis, température et fraîcheur de torréfaction contrôlées). En France, les cafés de spécialité sont torréfiés clair-moyen pour préserver les arômes du terroir, et servis aussi bien en espresso qu\'en méthodes manuelles (V60, Chemex, AeroPress). Les références FR : Coutume Café, Belleville Brûlerie, La Brûlerie de Belleville.' },
@@ -836,9 +815,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Guides pour Sommeliers Consultants',
     productIds: ['kit-tareas-restaurante-creativo', 'guia-restaurante-gastronomico', 'kit-escandallos', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, je conseillais 4 restaurants par an sur leur programme de vins parce que chaque audit me prenait 3 semaines. Avec AI Chef Pro, je conseille 10 par an en livrant la même profondeur technique. Mon client reçoit nouvelle carte, formation de salle et HACCP de cave dans le même projet.',
-    testimonialAuthor: 'Carmen Vilaplana',
-    testimonialRole: 'Sommelière consultante, candidate Master of Wine',
     faqTitle: 'Questions Fréquentes des Sommeliers Consultants',
     faqs: [
       { q: 'Combien coûte un consultant sommelier en France ?', a: 'Un sommelier consultant indépendant en France facture entre 100–250 €/heure ou 600–1 800 €/jour. La création complète d\'une carte des vins (recherche + sélection + descriptifs + accords mets-vins + formation de la salle) se facture entre 2 500 € et 8 000 € selon l\'envergure. Les retainers mensuels pour restaurants gastronomiques et hôtels de luxe vont de 2 000 € à 6 000 €/mois. Les sommeliers titrés MOF Sommelier ou Master of Wine (MW) commandent largement au-dessus. Les références consulting FR : Atout-Terroir, Cépages, ConsulWine.' },
@@ -949,9 +925,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Kits pour Bartenders Consultants',
     productIds: ['kit-tareas-bar', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, je conseillais 5 bars par an parce que chaque projet exigeait 3 semaines de fiches techniques, beverage cost et formation de bar. Avec AI Chef Pro, je conseille 12 par an avec la même profondeur technique. Les projets d\'hôtel de luxe sont maintenant deux fois plus rentables parce que l\'équipe livre des cocktails avec la cohérence que le client exige.',
-    testimonialAuthor: 'Andrés Pomerol',
-    testimonialRole: 'Bartender consultant, prix World\'s 50 Best Bars',
     faqTitle: 'Questions Fréquentes des Bartenders Consultants',
     faqs: [
       { q: 'Quelle est la différence entre un barman, un bartender et un mixologue ?', a: 'En France, ces trois termes désignent des niveaux de spécialisation différents. Le barman est le terme classique pour le professionnel derrière le bar — service de boissons, ambiance, encaissement. Le bartender est l\'anglicisme contemporain, utilisé surtout dans les bars urbains et hôtels internationaux ; en France son volume de recherche reste limité. Le mixologue (ou "mixologist") désigne le spécialiste de la création de cocktails d\'auteur, avec une approche culinaire (infusions, fermentations, clarifications, batch cocktails). Le mixologue consultant est la cible idéale d\'AI Chef Pro : il conçoit les cartes signature et forme les équipes de bars d\'auteur et d\'hôtels de luxe.' },
@@ -1062,9 +1035,6 @@ export const USE_CASES_CONTENT_FR_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modèles et Guides pour Boulangers Consultants',
     productIds: ['guia-panaderia-obrador', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Avant, je conseillais 3 boulangeries par an parce que chaque projet exigeait 4 semaines : catalogue, fiche de coût, manuels de fournil, HACCP et formation. Avec AI Chef Pro, je conseille 8 par an avec la même profondeur technique. Les projets de bakery café pour hôtels sont maintenant deux fois plus rentables.',
-    testimonialAuthor: 'Ramón Pueyo',
-    testimonialRole: 'Boulanger consultant, ex-Meilleur Boulanger d\'Espagne',
     faqTitle: 'Questions Fréquentes des Boulangers Consultants',
     faqs: [
       { q: 'Combien coûte l\'ouverture d\'une boulangerie artisanale en France ?', a: 'Aucune fourchette de référence ne tient face à un projet réel, parce que les trois variables qui décident du total bougent plus que le total. La première est le four : à sole, à étages, rotatif ou à convection changent le prix, la consommation, la capacité et les travaux, et un matériel d\'occasion révisé coûte une fraction du neuf. La deuxième est l\'état du local, où le raccordement électrique ou gaz et l\'extraction sont le poste qui s\'emballe quand l\'endroit n\'était pas une boulangerie. La troisième est le modèle : produire pour des tiers n\'est pas le même métier que vendre en boutique, ce qui ajoute surface de vente, vitrine, licence et personnel. Ce qui décide un projet, c\'est le modèle par scénarios construit sur vos mètres carrés, votre four et votre production réelle. Guía Panadería con Obrador (65 €) le fournit déjà fait : capacité du fournil, coût d\'ouverture par postes modifiables, licences et enregistrement sanitaire pas à pas, et plan financier à trois ans.' },
