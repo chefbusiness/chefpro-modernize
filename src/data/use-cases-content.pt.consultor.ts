@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Guias para Consultores Gastronómicos',
     productIds: ['kit-plan-financiero', 'guia-restaurante-gastronomico', 'pack-appcc', 'kit-escandallos', 'kit-gestion-personal', 'pro-prompts-ebook'],
-    testimonialQuote: 'Antes passava 60% de cada projeto a preparar Excel e modelos do zero. Com o AI Chef Pro baixei para 15% e dedico o resto a interpretar dados e reunir com o cliente. Passei de 3 para 6 projetos por trimestre sem contratar ninguém.',
-    testimonialAuthor: 'Alejandro Sastre',
-    testimonialRole: 'Consultor gastronómico independente, Madrid',
     faqTitle: 'Perguntas Frequentes de Consultores Gastronómicos',
     faqs: [
       { q: 'Quanto custa uma consultoria gastronômica/gastronómica para restaurante (BR e PT)?', a: 'No Brasil, uma consultoria de A&B (Alimentos e Bebidas) cobra tipicamente R$ 250–600/hora ou R$ 2.000–6.000/dia, com projetos fechados entre R$ 15.000 e R$ 80.000 e retainers mensais de R$ 6.000–20.000. Em Portugal, um consultor gastronómico fatura 70–180 €/hora ou 500–1.500 €/dia, com projetos entre 3.500 € e 25.000 € e retainers de 1.500–5.000 €/mês. Agências de referência: Hug the Food (BR + PT), Beabá do A&B (BR), FoodGest (PT), O Gerente (PT). AI Chef Pro reduz o tempo administrativo do consultor em 50–70 %.' },
@@ -158,9 +155,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Kits para Chefs Consultores',
     productIds: ['kit-escandallos', 'guia-restaurante-gastronomico', 'kit-tareas-restaurante-creativo', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-    testimonialQuote: 'Antes passava 4 horas a escandalhar cada carta do cliente. Agora a Cozinha Criativa entrega CSV com preços de referência e o Kit Escandalhos Pro fecha em 30 minutos com os preços reais do cliente. Multipliquei por três os projetos por ano.',
-    testimonialAuthor: 'David Hernández',
-    testimonialRole: 'Chef Consultor, ex-2 estrelas Michelin',
     faqTitle: 'Perguntas Frequentes de Chefs Consultores',
     faqs: [
       { q: 'Quanto ganha um chef consultor no Brasil e em Portugal?', a: 'No Brasil, um chef consultor independente cobra R$ 350–800/hora ou R$ 2.500–8.000/dia, com projetos fechados (desenvolvimento de menu + fichas técnicas + formação de brigada) entre R$ 18.000 e R$ 60.000. Em Portugal, fatura 90–200 €/hora ou 600–1.800 €/dia, com projetos de 4.500 € a 22.000 €. Chefs com estrelas Michelin ou ex-grandes nomes (Henrique Sá Pessoa em PT, Alex Atala / Jefferson Rueda em BR) cobram tarifas superiores. Retainers mensais para grupos: R$ 8.000–25.000 (BR) ou 2.500–6.500 € (PT). AI Chef Pro permite ao chef consultor triplicar mandatos anuais sem contratar.' },
@@ -271,9 +265,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Kits para Sorveteiros Consultores',
     productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes balanceava misturas com Excel manual e demorava 2 dias a fechar uma carta de época do cliente. Agora a Cozinha Criativa Pro entrega 12 sabores certos em 20 minutos e fecho o escandalho em 1 hora. Passei de assessorar 5 gelatarias por ano para 12.',
-    testimonialAuthor: 'Sara Buendía',
-    testimonialRole: 'Mestra sorveteira consultora, escola italiana',
     faqTitle: 'Perguntas Frequentes de Sorveteiros Consultores',
     faqs: [
       { q: 'Quanto custa abrir uma sorveteria/gelataria artesanal no Brasil e em Portugal?', a: 'Não existe um número único honesto, e um intervalo fechado é a forma mais rápida de induzir um cliente em erro, ainda por cima com dois mercados e duas moedas em jogo. Três variáveis pesam mais do que o próprio total. A primeira: você produz no próprio espaço ou num laboratório separado? Muda a área, o licenciamento e a logística. A segunda: o nível da linha de frio. Mantecadeira, pasteurizador e abatedor existem em novo, em usado revisto ou em aluguer operacional, e entre esses três caminhos há uma ordem de grandeza de diferença sem tocar na qualidade do produto. A terceira: a sazonalidade da localização, que decide de quanta tesouraria o negócio precisa para atravessar o vale do inverno, e é justamente a rubrica que os intervalos publicados nunca incluem. O trabalho do consultor não é dar um intervalo: é construir o cenário pessimista, o realista e o otimista com os números do cliente. Kit Plan Financiero (39 €) faz exatamente isso, com cash flow, demonstração de resultados, cenários e rácios; e com a loja aberta, Tareas: Heladería (12 €) põe por escrito a rotina de laboratório, mantecadeira e vitrina. No plano formal continuam a valer o SEBRAE e a vigilância sanitária no Brasil e a ASAE em Portugal.' },
@@ -384,9 +375,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Kits para Chocolateiros Consultores',
     productIds: ['kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes passava duas semanas com cada chocolate shop novo: curvas de temperagem, fichas técnicas, escandalhos com preços de cacau que mudam todos os meses. Agora a Cozinha Criativa Pro entrega 15 bombons de campanha com receita e procedimento em 30 minutos, e o escandalho atualiza-se noutra hora. Tripla capacidade como consultor.',
-    testimonialAuthor: 'Núria Ribé',
-    testimonialRole: 'Chocolateira consultora, ex-MOF Chocolataria',
     faqTitle: 'Perguntas Frequentes de Chocolateiros Consultores',
     faqs: [
       { q: 'O que faz um chocolatier/chocolateiro consultor e como ser chocolatier bean-to-bar?', a: 'Um chocolatier/chocolateiro consultor desenvolve coleções de bombons e tabletes, valida toda a cadeia bean-to-bar (origem do cacau, torrefação por lote, conchagem, refinação, temperagem), faz análise de custos de cobertura premium, desenha a estratégia de retail para chocolate shops, audita HACCP e forma a equipa interna. No Brasil, escolas como Castelli Chocolataria, Você Chocolateiro e Diego Lozano formam profissionais; em Portugal predomina formação internacional Callebaut Academy. Para ser chocolatier bean-to-bar: percurso técnico 2-5 anos + investimento em equipamento (refinadeira, conchadora, temperadora) + sourcing direto de cacau por origem (Criollo, Forastero, Trinitario).' },
@@ -497,9 +485,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Kits para Confeiteiros Consultores',
     productIds: ['kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes assessorava 4 restaurantes por ano em carta de sobremesas porque cada projeto me levava 3 semanas de escandalho e fichas técnicas. Com o AI Chef Pro assessoro 10 por ano a entregar a mesma profundidade técnica e melhor apresentação ao cliente.',
-    testimonialAuthor: 'Lorena Castaño',
-    testimonialRole: 'Confeiteira consultora, alta cozinha',
     faqTitle: 'Perguntas Frequentes de Confeiteiros Consultores',
     faqs: [
       { q: 'Quanto ganha um confeiteiro/pasteleiro no Brasil e em Portugal?', a: 'No Brasil, um confeiteiro empregado ganha R$ 2.500–5.500/mês, com confeiteiros experientes e Chef Pâtissier de hotéis 5 estrelas chegando a R$ 8.000–18.000/mês. Um confeiteiro proprietário de confeitaria gera R$ 8.000–40.000/mês líquido. Em Portugal, um pasteleiro empregado ganha 950–1.800 €/mês, com Chef Pâtissier de hotéis de luxo a 2.500–5.000 €/mês. Pasteleiros consultores independentes faturam R$ 300–700/hora (BR) ou 90–200 €/hora (PT) com projetos fechados de R$ 18.000–55.000 ou 4.500–22.000 €. Referências de formação: Levain Escola (BR), ACPP (PT), Le Cordon Bleu Brasil/Madrid.' },
@@ -610,9 +595,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Kits para Pizzaiolos Consultores',
     productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes assessorava 3 pizzarias por ano porque cada projeto exigia 2 semanas de escandalho, manual de fermentação e formação de equipa. Com o AI Chef Pro assessorei 9 pizzarias este ano sem perder profundidade técnica. O meu cliente recebe a mesma qualidade que antes em metade do tempo.',
-    testimonialAuthor: 'Giuseppe Riva',
-    testimonialRole: 'Mestre pizzaiolo consultor, escola napolitana',
     faqTitle: 'Perguntas Frequentes de Pizzaiolos Consultores',
     faqs: [
       { q: 'Quanto ganha um pizzaiolo profissional no Brasil e em Portugal?', a: 'No Brasil, um pizzaiolo empregado em pizzaria standard ganha R$ 2.500–4.500/mês, com pizzaiolos experientes e chef-pizzaiolo de pizzarias premium chegando a R$ 6.000–15.000/mês. Pizzaiolos com pizzaria própria geram R$ 12.000–80.000/mês líquido conforme rotação. Em Portugal, um pizzaiolo empregado ganha 1.000–2.000 €/mês, com profissionais experientes a 2.500–4.000 €/mês. Pizzaiolos consultores independentes faturam R$ 250–600/hora (BR) ou 70–180 €/hora (PT) para formação, lançamento ou auditoria. Pizzaiolos certificados AVPN comandam prémio significativo no consulting.' },
@@ -723,9 +705,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Kits para Baristas Consultores',
     productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes passava semanas a calibrar extração para cada novo cliente e as minhas fichas técnicas perdiam-se em folhas soltas. Com o AI Chef Pro entrego um manual de balcão impresso, escandalho fechado e formação pronta para a equipa do cliente. Dupliquei os projetos de specialty coffee shop por ano.',
-    testimonialAuthor: 'Daniela Hyldgaard',
-    testimonialRole: 'Barista consultora, Q-Grader certificada',
     faqTitle: 'Perguntas Frequentes de Baristas Consultores',
     faqs: [
       { q: 'Quanto ganha um barista no Brasil e em Portugal e como tornar-se profissional?', a: 'No Brasil, um barista empregado ganha R$ 1.800–3.500/mês para cafetarias tradicionais e R$ 2.500–5.500/mês para cafeterias specialty coffee. Head Barista ou Coffee Master de coffee shops premium atingem R$ 6.000–14.000/mês. Em Portugal, um barista ganha 850–1.500 €/mês, com profissionais SCA-certificados em specialty coffee a 1.500–2.800 €/mês. Para tornar-se barista profissional: certificações SCA Coffee Skills Program (Foundation/Intermediate/Professional) custam R$ 1.500–3.500 por nível (BR) ou 350–800 € (PT). Escolas referência: Cafés do Brasil Club (BR), Academia do Café (PT), abcoffee (PT).' },
@@ -836,9 +815,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Guias para Sommeliers Consultores',
     productIds: ['kit-tareas-restaurante-creativo', 'guia-restaurante-gastronomico', 'kit-escandallos', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes assessorava 4 restaurantes por ano no seu programa de vinhos porque cada auditoria me levava 3 semanas. Com o AI Chef Pro assessoro 10 por ano a entregar a mesma profundidade técnica. O meu cliente recebe carta nova, formação de sala e HACCP de adega no mesmo projeto.',
-    testimonialAuthor: 'Carmen Vilaplana',
-    testimonialRole: 'Sommelier consultora, Master of Wine candidata',
     faqTitle: 'Perguntas Frequentes de Sommeliers Consultores',
     faqs: [
       { q: 'Qual a diferença entre sommelier e escanção?', a: 'São termos para a mesma profissão: o especialista em vinhos da sala que desenha a carta, recomenda harmonizações e forma a equipa. "Sommelier" é o termo francês adoptado internacionalmente e dominante em ambos os mercados (BR e PT). "Escanção" é o termo português tradicional (galego-medieval) usado pela AEP (Associação de Escanções de Portugal) e ainda preservado em cerimoniais oficiais e contextos formais portugueses. No Brasil, "escanção" é raríssimo. AI Chef Pro reconhece os dois termos para captar tráfego portuguesismo + lusofonia internacional, e trabalha com denominações de Portugal (DOC), Espanha, Itália, França, Alemanha, Áustria, Sul-Africa, Califórnia, Oregon, Austrália, Nova Zelândia, Chile, Argentina.' },
@@ -949,9 +925,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Kits para Bartenders Consultores',
     productIds: ['kit-tareas-bar', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes assessorava 5 bares por ano porque cada projeto exigia 3 semanas de fichas técnicas, beverage cost e formação de balcão. Com o AI Chef Pro assessoro 12 por ano com a mesma profundidade técnica. Os projetos de hotel de luxo são agora duas vezes mais rentáveis porque a equipa entrega cocktails com a consistência que o cliente exige.',
-    testimonialAuthor: 'Andrés Pomerol',
-    testimonialRole: 'Bartender consultor, prémio World’s 50 Best Bars',
     faqTitle: 'Perguntas Frequentes de Bartenders Consultores',
     faqs: [
       { q: 'Qual a diferença entre barman, bartender e mixologista?', a: 'No Brasil, os três termos coexistem com nuances: "barman" é o termo tradicional (caipirinhas, batidas, drinks clássicos), "bartender" é o termo contemporâneo dominante em bares de autor e hotéis premium, e "mixologista" (ou "mixology") refere o especialista em criação de cocktails com abordagem culinária (clarificações, infusões, fermentações, batch cocktails). No mercado brasileiro de A&B, "mixologista" é palavra-chave de busca premium. Em Portugal, "barman" é o termo mais usado tradicionalmente; "bartender" cresce com a internacionalização dos bares de Lisboa e Porto. AI Chef Pro reconhece os três termos. Referências: Mixology News (BR), A&B Academy (BR), Cocktail Team (PT).' },
@@ -1062,9 +1035,6 @@ export const USE_CASES_CONTENT_PT_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Modelos e Guias para Padeiros Consultores',
     productIds: ['guia-panaderia-obrador', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes assessorava 3 padarias por ano porque cada projeto exigia 4 semanas: catálogo, escandalho, manuais de obrador, HACCP e formação. Com o AI Chef Pro assessoro 8 por ano com a mesma profundidade técnica. Os projetos de bakery café para hotéis são agora duplamente rentáveis.',
-    testimonialAuthor: 'Ramón Pueyo',
-    testimonialRole: 'Padeiro consultor, ex-Melhor Padeiro de Espanha',
     faqTitle: 'Perguntas Frequentes de Padeiros Consultores',
     faqs: [
       { q: 'Quanto custa abrir uma padaria artesanal no Brasil e em Portugal?', a: 'Nenhum intervalo de referência resiste ao contacto com um projeto real, porque as três variáveis que decidem o total mexem-se mais do que o total. A primeira é o forno: de soleira, de pisos, rotativo ou de convecção mudam preço, consumo, capacidade e obras, e um equipamento usado revisto custa uma fração do novo. A segunda é o estado do espaço, onde a ligação elétrica ou de gás e a extração são a rubrica que dispara quando o local não era uma padaria. A terceira é o modelo: produzir para terceiros não é o mesmo negócio que vender ao balcão, o que acrescenta área de venda, vitrina, licenciamento e pessoal. O que decide um projeto é o modelo por cenários construído com os seus metros, o seu forno e a sua produção real. Guía Panadería con Obrador (65 €) traz esse modelo feito: capacidade do laboratório, custo de abertura por rubricas editáveis, licenças e registo sanitário passo a passo e plano financeiro a três anos.' },

@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Guías para Consultores Gastronómicos',
     productIds: ['kit-plan-financiero', 'guia-restaurante-gastronomico', 'pack-appcc', 'kit-escandallos', 'kit-gestion-personal', 'pro-prompts-ebook'],
-    testimonialQuote: 'Antes pasaba el 60 % de cada proyecto preparando Excel y plantillas desde cero. Con AI Chef Pro lo bajo al 15 % y dedico el resto a interpretar datos y reunirme con el cliente. He pasado de 3 a 6 proyectos al trimestre sin contratar a nadie.',
-    testimonialAuthor: 'Alejandro Sastre',
-    testimonialRole: 'Consultor gastronómico independiente, Madrid',
     faqTitle: 'Preguntas Frecuentes de Consultores Gastronómicos',
     faqs: [
       { q: '¿Cuánto cobra un asesor gastronómico en España y LATAM?', a: 'En España los honorarios habituales de un consultor o asesor gastronómico oscilan entre 60–120 €/hora para proyectos puntuales y 1.500–4.500 €/mes para retainers mensuales. Para proyectos cerrados (apertura, reposicionamiento, due diligence) la tarifa típica va de 3.500 € a 25.000 € según alcance. En LATAM (México, Argentina, Colombia) los rangos son entre un 30 % y un 50 % inferiores. AI Chef Pro reduce el tiempo administrativo del consultor entre un 50 % y un 70 %, lo que permite proyectos más rentables manteniendo o bajando tarifa al cliente.' },
@@ -158,9 +155,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Kits para Chefs Consultores',
     productIds: ['kit-escandallos', 'guia-restaurante-gastronomico', 'kit-tareas-restaurante-creativo', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-    testimonialQuote: 'Antes pasaba 4 horas escandallando cada carta del cliente. Ahora Cocina Creativa entrega CSV con precios de referencia y el Kit Escandallos Pro lo cierra en 30 minutos con los precios reales del cliente. He multiplicado por tres los proyectos al año.',
-    testimonialAuthor: 'David Hernández',
-    testimonialRole: 'Chef Consultor, ex-2 estrellas Michelin',
     faqTitle: 'Preguntas Frecuentes de Chefs Consultores',
     faqs: [
       { q: '¿Cuál es la diferencia entre asesor gastronómico y chef consultor?', a: 'El asesor gastronómico tiene perfil generalista (negocio + operación + marketing + finanzas) y suele liderar el proyecto completo. El chef consultor es un especialista técnico de cocina contratado para desarrollar carta, fichas técnicas, formación de brigada, ingeniería de menú y control de food cost. En proyectos grandes ambos perfiles colaboran: el asesor define la estrategia, el chef consultor ejecuta la parte culinaria. Con AI Chef Pro un chef consultor independiente puede entregar carta, escandallo profesional y manuales en 1–2 días en lugar de 2–3 semanas.' },
@@ -271,9 +265,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Kits para Heladeros Consultores',
     productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes balanceaba mezclas con Excel manual y tardaba 2 días en cerrar una carta de temporada del cliente. Ahora Cocina Creativa Pro entrega 12 sabores cuadrados en 20 minutos y cierro el escandallo en 1 hora. He pasado de asesorar a 5 heladerías al año a 12.',
-    testimonialAuthor: 'Sara Buendía',
-    testimonialRole: 'Maestra heladera consultora, escuela italiana',
     faqTitle: 'Preguntas Frecuentes de Heladeros Consultores',
     faqs: [
       { q: '¿Cuánto cuesta abrir una heladería artesanal?', a: 'No hay un número honesto que valga para todos los proyectos. Lo que mueve la inversión de una heladería artesanal es, primero, si produces en el propio local o en un obrador aparte, que cambia metros, licencia y logística. Segundo, el nivel de la línea de frío: mantecadora, pasteurizador y abatidor admiten equipo nuevo, de ocasión revisado o en renting, y entre esas tres vías hay un orden de magnitud de diferencia sin tocar la calidad del helado. Y tercero, la estacionalidad del emplazamiento, que decide cuánta tesorería necesitas para aguantar el valle de invierno; esa es la partida que se lleva por delante a la mayoría de los proyectos, y casi nunca aparece en los rangos que circulan. El trabajo del consultor no es dar una horquilla: es montar el escenario pesimista, el realista y el optimista con las cifras del cliente. Kit Plan Financiero (39 €) hace exactamente eso, con cash flow, P&L, escenarios y ratios, y cuando la heladería ya esté abierta Tareas: Heladería (12 €) pone por escrito la rutina de obrador, mantecadora y vitrina.' },
@@ -384,9 +375,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Kits para Chocolateros Consultores',
     productIds: ['guia-chocolateria-obrador', 'kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes pasaba dos semanas con cada chocolate shop nuevo: curvas de temperado, fichas técnicas, escandallos con precios de cacao que cambian cada mes. Ahora Cocina Creativa Pro entrega 15 bombones de campaña con receta y procedimiento en 30 minutos, y el escandallo se actualiza en otra hora. Triple capacidad como consultor.',
-    testimonialAuthor: 'Núria Ribé',
-    testimonialRole: 'Chocolatera consultora, ex-MOF Chocolatería',
     faqTitle: 'Preguntas Frecuentes de Chocolateros Consultores',
     faqs: [
       { q: '¿Qué es el chocolate bean to bar y por qué importa en consultoría?', a: 'Bean to bar significa que el chocolatero parte del cacao en grano (bean) y controla todo el proceso hasta la tableta (bar): tostado, descascarillado, conchado, refinado, atemperado y moldeado. Es la categoría premium del chocolate artesanal, con tickets medios 3–5× superiores al chocolate de cobertura industrial. Un consultor chocolatero especializado en bean-to-bar diseña la cadena de proveedores de cacao por origen (Criollo, Forastero, Trinitario), el perfil sensorial deseado, la curva de tostado por lote y los parámetros técnicos de cada paso. AI Chef Pro acelera la documentación de fichas técnicas y costing de cacao premium por hasta un 90 %.' },
@@ -497,9 +485,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Kits para Pasteleros Consultores',
     productIds: ['kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes asesoraba a 4 restaurantes al año en carta de postres porque cada proyecto me llevaba 3 semanas de escandallo y fichas técnicas. Con AI Chef Pro asesoro a 10 al año entregando la misma profundidad técnica y mejor presentación al cliente.',
-    testimonialAuthor: 'Lorena Castaño',
-    testimonialRole: 'Pastelera consultora, alta cocina',
     faqTitle: 'Preguntas Frecuentes de Pasteleros Consultores',
     faqs: [
       { q: '¿Cuánto cuesta montar un obrador de pastelería profesional?', a: 'No existe una cifra única, y desconfía de quien te la dé cerrada: la inversión de un obrador depende de tres cosas que cambian el total por completo. La primera es el estado del local, porque si hay que rehacer instalación eléctrica, desagües y extracción la obra se come la mitad del presupuesto. La segunda es el nivel de equipamiento: nuevo, de ocasión revisado o en renting cambia el desembolso inicial sin cambiar la capacidad de producción. Y la tercera es si el obrador vende al público o sólo produce para terceros, porque un punto de venta propio añade licencia, sala, vitrina y personal de mostrador. Lo que sí puedes hacer antes de firmar un préstamo es montar el modelo por escenarios con las cifras del proyecto. Si tu cliente va a abrir, Cómo Montar una Pastelería (65 €) trae ese modelo por escrito: capacidad de obrador, coste de apertura por partidas editables, licencias y registro sanitario en árbol de decisión y plan financiero a tres años, más un business plan de ejemplo ya relleno.' },
@@ -610,9 +595,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Kits para Pizzeros Consultores',
     productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes asesoraba a 3 pizzerías al año porque cada proyecto requería 2 semanas de escandallo, manual de fermentación y formación de equipo. Con AI Chef Pro he asesorado a 9 pizzerías este año sin perder profundidad técnica. Mi cliente recibe la misma calidad que antes en la mitad de tiempo.',
-    testimonialAuthor: 'Giuseppe Riva',
-    testimonialRole: 'Maestro pizzero consultor, escuela napolitana',
     faqTitle: 'Preguntas Frecuentes de Pizzeros Consultores',
     faqs: [
       { q: '¿Cuánto cuesta abrir una pizzería artesanal en España?', a: 'La horquilla que circula por internet no sirve para decidir nada. Lo que de verdad mueve la inversión es el horno, porque leña, gas y eléctrico cambian precio, obra, salida de humos y hasta los trámites; el estado del local, donde la extracción y la acometida son lo que se dispara cuando el sitio no venía de ser restaurante; y el modelo de sala, ya que mesas, take away y delivery no necesitan ni los mismos metros ni el mismo equipo de frío. Y si el proyecto busca la certificación AVPN (Associazione Verace Pizza Napoletana), el horno de leña deja de ser una opción y pasa a ser un requisito. Antes de comprometer el dinero del cliente, monta los tres escenarios con sus cifras: Kit Plan Financiero (39 €) trae cash flow, P&L, escenarios y ratios listos para presentar a un banco, y Tareas: Pizzería (12 €) cubre la operativa de prep, servicio y delivery cuando ya esté abierta.' },
@@ -723,9 +705,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Kits para Baristas Consultores',
     productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes pasaba semanas calibrando extracción para cada nuevo cliente y mis fichas técnicas se perdían en hojas sueltas. Con AI Chef Pro entrego un manual de barra impreso, escandallo cuadrado y formación lista para el equipo del cliente. He duplicado los proyectos de specialty coffee shop al año.',
-    testimonialAuthor: 'Daniela Hyldgaard',
-    testimonialRole: 'Barista consultora, Q-Grader certificada',
     faqTitle: 'Preguntas Frecuentes de Baristas Consultores',
     faqs: [
       { q: '¿Cuánto cuesta abrir una cafetería de especialidad?', a: 'Depende de tres cosas, y ninguna de ellas es la máquina de espresso. La primera es el estado del local y su licencia, porque una cafetería sin cocina y otra con obrador propio ni se tramitan ni se construyen igual. La segunda es el nivel de la línea de café: espresso, molinos y métodos de filtro existen en gama de entrada, en alta gama y en renting, y el salto entre ellas es enorme sin cambiar una sola referencia de la carta. Y la tercera es si tuestas tú, porque un tostadero propio es otro negocio dentro del negocio, con su espacio, su normativa y su cliente B2B. En vez de un rango cerrado, lo útil es el modelo por escenarios con los metros, la rotación y el ticket reales del proyecto. Plan de Negocio: Cafetería (29 €) lo trae en Excel: inversión inicial por partidas editables, previsión mes a mes y checklist de apertura.' },
@@ -836,9 +815,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Guías para Sommeliers Consultores',
     productIds: ['kit-tareas-restaurante-creativo', 'guia-restaurante-gastronomico', 'kit-escandallos', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes asesoraba a 4 restaurantes al año en su programa de vinos porque cada auditoría me llevaba 3 semanas. Con AI Chef Pro asesoro a 10 al año entregando la misma profundidad técnica. Mi cliente recibe carta nueva, formación de sala y APPCC de bodega en el mismo proyecto.',
-    testimonialAuthor: 'Carmen Vilaplana',
-    testimonialRole: 'Sommelier consultora, Master of Wine candidata',
     faqTitle: 'Preguntas Frecuentes de Sommeliers Consultores',
     faqs: [
       { q: '¿Cuál es la diferencia entre sommelier y sumiller?', a: 'Son la misma profesión: el experto en vinos de sala que diseña la carta, recomienda maridajes y forma al equipo. "Sumiller" es la forma normativa en español según la RAE; "sommelier" es el préstamo francés, más usado coloquialmente en España y mayoritario en LATAM. Ambos términos son intercambiables y aparecen indistintamente en convenios y certificaciones. AI Chef Pro reconoce los dos términos en los flujos de cartas de vinos, beverage cost y análisis de bodega, y trabaja con denominaciones de España, Italia, Francia, Alemania, Austria, Portugal, Sudáfrica, California, Oregón, Australia, Nueva Zelanda, Chile y Argentina.' },
@@ -949,9 +925,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Kits para Bartenders Consultores',
     productIds: ['kit-tareas-bar', 'kit-escandallos', 'kit-plan-financiero', 'pack-appcc', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes asesoraba a 5 bares al año porque cada proyecto requería 3 semanas de fichas técnicas, beverage cost y formación de barra. Con AI Chef Pro asesoro a 12 al año con la misma profundidad técnica. Los proyectos de hotel de lujo son ahora dos veces más rentables porque el equipo entrega cócteles con la consistencia que el cliente exige.',
-    testimonialAuthor: 'Andrés Pomerol',
-    testimonialRole: 'Bartender consultor, premio World’s 50 Best Bars',
     faqTitle: 'Preguntas Frecuentes de Bartenders Consultores',
     faqs: [
       { q: '¿Cómo hacer una carta de cócteles rentable para un bar?', a: 'Una carta de cócteles rentable equilibra cuatro variables: (1) beverage cost por cóctel entre el 18 % y el 25 % del PVP, (2) mix de clásicos (Old Fashioned, Negroni, Daiquiri — 40 % de la carta), signature drinks del bar (40 %) y opciones low-ABV / sin alcohol (20 %), (3) tiempo de preparación máximo de 3–4 minutos por cóctel para mantener velocidad de servicio en hora punta, y (4) reuso de mise en place y batch prep para que un mismo ingrediente alimente varios cócteles. AI Chef Pro automatiza el escandallo por cóctel con precios reales de destilados, modificadores, bitters y garnish.' },
@@ -1062,9 +1035,6 @@ export const USE_CASES_CONTENT_ES_CONSULTOR: Record<string, UseCaseContent> = {
     ],
     productsTitle: 'Plantillas y Guías para Panaderos Consultores',
     productIds: ['guia-panaderia-obrador', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-gestion-personal'],
-    testimonialQuote: 'Antes asesoraba a 3 panaderías al año porque cada proyecto requería 4 semanas: catálogo, escandallo, manuales de obrador, APPCC y formación. Con AI Chef Pro asesoro a 8 al año con la misma profundidad técnica. Los proyectos de bakery café para hoteles son ahora doblemente rentables.',
-    testimonialAuthor: 'Ramón Pueyo',
-    testimonialRole: 'Panadero consultor, ex-Mejor Panadero de España',
     faqTitle: 'Preguntas Frecuentes de Panaderos Consultores',
     faqs: [
       { q: '¿Cuánto cuesta montar una panadería artesanal con obrador?', a: 'Ningún rango de referencia sirve aquí, porque las tres variables que mandan se mueven más que el propio total. La primera es el horno: de suela, de pisos, rotativo o de convección cambian precio, consumo, capacidad y obra, y un equipo de ocasión revisado cuesta una fracción del nuevo. La segunda es el estado del local, donde la acometida eléctrica o de gas y la salida de humos son la partida que se dispara cuando el sitio no venía de ser panadería. Y la tercera es el modelo: producir para terceros no es lo mismo que vender en mostrador propio, que añade sala, vitrina, licencia de actividad y personal. En vez de una horquilla genérica, lo que decide un proyecto es el modelo por escenarios con tus metros, tu horno y tu producción real. Guía Panadería con Obrador (65 €) lo trae hecho: capacidad de obrador, coste de apertura por partidas editables, licencias y registro sanitario paso a paso y plan financiero a tres años.' },

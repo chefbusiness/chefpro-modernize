@@ -44,9 +44,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Owners',
       productIds: ['kit-plan-financiero', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-      testimonialQuote: 'I used to spend 6 hours a week just reconciling numbers between Excel and napkins. With AI Chef Pro I close the books in an hour with professional dashboards. I\'ve regained financial control over both locations and our margin grew 3 points in the first quarter.',
-      testimonialAuthor: 'Carlos Méndez',
-      testimonialRole: 'Owner, Mediterranean bistro group (2 locations)',
       faqTitle: 'Frequently Asked Questions from Owners',
       faqs: [
         { q: 'What size of restaurant fits AI Chef Pro?', a: 'From a single family-run location to groups with more than 10 restaurants. Templates scale to your volume and plans adjust to actual usage. We have customers running 1 location and others with 25 active units.' },
@@ -155,9 +152,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Casual Restaurants',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'kit-plan-financiero'],
-      testimonialQuote: 'We have 80 seats and high staff turnover. The Casual Restaurant Tasks Kit and the HACCP Kit have organized our entire operation. We run like a Swiss watch and food cost dropped 3 points in the first quarter, just from costing recipes properly.',
-      testimonialAuthor: 'Sandra López',
-      testimonialRole: 'General Manager, 80-seat Mediterranean casual restaurant',
       faqTitle: 'Frequently Asked Questions from Casual Restaurants',
       faqs: [
         { q: 'Does it work for 30, 80, or 150-seat restaurants?', a: 'Yes. The templates scale with volume and the plans adapt to actual usage. Customers range from 30-seat single units up to chains with 25 locations.' },
@@ -262,9 +256,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Recipe Costing',
       productIds: ['kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'kit-inventario', 'kit-tareas', 'kit-plan-financiero'],
-      testimonialQuote: 'What used to be a week with a calculator is now 30 minutes. Avant-garde Cuisine delivers the CSV cost card, Waste GenCal enriches it with real yield data, and the Food Cost Kit Pro hands me a validated margin. We rebuilt a 28-dish menu in a single day and lifted margin 6 points by surfacing dishes that were quietly losing money.',
-      testimonialAuthor: 'Pablo Ruiz',
-      testimonialRole: 'Chef and owner, casual restaurant group with 4 locations',
       faqTitle: 'Recipe Costing with AI: FAQs',
       faqs: [
         { q: 'Does this work for any cuisine?', a: 'Yes. The workflow is the same for creative cuisine, pastry, ice cream, chocolate, pizza, Mexican, Peruvian, Japanese, Italian, plant-based or any other concept. Only the starting creative agent changes.' },
@@ -374,9 +365,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Kits and Templates for Executive Chefs',
       productIds: ['kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-plan-financiero', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'It used to take me 15 to 20 days to close a new menu — brainstorming, testing, costing, spec sheets, and internal communication. With AI Chef Pro I do it in 2 to 3 days depending on menu size and whether it\'s a full or partial reengineering. The difference isn\'t just time: the team gets professional, replicable documentation, not handwritten notes.',
-      testimonialAuthor: 'Diego Saavedra',
-      testimonialRole: 'Executive Chef, group of 5 Mediterranean restaurants',
       faqTitle: 'Frequently Asked Questions from Executive Chefs',
       faqs: [
         { q: 'Do AI Chef Pro\'s agents understand professional cooking, or are they generic chatbots?', a: 'They are specialized agents. Avant-garde Cuisine, Food Pairing AI, Fermentus Pro AI+, and Executive Chef Pro are trained on professional culinary knowledge: techniques, real plate costing, profitability, gram weights, and cuts. This isn\'t generic ChatGPT — these are tools built for someone who already knows how to cook.' },
@@ -487,9 +475,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Head Chefs',
       productIds: ['kit-escandallos', 'pack-appcc', 'kit-tareas', 'pro-prompts-ebook', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'The Food Cost Kit Pro and the HACCP Kit have given me back 5 hours of paperwork a week. But what I use most is Avant-garde Cuisine for weekend specials: in one morning I close the recipe, the plate cost and the spec sheet. It used to be a full week.',
-      testimonialAuthor: 'Lucia Romero',
-      testimonialRole: 'Head Chef, 70-seat Mediterranean restaurant',
       faqTitle: 'Frequently Asked Questions from Head Chefs',
       faqs: [
         { q: 'Do I need to be an Excel expert?', a: 'No. The templates in the Food Cost Kit Pro and the HACCP Food Safety Kit Pro ship with formulas pre-loaded — you only enter data. Each Food Cost Kit Pro workbook opens with an Instructions tab.' },
@@ -598,9 +583,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Sous Chefs',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Being a sous chef means being in a thousand places at once. The mise en place lists in the Tasks Kit and HACCP logs from mobile have organized the chaos. When the head chef is off, everything keeps running because the procedures are documented.',
-      testimonialAuthor: 'Nicholas Vega',
-      testimonialRole: 'Sous Chef, 100-seat restaurant',
       faqTitle: 'Frequently Asked Questions from Sous Chefs',
       faqs: [
         { q: 'Do the templates adapt to my kitchen\'s style?', a: 'Yes. There are concept-specific Tasks Kits (casual, fine dining, dark kitchen, hotel, pizzeria, burger joint, pastry, bar, catering, gelateria, chocolate shop, creative restaurant, private chef) and all of them can be customized to your kitchen\'s style.' },
@@ -708,9 +690,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Restaurant Managers',
       productIds: ['kit-gestion-personal', 'kit-inventario', 'pack-appcc', 'kit-tareas', 'kit-escandallos', 'kit-plan-financiero'],
-      testimonialQuote: 'I used to spend 8 hours a week just building schedules and chasing supplier orders. Now I close it in 2 hours with the Restaurant Staff Scheduling Kit Pro and Restaurant Inventory Kit Pro. AI Chef Pro gave me back the time to be on the floor with my team — which is where a manager should be.',
-      testimonialAuthor: 'Marta Ruiz',
-      testimonialRole: 'Manager, 80-seat casual restaurant',
       faqTitle: 'Frequently Asked Questions from Restaurant Managers',
       faqs: [
         { q: 'Does it work whether I run 1 location or several?', a: 'Both. The templates scale with volume and you can consolidate reporting from multiple locations into a single dashboard. Some clients run a single venue; others operate 10+ active units.' },
@@ -818,9 +797,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Restaurant Groups',
       productIds: ['kit-plan-financiero', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'kit-tareas'],
-      testimonialQuote: 'We run 7 locations and each one used to operate differently — different spreadsheets, different manuals, different HACCP. With AI Chef Pro we have the same standard everywhere and consolidated reporting in a single view. Spotting the underperforming unit went from 2 weeks to 1 day.',
-      testimonialAuthor: 'Javier Ortega',
-      testimonialRole: 'Director of Operations, 7-unit restaurant group',
       faqTitle: 'Frequently Asked Questions from Directors of Operations',
       faqs: [
         { q: 'How many units does AI Chef Pro support?', a: 'No real ceiling. We have customers running 1 location and others with 25+ active units. Enterprise plans scale by usage and unlock consolidated dashboards, white-glove onboarding, and priority support.' },
@@ -928,9 +904,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Pizzerias',
       productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'We costed every pizza one by one with the Food Cost Kit Pro and discovered that 4 variants were running at a loss because we were over-portioning mozzarella. We adjusted gramming and price. Restaurant margin climbed 4 points in 2 months without touching quality.',
-      testimonialAuthor: 'Giovanni Russo',
-      testimonialRole: 'Pizzaiolo and owner, Neapolitan pizzeria',
       faqTitle: 'Frequently Asked Questions from Pizzerias',
       faqs: [
         { q: 'Does it work for Neapolitan, Roman, American, or Detroit-style pizza?', a: 'All of them. Italian Cuisine and Fermentus Pro AI+ cover the full spectrum of doughs, hydrations, fermentations, and technique for each style.' },
@@ -1037,9 +1010,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Burger Joints',
       productIds: ['kit-tareas-hamburgueseria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'We dropped food cost from 36% to 31% in 60 days with precise plate costs and systematic yield-loss control. AI Chef Pro paid for itself in a week on that alone. The AI photo on DoorDash pushed our ranking from #8 to #3.',
-      testimonialAuthor: 'Pablo Hernández',
-      testimonialRole: 'Owner, gourmet burger joint with 2 delivery brands',
       faqTitle: 'Burger Joint FAQs',
       faqs: [
         { q: 'Does it work for gourmet, smash or fast-casual burger joints?', a: 'All of them. Burgers Pro AI+ covers the full spectrum: gourmet, smashburger, fast food, plant-based and themed concepts.' },
@@ -1147,9 +1117,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Templates, Kits, and Guides Available for Dark Kitchens',
       productIds: ['guia-dark-kitchen', 'kit-tareas-dark-kitchen', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'kit-inventario'],
-      testimonialQuote: 'We run 4 virtual brands out of one kitchen. Without plate costs broken down by brand and by platform, we were leaking margin and didn\'t know where. AI Chef Pro solved it for us in a week: we caught one brand running a 41% food cost on DoorDash. We redesigned the menu and gained 7 points of margin without touching the price.',
-      testimonialAuthor: 'Iván Domínguez',
-      testimonialRole: 'Operator, dark kitchen with 4 virtual brands',
       faqTitle: 'Frequently Asked Questions from Dark Kitchen Operators',
       faqs: [
         { q: 'Does it work for 1 brand or for several brands sharing one kitchen?', a: 'Both. It is designed from the ground up for multi-brand operations: independent plate costs by brand, separate KPIs, and prep lists that coordinate the production of multiple brands working the same line.' },
@@ -1261,9 +1228,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Pastry Shops',
       productIds: ['guia-pasteleria-obrador', 'kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Per-piece recipe costing with production-kitchen labor cost was a wake-up call. I discovered that some of our complex pieces were unprofitable despite selling well. We redesigned them with Creative Pastry, simplifying the process without losing quality, and lifted margin by 6 points.',
-      testimonialAuthor: 'Eva Mata',
-      testimonialRole: 'Owner, artisan pastry shop with in-house production kitchen',
       faqTitle: 'Frequently Asked Questions from Pastry Shops',
       faqs: [
         { q: 'Does it work for a small artisan production kitchen or a large one?', a: 'Both. The templates scale from a 2-person family operation to industrial production. We have clients with one pastry chef and clients with six.' },
@@ -1371,9 +1335,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Cocktail Bars',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Having every cocktail costed and the menu ready in a single morning has changed the way I work. It used to be a calculator, a napkin, and a lot of intuition. Now with Bar & Lounge AI+ and the Food Cost Kit Pro I roll out a new menu with validated margin in 2 hours.',
-      testimonialAuthor: 'Hugo Vázquez',
-      testimonialRole: 'Head bartender and owner, craft cocktail bar',
       faqTitle: 'FAQs from Bartenders and Cocktail Bar Owners',
       faqs: [
         { q: 'Does it work for craft cocktail bars or casual bars?', a: 'Both. Bar & Lounge AI+ and Food Pairing AI cover everything from classic cocktails to avant-garde mixology with professional technique.' },
@@ -1481,9 +1442,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Coffee Shops',
       productIds: ['guia-pasteleria-obrador', 'guia-churreria-chocolateria', 'kit-tareas-cafeteria', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'pro-prompts-ebook'],
-      testimonialQuote: 'We do brunch on weekends and specialty coffee on weekdays. The Coffee Shop Tasks Kit and the Instagram content generation gave me my evenings back. Pinterest Pins Gen was a discovery — it brought in organic traffic I had never seen before.',
-      testimonialAuthor: 'Marcos Rivera',
-      testimonialRole: 'Owner, specialty coffee shop and brunch spot',
       faqTitle: 'Frequently Asked Questions from Coffee Shops',
       faqs: [
         { q: 'Does it work for specialty coffee or only casual cafés?', a: 'Both. Templates adapt to specialty coffee shops (V60, single-origin espresso, latte art) and to casual cafés and brunch.' },
@@ -1591,9 +1549,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Catering',
       productIds: ['kit-tareas-catering', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'kit-inventario', 'pro-prompts-ebook'],
-      testimonialQuote: 'We close events in a third of the time. Per-event costing tunes precisely by guest count, the logistics templates are gold, and proposals with professional photography close corporate contracts that used to slip away. Margin up 5 points in the first quarter from better costing alone.',
-      testimonialAuthor: 'Sara Pérez',
-      testimonialRole: 'Corporate and wedding catering company (200 events/year)',
       faqTitle: 'Frequently Asked Questions from Catering Companies',
       faqs: [
         { q: 'Does it work for boutique or large catering?', a: 'Both. From boutique caterers with 50 covers a month to companies with 1000+ services per month and 2000-guest events.' },
@@ -1701,9 +1656,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Hotels',
       productIds: ['kit-tareas-hotel', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario', 'kit-plan-financiero'],
-      testimonialQuote: 'Coordinating 6 F&B points of sale in a 200-room hotel was a constant nightmare. AI Chef Pro put it all in order. The Hotel Tasks Kit is gold and reporting up to the hotel director is now automated PDF. We lifted restaurant RevPASH 12% in 4 months from better control alone.',
-      testimonialAuthor: 'Cristina Núñez',
-      testimonialRole: 'F&B Manager, 4-star hotel with 200 rooms',
       faqTitle: 'Frequently Asked Questions from F&B Managers',
       faqs: [
         { q: 'Does it work for boutique hotels or large chains?', a: 'Both. Templates scale from 30-room hotels to chains with hundreds of properties. Enterprise onboarding is available for large chains.' },
@@ -1811,9 +1763,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Ice Cream Shops',
       productIds: ['guia-chocolateria-obrador', 'kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'We went from loose sheets to a system. With Creative Ice Cream Making we balance sugars and solids with technical rigor, and Food Cost Kit Pro confirms the real margin per scoop and per kg with current fruit prices. Shrinkage dropped 40% in 3 months and we discovered two long-running flavors weren\'t profitable.',
-      testimonialAuthor: 'Laura Costa',
-      testimonialRole: 'Owner, artisan ice cream shop with in-house production',
       faqTitle: 'Frequently Asked Questions from Ice Cream Shops',
       faqs: [
         { q: 'Does it work for a small shop, an Italian gelateria, or a chain?', a: 'All three. Templates scale from a single-location family ice cream shop to a chain with multiple shops and a centralized production kitchen. The methodology is the same: balanced recipe → costing CSV → real margin.' },
@@ -1921,9 +1870,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Chocolate Shops',
       productIds: ['guia-chocolateria-obrador', 'guia-churreria-chocolateria', 'kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Producing 12,000 bonbons for Christmas with no system was chaos. With Creative Chocolate Making for design, Food Cost Kit Pro for real margin with up-to-date cocoa, and Gastro Calendar for seasonal planning, we saved the season and lifted margin 7 points. Corporate boxes now close in a single call with a professional proposal.',
-      testimonialAuthor: 'Mónica Salazar',
-      testimonialRole: 'Master chocolatier and owner',
       faqTitle: 'Frequently Asked Questions from Chocolate Shops',
       faqs: [
         { q: 'Does it work for a small artisan shop or a chain?', a: 'Both. Templates scale from a 2-person family production kitchen to production for multiple points of sale. The methodology is the same: recipe → costing CSV → real margin with production-kitchen labor cost.' },
@@ -2031,9 +1977,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Creative Restaurants',
       productIds: ['kit-tareas-restaurante-creativo', 'kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario'],
-      testimonialQuote: 'I change the menu every 6 weeks, and closing it used to take a week of paperwork between costing, spec sheets, and storytelling. Now with AI Chef Pro that close is done in 2 days: Avant-garde Cuisine proposes, Fermentus backs the R&D, Sonar Deep Research brings trends, and Food Cost Kit Pro closes the margin. It\'s literally like having an extra R&D team.',
-      testimonialAuthor: 'Adrián Lago',
-      testimonialRole: 'Chef and owner, signature restaurant with 30 covers',
       faqTitle: 'Frequently Asked Questions from Creative Restaurants',
       faqs: [
         { q: 'Does the AI understand advanced signature technique?', a: 'Yes. Avant-garde Cuisine, Fermentus Pro AI+, Food Pairing AI, VegChef, and the country-specific recipe books are trained on professional knowledge: techniques like spherification, long fermentations, controlled cooking, gelifications, foams, dehydration, and avant-garde processes.' },
@@ -2142,9 +2085,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates, Kits, and Guides for Fine Dining',
       productIds: ['guia-restaurante-gastronomico', 'kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'kit-gestion-personal', 'kit-inventario'],
-      testimonialQuote: 'Having recipe costing, spec sheets, documented ferments, and guide communication in a single system has put the creative chaos of fine dining in order. The Fine Dining Restaurant Guide was key in opening our second project: a professional business plan that supports the candidacy. A recent award, with the data in hand.',
-      testimonialAuthor: 'David Aramburu',
-      testimonialRole: 'Executive Chef, fine-dining restaurant with Michelin / Repsol recognition',
       faqTitle: 'Frequently Asked Questions from Fine-Dining Restaurants',
       faqs: [
         { q: 'Does it work for a Michelin-starred restaurant or an aspirant?', a: 'Both. The templates and agents are built for high demand: rigorous standardization, premium spec sheets, professional recipe costing, and guide communication.' },
@@ -2253,9 +2193,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Mexican Restaurants',
       productIds: ['guia-restaurante-mexicano', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'We ran taco-by-taco recipe costing and discovered three signature tacos were running at a loss despite being our top sellers. We redesigned them with Mexican Cuisine, adjusting the marinade and meat yield, without touching price, and lifted margin 5 points. Day of the Dead planning with Gastro Calendar tripled that week\'s revenue.',
-      testimonialAuthor: 'María José Hernández',
-      testimonialRole: 'Chef and owner, contemporary Mexican restaurant',
       faqTitle: 'Frequently Asked Questions from Mexican Restaurants',
       faqs: [
         { q: 'Does it work for a casual taquería, a contemporary Mexican restaurant, or regional cooking?', a: 'All three. Mexican Cuisine covers everything from a traditional taquería to high-end signature Mexican cooking, including regional cuisine (Oaxaca, Yucatán, Puebla, Michoacán) with authentic technique.' },
@@ -2363,9 +2300,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Peruvian Restaurants',
       productIds: ['guia-restaurante-peruano', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Peruvian Cuisine changed our kitchen. Leche de tigre now has documented technical balance, ceviches come out the same on any shift, and recipe costing with daily fish prices works in real time. Preparing the July 28 special menu with Gastro Calendar tripled our revenue.',
-      testimonialAuthor: 'Carlos Fernández',
-      testimonialRole: 'Chef and owner, contemporary Peruvian ceviche bar',
       faqTitle: 'Frequently Asked Questions from Peruvian Restaurants',
       faqs: [
         { q: 'Does it work for a casual ceviche bar, a contemporary Peruvian restaurant, or regional cooking?', a: 'All three. Peruvian Cuisine covers everything from a traditional ceviche bar to high-end signature cooking, including regional cuisine (criolla, costeña, andina, amazónica) with authentic technique.' },
@@ -2473,9 +2407,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Japanese Restaurants',
       productIds: ['guia-restaurante-japones', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Japanese Cuisine changed our operation. Shari balance is now consistent, the tonkotsu comes out the same every day, and the omakase has professional recipe costing with margin validated piece by piece. Fermentus helped us launch the house miso program that completely sets our offering apart.',
-      testimonialAuthor: 'Hiroshi Tanaka',
-      testimonialRole: 'Itamae and owner, contemporary Japanese restaurant',
       faqTitle: 'Frequently Asked Questions from Japanese Restaurants',
       faqs: [
         { q: 'Does it work for sushi bars, ramen-yas, izakayas, or kaiseki?', a: 'All of them. Japanese Cuisine covers everything from traditional sushi to high-end kaiseki, including ramen-ya, robata, and izakaya with authentic technique.' },
@@ -2583,9 +2514,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Nikkei Restaurants',
       productIds: ['guia-restaurante-nikkei', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Crossing Japanese Cuisine + Peruvian Cuisine agents changed our offering. Tiraditos now have documented technical balance, the nikkei omakase ships with margin validated piece by piece, and the house miso program with ají panca via Fermentus completely sets us apart. Margin up 7 points.',
-      testimonialAuthor: 'Yui Sato',
-      testimonialRole: 'Chef and owner, signature nikkei restaurant',
       faqTitle: 'Frequently Asked Questions from Nikkei Restaurants',
       faqs: [
         { q: 'Does it work for contemporary nikkei, nikkei sushi bar, or ceviche bar with Japanese technique?', a: 'All three. Japanese Cuisine + Peruvian Cuisine complement each other to cover everything from nikkei sushi to tiraditos with leche de tigre fused with yuzu or ponzu.' },
@@ -2693,9 +2621,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Plant-Based Restaurants',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'VegChef + Fermentus changed our offering. We achieve deep umami with no industrial shortcuts thanks to house miso and vegetable koji, and per-bowl recipe costing with marinated tempeh confirms plant-based can have high margin. Up 6 points and Instagram acquisition with GastroIMG is 3x.',
-      testimonialAuthor: 'Lucía Ferrer',
-      testimonialRole: 'Chef and owner, signature plant-based restaurant',
       faqTitle: 'Frequently Asked Questions from Plant-Based Restaurants',
       faqs: [
         { q: 'Does it work for casual healthy bowls, vegan fine dining, or signature plant-based cooking?', a: 'All three. VegChef covers everything from casual bowls to high-end vegan cooking, including plant-based burger joints, advanced-technique cooking, and professional vegan desserts.' },
@@ -2803,9 +2728,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Steakhouses',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'We ran cut-by-cut recipe costing and discovered the T-bone we sold the most was actually running at a loss because we weren\'t accounting for dry-aged shrinkage. We redesigned it with Avant-garde Cuisine, adjusting portion and sides, without touching price, and lifted margin 5 points. Father\'s Day planning with Gastro Calendar tripled that week\'s revenue.',
-      testimonialAuthor: 'Pedro Aguirre',
-      testimonialRole: 'Master grill chef and owner, premium steakhouse',
       faqTitle: 'Frequently Asked Questions from Steakhouses',
       faqs: [
         { q: 'Does it work for casual steakhouse, Argentine grill, Brazilian churrascaria, or premium steakhouse?', a: 'All four. Avant-garde Cuisine + Argentine Cuisine + Brazilian Cuisine cover everything from casual steakhouses to premium with dry-aged cuts, including traditional Argentine grill and Brazilian churrascaria with skewers.' },
@@ -2913,9 +2835,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Coffee Shops',
       productIds: ['kit-tareas-cafeteria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Avant-garde Cuisine + Creative Pastry changed our offering. We launch seasonal signatures with professional recipe costing, in-house pastry lifted average ticket 30%, and barista training is now consistent. Local acquisition with Menu Dish + GastroIMG Gen+ doubled in 4 months.',
-      testimonialAuthor: 'Marta Esteve',
-      testimonialRole: 'Owner, third-wave specialty coffee',
       faqTitle: 'Frequently Asked Questions from Coffee Shops',
       faqs: [
         { q: 'Does it work for casual coffee shop, third-wave specialty, or roastery with retail?', a: 'All three. Avant-garde Cuisine covers everything from simple signatures to a specialty menu with advanced brewing methods.' },
@@ -3023,9 +2942,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Sushi Bars',
       productIds: ['guia-restaurante-japones', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Japanese Cuisine changed our operation. Shari balance is now consistent, the omakase has professional recipe costing with margin validated piece by piece. Premium customer acquisition with GastroIMG Gen+ rose 40% in 6 months.',
-      testimonialAuthor: 'Akio Yamamoto',
-      testimonialRole: 'Itamae and owner, contemporary sushi bar',
       faqTitle: 'Frequently Asked Questions from Sushi Bars',
       faqs: [
         { q: 'Does it work for casual sushi bar or premium omakase?', a: 'Both. Japanese Cuisine covers everything from traditional sushi to signature omakase.' },
@@ -3133,9 +3049,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Gastrobars',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Spanish Cuisine + Bar & Lounge AI+ raised our level. Signature tapas now have professional recipe costing with validated margin, wine-by-the-glass pairings are consistent, and average ticket lifted 15% in 4 months. Local acquisition with Menu Dish + GastroIMG is 2x.',
-      testimonialAuthor: 'Iñaki Etxeberria',
-      testimonialRole: 'Owner, contemporary gastrobar in Donostia',
       faqTitle: 'Frequently Asked Questions from Gastrobars',
       faqs: [
         { q: 'Does it work for casual gastrobar, traditional tapas bar, Basque pintxos, or wine bar with tapas?', a: 'All four. Spanish Cuisine + Casual Restaurants AI+ cover everything from traditional tapas to contemporary gastrobars.' },
@@ -3243,9 +3156,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Food Trucks',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Food Truck AI+ + Avant-garde Cuisine changed our operation. The menu is more compact, per-dish recipe costing reflects real margin with purchase tuned to event volume, and acquisition with InstaFlow + GastroIMG tripled our private-event bookings in 6 months.',
-      testimonialAuthor: 'Marcos Bermúdez',
-      testimonialRole: 'Owner, artisan food truck',
       faqTitle: 'Frequently Asked Questions from Food Trucks',
       faqs: [
         { q: 'Does it work for casual food truck, gourmet, or mobile kitchen for private events?', a: 'All three. Food Truck AI+ covers everything from casual to gourmet, including mobile kitchens for weddings and corporate events.' },
@@ -3353,9 +3263,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Italian Restaurants',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Italian Cuisine + Bar & Lounge AI+ changed the restaurant. Consistent fresh pasta, traditional sauces with technical balance, and Italian-wine pairings documented. Margin up 5 points and recurring customers grew 30% in 6 months.',
-      testimonialAuthor: 'Lorenzo Bianchi',
-      testimonialRole: 'Chef and owner, contemporary trattoria',
       faqTitle: 'Frequently Asked Questions from Italian Restaurants',
       faqs: [
         { q: 'Does it work for casual trattoria, contemporary ristorante, or regional Italian cuisine?', a: 'All three. Italian Cuisine covers everything from a traditional trattoria to high-end signature Italian cooking with authentic regional technique.' },
@@ -3463,9 +3370,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Catering Chefs',
       productIds: ['kit-tareas-catering', 'kit-escandallos', 'pack-appcc', 'kit-plan-financiero', 'pro-prompts-ebook', 'kit-inventario'],
-      testimonialQuote: 'Per-event recipe costing saves me hours. I close a 200-guest menu with validated margin in 30 minutes. Before, it was half an afternoon with calculator and napkins. And having HACCP adapted to off-site events has eliminated a huge headache with corporate clients.',
-      testimonialAuthor: 'Andrea Costa',
-      testimonialRole: 'Catering Chef, specialist in corporate events and weddings',
       faqTitle: 'Frequently Asked Questions from Catering Chefs',
       faqs: [
         { q: 'Does it work for any catering size?', a: 'Yes. From boutique caterers with 50 covers a month to companies with 1000+ services per month and 2000-guest events.' },
@@ -3573,9 +3477,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Downloadable Templates and Kits for Catering Companies',
       productIds: ['kit-plan-financiero', 'kit-escandallos', 'pack-appcc', 'kit-tareas-catering', 'kit-gestion-personal', 'kit-inventario'],
-      testimonialQuote: 'AI Chef Pro gave me real financial control. I know exactly which events make me money and which don\'t — that let me say no to clients who weren\'t profitable. In the first quarter, margin lifted 4 points without touching prices. Just by adjusting menus and rejecting bad events.',
-      testimonialAuthor: 'Roberto Iglesias',
-      testimonialRole: 'Owner, corporate catering company (€2M annual revenue)',
       faqTitle: 'Frequently Asked Questions from Catering Owners',
       faqs: [
         { q: 'Does it work for boutique catering with fewer than 5 employees?', a: 'Yes. It\'s ideal for boutique because it consolidates operations, finance, marketing, and client proposals in a single tool. A typical client starts on a personal plan and grows into the enterprise plan.' },
@@ -3684,9 +3585,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Mixology',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'AI Chef Pro changed how I close cocktail menus. Before it was a week of napkins and calculator; now it\'s a day with professional recipe costing, a spec sheet with storytelling, and validated pairings, ready for my team to replicate. Margin up 5 points and Instagram engagement tripled with GastroIMG.',
-      testimonialAuthor: 'Hugo Vázquez',
-      testimonialRole: 'Bartender, signature cocktail bar',
       faqTitle: 'Frequently Asked Questions from Bartenders',
       faqs: [
         { q: 'Does it work for classic, signature, or casual mixology?', a: 'All three. Bar & Lounge AI+ understands everything from IBA classics to avant-garde: shrubs, infusions, ferments, foams, controlled smoking, advanced bar technique.' },
@@ -3794,9 +3692,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Pizzerias',
       productIds: ['kit-tareas-pizzeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'We ran pizza-by-pizza recipe costing and discovered 4 were running at a loss despite selling well. We redesigned them with Italian Cuisine, simplifying toppings without losing identity, and lifted margin 4 points without touching price. Fermentus changed our dough: 70% hydration, 48-hour fermentation, perfect crumb.',
-      testimonialAuthor: 'Giovanni Russo',
-      testimonialRole: 'Pizzaiolo and owner, Neapolitan pizzeria',
       faqTitle: 'Frequently Asked Questions from Pizzaiolos',
       faqs: [
         { q: 'Does it work for Neapolitan, Roman, in pala, or American pizza?', a: 'All four. Italian Cuisine and Fermentus cover the full dough spectrum (crumb, hydration, fermentations), baking techniques (wood, electric, gas), and Italian and American styles.' },
@@ -3904,9 +3799,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Bakeries',
       productIds: ['guia-panaderia-obrador', 'kit-tareas-panaderia', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'We went from loose sheets to a system. We know exactly which piece performs and which doesn\'t — including production-kitchen labor cost. Shrinkage dropped 30% in 3 months and we discovered two long-running breads weren\'t profitable without labor cost — we redesigned them, simplifying the process without losing quality, and lifted margin 5 points.',
-      testimonialAuthor: 'Ana Iglesias',
-      testimonialRole: 'Artisan baker, in-house production kitchen',
       faqTitle: 'Frequently Asked Questions from Bakers',
       faqs: [
         { q: 'Does it cover professional sourdough technique?', a: 'Yes. Creative Bakery and Fermentus reason like professional bakers: refreshes with inoculum percentage, hydrations by bread type, controlled cold fermentations 24–48 hours, strain balance. Not YouTube recipes.' },
@@ -4015,9 +3907,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Chocolate Making',
       productIds: ['guia-chocolateria-obrador', 'kit-tareas-chocolateria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Producing 12,000 bonbons for Christmas with no system was chaos. With Creative Chocolate Making for design, Sosa Ingredients Agent for technical couverture, Food Cost Kit Pro for real margin with up-to-date cocoa, and Gastro Calendar for seasonal planning, we saved the season and lifted margin 7 points. Corporate boxes close in a single call with a professional proposal.',
-      testimonialAuthor: 'Mónica Salazar',
-      testimonialRole: 'Master chocolatier and owner',
       faqTitle: 'Frequently Asked Questions from Chocolatiers',
       faqs: [
         { q: 'Does it cover professional tempering technique and crystallization curves?', a: 'Yes. Creative Chocolate Making reasons like a professional chocolatier: couverture tempering by curves (45-27-31°C for dark couverture), marble-tabling technique, seeding, microwave with additional cocoa butter. Not YouTube recipes.' },
@@ -4125,9 +4014,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Private Chefs',
       productIds: ['kit-tareas-chef-privado', 'kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario'],
-      testimonialQuote: 'Private Chef Pro changed my commercial proposal. Now every client gets a personalized menu with professional recipe costing and storytelling, and Instagram acquisition with GastroIMG Gen+ has multiplied. I close proposals on a single call because I deliver the spec sheet + invoice the same day. Average ticket per dinner up 35%.',
-      testimonialAuthor: 'Andrea Gómez',
-      testimonialRole: 'Private chef, freelance — Madrid + coast',
       faqTitle: 'Frequently Asked Questions from Private Chefs',
       faqs: [
         { q: 'Does it work for a freelance private chef, a personal-chef agency, or intimate catering?', a: 'All three. Private Chef Pro reasons like a professional personal chef and works for both freelancers designing their own offering and agencies with multiple chefs.' },
@@ -4342,9 +4228,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Maîtres',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-gestion-personal', 'pro-prompts-ebook', 'kit-inventario'],
-      testimonialQuote: 'Restaurant Manager Pro + Bar & Lounge AI+ + Food Pairing AI raised my floor team\'s level completely. The daily briefing with generated storytelling for every dish and scientifically validated pairings is now professional. Customers feel the difference: average ticket up 20% and the recurring-premium ratio grew 40% in six months.',
-      testimonialAuthor: 'Sofía Vega',
-      testimonialRole: 'Maître and Floor Manager, fine-dining restaurant',
       faqTitle: 'Frequently Asked Questions from Maîtres',
       faqs: [
         { q: 'Does it work for fine dining, signature restaurant, Michelin gastronomic, or premium restaurant?', a: 'All four. Restaurant Manager Pro + Bar & Lounge AI+ cover everything from premium restaurant to Michelin gastronomic with impeccable service, gueridon, professional decanting, and storytelling.' },
@@ -4452,9 +4335,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Sommeliers',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'pro-prompts-ebook', 'kit-gestion-personal'],
-      testimonialQuote: 'Bar & Lounge AI+ + Food Pairing AI changed our offering. Every tasting-menu pairing now has documented food-science backing that the floor team communicates to the guest professionally. Cellar management with per-glass costing lifted wine margin 6 points. Private VIP tastings close on a single call with a professional proposal.',
-      testimonialAuthor: 'Eduardo Lara',
-      testimonialRole: 'Head Sommelier, 1-Michelin-star restaurant',
       faqTitle: 'Frequently Asked Questions from Sommeliers',
       faqs: [
         { q: 'Does it work for fine-dining sommelier, gastronomic restaurant, wine bar, or hotel?', a: 'All four. Bar & Lounge AI+ covers everything from premium-restaurant sommelier to Michelin-gastronomic head sommelier, wine bar with curated cellar, or multi-outlet hotel.' },
@@ -4562,9 +4442,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Master Grill Chefs',
       productIds: ['kit-tareas', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Argentine Cuisine + Avant-garde Cuisine raised my level. My team now replicates doneness with documented technical judgment, premium-cut recipe costing reflects dry-aged shrinkage, and margin lifted 5 points. Father\'s Day planning with Gastro Calendar tripled that week\'s revenue.',
-      testimonialAuthor: 'Pedro Aguirre',
-      testimonialRole: 'Master grill chef, premium dry-aged steakhouse',
       faqTitle: 'Frequently Asked Questions from Master Grill Chefs',
       faqs: [
         { q: 'Does it work for Argentine grill, churrascaria, premium asador, or steakhouse?', a: 'All four. Argentine Cuisine + Brazilian Cuisine + Avant-garde Cuisine cover everything from traditional grill to dry-aged steakhouse.' },
@@ -4672,9 +4549,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Master Ice Cream Makers',
       productIds: ['kit-tareas-heladeria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Creative Ice Cream Making changed our kitchen. We balance sugars and solids with technical judgment, per-scoop recipe costing with premium pistachio reflects real margin. Creative Pastry opened up ice cream cakes that monetize winter. Up 5 points.',
-      testimonialAuthor: 'Federico Riva',
-      testimonialRole: 'Master gelatiere, premium artisan gelateria',
       faqTitle: 'Frequently Asked Questions from Master Ice Cream Makers',
       faqs: [
         { q: 'Does it work for Italian gelateria, artisan ice cream shop, or chain with multiple locations?', a: 'All three. Creative Ice Cream Making reasons like a professional master ice cream maker with documented technical balance.' },
@@ -4782,9 +4656,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Pastry Chefs',
       productIds: ['guia-pasteleria-obrador', 'kit-tareas-pasteleria', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-gestion-personal', 'pro-prompts-ebook'],
-      testimonialQuote: 'Creative Pastry + Sosa Ingredients Agent changed my offering. My signature desserts now have documented technique my team replicates with consistency, recipe costing with production-kitchen labor cost gave me 6 more margin points, and custom-cake orders close on a single call with a professional proposal.',
-      testimonialAuthor: 'Eva Mata',
-      testimonialRole: 'Chef pâtissière, signature pastry shop',
       faqTitle: 'Frequently Asked Questions from Pastry Chefs',
       faqs: [
         { q: 'Does it work for restaurant pastry chef, artisan pastry, or hotel chef pâtissier?', a: 'All three. Creative Pastry covers everything from artisan pastry to high-end restaurant pastry with advanced French technique.' },
@@ -4889,9 +4760,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Tasting Menus',
       productIds: ['kit-escandallos', 'pro-prompts-ebook', 'pack-appcc', 'guia-restaurante-gastronomico', 'kit-tareas', 'kit-plan-financiero'],
-      testimonialQuote: 'Avant-garde Cuisine + Food Pairing AI changed our tasting-menu development. The 9-course sequence comes out with documented technical balance, wine-by-the-glass pairings are consistent, and total recipe costing with Food Cost Kit Pro gives us validated margin. What used to take a week is now a day.',
-      testimonialAuthor: 'Joan Mestre',
-      testimonialRole: 'Executive chef, 1-Michelin-star restaurant',
       faqTitle: 'Frequently Asked Questions about Tasting Menu with AI',
       faqs: [
         { q: 'Does it work for Michelin, signature restaurant, or casual with tasting menu?', a: 'All three. Avant-garde Cuisine reasons like a professional chef: technical balance, coherent sequence, menu narrative adapted to your level.' },
@@ -4995,9 +4863,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Spec Sheets',
       productIds: ['kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-tareas', 'guia-restaurante-gastronomico'],
-      testimonialQuote: 'Documenting 28 dishes with professional spec sheets used to take 2 weeks. Avant-garde Cuisine delivers every spec sheet complete in minutes: ingredients, technique, a review of the 14 allergens, with your final check, cost, and floor storytelling. Now any cook replicates with consistency, and when inspectors arrive we have everything traced.',
-      testimonialAuthor: 'Carla Mendoza',
-      testimonialRole: 'Head chef, casual restaurant with 3 locations',
       faqTitle: 'Frequently Asked Questions about Spec Sheets with AI',
       faqs: [
         { q: 'What does a professional spec sheet include?', a: 'Ingredients with exact gram weights, step-by-step technique, a review of the 14 allergens, with your final check, food cost %, per-portion cost, storage, presentation, suggested pairing, and floor description.' },
@@ -5101,9 +4966,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Pairings',
       productIds: ['kit-tareas-bar', 'kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-gestion-personal'],
-      testimonialQuote: 'Food Pairing AI changed how I close pairings. Every dish on the tasting menu now has a scientifically grounded pairing my floor team communicates with a professional foundation. Cellar margin up 6 points and recurring premium customers grew 35% in 6 months.',
-      testimonialAuthor: 'Eduardo Lara',
-      testimonialRole: 'Head Sommelier, 1-Michelin-star restaurant',
       faqTitle: 'Frequently Asked Questions about Pairings with AI',
       faqs: [
         { q: 'Does it work for any restaurant style?', a: 'Yes. Food Pairing AI covers everything from casual to Michelin fine dining, including gastrobars, wine bars, and ethnic restaurants.' },
@@ -5207,9 +5069,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits to Reduce Shrinkage',
       productIds: ['kit-escandallos', 'kit-inventario', 'pack-appcc', 'pro-prompts-ebook', 'kit-tareas', 'kit-gestion-personal'],
-      testimonialQuote: 'Waste GenCal + Avant-garde Cuisine changed our operation. We went from estimated shrinkage (we assumed 12–15%) to real data of 22–28% in some processes. We reorganized butchering and repurposing with documented technique and lowered shrinkage 35% in 4 months. Recipe costing now reflects real cost, not the ideal.',
-      testimonialAuthor: 'Sofía Cano',
-      testimonialRole: 'Sous chef, casual restaurant with zero-waste commitment',
       faqTitle: 'Frequently Asked Questions about Reducing Shrinkage with AI',
       faqs: [
         { q: 'Does it work for any kind of cuisine?', a: 'Yes. Waste GenCal covers per-process data by cuisine type: grill, sushi, pasta, bread, ice cream, chocolate, sauce, marinade. Each cuisine has different shrinkage profiles.' },
@@ -5417,9 +5276,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Seasonal Menu',
       productIds: ['kit-escandallos', 'pack-appcc', 'pro-prompts-ebook', 'kit-inventario', 'kit-tareas', 'kit-plan-financiero'],
-      testimonialQuote: 'Gastro Calendar + Avant-garde Cuisine changed our seasonal-menu close. What used to take a week is now a day with professional recipe costing, traced local product, and producer storytelling for the floor. Margin up 6 points and Pinterest Pins Gen acquisition for in-season product doubled.',
-      testimonialAuthor: 'Marina Lozano',
-      testimonialRole: 'Executive chef, signature restaurant with local product',
       faqTitle: 'Frequently Asked Questions about Seasonal Menu with AI',
       faqs: [
         { q: 'Does it work for Northern and Southern Hemisphere?', a: 'Yes. Gastro Calendar adapts local product and season by hemisphere and region. What\'s fall in Spain is spring in Argentina.' },
@@ -5523,9 +5379,6 @@ export const USE_CASES_CONTENT_EN: Partial<Record<string, UseCaseContent>> = {
       ],
       productsTitle: 'Recommended Templates and Kits for Food Photography',
       productIds: ['pro-prompts-ebook', 'kit-escandallos', 'pack-appcc', 'kit-inventario', 'kit-tareas', 'kit-gestion-personal'],
-      testimonialQuote: 'GastroIMG Gen+ changed my photography flow. Before I ran food-styling sessions without a clear sense of the target, now I generate the professional reference image with AI, validate palette and composition with the team, and then take the final photo with my real dish. Sessions drop 70% in time and the visual consistency of Instagram + DoorDash + web is now professional.',
-      testimonialAuthor: 'Carmen Vera',
-      testimonialRole: 'Chef and owner, restaurant with strong digital presence',
       faqTitle: 'Frequently Asked Questions about Food Photography with AI',
       faqs: [
         { q: 'Is the AI image the final photo of the dish?', a: 'No. The AI image is a visual reference to validate plating, palette, tableware, and composition before cooking. The final recipe-cost, menu, or spec-sheet photo is the one you take with your real plated dish.' },

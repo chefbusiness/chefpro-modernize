@@ -97,9 +97,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Früher verbrachte ich 6 Stunden pro Woche nur damit, Zahlen zwischen Excel und Servietten abzugleichen. Mit AI Chef Pro schließe ich das in einer Stunde mit professionellen Dashboards ab. Ich habe die finanzielle Kontrolle über meine beiden Standorte zurückgewonnen und die Marge ist im ersten Quartal um 3 Punkte gestiegen.",
-    "testimonialAuthor": "Carlos Méndez",
-    "testimonialRole": "Besitzer, Gruppe mediterraner Bistros (2 Standorte)",
     "faqTitle": "Häufige Fragen von Restaurantbesitzern",
     "faqs": [
       {
@@ -329,9 +326,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-escandallos",
       "kit-plan-financiero"
     ],
-    "testimonialQuote": "Früher verbrachte ich 8 Stunden pro Woche nur mit der Planung von Schichten und Bestellungen bei Lieferanten. Jetzt schließe ich das in 2 Stunden mit dem Kit Gestión de Personal und dem Kit Inventario ab. AI Chef Pro hat mir Zeit zurückgegeben, um im Saal beim Team zu sein, wo ein Manager hingehört.",
-    "testimonialAuthor": "Marta Ruiz",
-    "testimonialRole": "Manager, Casual-Restaurant mit 80 Plätzen",
     "faqTitle": "Häufige Fragen von Managern",
     "faqs": [
       {
@@ -556,9 +550,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-tareas"
     ],
-    "testimonialQuote": "Wir verwalten 7 Standorte und früher arbeitete jeder anders: verschiedene Excels, verschiedene Handbücher, verschiedene HACCP. Mit AI Chef Pro haben wir überall denselben Standard und konsolidiertes Reporting in einer einzigen Ansicht. Einen Standort mit Problemen zu erkennen, dauerte früher 2 Wochen, heute dauert es 1 Tag.",
-    "testimonialAuthor": "Javier Ortega",
-    "testimonialRole": "Betriebsleiter, Gastronomiegruppe mit 7 Standorten",
     "faqTitle": "Häufig gestellte Fragen von Betriebsleitern",
     "faqs": [
       {
@@ -782,9 +773,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Früher brauchte ich zwischen 15 und 20 Tagen, um eine neue Speisekarte zu erstellen – inklusive Ideenfindung, Tests, Kalkulationen, technischen Rezeptblättern und interner Kommunikation. Mit AI Chef Pro schaffe ich das in 2 bis 3 Tagen, je nach Umfang der Karte und ob es sich um eine vollständige oder teilweise Neuaufsetzung handelt. Der Unterschied ist nicht nur zeitlich: Das Team erhält professionelle und reproduzierbare Dokumentation, keine handschriftlichen Notizen.",
-    "testimonialAuthor": "Diego Saavedra",
-    "testimonialRole": "Executive Chef, Gruppe von 5 mediterranen Restaurants",
     "faqTitle": "Häufig gestellte Fragen von Executive Chefs",
     "faqs": [
       {
@@ -1024,9 +1012,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Das Kit de Escandallos und das Pack APPCC haben mir 5 Stunden Papierkram pro Woche erspart. Aber was ich am häufigsten nutze, ist Kreativküche für Gerichte außerhalb der Karte am Wochenende: An einem Morgen schließe ich Rezept, Kalkulation und Rezeptblatt ab. Früher war das eine ganze Woche.",
-    "testimonialAuthor": "Lucía Romero",
-    "testimonialRole": "Küchenchefin, mediterranes Restaurant mit 70 Plätzen",
     "faqTitle": "Häufig gestellte Fragen von Küchenchefs",
     "faqs": [
       {
@@ -1256,9 +1241,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Sous Chef zu sein bedeutet, an tausend Orten gleichzeitig zu sein. Die Mise-en-Place-Listen des Kit de Tareas und die APPCC-Protokolle vom Handy aus haben das Chaos organisiert. Wenn der Küchenchef nicht da ist, läuft alles weiter, weil die Abläufe dokumentiert sind.",
-    "testimonialAuthor": "Nicolás Vega",
-    "testimonialRole": "Sous Chef, Restaurant mit 100 Plätzen",
     "faqTitle": "Häufig gestellte Fragen von Sous Chefs",
     "faqs": [
       {
@@ -1483,9 +1465,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "pro-prompts-ebook",
       "kit-inventario"
     ],
-    "testimonialQuote": "Die Kalkulationen pro Event sparen mir Stunden. Ich schließe ein Menü für 200 Gäste mit validierter Marge in 30 Minuten ab. Früher war das ein halber Nachmittag mit Taschenrechner und Servietten. Und das APPCC, das an Events außer Haus angepasst ist, hat uns bei Firmenkunden einen riesigen Kopfschmerz erspart.",
-    "testimonialAuthor": "Andrea Costa",
-    "testimonialRole": "Catering-Koch, Spezialist für Firmenevents und Hochzeiten",
     "faqTitle": "Häufige Fragen von Catering-Köchen",
     "faqs": [
       {
@@ -1710,9 +1689,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "kit-inventario"
     ],
-    "testimonialQuote": "AI Chef Pro hat mir echte finanzielle Kontrolle gegeben. Ich weiß genau, bei welchen Events ich Geld verdiene und bei welchen nicht, und das hat es mir ermöglicht, Kunden abzusagen, die nicht rentabel waren. Im ersten Quartal haben wir die Marge um 4 Prozentpunkte gesteigert, ohne die Preise anzufassen. Nur durch Anpassung der Menüs und das Ablehnen schlechter Events.",
-    "testimonialAuthor": "Roberto Iglesias",
-    "testimonialRole": "Inhaber, Corporate-Catering-Unternehmen (2M€ Jahresumsatz)",
     "faqTitle": "Häufig gestellte Fragen von Catering-Unternehmern",
     "faqs": [
       {
@@ -1942,9 +1918,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "AI Chef Pro hat meine Art, Cocktailkarten zu erstellen, völlig verändert. Früher war es eine Woche mit Servietten und Taschenrechner; jetzt ist es ein Tag mit professionellem Kalkulationsblatt, technischem Datenblatt mit Storytelling und validiertem Pairing, bereit für mein Team. Wir haben den Gewinn um 5 Punkte gesteigert und das Instagram-Engagement mit GastroIMG verdreifacht.",
-    "testimonialAuthor": "Hugo Vázquez",
-    "testimonialRole": "Barkeeper, Cocktailbar mit Autorenkonzept",
     "faqTitle": "Häufige Fragen von Barkeepern",
     "faqs": [
       {
@@ -2170,9 +2143,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir haben Pizza für Pizza kalkuliert und entdeckt, dass 4 trotz guter Verkaufszahlen Verlust machten. Wir haben sie mit Italienische Küche neu gestaltet, Toppings vereinfacht ohne Identität zu verlieren, und den Gewinn um 4 Punkte gesteigert, ohne die Preise zu ändern. Fermentus hat unseren Teig verändert: 70 % Hydration, 48 Stunden Fermentation, perfekte Porung.",
-    "testimonialAuthor": "Giovanni Russo",
-    "testimonialRole": "Pizzaiolo und Inhaber, neapolitanische Pizzeria",
     "faqTitle": "Häufige Fragen von Pizzabäckern",
     "faqs": [
       {
@@ -2398,9 +2368,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir sind von losen Zetteln auf ein System umgestiegen. Wir wissen jetzt genau, welches Stück sich rechnet und welches nicht – inklusive Backstuben-Stundensatz. Der Ausschuss ist in 3 Monaten um 30 % gesunken, und wir haben festgestellt, dass zwei unserer Klassiker ohne Stundensatz nicht rentabel waren – wir haben sie neu gestaltet, den Prozess vereinfacht, ohne Qualität zu verlieren, und die Marge um 5 Punkte gesteigert.",
-    "testimonialAuthor": "Ana Iglesias",
-    "testimonialRole": "Handwerkliche Bäckerin, eigene Backstube",
     "faqTitle": "Häufige Fragen von Bäckern",
     "faqs": [
       {
@@ -2627,9 +2594,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "12.000 Pralinen für Weihnachten ohne System zu produzieren, war Chaos. Mit Kreative Schokolade für das Design, Sosa Ingredients AI für technische Couverture, Kit de Escandallos Pro für die echte Marge mit aktuellem Kakao und Gastro Calendar für die saisonale Planung haben wir die Saison gerettet und die Marge um 7 Punkte gesteigert. Die Firmenkartons werden in einem Anruf mit professionellem Angebot abgeschlossen.",
-    "testimonialAuthor": "Mónica Salazar",
-    "testimonialRole": "Schokoladenmeisterin und Inhaberin",
     "faqTitle": "Häufige Fragen von Chocolatiers",
     "faqs": [
       {
@@ -2854,9 +2818,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "pro-prompts-ebook",
       "kit-inventario"
     ],
-    "testimonialQuote": "Privatkoch Pro hat mein Geschäftsangebot verändert. Jetzt erhält jeder Kunde ein personalisiertes Menü mit professioneller Kalkulation und Storytelling, und die Kundenakquise über Instagram mit GastroIMG Gen+ hat sich vervielfacht. Ich schließe Angebote in einem Anruf ab, weil ich am selben Tag das technische Datenblatt + die Rechnung übergebe. Wir haben den durchschnittlichen Umsatz pro Abend um 35 % gesteigert.",
-    "testimonialAuthor": "Andrea Gómez",
-    "testimonialRole": "Freiberufliche Privatköchin, Madrid + Küste",
     "faqTitle": "Häufig gestellte Fragen von Privatköchen",
     "faqs": [
       {
@@ -3307,9 +3268,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "pro-prompts-ebook",
       "kit-inventario"
     ],
-    "testimonialQuote": "Profi Restaurantmanager + Bar & Lounge AI+ + Food Pairing AI haben das Niveau meines Service-Teams komplett angehoben. Das tägliche Briefing mit generiertem Storytelling für jedes Gericht und wissenschaftlich validiertem Pairing ist jetzt professionell. Die Gäste merken den Unterschied: Wir haben den durchschnittlichen Ticketwert um 20 % gesteigert und die Quote der Premium-Stammgäste ist in sechs Monaten um 40 % gewachsen.",
-    "testimonialAuthor": "Sofía Vega",
-    "testimonialRole": "Maître und Serviceleiterin, Fine-Dining-Restaurant",
     "faqTitle": "Häufige Fragen von Maîtres",
     "faqs": [
       {
@@ -3535,9 +3493,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "pro-prompts-ebook",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Bar & Lounge AI+ + Food Pairing AI haben mein Angebot verändert. Jede Weinbegleitung des Degustationsmenüs hat jetzt eine dokumentierte wissenschaftliche Basis, die das Serviceteam dem Gast professionell kommuniziert. Die Kellerverwaltung mit Kalkulation pro Glas hat unsere Weinmarge um 6 Punkte gesteigert. Private Verkostungen für VIPs werden in einem Anruf mit professionellem Vorschlag abgeschlossen.",
-    "testimonialAuthor": "Eduardo Lara",
-    "testimonialRole": "Head Sommelier, Restaurant mit 1 Michelin-Stern",
     "faqTitle": "Häufige Fragen von Sommeliers",
     "faqs": [
       {
@@ -3763,9 +3718,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Argentinische Küche + Kreativküche haben mein Niveau angehoben. Mein Team reproduziert jetzt den Garpunkt mit dokumentierter technischer Kriterien, die Kalkulationen der Premium-Cuts spiegeln den Schwund des Dry-Aged wider und wir steigern die Marge um 5 Punkte. Die Planung des Vatertags mit Gastro Calendar hat unseren Umsatz verdreifacht.",
-    "testimonialAuthor": "Pedro Aguirre",
-    "testimonialRole": "Grillmeister, Premium-Asador mit Dry-Aged",
     "faqTitle": "Häufige Fragen von Grillmeistern",
     "faqs": [
       {
@@ -3991,9 +3943,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Kreative Gelateria hat unsere Küche verändert. Wir balancieren Zucker und Feststoffe mit technischem Verständnis, die Kalkulationen pro Kugel mit Premium-Pistazien spiegeln echte Marge wider. Kreative Patisserie hat uns die Eistorten eröffnet, die den Winter rentabel machen. Wir sind um 5 Punkte gestiegen.",
-    "testimonialAuthor": "Federico Riva",
-    "testimonialRole": "Gelatiere-Meister, Premium-Handwerksgelaterie",
     "faqTitle": "Häufige Fragen von Eismeistern",
     "faqs": [
       {
@@ -4219,9 +4168,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Kreative Patisserie + Sosa Ingredients AI haben mein Angebot verändert. Meine Signature-Desserts haben jetzt dokumentierte Technik, die mein Team konsistent repliziert, die Kalkulationen mit Backstuben-Stundensatz haben mir 6 Prozentpunkte mehr Marge gebracht, und die Bestellungen für maßgeschneiderte Torten werden in einem Anruf mit professionellem Angebot abgeschlossen.",
-    "testimonialAuthor": "Eva Mata",
-    "testimonialRole": "Chef pâtissière, Konditorei mit eigener Handschrift",
     "faqTitle": "Häufige Fragen von Konditoren",
     "faqs": [
       {
@@ -4447,9 +4393,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-plan-financiero"
     ],
-    "testimonialQuote": "Wir haben 80 Plätze und eine hohe Personalfluktuation. Das Kit de Tareas Restaurante Casual und das Pack APPCC haben unsere gesamte Abläufe strukturiert. Wir laufen wie ein Schweizer Uhrwerk und der Food Cost ist im ersten Quartal um 3 Prozentpunkte gesunken – allein durch sorgfältige Rezeptkalkulation.",
-    "testimonialAuthor": "Sandra López",
-    "testimonialRole": "Geschäftsführer eines mediterranen Casual-Restaurants mit 80 Plätzen",
     "faqTitle": "Häufig gestellte Fragen für Casual-Restaurants",
     "faqs": [
       {
@@ -4679,9 +4622,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir haben am Wochenende Brunch und unter der Woche Specialty Coffee. Das Kit de Tareas Cafetería und die Content-Erstellung für Instagram haben mir die Nachmittage zurückgegeben. Pinterest Pins Gen war eine Entdeckung: Es hat uns organischen Traffic gebracht, den ich noch nie gesehen hatte.",
-    "testimonialAuthor": "Marcos Rivera",
-    "testimonialRole": "Inhaber, Specialty-Coffee-Shop und Brunch",
     "faqTitle": "Häufig gestellte Fragen für Coffee Shops",
     "faqs": [
       {
@@ -4907,9 +4847,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir haben mit dem Kit de Escandallos Pro Pizza für Pizza kalkuliert und festgestellt, dass 4 Varianten Verlust machten, weil zu viel Mozzarella gewogen wurde. Wir haben Grammatur und Preis angepasst. Die Marge des Lokals stieg in 2 Monaten um 4 Punkte, ohne die Qualität anzutasten.",
-    "testimonialAuthor": "Giovanni Russo",
-    "testimonialRole": "Pizzaiolo und Inhaber einer neapolitanischen Pizzeria",
     "faqTitle": "Häufige Fragen für Pizzerien",
     "faqs": [
       {
@@ -5130,9 +5067,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir senkten den Food Cost von 36 % auf 31 % in 60 Tagen mit präzisen Kalkulationen und systematischer Kontrolle der Lebensmittelabfälle. Die Investition in AI Chef Pro hat sich allein damit in einer Woche amortisiert. Das KI-Foto für Glovo hat unser Ranking von Platz 8 auf Platz 3 verbessert.",
-    "testimonialAuthor": "Pablo Hernández",
-    "testimonialRole": "Inhaber, Gourmet-Burger-Restaurant mit 2 Marken im Lieferdienst",
     "faqTitle": "Häufig gestellte Fragen für Burger-Restaurants",
     "faqs": [
       {
@@ -5354,9 +5288,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-plan-financiero",
       "kit-inventario"
     ],
-    "testimonialQuote": "Wir betreiben 4 virtuelle Marken in einer Küche. Ohne Kalkulationen pro Marke und Plattform verloren wir Marge, ohne zu wissen wo. AI Chef Pro hat das in einer Woche gelöst: Wir entdeckten, dass eine Marke bei Glovo einen Food Cost von 41 % hatte. Wir haben sie neu gestaltet und die Marge um 7 Punkte gesteigert, ohne den Preis anzufassen.",
-    "testimonialAuthor": "Iván Domínguez",
-    "testimonialRole": "Betreiber, Dark Kitchen mit 4 virtuellen Marken",
     "faqTitle": "Häufige Fragen von Dark-Kitchen-Betreibern",
     "faqs": [
       {
@@ -5592,9 +5523,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Die Stückkalkulationen mit Backstuben-Stundensatz haben mir die Augen geöffnet. Ich habe festgestellt, dass einige aufwendige Zubereitungen trotz guter Verkäufe nicht rentabel waren. Wir haben sie mit Kreative Patisserie neu gestaltet, den Prozess vereinfacht, ohne Qualität zu verlieren, und die Marge um 6 Punkte gesteigert.",
-    "testimonialAuthor": "Eva Mata",
-    "testimonialRole": "Inhaberin, handwerkliche Konditorei mit eigener Backstube",
     "faqTitle": "Häufige Fragen von Konditoreien",
     "faqs": [
       {
@@ -5820,9 +5748,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Jeden Cocktail zu berechnen und die Karte an einem Morgen fertig zu haben, hat meine Arbeitsweise verändert. Früher arbeitete ich mit Taschenrechner, Serviette und viel Intuition. Jetzt erstelle ich mit Bar & Lounge AI+ und dem Kit de Escandallos Pro in 2 Stunden eine neue Karte mit validierter Marge.",
-    "testimonialAuthor": "Hugo Vázquez",
-    "testimonialRole": "Barkeeper und Inhaber einer kreativen Cocktailbar",
     "faqTitle": "Häufige Fragen von Bartendern und Cocktailkünstlern",
     "faqs": [
       {
@@ -6048,9 +5973,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir schließen Veranstaltungen in einem Drittel der Zeit ab. Die Kalkulationen pro Veranstaltung passen sich detailliert an die Gästezahl an, die Logistikvorlagen sind Gold wert und die Angebote mit professioneller Fotografie sichern uns Firmenverträge, die uns vorher entgingen. Im ersten Quartal allein durch bessere Kalkulation +5 Prozentpunkte Marge.",
-    "testimonialAuthor": "Sara Pérez",
-    "testimonialRole": "Cateringunternehmen für Firmen und Hochzeiten (200 Veranstaltungen pro Jahr)",
     "faqTitle": "Häufige Fragen von Cateringunternehmen",
     "faqs": [
       {
@@ -6276,9 +6198,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-plan-financiero"
     ],
-    "testimonialQuote": "Die Koordination von 6 F&B-Verkaufsstellen in einem Hotel mit 200 Zimmern war ein ständiger Albtraum. AI Chef Pro hat uns alles geordnet. Das Kit de Tareas Hotel ist Gold wert und das Reporting an den Hoteldirektor erfolgt jetzt automatisch als PDF. Wir haben den RevPASH des Restaurants in 4 Monaten um 12 % gesteigert, allein durch bessere Kontrolle.",
-    "testimonialAuthor": "Cristina Núñez",
-    "testimonialRole": "F&B-Manager, 4-Sterne-Hotel mit 200 Zimmern",
     "faqTitle": "Häufige Fragen von F&B-Managern",
     "faqs": [
       {
@@ -6503,9 +6422,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir sind von losen Blättern zu einem System übergegangen. Mit Kreative Gelateria balancieren wir Zucker und Feststoffe mit technischem Know-how aus, und das Kit de Escandallos Pro bestätigt mir die echte Marge pro Kugel und pro kg mit den aktuellen Fruchtpreisen. Der Abfall ist in 3 Monaten um 40 % gesunken, und wir haben entdeckt, dass zwei historische Sorten nicht rentabel waren.",
-    "testimonialAuthor": "Laura Costa",
-    "testimonialRole": "Inhaberin, handwerkliche Eisdiele mit eigener Produktionsstätte",
     "faqTitle": "Häufig gestellte Fragen für Eisdielen",
     "faqs": [
       {
@@ -6731,9 +6647,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "12.000 Pralinen für Weihnachten ohne System zu produzieren, war Chaos. Mit Kreative Schokolade für das Design, Kit de Escandallos Pro für die echte Marge mit aktuellem Kakao und Gastro Calendar für die saisonale Planung haben wir die Saison gerettet und die Marge um 7 Punkte gesteigert. Die Firmenkartons schließen wir jetzt in einem Anruf mit professionellem Angebot ab.",
-    "testimonialAuthor": "Mónica Salazar",
-    "testimonialRole": "Meisterin der Schokoladenherstellung und Inhaberin",
     "faqTitle": "Häufige Fragen von Schokoladenmanufakturen",
     "faqs": [
       {
@@ -6959,9 +6872,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "kit-inventario"
     ],
-    "testimonialQuote": "Ich wechsle die Speisekarte alle 6 Wochen. Früher bedeutete das eine Woche Papierkram – Kalkulationen, Rezeptkarten und Storytelling. Jetzt erledige ich das mit AI Chef Pro in 2 Tagen: Kreativküche macht Vorschläge, Fermentus unterstützt mich bei F&E, Sonar Deep Research liefert Trends, und das Kit de Escandallos Pro sichert die Marge. Es ist, als hätte ich ein zusätzliches F&E-Team.",
-    "testimonialAuthor": "Adrián Lago",
-    "testimonialRole": "Koch und Inhaber, Restaurant mit Autorenküche mit 30 Plätzen",
     "faqTitle": "Häufig gestellte Fragen für kreative Restaurants",
     "faqs": [
       {
@@ -7191,9 +7101,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "kit-inventario"
     ],
-    "testimonialQuote": "Dank der Bündelung von Kalkulation, technischen Rezepturen, dokumentierten Fermenten und der Kommunikation mit den Guides in einem einzigen System haben wir das kreative Chaos, das jede Haute Cuisine mit sich bringt, in den Griff bekommen. Der Guía Restaurante Gastronómico war bei der Eröffnung des zweiten Projekts entscheidend: ein professioneller Businessplan, der die Bewerbung untermauert. Und die jüngste Auszeichnung – mit belastbaren Daten.",
-    "testimonialAuthor": "David Aramburu",
-    "testimonialRole": "Executive Chef, Gourmetrestaurant mit Michelin/Repsol-Auszeichnung",
     "faqTitle": "Häufig gestellte Fragen von Gourmetrestaurants",
     "faqs": [
       {
@@ -7423,9 +7330,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir haben Taco für Taco kalkuliert und festgestellt, dass drei Signature-Gerichte trotz hoher Verkaufszahlen Verluste machten. Wir haben sie mit Mexikanische Küche neu gestaltet, Marinade und Fleischertrag angepasst, ohne den Preis zu ändern, und die Marge um 5 Punkte gesteigert. Die Planung des Día de Muertos mit Gastro Calendar hat unseren Umsatz in dieser Woche verdreifacht.",
-    "testimonialAuthor": "María José Hernández",
-    "testimonialRole": "Köchin und Inhaberin, zeitgenössisches mexikanisches Restaurant",
     "faqTitle": "Häufig gestellte Fragen für mexikanische Restaurants",
     "faqs": [
       {
@@ -7651,9 +7555,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Die Peruanische Küche hat unsere Küche verändert. Die Leche de tigre hat jetzt eine dokumentierte technische Balance, die Ceviches gelingen in jeder Schicht gleich, und die Kalkulationen mit frischem Fisch zum Tagespreis funktionieren in Echtzeit. Die Vorbereitung des Spezialmenüs zum 28. Juli mit Gastro Calendar hat unseren Umsatz verdreifacht.",
-    "testimonialAuthor": "Carlos Fernández",
-    "testimonialRole": "Koch und Inhaber, zeitgenössische peruanische Cevichería",
     "faqTitle": "Häufig gestellte Fragen für peruanische Restaurants",
     "faqs": [
       {
@@ -7879,9 +7780,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Japanische Küche hat unseren Betrieb verändert. Die Shari-Balance ist jetzt konsistent, das Tonkotsu gelingt jeden Tag gleich, und das Omakase hat eine professionelle Kalkulation mit validierter Marge Stück für Stück. Fermentus hat uns geholfen, das hausgemachte Miso-Programm aufzubauen, das unser Angebot völlig differenziert.",
-    "testimonialAuthor": "Hiroshi Tanaka",
-    "testimonialRole": "Itamae und Inhaber, zeitgenössisches japanisches Restaurant",
     "faqTitle": "Häufig gestellte Fragen für japanische Restaurants",
     "faqs": [
       {
@@ -8107,9 +8005,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Japanische Küche + Peruanische Küche im Agentenverbund hat unser Konzept verändert. Die Tiraditos haben jetzt ein dokumentiertes technisches Gleichgewicht, das Nikkei-Omakase kommt mit Stück für Stück validiertem Kalkulationsblatt heraus, und das hausgemachte Miso-Programm mit Ají Panca von Fermentus macht uns völlig einzigartig. Wir haben die Marge um 7 Punkte gesteigert.",
-    "testimonialAuthor": "Yui Sato",
-    "testimonialRole": "Köchin und Inhaberin, Nikkei-Restaurant mit Autorenküche",
     "faqTitle": "Häufig gestellte Fragen zu Nikkei-Restaurants",
     "faqs": [
       {
@@ -8335,9 +8230,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "VegChef + Fermentus haben unser Angebot verändert. Wir erreichen tiefes Umami ohne industrielle Abkürzungen dank hausgemachtem Miso und pflanzlichem Koji, und die Bowl-Kalkulationen mit mariniertem Tempeh bestätigen uns, dass Plant-Based eine hohe Marge haben kann. Wir sind um 6 Punkte gestiegen und die Instagram-Akquise mit GastroIMG ist x3.",
-    "testimonialAuthor": "Lucía Ferrer",
-    "testimonialRole": "Köchin und Inhaberin, kreatives Plant-Based-Restaurant",
     "faqTitle": "Häufige Fragen von Plant-Based-Restaurants",
     "faqs": [
       {
@@ -8563,9 +8455,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Wir haben Schnitt für Schnitt kalkuliert und festgestellt, dass das T-Bone, das wir am meisten verkauften, tatsächlich Verluste machte, weil wir den Schwund des Dry-Aged nicht berechnet hatten. Wir haben es mit Kreativküche neu gestaltet, Portion und Beilagen angepasst, ohne den Preis zu ändern, und die Marge um 5 Punkte erhöht. Die Planung des Vatertags mit Gastro Calendar hat unseren Umsatz in dieser Woche verdreifacht.",
-    "testimonialAuthor": "Pedro Aguirre",
-    "testimonialRole": "Grillmeister und Inhaber, Premium-Grillrestaurant",
     "faqTitle": "Häufig gestellte Fragen von Grillrestaurant-Betreibern",
     "faqs": [
       {
@@ -8791,9 +8680,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Kreativküche + Kreative Patisserie haben unser Angebot verändert. Wir bringen saisonale Signature-Getränke mit professioneller Kalkulation auf den Markt, die eigene Konditorei hat den durchschnittlichen Warenkorb um 30 % gesteigert, und die Barista-Schulung ist jetzt konsistent. Die lokale Kundenakquise mit MenuDish + GastroIMG Gen+ hat sich in 4 Monaten verdoppelt.",
-    "testimonialAuthor": "Marta Esteve",
-    "testimonialRole": "Inhaberin, Specialty Coffee Third Wave",
     "faqTitle": "Häufig gestellte Fragen zu Coffee Shops",
     "faqs": [
       {
@@ -9019,9 +8905,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Japanische Küche hat unseren Betrieb verändert. Die Shari-Balance ist jetzt konsistent, das Omakase hat eine professionelle Kalkulation mit stückweise validierter Marge. Die Gewinnung von Premium-Kunden mit GastroIMG Gen+ ist in 6 Monaten um 40 % gestiegen.",
-    "testimonialAuthor": "Akio Yamamoto",
-    "testimonialRole": "Itamae und Inhaber, zeitgenössische Sushi-Bar",
     "faqTitle": "Häufig gestellte Fragen zu Sushi-Bars",
     "faqs": [
       {
@@ -9247,9 +9130,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Spanische Küche + Bar & Lounge AI+ haben unser Niveau angehoben. Die Signature-Tapas haben jetzt professionelle Kalkulation mit validierter Marge, die Weinbegleitungen pro Glas sind konsistent und wir haben den durchschnittlichen Bon in 4 Monaten um 15% gesteigert. Die lokale Kundenakquise mit MenuDish + GastroIMG ist x2.",
-    "testimonialAuthor": "Iñaki Etxeberria",
-    "testimonialRole": "Inhaber, zeitgenössischer Gastrobar in Donostia",
     "faqTitle": "Häufige Fragen für Gastrobars",
     "faqs": [
       {
@@ -9475,9 +9355,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Food Truck AI+ + Kreativküche haben unseren Betrieb verändert. Die Karte ist kompakter, die Kalkulationen pro Gericht spiegeln die echte Marge wider, mit Einkauf angepasst an das Veranstaltungsvolumen, und die Akquise mit InstaFlow + GastroIMG hat unsere Reservierungen für private Events in 6 Monaten verdreifacht.",
-    "testimonialAuthor": "Marcos Bermúdez",
-    "testimonialRole": "Inhaber, handwerklicher Foodtruck",
     "faqTitle": "Häufig gestellte Fragen zu Foodtrucks",
     "faqs": [
       {
@@ -9703,9 +9580,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-gestion-personal",
       "pro-prompts-ebook"
     ],
-    "testimonialQuote": "Italienische Küche + Bar & Lounge AI+ haben unser Restaurant verändert. Konsistente frische Pasta, traditionelle Saucen mit technischer Balance, dokumentierte Weinbegleitungen zu italienischen Weinen im Glas. Wir haben die Marge um 5 Punkte gesteigert und die Stammgäste sind in 6 Monaten um 30 % gewachsen.",
-    "testimonialAuthor": "Lorenzo Bianchi",
-    "testimonialRole": "Koch und Inhaber, zeitgenössische Trattoria",
     "faqTitle": "Häufige Fragen italienischer Restaurants",
     "faqs": [
       {
@@ -9927,9 +9801,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-tareas",
       "kit-plan-financiero"
     ],
-    "testimonialQuote": "Was früher eine Woche Taschenrechner war, sind jetzt 30 Minuten. Kreativküche liefert die Kalkulations-CSV, Lebensmittelabfälle AI reichert sie mit echten Daten an, und das Kit de Escandallos Pro gibt mir eine validierte Marge. Wir haben die Karte mit 28 Gerichten an einem Tag erneuert und die Marge um 6 Punkte gesteigert, indem wir Gerichte mit Verlust entdeckt haben, von denen wir nichts wussten.",
-    "testimonialAuthor": "Pablo Ruiz",
-    "testimonialRole": "Koch und Inhaber, Casual-Restaurant mit 4 Punkten",
     "faqTitle": "Häufige Fragen zur Kalkulation mit KI",
     "faqs": [
       {
@@ -10152,9 +10023,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-tareas",
       "kit-plan-financiero"
     ],
-    "testimonialQuote": "Kreativküche + Food Pairing AI haben unsere Entwicklung von Degustationsmenüs revolutioniert. Die 9-Gänge-Sequenz kommt bereits mit dokumentiertem technischem Gleichgewicht, die Weinbegleitungen pro Glas sind konsistent und die Gesamtkalkulation mit Kit de Escandallos Pro liefert uns eine validierte Marge. Was früher eine Woche dauerte, ist jetzt ein Tag.",
-    "testimonialAuthor": "Joan Mestre",
-    "testimonialRole": "Executive Chef, Restaurant mit 1 Michelin-Stern",
     "faqTitle": "Häufige Fragen zum Degustationsmenü mit KI",
     "faqs": [
       {
@@ -10376,9 +10244,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-tareas",
       "guia-restaurante-gastronomico"
     ],
-    "testimonialQuote": "Das Dokumentieren von 28 Gerichten mit professionellem Rezeptblatt dauerte uns 2 Wochen. Kreativküche liefert jetzt jedes vollständige Rezeptblatt in Minuten: Zutaten, Technik, eine Prüfung der 14 Allergene; die Schlusskontrolle bleibt bei Ihnen, Kosten und Storytelling für den Service. Jetzt kann jeder Koch konsistent nachkochen, und bei Inspektionen ist alles nachvollziehbar.",
-    "testimonialAuthor": "Carla Mendoza",
-    "testimonialRole": "Küchenchefin, Casual-Restaurant mit 3 Standorten",
     "faqTitle": "Häufige Fragen zu Rezeptblättern mit KI",
     "faqs": [
       {
@@ -10600,9 +10465,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-inventario",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Food Pairing AI hat meine Art, Pairings zu finalisieren, verändert. Jedes Gericht des Degustationsmenüs hat jetzt ein wissenschaftlich fundiertes Pairing, das mein Serviceteam mit Fachkompetenz kommuniziert. Wir haben die Marge im Weinkeller um 6 Prozentpunkte gesteigert, und die Premium-Stammgäste sind in 6 Monaten um 35 % gewachsen.",
-    "testimonialAuthor": "Eduardo Lara",
-    "testimonialRole": "Head Sommelier, Restaurant mit 1 Michelin-Stern",
     "faqTitle": "Häufige Fragen zu KI-gestützten Pairings",
     "faqs": [
       {
@@ -10824,9 +10686,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-tareas",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "Lebensmittelabfälle AI + Kreativküche haben unseren Betrieb verändert. Wir sind von geschätzten Abfällen (wir kalkulierten 12-15 %) zu echten Daten von 22-28 % bei einigen Prozessen übergegangen. Wir haben Zerlegung und Verwertung mit dokumentierter Technik neu organisiert und die Abfälle in 4 Monaten um 35 % reduziert. Die Rezepturkalkulation bildet jetzt die echten Kosten ab, nicht die idealen.",
-    "testimonialAuthor": "Sofía Cano",
-    "testimonialRole": "Souschef, ungezwungenes Restaurant mit Zero-Waste-Engagement",
     "faqTitle": "Häufige Fragen zur Reduzierung von Lebensmittelabfällen mit KI",
     "faqs": [
       {
@@ -11270,9 +11129,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-tareas",
       "kit-plan-financiero"
     ],
-    "testimonialQuote": "Gastro Calendar + Kreativküche haben unsere Saisonkarten-Erstellung revolutioniert. Was früher eine Woche dauerte, ist jetzt ein Tag mit professioneller Kalkulation, nachvollziehbaren lokalen Produkten und Storytelling der Erzeuger für den Service. Unsere Marge stieg um 6 Punkte und die Akquise mit Pinterest Pins Gen für saisonale Produkte hat sich verdoppelt.",
-    "testimonialAuthor": "Marina Lozano",
-    "testimonialRole": "Küchenchefin, gehobenes Restaurant mit regionalen Produkten",
     "faqTitle": "Häufige Fragen zur Saisonkarte mit KI",
     "faqs": [
       {
@@ -11494,9 +11350,6 @@ export const USE_CASES_CONTENT_DE: Record<string, UseCaseContent> = {
       "kit-tareas",
       "kit-gestion-personal"
     ],
-    "testimonialQuote": "GastroIMG Gen+ hat meinen Fotografie-Workflow komplett verändert. Früher machte ich Food-Styling-Sessions ohne klare Referenz, jetzt generiere ich das professionelle Referenzbild mit KI, validiere Palette und Komposition mit dem Team und mache dann das endgültige Foto mit meinem echten Gericht. Die Sessions dauern 70 % weniger Zeit und die visuelle Konsistenz auf Instagram + Glovo + Web ist jetzt professionell.",
-    "testimonialAuthor": "Carmen Vera",
-    "testimonialRole": "Köchin und Inhaberin, Restaurant mit starker digitaler Präsenz",
     "faqTitle": "Häufige Fragen zur Foodfotografie mit KI",
     "faqs": [
       {
