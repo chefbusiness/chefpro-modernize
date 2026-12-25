@@ -215,7 +215,7 @@ wpId: 2096
 
 
 
-<li>Etiquetado automático conforme a normativa vigente</li>
+<li>Borrador de etiquetado de alérgenos para que lo revise el equipo</li>
 
 
 
@@ -359,7 +359,7 @@ wpId: 2096
 
 
 
-<figure class="wp-block-table"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th class="has-text-align-left" data-align="left">Característica</th><th class="has-text-align-left" data-align="left">AI Chef Pro</th><th class="has-text-align-left" data-align="left">Herramientas GPT Genéricas</th></tr></thead><tbody><tr><td>Conocimiento gastronómico especializado</td><td>✅ Optimizado para terminología y técnicas culinarias profesionales</td><td>⚠️ Conocimiento generalista con limitaciones técnicas</td></tr><tr><td>Cálculos de costes y mermas</td><td>✅ Base de datos especializada con rendimientos reales</td><td>❌ Sin base de datos específica de ingredientes</td></tr><tr><td>Gestión de alérgenos</td><td>✅ Sistema certificado conforme a normativa UE</td><td>⚠️ Información general sin garantías legales</td></tr><tr><td>Interfaz optimizada para cocina</td><td>✅ Diseñada para uso práctico en entornos profesionales</td><td>❌ Interfaz genérica no optimizada</td></tr><tr><td>Ecosistema integrado</td><td>✅ Aplicaciones interconectadas para flujo completo</td><td>❌ Soluciones aisladas sin integración</td></tr><tr><td>Soporte en español</td><td>✅ Nativo, con terminología profesional hispana</td><td>⚠️ Traducciones que pueden perder matices técnicos</td></tr></tbody></table></div></figure>
+<figure class="wp-block-table"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th class="has-text-align-left" data-align="left">Característica</th><th class="has-text-align-left" data-align="left">AI Chef Pro</th><th class="has-text-align-left" data-align="left">Herramientas GPT Genéricas</th></tr></thead><tbody><tr><td>Conocimiento gastronómico especializado</td><td>✅ Optimizado para terminología y técnicas culinarias profesionales</td><td>⚠️ Conocimiento generalista con limitaciones técnicas</td></tr><tr><td>Cálculos de costes y mermas</td><td>✅ Base de datos especializada con rendimientos reales</td><td>❌ Sin base de datos específica de ingredientes</td></tr><tr><td>Gestión de alérgenos</td><td>✅ Propuesta sobre los 14 alérgenos de la UE, revisada por el equipo</td><td>⚠️ Información general sin garantías legales</td></tr><tr><td>Interfaz optimizada para cocina</td><td>✅ Diseñada para uso práctico en entornos profesionales</td><td>❌ Interfaz genérica no optimizada</td></tr><tr><td>Ecosistema integrado</td><td>✅ Aplicaciones interconectadas para flujo completo</td><td>❌ Soluciones aisladas sin integración</td></tr><tr><td>Soporte en español</td><td>✅ Nativo, con terminología profesional hispana</td><td>⚠️ Traducciones que pueden perder matices técnicos</td></tr></tbody></table></div></figure>
 
 
 
@@ -1057,7 +1057,7 @@ wpId: 2096
 
 
 
-<p class="wp-block-paragraph">Mientras ChatGPT es una herramienta generalista, AI Chef Pro está optimizado específicamente para gastronomía profesional. Esto incluye bases de datos especializadas de ingredientes, cálculos precisos de costes y rendimientos, gestión certificada de alérgenos, y ecosistema integrado de aplicaciones diseñadas para la operativa real de cocinas profesionales.</p>
+<p class="wp-block-paragraph">Mientras ChatGPT es una herramienta generalista, AI Chef Pro está optimizado específicamente para gastronomía profesional. Esto incluye bases de datos especializadas de ingredientes, cálculos precisos de costes y rendimientos, apoyo para revisar los alérgenos, y ecosistema integrado de aplicaciones diseñadas para la operativa real de cocinas profesionales.</p>
 
 
 

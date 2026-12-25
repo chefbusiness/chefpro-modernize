@@ -25,7 +25,7 @@ faq:
 
 ## Qué resuelve la IA en una pizzería (y qué no)
 
-La IA para pizzerías no cocina por ti ni sustituye tu oficio. Son herramientas que te ayudan a calcular el coste real de cada pizza, predecir cuánta masa vas a necesitar el viernes noche, redactar cartas que venden más, revisar los alérgenos de la carta o automatizar el marketing local. Todo bajo tu criterio, tú decides hasta dónde apoyarte. AI Chef Pro reúne más de 70 agentes de IA culinarios pensados para hostelería. En 2026, con los márgenes cada vez más apretados, contar con este tipo de apoyo marca la diferencia entre un negocio que respira y otro que pierde dinero en cada masa sin saberlo.
+La IA para pizzerías no cocina por ti ni sustituye tu oficio. Son herramientas que te ayudan a calcular el coste real de cada pizza, predecir cuánta masa vas a necesitar el viernes noche, redactar cartas que venden más, revisar los alérgenos de la carta o automatizar el marketing local. Todo bajo tu criterio, tú decides hasta dónde apoyarte. AI Chef Pro reúne más de 80 agentes de IA culinarios pensados para hostelería. En 2026, con los márgenes cada vez más apretados, contar con este tipo de apoyo marca la diferencia entre un negocio que respira y otro que pierde dinero en cada masa sin saberlo.
 
 | Proceso | Qué hace la IA | Resultado esperado |
 | :--- | :--- | :--- |
