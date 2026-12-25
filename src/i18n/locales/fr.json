@@ -1916,7 +1916,7 @@
       },
       {
         "title": "Allergènes avec Réglementation",
-        "description": "Identifie les 14 allergènes selon le Règlement UE 1169/2011.",
+        "description": "Comparaison des ingrédients avec les 14 allergènes de l'annexe II du règlement (UE) n° 1169/2011 ; validation finale par le cuisinier.",
         "keywords": [
           "allergènes restaurant",
           "réglementation allergènes UE",
@@ -1979,7 +1979,7 @@
       "benefits": [
         "Réponses avec le vocabulaire technique gastronomique correct dès la première tentative",
         "Food cost calculé avec la logique d'un vrai restaurant",
-        "Gestion des allergènes selon la réglementation européenne en vigueur",
+        "Aide à vérifier les allergènes de la carte, avec validation finale par le cuisinier",
         "Recettes techniquement correctes de 27 cuisines du monde",
         "Marketing avec le ton et le langage propres à la restauration",
         "Sans courbe d'apprentissage: outils prêts, sans prompts complexes"
@@ -2121,7 +2121,7 @@
       },
       {
         "title": "Allergènes & Réglementation",
-        "description": "Contrôle des 14 allergènes selon le Règlement UE 1169/2011. Évitez les sanctions et protégez vos clients.",
+        "description": "Comparaison des ingrédients que vous indiquez avec les 14 allergènes de l'annexe II. Un membre de l'équipe vérifie ensuite le brouillon à l'aide des étiquettes et fiches techniques des fournisseurs.",
         "keywords": [
           "allergènes restaurant",
           "réglementation allergènes UE",
@@ -2174,7 +2174,7 @@
       "body": "Les logiciels de gestion traditionnels sont lents, rigides et ne comprennent pas la cuisine. AI Chef Pro est un logiciel conçu par et pour les professionnels de la restauration.",
       "benefits": [
         "Fiches de coût avec IA à partir des prix que vous saisissez, relues par le cuisinier",
-        "Contrôle des allergènes intégré selon la réglementation européenne en vigueur",
+        "Aide à vérifier chaque plat au regard des 14 allergènes, avec validation finale par le cuisinier",
         "Recettes standardisées avec fiches techniques professionnelles",
         "Analyse de rentabilité plat par plat avec ingénierie du menu",
         "Alertes de stock et contrôle des pertes en temps réel",
@@ -2639,7 +2639,7 @@
       },
       {
         "title": "Vérificateur d'Allergènes",
-        "description": "Identifiez les 14 allergènes à déclaration obligatoire dans n'importe quel plat.",
+        "description": "Compare les ingrédients que vous indiquez aux 14 allergènes de l'annexe II et prépare un brouillon à faire vérifier par l'équipe.",
         "badge": "Légal",
         "color": "red"
       },
@@ -3228,14 +3228,14 @@
   "toolAlergenos": {
     "seo": {
       "title": "Vérificateur d'Allergènes Restaurant Gratuit | AI Chef Pro",
-      "description": "Détectez les 14 allergènes à déclaration obligatoire dans n'importe quel plat. Saisissez les ingrédients et obtenez la déclaration. Gratuit, sans inscription.",
+      "description": "Compare les ingrédients que vous indiquez aux 14 allergènes de l'annexe II et prépare un brouillon de fiche allergènes. Vérifiez-le à l'aide des étiquettes des fournisseurs. Gratuit, sans inscription.",
       "keywords": "vérificateur allergènes restaurant, allergènes obligatoires restaurant, déclaration allergènes"
     },
     "breadcrumb": "Vérificateur d'Allergènes",
     "hero": {
-      "badge": "Gratuit — Sans inscription — Obligatoire par loi",
+      "badge": "Gratuit — Sans inscription — L'information sur les allergènes est obligatoire",
       "h1": "Vérificateur d'Allergènes pour Restaurants",
-      "subtitle": "Identifiez les 14 allergènes à déclaration obligatoire (Règlement UE 1169/2011) dans n'importe quel plat instantanément.",
+      "subtitle": "Saisissez les ingrédients du plat : l'outil les compare aux 14 allergènes de l'annexe II du règlement (UE) n° 1169/2011. Vous obtenez un brouillon de fiche allergènes, qu'un membre de l'équipe doit vérifier à l'aide des étiquettes et fiches techniques des fournisseurs et de la recette, en tenant compte des contaminations croisées, avant de le reporter sur la carte.",
       "cta_tool": "Aller au vérificateur ↓",
       "cta_premium": "Plan Premium →"
     },
@@ -3249,7 +3249,7 @@
       "result_title": "Allergènes détectés",
       "allergens_found": "Allergènes présents",
       "no_allergens": "✅ Aucun allergène à déclaration obligatoire détecté",
-      "warning": "⚠️ Vérifiez toujours manuellement — cet outil est indicatif",
+      "warning": "⚠️ Brouillon indicatif : vérifiez-le à l'aide des étiquettes et fiches techniques des fournisseurs et de la recette, en tenant compte des contaminations croisées, avant de l'utiliser.",
       "legal_note": "Déclaration obligatoire selon Règlement UE 1169/2011",
       "copy": "Copier la déclaration",
       "copied": "Copié !",
@@ -3270,7 +3270,7 @@
       "pdf_present": "PRÉSENT",
       "pdf_not_detected": "Non détecté",
       "pdf_no_allergens": "Aucun allergène à déclaration obligatoire détecté",
-      "pdf_warning": "⚠ Outil indicatif. Toujours vérifier manuellement avant utilisation.",
+      "pdf_warning": "⚠ Brouillon indicatif. À vérifier à l'aide des étiquettes et fiches techniques des fournisseurs et de la recette, en tenant compte des contaminations croisées, avant utilisation.",
       "pdf_generated_by": "Généré avec AI Chef Pro — aichef.pro | Suite IA pour Chefs et Restaurants"
     },
     "allergens": [
@@ -3517,19 +3517,19 @@
         },
         {
           "step": "3",
-          "title": "Copiez la déclaration",
-          "description": "Obtenez la déclaration d'allergènes prête pour votre carte ou système de gestion."
+          "title": "Vérifiez le brouillon",
+          "description": "Avant de reporter le brouillon sur la carte, un membre de l'équipe le vérifie à l'aide des étiquettes et fiches techniques des fournisseurs et de la recette, en tenant compte des contaminations croisées."
         }
       ]
     },
     "benefits": {
       "title": "Pourquoi utiliser le vérificateur d'allergènes",
       "items": [
-        "Conformité au Règlement UE 1169/2011 (obligatoire)",
-        "Protégez vos clients allergiques",
-        "Évitez des amendes jusqu'à 600 000€",
-        "Déclaration prête pour votre carte digitale"
-      ]
+        "Compare les ingrédients que vous indiquez aux 14 allergènes de l'annexe II",
+        "Vous aide à ne pas oublier un allergène de cette liste lorsque vous vérifiez un plat",
+        "Un brouillon pour préparer la carte, après vérification en cuisine"
+      ],
+      "note": "Le brouillon ne remplace pas l'information sur les allergènes de l'établissement"
     },
     "testimonial": {
       "quote": "Après une inspection, l'inspecteur m'a dit que notre déclaration d'allergènes était exemplaire. Nous utilisons cet outil pour vérifier chaque plat.",
@@ -3578,7 +3578,7 @@
       },
       {
         "q": "Cet outil est-il 100% fiable légalement ?",
-        "a": "Cet outil est indicatif. La responsabilité légale incombe toujours à l'établissement. Vérifiez manuellement les ingrédients et les contaminations croisées possibles."
+        "a": "Cet outil est indicatif et constitue une aide. La responsabilité légale incombe toujours à l'établissement. Il ne tient compte que des ingrédients que vous saisissez : un membre de l'équipe doit donc vérifier le brouillon à l'aide des étiquettes et fiches techniques des fournisseurs et de la recette, en tenant compte des contaminations croisées, avant de l'utiliser."
       }
     ],
     "cta_section": {

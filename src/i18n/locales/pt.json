@@ -2187,7 +2187,7 @@
       },
       {
         "title": "Alergênicos com Norma",
-        "description": "Identifica os 14 alergênicos conforme Regulamento UE 1169/2011.",
+        "description": "Comparação dos ingredientes com os 14 alergénios do anexo II do Regulamento (UE) n.º 1169/2011; validação final do cozinheiro.",
         "keywords": [
           "alergênicos restaurante",
           "norma alergênicos UE",
@@ -2250,7 +2250,7 @@
       "benefits": [
         "Respostas com vocabulário técnico gastronômico correto desde a primeira tentativa",
         "Food cost calculado com a lógica de um restaurante real",
-        "Gestão de alergênicos conforme a regulamentação europeia vigente",
+        "Ajuda para rever os alergénios da ementa, com validação final do cozinheiro",
         "Receitas tecnicamente corretas de 27 cozinhas do mundo",
         "Marketing com o tom e a linguagem próprios da hotelaria",
         "Sem curva de aprendizado: ferramentas prontas, sem prompts complexos"
@@ -2392,7 +2392,7 @@
       },
       {
         "title": "Alergénios & Regulamentação",
-        "description": "Controlo dos 14 alergénios segundo o Regulamento UE 1169/2011. Evite sanções e proteja os seus clientes.",
+        "description": "Comparação dos ingredientes que indica com os 14 alergénios do anexo II. Depois, alguém da equipa confere o rascunho com os rótulos e as fichas técnicas dos fornecedores.",
         "keywords": [
           "alergénios restaurante",
           "regulamento alergénios UE",
@@ -2445,7 +2445,7 @@
       "body": "Os programas de gestão tradicionais são lentos, rígidos e não entendem a cozinha. O AI Chef Pro é um software pensado por e para profissionais da restauração.",
       "benefits": [
         "Escandallo com IA a partir dos preços que introduz, com revisão do cozinheiro",
-        "Controlo de alergénios integrado segundo a regulamentação europeia vigente",
+        "Ajuda para rever cada prato face aos 14 alergénios, com validação final do cozinheiro",
         "Receitas standardizadas com fichas técnicas profissionais",
         "Análise de rentabilidade prato a prato com engenharia de menu",
         "Alertas de stock e controlo de desperdício em tempo real",
@@ -2894,7 +2894,7 @@
       },
       {
         "title": "Verificador de Alérgenos",
-        "description": "Identifique os 14 alergénios de declaração obrigatória em qualquer prato instantaneamente.",
+        "description": "Compara os ingredientes que indica com os 14 alergénios do anexo II e prepara um rascunho para a equipa rever.",
         "badge": "Legal",
         "color": "red"
       },
@@ -3479,14 +3479,14 @@
   "toolAlergenos": {
     "seo": {
       "title": "Detector Alergénios Restaurante Grátis | AI Chef Pro",
-      "description": "Detecte os 14 alergénios de declaração obrigatória em qualquer prato instantaneamente. Introduza os ingredientes e obtenha a ficha de alergénios. Grátis, sem registo.",
+      "description": "Compara os ingredientes que indica com os 14 alergénios do anexo II e prepara um rascunho da ficha. Reveja-o com os rótulos dos fornecedores. Grátis, sem registo.",
       "keywords": "detector alergénios restaurante, alergénios obrigatórios restaurante, ficha alergénios prato, regulamento 1169 2011"
     },
     "breadcrumb": "Detector de Alergénios",
     "hero": {
-      "badge": "Grátis — Sem registo — Obrigatório por lei",
+      "badge": "Grátis — Sem registo — A informação sobre alergénios é obrigatória",
       "h1": "Detector de Alergénios para Restaurantes",
-      "subtitle": "Identifique os 14 alergénios de declaração obrigatória (Regulamento UE 1169/2011) em qualquer prato instantaneamente. Copie a ficha para a sua ementa.",
+      "subtitle": "Escreva os ingredientes do prato: a ferramenta compara-os com os 14 alergénios do anexo II do Regulamento (UE) n.º 1169/2011. Obtém um rascunho da ficha de alergénios, que alguém da equipa deve rever com os rótulos e as fichas técnicas dos fornecedores e com a receita, tendo em conta a contaminação cruzada, antes de o passar para a ementa.",
       "cta_tool": "Ir ao detector ↓",
       "cta_premium": "Plano Premium →"
     },
@@ -3500,7 +3500,7 @@
       "result_title": "Alergénios detectados",
       "allergens_found": "Alergénios presentes",
       "no_allergens": "✅ Não foram detectados alergénios de declaração obrigatória",
-      "warning": "⚠️ Verifique sempre manualmente — esta ferramenta é orientativa",
+      "warning": "⚠️ Rascunho indicativo: reveja-o com os rótulos e as fichas técnicas dos fornecedores e com a receita, tendo em conta a contaminação cruzada, antes de o usar.",
       "legal_note": "Declaração obrigatória nos termos do Regulamento UE 1169/2011",
       "copy": "Copiar ficha",
       "copied": "Copiado!",
@@ -3521,7 +3521,7 @@
       "pdf_present": "PRESENTE",
       "pdf_not_detected": "Não detetado",
       "pdf_no_allergens": "Nenhum alergénio de declaração obrigatória detetado",
-      "pdf_warning": "⚠ Ferramenta indicativa. Verificar sempre manualmente antes do uso.",
+      "pdf_warning": "⚠ Rascunho indicativo. Rever com os rótulos e as fichas técnicas dos fornecedores e com a receita, tendo em conta a contaminação cruzada, antes de usar.",
       "pdf_generated_by": "Gerado com AI Chef Pro — aichef.pro | Suite de IA para Chefs e Restaurantes"
     },
     "allergens": [
@@ -3770,19 +3770,19 @@
         },
         {
           "step": "3",
-          "title": "Copie a ficha",
-          "description": "Obtenha a ficha de alergénios pronta para adicionar à sua ementa, website ou sistema de gestão."
+          "title": "Reveja o rascunho",
+          "description": "Antes de passar o rascunho para a ementa, alguém da equipa revê-o com os rótulos e as fichas técnicas dos fornecedores e com a receita, tendo em conta a contaminação cruzada."
         }
       ]
     },
     "benefits": {
       "title": "Porquê usar o detector de alergénios",
       "items": [
-        "Cumpra o Regulamento UE 1169/2011 (obrigatório)",
-        "Proteja os seus clientes com alergias",
-        "Evite coimas de até 600.000 €",
-        "Ficha pronta para incluir na sua ementa digital"
-      ]
+        "Compara os ingredientes que indica com os 14 alergénios do anexo II",
+        "Ajuda a não deixar passar um alergénio dessa lista ao rever um prato",
+        "Um rascunho para preparar a ementa, depois de revisto na cozinha"
+      ],
+      "note": "O rascunho não substitui a informação sobre alergénios do estabelecimento"
     },
     "testimonial": {
       "quote": "Após uma inspecção, o inspector disse-me que a nossa declaração de alergénios era exemplar. Usamos esta ferramenta para verificar cada prato antes de o adicionar à ementa.",
@@ -3831,7 +3831,7 @@
       },
       {
         "q": "Esta ferramenta é 100% fiável do ponto de vista legal?",
-        "a": "Esta ferramenta é orientativa e de apoio. A responsabilidade legal recai sempre sobre o estabelecimento. Deve verificar manualmente os ingredientes e possíveis contaminações cruzadas. Para uma gestão completa e auditada, use AI Chef Pro Premium."
+        "a": "Esta ferramenta é meramente indicativa e serve de apoio. A responsabilidade legal é sempre do estabelecimento. Só tem em conta os ingredientes que escreve, por isso alguém da equipa deve rever o rascunho com os rótulos e as fichas técnicas dos fornecedores e com a receita, tendo em conta a contaminação cruzada, antes de o usar."
       }
     ],
     "cta_section": {

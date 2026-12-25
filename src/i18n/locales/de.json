@@ -1911,7 +1911,7 @@
         "Erstellen Sie eine vollständige Karte in Stunden, nicht Wochen",
         "Identifizieren Sie Star-Gerichte, die Marge und Umsatz maximieren",
         "Schreiben Sie Beschreibungen, die Appetit machen und den Bon erhöhen",
-        "Verwalten Sie die 14 gesetzlichen Allergene fehlerlos",
+        "Hilft Ihnen, die Gerichte Ihrer Karte auf die 14 kennzeichnungspflichtigen Allergene zu prüfen; die letzte Kontrolle liegt bei Ihnen",
         "Erneuern Sie die Karte jede Saison ohne von vorne anzufangen",
         "Passen Sie das Menü für internationale Gäste in verschiedene Sprachen an"
       ]
@@ -2200,7 +2200,7 @@
       },
       {
         "title": "Allergene mit Vorschrift",
-        "description": "Identifiziert die 14 Allergene gemäß EU-Verordnung 1169/2011.",
+        "description": "Abgleich der Zutaten mit den 14 Allergenen aus Anhang II der Verordnung (EU) Nr. 1169/2011; abschließende Kontrolle durch den Koch.",
         "keywords": [
           "restaurant allergene",
           "eu allergenverordnung",
@@ -2263,7 +2263,7 @@
       "benefits": [
         "Antworten mit korrektem gastronomischem Fachvokabular beim ersten Versuch",
         "Food Cost mit echter Restaurantlogik berechnet",
-        "Allergenverwaltung nach aktuellen europäischen Vorschriften",
+        "Hilfe bei der Allergenprüfung der Gerichte auf der Speisekarte, mit abschließender Kontrolle durch den Koch",
         "Technisch korrekte Rezepte aus 27 Weltküchen",
         "Marketing im Ton und der Sprache der Gastronomie",
         "Keine Lernkurve: Tools bereit, keine komplexen Prompts"
@@ -2405,7 +2405,7 @@
       },
       {
         "title": "Allergene & Compliance",
-        "description": "Kontrolle der 14 Allergene gemäß EU-Verordnung 1169/2011. Vermeiden Sie Bußgelder und schützen Sie Ihre Gäste.",
+        "description": "Abgleich der angegebenen Zutaten mit den 14 Allergenen des Anhangs II. Anschließend prüft jemand aus dem Team den Entwurf anhand der Etiketten und Spezifikationen der Lieferanten.",
         "keywords": [
           "Restaurant-Allergene",
           "EU-Allergenverordnung",
@@ -2458,7 +2458,7 @@
       "body": "Traditionelle Verwaltungssoftware ist langsam, starr und versteht die Küche nicht. AI Chef Pro ist Software, die von und für Gastronomieprofis entwickelt wurde.",
       "benefits": [
         "Food-Cost-Kalkulation mit KI aus den Preisen, die Sie eingeben, vom Koch geprüft",
-        "Integrierte Allergenkontrolle gemäß aktueller EU-Verordnung",
+        "Hilfe bei der Prüfung jedes Gerichts auf die 14 Allergene, mit abschließender Kontrolle durch den Koch",
         "Standardisierte Rezepte mit professionellen Technischen Datenblättern",
         "Gerichtsweise Rentabilitätsanalyse mit Menü-Engineering",
         "Echtzeit-Bestandswarnungen und Abfallkontrolle",
@@ -2907,7 +2907,7 @@
       },
       {
         "title": "Allergen-Checker",
-        "description": "Identifizieren Sie alle 14 kennzeichnungspflichtigen Allergene in jedem Gericht sofort.",
+        "description": "Vergleicht die angegebenen Zutaten mit den 14 Allergenen des Anhangs II und erstellt einen Entwurf, den das Team prüft.",
         "badge": "Legal",
         "color": "red"
       },
@@ -3496,14 +3496,14 @@
   "toolAlergenos": {
     "seo": {
       "title": "Allergenkontrolle Restaurant Kostenlos | AI Chef Pro",
-      "description": "Erkennen Sie die 14 deklarationspflichtigen Allergene in jedem Gericht sofort. Geben Sie die Zutaten ein und erhalten Sie die Allergendeklaration. Kostenlos, ohne Registrierung.",
+      "description": "Vergleicht die angegebenen Zutaten mit den 14 Allergenen des Anhangs II und erstellt einen Entwurf der Allergenliste. Gleichen Sie ihn mit den Lieferantenetiketten ab. Kostenlos, ohne Registrierung.",
       "keywords": "allergenkontrolle restaurant, pflichtallergene restaurant, allergendeklaration gericht, verordnung 1169 2011"
     },
     "breadcrumb": "Allergendetektor",
     "hero": {
-      "badge": "Kostenlos — Keine Registrierung — Gesetzlich vorgeschrieben",
+      "badge": "Kostenlos — Keine Registrierung — Allergeninformation ist Pflicht",
       "h1": "Allergendetektor für Restaurants",
-      "subtitle": "Identifizieren Sie die 14 deklarationspflichtigen Allergene (EU-Verordnung 1169/2011) in jedem Gericht sofort. Kopieren Sie die Deklaration für Ihre Speisekarte.",
+      "subtitle": "Geben Sie die Zutaten des Gerichts ein: Das Tool vergleicht sie mit den 14 Allergenen des Anhangs II der Verordnung (EU) Nr. 1169/2011. Sie erhalten einen Entwurf der Allergenliste, den jemand aus dem Team mit den Etiketten und Spezifikationen der Lieferanten sowie der Rezeptur abgleichen und auf mögliche Kreuzkontaminationen prüfen sollte, bevor er auf die Karte kommt.",
       "cta_tool": "Zum Detektor ↓",
       "cta_premium": "Premium-Plan →"
     },
@@ -3517,7 +3517,7 @@
       "result_title": "Erkannte Allergene",
       "allergens_found": "Vorhandene Allergene",
       "no_allergens": "✅ Es wurden keine deklarationspflichtigen Allergene erkannt",
-      "warning": "⚠️ Immer manuell prüfen — dieses Tool ist orientierend",
+      "warning": "⚠️ Entwurf zur Orientierung: vor der Verwendung mit Lieferantenetiketten und -spezifikationen sowie der Rezeptur abgleichen und auf Kreuzkontaminationen prüfen.",
       "legal_note": "Pflichtdeklaration gemäß EU-Verordnung 1169/2011",
       "copy": "Deklaration kopieren",
       "copied": "Kopiert!",
@@ -3538,7 +3538,7 @@
       "pdf_present": "VORHANDEN",
       "pdf_not_detected": "Nicht erkannt",
       "pdf_no_allergens": "Keine deklarationspflichtigen Allergene erkannt",
-      "pdf_warning": "⚠ Orientierungstool. Immer manuell prüfen vor Verwendung.",
+      "pdf_warning": "⚠ Entwurf zur Orientierung. Vor der Verwendung mit Lieferantenetiketten und -spezifikationen sowie der Rezeptur abgleichen und auf Kreuzkontaminationen prüfen.",
       "pdf_generated_by": "Erstellt mit AI Chef Pro — aichef.pro | KI-Suite für Köche und Restaurants"
     },
     "allergens": [
@@ -3789,19 +3789,19 @@
         },
         {
           "step": "3",
-          "title": "Deklaration kopieren",
-          "description": "Erhalten Sie die Allergendeklaration, die Sie in Ihre Speisekarte, Website oder Ihr Verwaltungssystem einfügen können."
+          "title": "Entwurf prüfen",
+          "description": "Bevor der Entwurf auf die Karte kommt, gleicht jemand aus dem Team ihn mit den Etiketten und Spezifikationen der Lieferanten sowie der Rezeptur ab und prüft ihn auf mögliche Kreuzkontaminationen."
         }
       ]
     },
     "benefits": {
       "title": "Warum den Allergendetektor verwenden",
       "items": [
-        "Erfüllen Sie die EU-Verordnung 1169/2011 (Pflicht)",
-        "Schützen Sie Ihre Kunden mit Allergien",
-        "Vermeiden Sie Bußgelder von bis zu 600.000 €",
-        "Deklaration bereit für Ihre digitale Speisekarte"
-      ]
+        "Vergleicht die angegebenen Zutaten mit den 14 Allergenen des Anhangs II",
+        "Hilft Ihnen, bei der Prüfung eines Gerichts kein Allergen dieser Liste zu übersehen",
+        "Ein Entwurf für die Karte – nach Prüfung durch die Küche"
+      ],
+      "note": "Der Entwurf ersetzt nicht die Allergeninformation des Betriebs"
     },
     "testimonial": {
       "quote": "Nach einer Inspektion sagte mir der Inspektor, dass unsere Allergendeklaration vorbildlich sei. Wir verwenden dieses Tool, um jedes Gericht zu überprüfen, bevor wir es in die Speisekarte aufnehmen.",
@@ -3850,7 +3850,7 @@
       },
       {
         "q": "Ist dieses Tool 100 % rechtlich zuverlässig?",
-        "a": "Dieses Tool ist orientierend und zur Unterstützung gedacht. Die rechtliche Verantwortung liegt immer beim Betrieb. Sie müssen die Zutaten und mögliche Kreuzkontaminationen manuell überprüfen. Für eine vollständige und geprüfte Verwaltung verwenden Sie AI Chef Pro Premium."
+        "a": "Dieses Tool dient nur der Orientierung und Unterstützung. Die rechtliche Verantwortung liegt immer beim Betrieb. Es berücksichtigt nur die Zutaten, die Sie eingeben; deshalb sollte jemand aus dem Team den Entwurf vor der Verwendung mit den Etiketten und Spezifikationen der Lieferanten sowie der Rezeptur abgleichen und auf mögliche Kreuzkontaminationen prüfen."
       }
     ],
     "cta_section": {

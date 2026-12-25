@@ -1893,7 +1893,7 @@
         "Genereer een complete menukaart in uren, niet in weken",
         "Identificeer stergerechten die marge en omzet maximaliseren",
         "Schrijf omschrijvingen die verlangen wekken en de bon verhogen",
-        "Beheer de 14 wettelijke allergenen foutloos",
+        "Helpt u de gerechten op uw kaart na te kijken op de 14 allergenen die verplicht vermeld moeten worden; de eindcontrole ligt bij u",
         "Vernieuw de menukaart elk seizoen zonder helemaal opnieuw te beginnen",
         "Pas het menu aan in verschillende talen voor internationale gasten"
       ]
@@ -2182,7 +2182,7 @@
       },
       {
         "title": "Allergenen met Regelgeving",
-        "description": "Identificeert de 14 allergenen per EU-verordening 1169/2011.",
+        "description": "Vergelijking van de ingrediënten met de 14 allergenen uit bijlage II van Verordening (EU) nr. 1169/2011; eindcontrole door de kok.",
         "keywords": [
           "restaurant allergenen",
           "EU allergeenverordening",
@@ -2245,7 +2245,7 @@
       "benefits": [
         "Antwoorden met correct gastronomisch technisch vocabulaire bij de eerste poging",
         "Food cost berekend met echte restaurantlogica",
-        "Allergenenb eheer volgens actuele Europese regelgeving",
+        "Hulp bij het nakijken van uw kaart op allergenen, met eindcontrole door de kok",
         "Technisch correcte recepten uit 27 wereldkeukens",
         "Marketing met de toon en taal van de horeca",
         "Geen leercurve: tools klaar, geen complexe prompts"
@@ -2387,7 +2387,7 @@
       },
       {
         "title": "Allergenen & Regelgeving",
-        "description": "Controle van de 14 allergenen conform EU-verordening 1169/2011. Vermijd boetes en bescherm uw gasten.",
+        "description": "Vergelijking van de ingrediënten die u invoert met de 14 allergenen van bijlage II. Daarna controleert iemand van het team het concept aan de hand van de etiketten en specificaties van de leveranciers.",
         "keywords": [
           "restaurantallergenen",
           "EU-allergerenverordening",
@@ -2440,7 +2440,7 @@
       "body": "Traditionele beheersoftware is traag, rigide en begrijpt de keuken niet. AI Chef Pro is software ontworpen door en voor horecaprofessionals.",
       "benefits": [
         "Foodcost met AI op basis van de prijzen die u invoert, gecontroleerd door de kok",
-        "Geïntegreerde allergenencontrole conform huidige EU-regelgeving",
+        "Hulp bij het nakijken van elk gerecht op de 14 allergenen, met eindcontrole door de kok",
         "Gestandaardiseerde recepten met professionele technische fiches",
         "Gerecht-voor-gerecht winstgevendheidsanalyse met menu-engineering",
         "Realtime voorraadmeldingen en verspillingscontrole",
@@ -2885,7 +2885,7 @@
       },
       {
         "title": "Allergenen Checker",
-        "description": "Identificeer alle 14 verplicht te vermelden allergenen in elk gerecht direct.",
+        "description": "Vergelijkt de ingrediënten die u invoert met de 14 allergenen van bijlage II en maakt een concept dat het team nakijkt.",
         "badge": "Juridisch",
         "color": "red"
       },
@@ -3470,14 +3470,14 @@
   "toolAlergenos": {
     "seo": {
       "title": "Allergenendetector Restaurant Gratis | AI Chef Pro",
-      "description": "Detecteer de 14 verplicht te vermelden allergenen in elk gerecht direct. Voer de ingrediënten in en krijg de allergenendeclaratie. Gratis, zonder registratie.",
+      "description": "Vergelijkt de ingrediënten die u invoert met de 14 allergenen van bijlage II en maakt een concept-allergenenoverzicht. Controleer het aan de hand van de etiketten van de leveranciers. Gratis, zonder registratie.",
       "keywords": "allergenendetector restaurant, verplichte allergenen restaurant, allergenendeclaratie gerecht, verordening 1169 2011"
     },
     "breadcrumb": "Allergenendetector",
     "hero": {
-      "badge": "Gratis — Geen registratie — Wettelijk verplicht",
+      "badge": "Gratis — Geen registratie — Allergeneninformatie is verplicht",
       "h1": "Allergenendetector voor Restaurants",
-      "subtitle": "Identificeer de 14 verplicht te vermelden allergenen (EU-Verordening 1169/2011) in elk gerecht direct. Kopieer de declaratie voor uw menukaart.",
+      "subtitle": "Voer de ingrediënten van het gerecht in: de tool vergelijkt ze met de 14 allergenen van bijlage II van Verordening (EU) nr. 1169/2011. U krijgt een concept-allergenenoverzicht, dat iemand van het team moet controleren aan de hand van de etiketten en specificaties van de leveranciers en het recept, met aandacht voor kruisbesmetting, voordat het op de kaart komt.",
       "cta_tool": "Naar de detector ↓",
       "cta_premium": "Premium Plan →"
     },
@@ -3491,7 +3491,7 @@
       "result_title": "Gedetecteerde allergenen",
       "allergens_found": "Aanwezige allergenen",
       "no_allergens": "✅ Er zijn geen verplicht te vermelden allergenen gedetecteerd",
-      "warning": "⚠️ Altijd handmatig controleren — dit tool is oriënterend",
+      "warning": "⚠️ Indicatief concept: controleer het vóór gebruik aan de hand van de etiketten en specificaties van de leveranciers en het recept, met aandacht voor kruisbesmetting.",
       "legal_note": "Verplichte declaratie conform EU-Verordening 1169/2011",
       "copy": "Declaratie kopiëren",
       "copied": "Gekopieerd!",
@@ -3512,7 +3512,7 @@
       "pdf_present": "AANWEZIG",
       "pdf_not_detected": "Niet gedetecteerd",
       "pdf_no_allergens": "Geen verplicht te vermelden allergenen gedetecteerd",
-      "pdf_warning": "⚠ Indicatief hulpmiddel. Altijd handmatig controleren voor gebruik.",
+      "pdf_warning": "⚠ Indicatief concept. Vóór gebruik controleren aan de hand van de etiketten en specificaties van de leveranciers en het recept, met aandacht voor kruisbesmetting.",
       "pdf_generated_by": "Gegenereerd met AI Chef Pro — aichef.pro | AI-suite voor Chefs en Restaurants"
     },
     "allergens": [
@@ -3760,19 +3760,19 @@
         },
         {
           "step": "3",
-          "title": "Declaratie kopiëren",
-          "description": "Ontvang de allergenendeclaratie klaar om toe te voegen aan uw menukaart, website of beheersysteem."
+          "title": "Controleer het concept",
+          "description": "Voordat het concept op de kaart komt, controleert iemand van het team het aan de hand van de etiketten en specificaties van de leveranciers en het recept, met aandacht voor kruisbesmetting."
         }
       ]
     },
     "benefits": {
       "title": "Waarom de allergenendetector gebruiken",
       "items": [
-        "Voldoe aan EU-Verordening 1169/2011 (verplicht)",
-        "Bescherm uw klanten met allergieën",
-        "Vermijd boetes tot 600.000 €",
-        "Declaratie klaar voor uw digitale menukaart"
-      ]
+        "Vergelijkt de ingrediënten die u invoert met de 14 allergenen van bijlage II",
+        "Helpt u om bij het nakijken van een gerecht geen allergeen van die lijst over het hoofd te zien",
+        "Een concept om de kaart voor te bereiden, nadat de keuken het heeft nagekeken"
+      ],
+      "note": "Het concept vervangt de allergeneninformatie van de zaak niet"
     },
     "testimonial": {
       "quote": "Na een inspectie zei de inspecteur dat onze allergenendeclaratie voorbeeldig was. Wij gebruiken dit tool om elk gerecht te controleren voordat we het aan de menukaart toevoegen.",
@@ -3821,7 +3821,7 @@
       },
       {
         "q": "Is dit tool 100% juridisch betrouwbaar?",
-        "a": "Dit tool is oriënterend en ondersteunend bedoeld. De juridische verantwoordelijkheid ligt altijd bij het etablissement. U moet de ingrediënten en mogelijke kruisbesmettingen handmatig controleren. Voor volledig en gecertificeerd beheer, gebruik AI Chef Pro Premium."
+        "a": "Deze tool is alleen bedoeld als hulpmiddel ter oriëntatie. De juridische verantwoordelijkheid ligt altijd bij de zaak. De tool houdt alleen rekening met de ingrediënten die u invoert; daarom moet iemand van het team het concept vóór gebruik controleren aan de hand van de etiketten en specificaties van de leveranciers en het recept, met aandacht voor kruisbesmetting."
       }
     ],
     "cta_section": {
