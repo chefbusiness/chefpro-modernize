@@ -1894,7 +1894,7 @@
       },
       {
         "title": "Alérgenos con Normativa",
-        "description": "Identifica los 14 alérgenos según Reglamento UE 1169/2011.",
+        "description": "Te ayuda a revisar cada plato con la lista de los 14 alérgenos; la validación final es del cocinero.",
         "keywords": [
           "alérgenos restaurante",
           "normativa alérgenos UE",
@@ -1957,7 +1957,7 @@
       "benefits": [
         "Respuestas con vocabulario técnico gastronómico correcto desde el primer intento",
         "Escandallos y food cost calculados con lógica de restaurante real",
-        "Gestión de alérgenos según la normativa europea vigente",
+        "Ayuda para revisar los alérgenos de la carta, con validación final del cocinero",
         "Recetas técnicamente correctas de 27 cocinas del mundo",
         "Marketing con el tono y el lenguaje propio de la hostelería",
         "Sin curva de aprendizaje: herramientas listas, sin prompts complejos"
@@ -2099,7 +2099,7 @@
       },
       {
         "title": "Alérgenos y Normativa",
-        "description": "Control de los 14 alérgenos según el Reglamento UE 1169/2011. Evita sanciones y protege a tus clientes.",
+        "description": "Comparación de los ingredientes que indicas con los 14 alérgenos del anexo II. Después, alguien del equipo revisa el borrador con las etiquetas y fichas de los proveedores.",
         "keywords": [
           "alérgenos restaurante",
           "normativa alérgenos UE",
@@ -2152,7 +2152,7 @@
       "body": "Los programas de gestión tradicionales son lentos, rígidos y no entienden la cocina. AI Chef Pro es un software pensado por y para profesionales de la hostelería.",
       "benefits": [
         "Escandallos con IA a partir de los precios que tú introduces, con revisión del cocinero",
-        "Control de alérgenos integrado según normativa europea vigente",
+        "Ayuda para revisar cada plato frente a los 14 alérgenos, con validación final del cocinero",
         "Recetas estandarizadas con fichas técnicas profesionales",
         "Análisis de rentabilidad plato a plato con ingeniería de menú",
         "Alertas de stock y control de mermas en tiempo real",
@@ -2183,7 +2183,7 @@
       },
       {
         "question": "¿AI Chef Pro cumple con la normativa de alérgenos?",
-        "answer": "Sí. El sistema identifica los 14 alérgenos según el Reglamento UE 1169/2011 y genera fichas técnicas que cumplen con la normativa europea vigente. Fundamental para evitar sanciones y proteger la salud de tus clientes."
+        "answer": "La herramienta prepara un borrador con los 14 alérgenos del Reglamento (UE) 1169/2011 a partir de los ingredientes que indicas. No garantiza el cumplimiento ni sustituye la comprobación: una persona del equipo revisa el borrador con las etiquetas y fichas de los proveedores, la receta y el contacto cruzado antes de pasarlo a la ficha técnica o a la carta."
       },
       {
         "question": "¿Necesito instalar algún programa en mi ordenador?",
@@ -2605,7 +2605,7 @@
       },
       {
         "title": "Detector de Alérgenos",
-        "description": "Identifica los 14 alérgenos de obligatoria declaración en cualquier plato al instante.",
+        "description": "Compara los ingredientes que indicas con los 14 alérgenos del anexo II y prepara un borrador para que lo revise el equipo.",
         "badge": "Legal",
         "color": "red"
       },
@@ -3190,14 +3190,14 @@
   "toolAlergenos": {
     "seo": {
       "title": "Detector Alérgenos Restaurante Gratis | AI Chef Pro",
-      "description": "Detecta los 14 alérgenos de declaración obligatoria en cualquier plato al instante. Introduce los ingredientes y obtén la ficha de alérgenos. Gratis, sin registro.",
+      "description": "Compara los ingredientes que indicas con los 14 alérgenos del anexo II y prepara un borrador de la ficha. Revísalo con las etiquetas de los proveedores. Gratis, sin registro.",
       "keywords": "detector alergenos restaurante, alergenos obligatorios restaurante, ficha alergenos plato, reglamento 1169 2011"
     },
     "breadcrumb": "Detector de Alérgenos",
     "hero": {
-      "badge": "Gratis — Sin registro — Obligatorio por ley",
+      "badge": "Gratis — Sin registro — Informar de los alérgenos es obligatorio",
       "h1": "Detector de Alérgenos para Restaurantes",
-      "subtitle": "Identifica los 14 alérgenos de declaración obligatoria (Reglamento EU 1169/2011) en cualquier plato al instante. Copia la ficha para tu carta.",
+      "subtitle": "Escribe los ingredientes del plato y la herramienta los compara con los 14 alérgenos del anexo II del Reglamento (UE) 1169/2011. Obtienes un borrador de la ficha de alérgenos, que una persona del equipo debe revisar con las etiquetas y fichas de los proveedores, la receta y el contacto cruzado antes de llevarlo a la carta.",
       "cta_tool": "Ir al detector ↓",
       "cta_premium": "Plan Premium →"
     },
@@ -3211,7 +3211,7 @@
       "result_title": "Alérgenos detectados",
       "allergens_found": "Alérgenos presentes",
       "no_allergens": "✅ No se han detectado alérgenos de declaración obligatoria",
-      "warning": "⚠️ Revisa siempre manualmente — esta herramienta es orientativa",
+      "warning": "⚠️ Borrador orientativo: revísalo con las etiquetas y fichas de los proveedores, la receta y el contacto cruzado antes de usarlo.",
       "legal_note": "Declaración obligatoria según Reglamento EU 1169/2011",
       "copy": "Copiar ficha",
       "copied": "¡Copiado!",
@@ -3232,7 +3232,7 @@
       "pdf_present": "PRESENTE",
       "pdf_not_detected": "No detectado",
       "pdf_no_allergens": "No se han detectado alérgenos de declaración obligatoria",
-      "pdf_warning": "⚠ Herramienta orientativa. Verificar siempre manualmente antes de su uso.",
+      "pdf_warning": "⚠ Borrador orientativo. Revisar con las etiquetas y fichas de los proveedores, la receta y el contacto cruzado antes de usarlo.",
       "pdf_generated_by": "Generado con AI Chef Pro — aichef.pro | Suite de IA para Chefs y Restaurantes"
     },
     "allergens": [
@@ -3479,19 +3479,19 @@
         },
         {
           "step": "3",
-          "title": "Copia la ficha",
-          "description": "Obtén la ficha de alérgenos lista para añadir a tu carta, web o sistema de gestión."
+          "title": "Revisa el borrador",
+          "description": "Antes de pasar el borrador a la carta, una persona del equipo lo revisa con las etiquetas y fichas de los proveedores, la receta y el contacto cruzado."
         }
       ]
     },
     "benefits": {
       "title": "Por qué usar el detector de alérgenos",
       "items": [
-        "Cumple con el Reglamento EU 1169/2011 (obligatorio)",
-        "Protege a tus clientes con alergias",
-        "Evita sanciones de hasta 600.000€",
-        "Ficha lista para incluir en tu carta digital"
-      ]
+        "Compara los ingredientes que indicas con los 14 alérgenos del anexo II",
+        "Te ayuda a no pasar por alto un alérgeno de esa lista al revisar un plato",
+        "Un borrador para preparar la carta, después de revisarlo en cocina"
+      ],
+      "note": "El borrador no sustituye la declaración de alérgenos del establecimiento"
     },
     "testimonial": {
       "quote": "Después de una inspección, el inspector me dijo que nuestra declaración de alérgenos era ejemplar. Usamos esta herramienta para revisar cada plato antes de añadirlo a la carta.",
@@ -3540,7 +3540,7 @@
       },
       {
         "q": "¿Esta herramienta es 100% fiable legalmente?",
-        "a": "Esta herramienta es orientativa y de ayuda. La responsabilidad legal recae siempre en el establecimiento. Debes verificar manualmente los ingredientes y sus posibles contaminaciones cruzadas. Para una gestión completa y auditada, usa AI Chef Pro Premium."
+        "a": "Esta herramienta es orientativa y sirve de ayuda. La responsabilidad legal es siempre del establecimiento. Solo tiene en cuenta los ingredientes que escribes, así que una persona del equipo debe revisar el borrador con las etiquetas y fichas de los proveedores, la receta y el contacto cruzado antes de usarlo."
       }
     ],
     "cta_section": {

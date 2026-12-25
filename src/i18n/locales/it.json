@@ -2200,7 +2200,7 @@
       },
       {
         "title": "Allergeni con Normativa",
-        "description": "Identifica i 14 allergeni secondo il Regolamento UE 1169/2011.",
+        "description": "Confronto degli ingredienti con i 14 allergeni dell'allegato II del Regolamento (UE) n. 1169/2011; validazione finale del cuoco.",
         "keywords": [
           "allergeni ristorante",
           "normativa allergeni UE",
@@ -2263,7 +2263,7 @@
       "benefits": [
         "Risposte con vocabolario tecnico gastronomico corretto al primo tentativo",
         "Food cost calcolato con la logica di un vero ristorante",
-        "Gestione allergeni secondo la normativa europea vigente",
+        "Aiuto per controllare gli allergeni del menu, con validazione finale del cuoco",
         "Ricette tecnicamente corrette di 27 cucine del mondo",
         "Marketing con il tono e il linguaggio propri della ristorazione",
         "Nessuna curva di apprendimento: strumenti pronti, senza prompt complessi"
@@ -2405,7 +2405,7 @@
       },
       {
         "title": "Allergeni & Normativa",
-        "description": "Controllo dei 14 allergeni secondo il Regolamento UE 1169/2011. Evita sanzioni e proteggi i tuoi clienti.",
+        "description": "Confronto degli ingredienti che indichi con i 14 allergeni dell'allegato II. Poi una persona del team verifica la bozza con le etichette e le schede tecniche dei fornitori.",
         "keywords": [
           "allergeni ristorante",
           "normativa allergeni UE",
@@ -2458,7 +2458,7 @@
       "body": "I software di gestione tradizionali sono lenti, rigidi e non capiscono la cucina. AI Chef Pro è un software pensato da e per i professionisti della ristorazione.",
       "benefits": [
         "Food cost con IA a partire dai prezzi che inserisci, con revisione del cuoco",
-        "Controllo allergeni integrato secondo la normativa europea vigente",
+        "Aiuto per controllare ogni piatto rispetto ai 14 allergeni, con validazione finale del cuoco",
         "Ricette standardizzate con schede tecniche professionali",
         "Analisi di redditività piatto per piatto con menu engineering",
         "Avvisi scorte e controllo sprechi in tempo reale",
@@ -2907,7 +2907,7 @@
       },
       {
         "title": "Verificatore Allergeni",
-        "description": "Identifica i 14 allergeni a dichiarazione obbligatoria in qualsiasi piatto all'istante.",
+        "description": "Confronta gli ingredienti che indichi con i 14 allergeni dell'allegato II e prepara una bozza da far controllare al team.",
         "badge": "Legale",
         "color": "red"
       },
@@ -3496,14 +3496,14 @@
   "toolAlergenos": {
     "seo": {
       "title": "Rilevatore Allergeni Ristorante Gratis | AI Chef Pro",
-      "description": "Rileva i 14 allergeni a dichiarazione obbligatoria in qualsiasi piatto all'istante. Inserisci gli ingredienti e ottieni la scheda allergeni. Gratis, senza registrazione.",
+      "description": "Confronta gli ingredienti che indichi con i 14 allergeni dell'allegato II e prepara una bozza di scheda. Controllala con le etichette dei fornitori. Gratis, senza registrazione.",
       "keywords": "rilevatore allergeni ristorante, allergeni obbligatori ristorante, scheda allergeni piatto, regolamento 1169 2011"
     },
     "breadcrumb": "Rilevatore Allergeni",
     "hero": {
-      "badge": "Gratis — Senza registrazione — Obbligatorio per legge",
+      "badge": "Gratis — Senza registrazione — Le informazioni sugli allergeni sono obbligatorie",
       "h1": "Rilevatore di Allergeni per Ristoranti",
-      "subtitle": "Identifica i 14 allergeni a dichiarazione obbligatoria (Regolamento UE 1169/2011) in qualsiasi piatto all'istante. Copia la scheda per il tuo menu.",
+      "subtitle": "Scrivi gli ingredienti del piatto: lo strumento li confronta con i 14 allergeni dell'allegato II del regolamento (UE) n. 1169/2011. Ottieni una bozza di scheda allergeni, che una persona del team deve controllare con le etichette e le schede tecniche dei fornitori e con la ricetta, valutando le contaminazioni crociate, prima di inserirla in carta.",
       "cta_tool": "Vai al rilevatore ↓",
       "cta_premium": "Piano Premium →"
     },
@@ -3517,7 +3517,7 @@
       "result_title": "Allergeni rilevati",
       "allergens_found": "Allergeni presenti",
       "no_allergens": "✅ Non sono stati rilevati allergeni a dichiarazione obbligatoria",
-      "warning": "⚠️ Verifica sempre manualmente — questo strumento è orientativo",
+      "warning": "⚠️ Bozza indicativa: controllala con le etichette e le schede tecniche dei fornitori e con la ricetta, valutando le contaminazioni crociate, prima di usarla.",
       "legal_note": "Dichiarazione obbligatoria ai sensi del Regolamento UE 1169/2011",
       "copy": "Copia scheda",
       "copied": "Copiato!",
@@ -3538,7 +3538,7 @@
       "pdf_present": "PRESENTE",
       "pdf_not_detected": "Non rilevato",
       "pdf_no_allergens": "Nessun allergene a dichiarazione obbligatoria rilevato",
-      "pdf_warning": "⚠ Strumento indicativo. Verificare sempre manualmente prima dell'uso.",
+      "pdf_warning": "⚠ Bozza indicativa. Controllare con le etichette e le schede tecniche dei fornitori e con la ricetta, valutando le contaminazioni crociate, prima dell'uso.",
       "pdf_generated_by": "Generato con AI Chef Pro — aichef.pro | Suite IA per Chef e Ristoranti"
     },
     "allergens": [
@@ -3786,19 +3786,19 @@
         },
         {
           "step": "3",
-          "title": "Copia la scheda",
-          "description": "Ottieni la scheda allergeni pronta per aggiungere al tuo menu, sito web o sistema gestionale."
+          "title": "Controlla la bozza",
+          "description": "Prima di inserire la bozza in carta, una persona del team la controlla con le etichette e le schede tecniche dei fornitori e con la ricetta, valutando le contaminazioni crociate."
         }
       ]
     },
     "benefits": {
       "title": "Perché usare il rilevatore di allergeni",
       "items": [
-        "Rispetta il Regolamento UE 1169/2011 (obbligatorio)",
-        "Proteggi i tuoi clienti con allergie",
-        "Evita sanzioni fino a 600.000 €",
-        "Scheda pronta per il tuo menu digitale"
-      ]
+        "Confronta gli ingredienti che indichi con i 14 allergeni dell'allegato II",
+        "Ti aiuta a non trascurare un allergene di quell'elenco quando controlli un piatto",
+        "Una bozza per preparare la carta, dopo il controllo in cucina"
+      ],
+      "note": "La bozza non sostituisce le informazioni sugli allergeni del locale"
     },
     "testimonial": {
       "quote": "Dopo un'ispezione, l'ispettore mi ha detto che la nostra dichiarazione degli allergeni era esemplare. Usiamo questo strumento per verificare ogni piatto prima di aggiungerlo al menu.",
@@ -3847,7 +3847,7 @@
       },
       {
         "q": "Questo strumento è affidabile al 100% dal punto di vista legale?",
-        "a": "Questo strumento è orientativo e di supporto. La responsabilità legale ricade sempre sull'esercizio. Devi verificare manualmente gli ingredienti e le possibili contaminazioni crociate. Per una gestione completa e certificata, usa AI Chef Pro Premium."
+        "a": "Questo strumento ha valore indicativo ed è solo un aiuto. La responsabilità legale è sempre del locale. Tiene conto solo degli ingredienti che scrivi, quindi una persona del team deve controllare la bozza con le etichette e le schede tecniche dei fornitori e con la ricetta, valutando le contaminazioni crociate, prima di usarla."
       }
     ],
     "cta_section": {

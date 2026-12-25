@@ -487,6 +487,12 @@ export default function DetectorAlergenos() {
                   </div>
                 ))}
               </div>
+              {/* Nota visible bajo los beneficios (p. ej. el borrador no sustituye la declaración
+                  de alérgenos del establecimiento). Solo se muestra si el idioma define
+                  toolAlergenos.benefits.note como texto no vacío; si no existe (en.json), no se pinta nada. */}
+              {typeof benefits.note === 'string' && benefits.note.trim() !== '' && (
+                <p className="mt-6 text-center text-sm text-slate-600">{benefits.note}</p>
+              )}
             </div>
           </section>
         )}
