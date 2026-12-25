@@ -251,7 +251,7 @@ wpId: 2974
 
 
 
-<p class="wp-block-paragraph">El Reglamento UE 1169/2011 sobre información alimentaria obliga a los restaurantes a declarar los 14 alérgenos principales en todos sus platos. Un error en esta gestión puede costar desde una sanción económica hasta una crisis reputacional grave. ID Alérgenos elimina este riesgo.</p>
+<p class="wp-block-paragraph">El Reglamento UE 1169/2011 sobre información alimentaria obliga a los restaurantes a declarar los 14 alérgenos principales en todos sus platos. Un error en esta gestión puede costar desde una sanción económica hasta una crisis reputacional grave. ID Alérgenos te ayuda a revisar los alérgenos de cada plato; la comprobación final es del equipo.</p>
 
 
 

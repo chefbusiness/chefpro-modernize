@@ -720,7 +720,7 @@ Esta interpretación de la paella valenciana rinde homenaje a los agricultores d
 
 
 
-<p class="wp-block-paragraph">Herramientas como AI Chef Pro están actualizadas con la normativa europea de alérgenos, RGPD y regulaciones específicas del sector hostelero español. El sistema genera automáticamente documentación conforme a la legislación vigente.</p>
+<p class="wp-block-paragraph">Herramientas como AI Chef Pro están actualizadas con la normativa europea de alérgenos, RGPD y regulaciones específicas del sector hostelero español. El sistema prepara borradores de documentación sobre alérgenos que el equipo revisa antes de usarlos.</p>
 
 
 

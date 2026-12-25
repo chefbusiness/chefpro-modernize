@@ -1027,11 +1027,11 @@ wpId: 2096
 
 
 
-<h3 class="wp-block-heading">¿Cómo garantiza AI Chef Pro la seguridad en gestión de alérgenos?</h3>
+<h3 class="wp-block-heading">¿Cómo ayuda AI Chef Pro a revisar los alérgenos?</h3>
 
 
 
-<p class="wp-block-paragraph">ID Alérgenos analiza cada ingrediente de una receta identificando los 14 alérgenos de declaración obligatoria en la UE, más otras sensibilidades comunes. El sistema genera fichas técnicas y etiquetado conforme a normativa vigente. Sin embargo, siempre recomendamos supervisión humana en temas de seguridad alimentaria. Consulta nuestra guía sobre <a href="https://aichef.pro/blog/alergenos" target="_blank" rel="noopener">alérgenos</a> para más información.</p>
+<p class="wp-block-paragraph">ID Alérgenos ayuda a revisar los 14 alérgenos de declaración obligatoria de la UE en los ingredientes de una receta y prepara un borrador de ficha. Una persona del equipo lo revisa con las etiquetas y fichas de los proveedores antes de usarlo. Consulta nuestra guía sobre <a href="https://aichef.pro/blog/alergenos" target="_blank" rel="noopener">alérgenos</a> para más información.</p>
 
 
 

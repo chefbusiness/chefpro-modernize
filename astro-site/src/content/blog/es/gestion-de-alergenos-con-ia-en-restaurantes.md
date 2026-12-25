@@ -18,7 +18,7 @@ wpId: 1965
 
 
 
-<p class="wp-block-paragraph">En esta guía especializada, descubrirás cómo los sistemas de <strong>gestión de alérgenos potenciados por IA</strong> pueden revolucionar tu cocina profesional, reducir riesgos de contaminación cruzada, garantizar el cumplimiento normativo y, sobre todo, proteger la salud de tus comensales. </p>
+<p class="wp-block-paragraph">En esta guía especializada, descubrirás cómo los sistemas de <strong>gestión de alérgenos potenciados por IA</strong> pueden revolucionar tu cocina profesional, reducir riesgos de contaminación cruzada, ayudar a revisar los alérgenos, preparar la documentación y, sobre todo, proteger la salud de tus comensales. </p>
 
 
 
@@ -171,7 +171,7 @@ wpId: 1965
 
 
 
-<p class="wp-block-paragraph"><strong>2. Análisis de recetas en tiempo real:</strong> Al introducir una nueva receta o modificar una existente, el sistema identifica instantáneamente qué alérgenos contiene y sugiere alternativas cuando es necesario.</p>
+<p class="wp-block-paragraph"><strong>2. Análisis de recetas en tiempo real:</strong> Al introducir una nueva receta o modificar una existente, el sistema propone qué alérgenos contiene y sugiere alternativas cuando es necesario; el equipo revisa la propuesta antes de usarla.</p>
 
 
 
@@ -193,7 +193,7 @@ wpId: 1965
 
 
 
-<figure class="wp-block-table is-style-stripes"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th>Aspecto</th><th>Gestión tradicional</th><th>Gestión con IA</th><th>Mejora estimada</th></tr></thead><tbody><tr><td>Tiempo de identificación de alérgenos</td><td>15-30 min por receta</td><td>Segundos</td><td>98% reducción</td></tr><tr><td>Precisión en detección</td><td>85-90%</td><td>99%+</td><td>+10-15%</td></tr><tr><td>Actualización de fichas técnicas</td><td>Manual, propenso a errores</td><td>Automática en tiempo real</td><td>100% consistencia</td></tr><tr><td>Formación de personal</td><td>Costosa y recurrente</td><td>Asistida por IA, interactiva</td><td>60% reducción costes</td></tr><tr><td>Preparación para auditorías</td><td>Días de trabajo</td><td>Informes instantáneos</td><td>95% ahorro tiempo</td></tr><tr><td>Riesgo de error humano</td><td>Alto</td><td>Mínimo</td><td>-90% incidentes</td></tr></tbody></table></div></figure>
+<figure class="wp-block-table is-style-stripes"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th>Aspecto</th><th>Gestión tradicional</th><th>Gestión con IA</th><th>Mejora estimada</th></tr></thead><tbody><tr><td>Tiempo de identificación de alérgenos</td><td>15-30 min por receta</td><td>Segundos</td><td>98% reducción</td></tr><tr><td>Detección de alérgenos</td><td>Revisión manual, receta a receta</td><td>Propuesta de la IA, revisada por el equipo</td><td>—</td></tr><tr><td>Actualización de fichas técnicas</td><td>Manual, propenso a errores</td><td>Automática en tiempo real</td><td>100% consistencia</td></tr><tr><td>Formación de personal</td><td>Costosa y recurrente</td><td>Asistida por IA, interactiva</td><td>60% reducción costes</td></tr><tr><td>Preparación para auditorías</td><td>Días de trabajo</td><td>Informes instantáneos</td><td>95% ahorro tiempo</td></tr><tr><td>Riesgo de error humano</td><td>Alto</td><td>Mínimo</td><td>-90% incidentes</td></tr></tbody></table></div></figure>
 
 
 
@@ -430,7 +430,7 @@ wpId: 1965
 
 
 
-<p class="wp-block-paragraph"><strong>Minimización de errores:</strong> La automatización reduce drásticamente los errores humanos. Estudios del sector indican que los sistemas de IA alcanzan precisiones superiores al 99% en la identificación de alérgenos, frente al 85-90% de los procesos manuales.</p>
+<p class="wp-block-paragraph"><strong>Minimización de errores:</strong> La automatización reduce drásticamente los errores humanos.</p>
 
 
 
@@ -442,11 +442,7 @@ wpId: 1965
 
 
 
-<figure class="wp-block-table is-style-stripes"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th>Área de impacto</th><th>Ahorro estimado</th><th>Cómo se consigue</th></tr></thead><tbody><tr><td>Costes de personal administrativo</td><td>40-60%</td><td>Automatización de documentación y fichas técnicas</td></tr><tr><td>Formación de empleados</td><td>50%</td><td>Asistencia IA y materiales actualizados automáticamente</td></tr><tr><td>Prevención de sanciones</td><td>100%*</td><td>Cumplimiento normativo garantizado</td></tr><tr><td>Preparación de auditorías</td><td>80%</td><td>Informes automáticos listos al instante</td></tr><tr><td>Gestión de incidentes</td><td>90%</td><td>Reducción drástica de errores y reclamaciones</td></tr></tbody></table></div></figure>
-
-
-
-<p class="wp-block-paragraph"><em>*Respecto a sanciones evitadas por cumplimiento</em></p>
+<figure class="wp-block-table is-style-stripes"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th>Área de impacto</th><th>Ahorro estimado</th><th>Cómo se consigue</th></tr></thead><tbody><tr><td>Costes de personal administrativo</td><td>40-60%</td><td>Automatización de documentación y fichas técnicas</td></tr><tr><td>Formación de empleados</td><td>50%</td><td>Asistencia IA y materiales actualizados automáticamente</td></tr><tr><td>Prevención de sanciones</td><td>—</td><td>Documentación de apoyo para revisar el cumplimiento</td></tr><tr><td>Preparación de auditorías</td><td>80%</td><td>Informes automáticos listos al instante</td></tr><tr><td>Gestión de incidentes</td><td>90%</td><td>Reducción drástica de errores y reclamaciones</td></tr></tbody></table></div></figure>
 
 
 
@@ -820,7 +816,7 @@ wpId: 1965
 
 
 
-<p class="wp-block-paragraph">Sí, los sistemas de IA como ID Alérgenos de AI Chef Pro están entrenados para reconocer no solo los 14 alérgenos obligatorios, sino también sus derivados, nombres alternativos y presencia oculta en ingredientes procesados. La precisión supera el 99% cuando la información de ingredientes es completa. El sistema también alerta sobre posibles alérgenos en ingredientes compuestos que requieren verificación adicional con el proveedor.</p>
+<p class="wp-block-paragraph">Sí, los sistemas de IA como ID Alérgenos de AI Chef Pro están entrenados para reconocer no solo los 14 alérgenos obligatorios, sino también sus derivados, nombres alternativos y presencia oculta en ingredientes procesados. El sistema también alerta sobre posibles alérgenos en ingredientes compuestos que requieren verificación adicional con el proveedor.</p>
 
 
 
@@ -860,7 +856,7 @@ wpId: 1965
 
 
 
-<p class="wp-block-paragraph">Absolutamente. AI Chef Pro genera informes completos de gestión de alérgenos que incluyen: fichas técnicas de todos los platos, histórico de cambios, protocolos de contaminación cruzada y registros de formación del personal. Esta documentación está diseñada para cumplir con los requisitos de auditorías oficiales y puede generarse instantáneamente.</p>
+<p class="wp-block-paragraph">Sí. AI Chef Pro genera informes de gestión de alérgenos que incluyen: fichas técnicas de todos los platos, histórico de cambios, protocolos de contaminación cruzada y registros de formación del personal. Sirven de borrador para preparar la documentación de una auditoría; el equipo debe revisarlos antes de presentarlos.</p>
 
 
 
@@ -889,11 +885,7 @@ wpId: 1965
 
 
 
-<li>Precisión superior al 99% en identificación de alérgenos</li>
-
-
-
-<li>Cumplimiento normativo garantizado y documentado</li>
+<li>Documentación de apoyo para la revisión del cumplimiento</li>
 
 
 
