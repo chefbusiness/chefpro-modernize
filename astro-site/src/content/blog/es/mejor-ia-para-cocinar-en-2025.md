@@ -18,7 +18,7 @@ faq:
   - q: "¿Cómo escalo una receta de 4 a 20 raciones sin pasarme de sal?"
     a: "Pide el escalado y exige que marque qué no se multiplica en línea recta. Proteína, arroz y verdura suelen seguir el factor. La sal, las especias fuertes, la levadura y los tiempos de horno no. Arranca por debajo en la sazón y rectifica al final."
   - q: "¿Me vale un chat generalista o conviene una IA para cocina especializada?"
-    a: "Un chat generalista saca de un apuro si el plato es sencillo. Se queda corto cuando necesitas gramos, nombres de técnica y despensa en español. AI Chef Pro reúne más de 75 agentes de cocina y el plan de entrada, AI Chef Premium Pro, son 25 € al mes con 85.000 créditos. Se paga desde el alta y puedes cancelar cuando quieras."
+    a: "Un chat generalista saca de un apuro si el plato es sencillo. Se queda corto cuando necesitas gramos, nombres de técnica y despensa en español. AI Chef Pro reúne más de 80 agentes de cocina y el plan de entrada, AI Chef Premium Pro, son 25 € al mes con 85.000 créditos. Se paga desde el alta y puedes cancelar cuando quieras."
   - q: "¿Cuánto cuesta usar AI Chef Pro para cocinar?"
     a: "El plan de entrada, AI Chef Premium Pro, cuesta 25 € al mes y incluye 85.000 créditos. AI Chef Premium Plus cuesta 50 € al mes con 175.000 créditos. AI Chef Premium Max cuesta 95 € al mes con créditos ilimitados, y AI Chef Premium Max Anual cuesta 950 € al año, también con créditos ilimitados. La lista completa está en la página de precios."
 ---
@@ -125,7 +125,7 @@ Son puntos de partida, no leyes. El ratio que se queda en el plato lo decides pr
 
 Un modelo que sirve para todo te saca de un apuro si estás empezando y el plato es sencillo. En cuanto entras en gramajes, en mise en place, en una técnica con nombre o en la despensa de aquí, se queda corto: habla de tazas cuando necesitas gramos, o te arma una paella que es un arroz con cosas. Si quieres ver cómo se trabaja esto en español y con nuestros ingredientes, aquí está [un chef GPT en español](https://aichef.pro/blog/chef-gpt).
 
-AI Chef Pro es una suite de más de 75 agentes de cocina, en 7 idiomas, con el español como lengua de trabajo. Hay agentes para recetas, para escalar, para maridar, para sustituir y para explicar una técnica. No tienes que empezar explicando qué es un pimentón de la Vera ni qué separa un fondo blanco de uno oscuro.
+AI Chef Pro es una suite de más de 80 agentes de cocina, en 7 idiomas, con el español como lengua de trabajo. Hay agentes para recetas, para escalar, para maridar, para sustituir y para explicar una técnica. No tienes que empezar explicando qué es un pimentón de la Vera ni qué separa un fondo blanco de uno oscuro.
 
 Para cocinar con ella, el plan de entrada es [AI Chef Premium Pro](https://aichef.pro/precios): 25 € al mes y 85.000 créditos. Se paga desde el alta, con tarjeta, y puedes cancelar cuando quieras. Si el uso crece, en la misma página están AI Chef Premium Plus (50 € al mes, 175.000 créditos), AI Chef Premium Max (95 € al mes, créditos ilimitados) y AI Chef Premium Max Anual (950 € al año, créditos ilimitados).
 

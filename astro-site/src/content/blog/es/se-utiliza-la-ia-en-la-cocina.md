@@ -666,12 +666,12 @@ wpId: 1580
 
 
 
-<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 75 agentes para el trabajo de cocina:</p>
+<p class="wp-block-paragraph"><strong>AI Chef Pro</strong> reúne más de 80 agentes para el trabajo de cocina:</p>
 
 
 
 <ul class="wp-block-list">
-<li><strong>Más de 75 agentes</strong> para el trabajo de cocina</li>
+<li><strong>Más de 80 agentes</strong> para el trabajo de cocina</li>
 
 
 

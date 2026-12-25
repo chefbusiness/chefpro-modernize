@@ -16,7 +16,7 @@ faq:
   - q: "¿Sirve Chef GPT para un restaurante profesional?"
     a: "ChefGPT.xyz no está diseñado para hostelería profesional. Carece de escandallos, cálculo de food cost, gestión de mermas o fichas técnicas de producción. Para un restaurante, una suite como AI Chef Pro proporciona agentes especializados en estas tareas, con terminología culinaria precisa y español nativo profesional."
   - q: "¿En qué se diferencia AI Chef Pro de ChefGPT.xyz?"
-    a: "ChefGPT.xyz se centra en el cocinero doméstico con recetas genéricas y sin herramientas de gestión. AI Chef Pro es una suite profesional con 75+ agentes especializados en hostelería: escandallos, fichas técnicas, etiquetado de alérgenos, cálculo de food cost y trabajo en 7 idiomas, con español nativo y léxico técnico de cocina."
+    a: "ChefGPT.xyz se centra en el cocinero doméstico con recetas genéricas y sin herramientas de gestión. AI Chef Pro es una suite profesional con más de 80 agentes especializados en hostelería: escandallos, fichas técnicas, etiquetado de alérgenos, cálculo de food cost y trabajo en 7 idiomas, con español nativo y léxico técnico de cocina."
   - q: "¿Existen alternativas a ChefGPT.xyz en español?"
     a: "Sí. ChatGPT genérico puede generar recetas si usas prompts técnicos, pero carece de trazabilidad y no guarda memoria de tus partidas. Para un uso profesional en español, AI Chef Pro ofrece interfaz y léxico nativos, con agentes que calculan costes, alérgenos y fichas de producción de forma integrada."
   - q: "¿Cuánto cuesta AI Chef Pro?"
@@ -121,7 +121,7 @@ Si ChefGPT.xyz se queda corto para tu restaurante, catering u obrador, estas son
 | :--- | :--- | :--- | :--- | :--- |
 | **ChefGPT.xyz** | Recetas para cocinero doméstico | Traducción automática, léxico genérico | Ninguna (sin escandallos, fichas técnicas ni food cost) | Gratis limitado / ~3 $/mes |
 | **ChatGPT (genérico)** | Asistente conversacional generalista | Variable según prompt | Muy limitadas: requiere prompts muy técnicos y no guarda trazabilidad | Gratis limitado / de pago desde unos pocos dólares al mes |
-| **AI Chef Pro** | Suite profesional para chefs y restaurantes | Español nativo, léxico técnico de cocina | +75 agentes: escandallos, fichas técnicas, alérgenos, food cost, cartas, y más | Premium Pro 25 €/mes (85.000 créditos) / Plus y Max desde 50 €/mes |
+| **AI Chef Pro** | Suite profesional para chefs y restaurantes | Español nativo, léxico técnico de cocina | Más de 80 agentes: escandallos, fichas técnicas, alérgenos, food cost, cartas, y más | Premium Pro 25 €/mes (85.000 créditos) / Plus y Max desde 50 €/mes |
 | **Otras apps de recetas con IA** | Principalmente doméstico, algunas con opción premium | Variable, generalmente traducción | Ninguna o muy básicas | Gratis con límites / suscripción desde pocos dólares |
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Guía Restaurante Casual</h3><p class="mt-2 text-muted-foreground">80 plazas, todo el roadmap para abrir un casual.</p><a href="/guia-restaurante-casual?utm_source=blog&amp;utm_medium=banner&amp;utm_content=chef-gpt" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Guía Restaurante Casual por €65</a></aside>
@@ -161,7 +161,7 @@ Los cinco primeros valen para casa. Los cinco siguientes piden escandallo, ficha
 
 Ya que estamos hablando claro, te cuento qué aporta una herramienta pensada desde el fogón.
 
-AI Chef Pro es una suite con **75+ agentes de IA especializados** en tareas reales de hostelería. No es un generador de recetas genérico: es un equipo de asistentes que trabajan en 7 idiomas con español nativo profesional. Si le pides una receta de arroz meloso, te habla de punto de cocción, reposo y rectificación final, no de "cocinar 20 minutos".
+AI Chef Pro es una suite con **más de 80 agentes de IA especializados** en tareas reales de hostelería. No es un generador de recetas genérico: es un equipo de asistentes que trabajan en 7 idiomas con español nativo profesional. Si le pides una receta de arroz meloso, te habla de punto de cocción, reposo y rectificación final, no de "cocinar 20 minutos".
 
 Para que entiendas el enfoque, te dejo los planes actuales:
 
