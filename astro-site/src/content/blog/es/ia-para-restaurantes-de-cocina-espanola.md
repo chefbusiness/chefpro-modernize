@@ -716,11 +716,11 @@ Esta interpretación de la paella valenciana rinde homenaje a los agricultores d
 
 
 
-<h3 class="wp-block-heading">¿Cómo garantiza la IA el cumplimiento de normativas españolas?</h3>
+<h3 class="wp-block-heading">¿Cómo ayuda la IA a revisar el cumplimiento de normativas españolas?</h3>
 
 
 
-<p class="wp-block-paragraph">Herramientas como AI Chef Pro están actualizadas con la normativa europea de alérgenos, RGPD y regulaciones específicas del sector hostelero español. El sistema prepara borradores de documentación sobre alérgenos que el equipo revisa antes de usarlos.</p>
+<p class="wp-block-paragraph">Herramientas como AI Chef Pro ayudan a preparar borradores de documentación sobre alérgenos teniendo en cuenta la normativa europea. El equipo los revisa antes de usarlos, y la responsabilidad del cumplimiento sigue siendo del establecimiento.</p>
 
 
 
