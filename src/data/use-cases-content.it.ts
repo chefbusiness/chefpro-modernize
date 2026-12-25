@@ -919,7 +919,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "Scheda tecnica professionale per ogni bevanda e piatto con margine reale",
         "InstaFlow AI Pro con calendario editoriale e caption ottimizzate",
         "Pinterest Pins Gen che cattura traffico organico stabile e ad alta conversione",
-        "HACCP da mobile con registri pronti per l'ispezione"
+        "Pack HACCP scaricabile con registri pronti per l'ispezione"
       ]
     },
     "galleryTitle": "Come Funziona una Caffetteria di Brunch Moderna",
@@ -1371,7 +1371,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "afterTitle": "Con AI Chef Pro",
       "afterItems": [
         "Chiudere un menù con margine validato in 30 minuti con Catering AI+ e Kit Escandallos Pro",
-        "HACCP adattato a prodotto che viaggia con registri da mobile e tracciabilità per evento",
+        "HACCP adattato a prodotto che viaggia con registri del Pack HACCP e tracciabilità per evento",
         "Produzione scalata con Calcula Pax, sprechi controllati con Sprechi GenCal",
         "Proposte commerciali con foto GastroIMG Gen+ e schede tecniche professionali",
         "Brief centralizzato e replicabile per produzione, trasporto, allestimento e servizio"
@@ -2307,7 +2307,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "Scarti controllati con Sprechi GenCal e modelli specifici di cioccolateria",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ catturano traffico stabile e ordini",
         "Gastro Calendar pianifica Natale e San Valentino con 8-12 settimane di anticipo",
-        "HACCP da mobile con registri pronti per ispezione"
+        "Pack HACCP scaricabile con registri pronti per ispezione"
       ]
     },
     "galleryTitle": "Come Funziona una Cioccolateria Artigianale",
@@ -2536,7 +2536,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "Food cost professionale per pralina con cacao aggiornabile e costo ora integrato",
         "Sprechi controllati con Sprechi GenCal e modelli specifici",
         "Pinterest Pins Gen + InstaFlow + GastroIMG Gen+ catturano traffico stabile e ordini",
-        "HACCP da mobile con registri pronti per ispezione"
+        "Pack HACCP scaricabile con registri pronti per ispezione"
       ]
     },
     "galleryTitle": "Come Funziona un Atelier di Cioccolateria",
@@ -3455,7 +3455,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "Banchetti calcolati in un giorno con proposta professionale",
         "Sprechi controllati con Sprechi GenCal in breakfast e banchetti",
         "Branding coerente con GastroIMG Gen+ + InstaFlow AI Pro",
-        "HACCP da mobile multi-outlet con registri pronti per ispezione"
+        "Pack HACCP scaricabile multi-outlet con registri pronti per ispezione"
       ]
     },
     "galleryTitle": "Come Funziona l'F&B di un Hotel",
@@ -3958,7 +3958,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "title": "HACCP e tracciabilità",
-        "description": "Pack HACCP con 19 registri, avvisi di temperatura da mobile e fogli pronti per l'ispezione.",
+        "description": "Pack HACCP con 19 registri, fogli pronti per l'ispezione e colonne per responsabile e firma manoscritta. Per gli avvisi di temperatura da mobile: Miselup (miselup.pro/en/appcc).",
         "icon": "ShieldCheck"
       },
       {
@@ -3992,7 +3992,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "08:30 · Apertura — stampi la checklist del turno dal Kit Attività e controlli l'inventario in 10 minuti.",
       "09:30 · Manager Ristorante Pro — l'agente ti riassume le criticità del giorno precedente e le azioni in sospeso.",
       "10:30 · Kit Inventario — validi gli ordini ai fornitori con confronto prezzi e avvisi di scorta minima.",
-      "12:30 · Servizio di mezzogiorno — il team registra sprechi e temperature dal mobile con il Pack HACCP.",
+      "12:30 · Servizio di mezzogiorno — il team annota sprechi e temperature sui fogli del Pack HACCP.",
       "15:30 · Turni della prossima settimana — apri il Kit Gestione Personale e chiudi i turni in 20 minuti rispettando il contratto collettivo.",
       "17:00 · Pasto del Personale — generi il menu dello staff per la prossima settimana con ingredienti che hai già in dispensa.",
       "19:00 · Conversazione difficile — usi Mental Coach per preparare il colloquio con un cuoco che arriva in ritardo ripetutamente.",
@@ -4135,7 +4135,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "afterTitle": "Con AI Chef Pro",
       "afterItems": [
         "2 ore settimanali per chiudere i turni con modello professionale rispettando il contratto collettivo",
-        "HACCP da mobile con registri, temperature e avvisi pronto per l'ispezione",
+        "Pack HACCP con registri e temperature pronti per l'ispezione; per gli avvisi da mobile: Miselup (miselup.pro/en/appcc)",
         "Reporting al proprietario in PDF diretto dal Kit Plan Financiero, con dashboard chiare",
         "Controllo sistematico degli sprechi con dati precisi e avvisi di scorta",
         "Pasto del personale generato con IA rispettando il costo obiettivo e la motivazione del team"
@@ -4589,7 +4589,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "Sprechi controllati con Sprechi GenCal e modelli specifici per gelateria",
         "GastroIMG Gen+ + InstaFlow AI Pro generano contenuto visivo stabile e professionale",
         "Gastro Calendar pianifica picchi e valli con torte gelato, semifreddi e dessert al cucchiaio",
-        "HACCP da mobile con registri pronti per l'ispezione"
+        "Pack HACCP scaricabile con registri pronti per l'ispezione"
       ]
     },
     "galleryTitle": "Come Funziona una Gelateria Artigianale",
@@ -4813,7 +4813,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "afterTitle": "Con AI Chef Pro",
       "afterItems": [
         "Kit de Tareas Hotel con modelli specifici per outlet, tutto coordinato in un unico sistema",
-        "HACCP consolidato in dashboard: registri da mobile, pronto per ispezione e per la corporate",
+        "HACCP consolidato in dashboard con registri del Pack HACCP, pronto per ispezione e per la corporate; per la gestione quotidiana da cellulare: Miselup (miselup.pro/en/appcc)",
         "Banchetti integrati con Catering AI+ che rispetta la produzione del F&B regolare",
         "Reporting al direttore e alla corporate in PDF diretto dal Kit Plan Financiero",
         "Quadranti con Kit Gestión de Personal: turni 24/7 rispettando il CCNL senza sforamenti"
@@ -6686,7 +6686,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       },
       {
         "title": "HACCP e sicurezza alimentare",
-        "description": "Pack APPCC con 19 registri pronti per l'ispezione, registrazioni da mobile e fogli pronti da stampare in A4.",
+        "description": "Pack APPCC con 19 registri pronti per l'ispezione, fogli pronti da stampare in A4 e colonne per responsabile e firma manoscritta. Per le registrazioni quotidiane da mobile: Miselup (miselup.pro/en/appcc).",
         "icon": "ShieldCheck"
       },
       {
@@ -9432,8 +9432,8 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "icon": "BookOpen"
       },
       {
-        "title": "HACCP da mobile",
-        "description": "Pack APPCC con registri, allerte di temperatura ed esportazione in PDF. Il team registra dal mobile senza burocrazia.",
+        "title": "Pack HACCP scaricabile",
+        "description": "Pack APPCC con registri e fogli pronti da stampare in A4, con colonne per responsabile e firma manoscritta. Per la registrazione quotidiana e le allerte di temperatura da mobile: Miselup (miselup.pro/en/appcc).",
         "icon": "ShieldCheck"
       },
       {
@@ -9466,7 +9466,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
     "workflow": [
       "07:30 · Apertura — apri il Kit de Tareas e controlli la mise en place del giorno. Firmi l'inventario critico con il Kit Inventario.",
       "08:30 · Briefing breve con la brigata — ripassi i passaggi del giorno con schede tecniche centralizzate in mano.",
-      "12:00 · Servizio di mezzogiorno — supervisioni le partite, il team registra sprechi e temperature dal mobile con il Pack APPCC.",
+      "12:00 · Servizio di mezzogiorno — supervisioni le partite, il team annota sprechi e temperature sui fogli del Pack APPCC.",
       "15:30 · Cucina Creativa — il capo cucina ti chiede un fuori menù per sabato. Generi piatto + food cost CSV in 20 minuti.",
       "16:00 · Kit de Escandallos Pro — carichi il CSV con i tuoi prezzi reali, verifichi che il food cost quadri al 28% ed esporti la scheda tecnica.",
       "17:30 · Pasto del Personale — prepari il menù dello staff della prossima settimana rispettando il costo obiettivo e lo stock di camera.",
@@ -9492,8 +9492,8 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
         "a": "Sì. Ci sono Kit de Tareas specifici per concetto (casual, gastronomico, dark kitchen, hotel, pizzeria, hamburgeria, pasticceria, bar, catering, gelateria, cioccolateria, ristorante creativo, chef privato) e tutti possono essere personalizzati allo stile della tua cucina."
       },
       {
-        "q": "Funziona da mobile per i registri del team?",
-        "a": "Sì. I registri HACCP, sprechi, temperature e check delle attività si fanno dal mobile dello staff senza installare nulla. A fine giornata si esporta in PDF per il capo cucina o il proprietario."
+        "q": "Come compila il team i registri HACCP?",
+        "a": "Il team compila i registri HACCP e annota sprechi e temperature sui fogli stampati del Pack HACCP, con colonne per responsabile e firma manoscritta, e spunta le attività sulle checklist stampate del Kit Attività. Per la registrazione quotidiana da mobile: Miselup (miselup.pro/en/appcc)."
       },
       {
         "q": "È complicato da usare per il team?",
@@ -9516,7 +9516,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
     "ctaSubtitle": "Inizia con l'onboarding di 2 minuti. Premium Pro a 25 € al mese, con 85.000 crediti per usare tutti gli agenti.",
     "seo": {
       "title": "IA per Sous Chef: Schede Tecniche e HACCP | AI Chef Pro",
-      "description": "Suite di IA per sous chef in cucina professionale: mise en place, schede tecniche, food cost, HACCP da mobile e formazione del team. Inizia oggi.",
+      "description": "Suite di IA per sous chef in cucina professionale: mise en place, schede tecniche, food cost, modelli HACCP e formazione del team. Inizia oggi.",
       "keywords": "IA sous chef, software sous chef, mise en place cucina IA, HACCP sous chef, schede tecniche cucina, formazione brigata cucina, sous chef Italia",
       "ogImage": "https://aichef.pro/og/use-cases/sous-chef.jpg"
     },
@@ -9610,7 +9610,7 @@ export const USE_CASES_CONTENT_IT: Partial<Record<string, UseCaseContent>> = {
       "afterTitle": "Con AI Chef Pro",
       "afterItems": [
         "Mise en place stampabile ogni giorno con il Kit de Tareas strutturato per partita",
-        "HACCP da mobile con registri, allerte ed esportazione in PDF alla chiusura",
+        "Pack HACCP con registri da stampare; per le allerte e l'esportazione in PDF alla chiusura da mobile: Miselup (miselup.pro/en/appcc)",
         "Schede tecniche centralizzate accessibili dal mobile durante il servizio",
         "Procedure documentate — lo standard si mantiene anche se cambia il team",
         "Formazione replicabile con copione del Pro Prompts eBook e manuali del Chef Esecutivo Pro"
