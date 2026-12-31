@@ -145,10 +145,10 @@ export default function PackAppccDashboard() {
             {/* ── Compatibility banner ────────────────────────── */}
             <div className="mt-8 bg-white/5 border border-white/10 rounded-xl p-6 text-center">
               <p className="text-white font-semibold mb-1">
-                Compatibles con Excel, Google Sheets, LibreOffice y Numbers · listos para imprimir en A4 desde la propia hoja
+                Plantillas de Excel para imprimir en A4 y guía de equivalencias en Word
               </p>
               <p className="text-gray-400 text-sm">
-                Descarga los archivos y ábrelos con tu programa favorito. Todas las fórmulas se mantienen.
+                Conserva tus registros anteriores. Trabaja sobre una copia y revisa los desplegables y las alertas si importas las hojas en otra aplicación.
               </p>
             </div>
           </div>

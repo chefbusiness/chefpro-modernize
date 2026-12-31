@@ -8,6 +8,8 @@
 // el de antes (hreflang es + x-default). Patrón = kit-escandallos.astro / kit-inventario.astro.
 // Canonical: https://aichef.pro/pack-appcc. Meta robots se OMITE (desviación cross-cutting;
 // se añade en el cutover). Patrón = kit-escandallos.astro.
+import ProductPreviewCarousel from '../components/ProductPreviewCarousel.astro';
+import { KIT_PREVIEWS } from '../../../src/data/kit-previews.ts';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import KitExcelLandingPage from '../components/pages/KitExcelLandingPage.astro';
 import data from '../data/productos/kits/pack-appcc';
@@ -33,5 +35,7 @@ const stripeLink = import.meta.env.VITE_STRIPE_PAYMENT_LINK_APPCC || '#comprar';
   alternates={hreflang.alternates}
   ogImage={data.seo.ogImage}
 >
-  <KitExcelLandingPage data={data} stripeLink={stripeLink} />
+  <KitExcelLandingPage data={data} stripeLink={stripeLink}>
+    <ProductPreviewCarousel slot="previews" items={KIT_PREVIEWS['pack-appcc']} product="kit APPCC" />
+  </KitExcelLandingPage>
 </BaseLayout>

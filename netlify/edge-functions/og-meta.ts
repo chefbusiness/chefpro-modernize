@@ -50,8 +50,8 @@ const OG_DATA: Record<string, { title: string; description: string; image: strin
     price: '12.00',
   },
   '/pack-appcc': {
-    title: 'Pack Plantillas APPCC — 17 Registros Excel | AI Chef Pro',
-    description: '17 plantillas Excel APPCC: temperaturas, limpieza, trazabilidad, alérgenos, plagas, aceite, agua. 14 EUR.',
+    title: 'Pack de plantillas APPCC en Excel | AI Chef Pro',
+    description: '19 plantillas APPCC y 3 extras para controlar temperaturas, trazabilidad y alérgenos en tu restaurante. 14 €.',
     image: 'https://aichef.pro/og-pack-appcc.jpg',
     price: '14.00',
   },

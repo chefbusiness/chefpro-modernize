@@ -16,6 +16,7 @@ export interface ProductChangelogEntry {
 }
 
 export interface ProductChangelogData {
+  editionYear?: number; // edición editorial de los archivos, independiente del calendario
   version: string; // versión vigente
   updated: string; // ISO de la última actualización
   entries: ProductChangelogEntry[]; // de más reciente a más antigua
@@ -2047,9 +2048,22 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'pack-appcc': {
-    version: '2.0',
-    updated: '2026-08-22',
+    editionYear: 2027,
+    version: '2.1',
+    updated: '2026-12-31',
     entries: [
+      {
+        version: '2.1',
+        date: '2026-12-31',
+        title: 'Edición 2027. Temperaturas, lotes y decisiones en cocina',
+        changes: [
+          'Elige el proceso para comprobar el tiempo y la temperatura de regeneración. El enfriamiento y la congelación por anisakis cuentan los segundos completos.',
+          'La recepción distingue las familias de alimentos y señala cuándo retener una entrega. El registro de incidencias permite comprobar el cierre.',
+          'La matriz separa los cereales de los frutos de cáscara. La autoevaluación admite controles que no se aplican al local.',
+          'Las instrucciones enlazan las referencias de España. La guía internacional añade ejemplos de cocina y conserva las fechas de consulta de sus fichas.',
+          'Guarda tus registros anteriores. Descarga la nueva edición por separado y retira los ejemplos antes de empezar.',
+        ],
+      },
       {
         version: '2.0',
         date: '2026-08-22',

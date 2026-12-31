@@ -1,29 +1,45 @@
-// astro-site/src/data/productos/kits/pack-appcc.ts
-// LÍNEA KITS EXCEL — producto pack-appcc. Copy VERBATIM de la SPA:
-//   · src/pages/PackAppcc.tsx (Helmet: SEO + 3 JSON-LD, orden de secciones, footer, AlreadyBought)
-//   · src/components/pack-appcc/*  (Hero, ContentGrid, WhySection, AuthorSection,
-//     BonusSection, BuyBox, GuaranteeSection, FaqAccordion, CtaFinal, StickyBar)
-//   · src/data/testimonials-appcc.ts (10 testimonios)
-// DINERO: stripeEnvKey = VITE_STRIPE_PAYMENT_LINK_APPCC (resuelto en el wrapper .astro).
-//
-// Divergencias DOM vs kit-escandallos (todas cubiertas por props opcionales de types.ts):
-//   · hero.badgeTone = 'gold' (igual que escandallos)
-//   · hero H1 = Forma B (titleSubtitle en <span block>, SIN titlePost)
-//   · grid.fourCols = false/omitido (9 tarjetas, md:grid-cols-3) — SPA usa grid-cols-2 md:grid-cols-3 (9)
-//   · guarantee.headingPre = default acentuado "Garantía de Satisfacción " (SPA lo usa igual)
-//   · stickyVariant = 'v2' (default; SPA usa px-3 max-w-screen-sm, CTA "COMPRAR")
-//   · authorBadges = default acentuado ['Consultor Gastronómico desde 2010', 'En cocina desde los 17 años'] (SPA idéntico)
 import type { KitExcelData } from './types';
-import { kitUpdateNote } from '../../../../../src/data/productos-changelog.ts';
+import { PRODUCT_CHANGELOGS, kitUpdateNote } from '../../../../../src/data/productos-changelog.ts';
+
+const faqs = [
+  {
+    q: '¿Por dónde empiezo al descargar el kit?',
+    a: 'Guarda una copia en blanco y otra con los ejemplos. Revisa con el responsable de cocina los peligros de cada elaboración. Después adapta los equipos, los turnos y los criterios de control de tu establecimiento.',
+  },
+  {
+    q: '¿Me sirve para preparar una inspección de Sanidad?',
+    a: 'La autoevaluación reúne 25 puntos y señala qué registros consultar. El resultado depende de la actividad del local, de sus procedimientos y de cómo se aplican. La plantilla por sí sola no acredita el cumplimiento.',
+  },
+  {
+    q: '¿Qué comprueba la hoja de regeneración?',
+    a: 'Para el criterio ordinario en España comprueba que el centro del alimento llegue al menos a 74 °C durante 15 segundos dentro de la hora siguiente a su retirada del frigorífico. Conserva aparte la justificación de un tratamiento equivalente.',
+  },
+  {
+    q: '¿Puedo abrir las plantillas en Google Sheets?',
+    a: 'Puedes importar los archivos de Excel. Comprueba los desplegables, las alertas y la impresión con los ejemplos antes de empezar. Algunas funciones y formatos varían según la aplicación.',
+  },
+  {
+    q: '¿Puedo personalizarlas para mi restaurante?',
+    a: 'Sí. Puedes cambiar los equipos, las zonas de limpieza, los platos y los responsables. Revisa las fórmulas si modificas los criterios del plan o amplías las tablas.',
+  },
+  {
+    q: '¿Cómo accedo a una nueva versión si ya compré el pack?',
+    a: 'Vuelve a tu panel con el correo que usaste en la compra y descarga la edición más reciente sin coste adicional. Conserva los registros que ya hayas rellenado. La nueva descarga es independiente.',
+  },
+  {
+    q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
+    a: 'Las plantillas usan referencias españolas. La guía incluye vocabulario, unidades y ejemplos para 20 países. Verifica los límites y los requisitos de tu localidad antes de aplicar las fórmulas.',
+  },
+];
 
 const data: KitExcelData = {
   slug: 'pack-appcc',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_APPCC',
 
   seo: {
-    title: 'Pack Plantillas APPCC — 19 Registros de Seguridad Alimentaria | AI Chef Pro',
+    title: 'Plantillas APPCC en Excel para restaurantes | AI Chef Pro',
     description:
-      '19 plantillas APPCC profesionales para restaurantes: registros de temperatura, limpieza, trazabilidad, alérgenos, HACCP. Obligatorio por ley. Solo €14.',
+      '19 plantillas APPCC en Excel y 3 extras para controlar temperaturas, trazabilidad y alérgenos en tu restaurante. Mira las capturas con ejemplos. 14 €.',
     keywords:
       'plantillas APPCC restaurante, registros APPCC hostelería, control temperaturas restaurante, carta alergenos obligatoria, registro limpieza restaurante, inspección sanidad restaurante, HACCP hostelería, trazabilidad restaurante, control plagas restaurante, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-pack-appcc.jpg',
@@ -32,39 +48,9 @@ const data: KitExcelData = {
   schema: {
     productName: 'Pack de Plantillas APPCC — 19 Registros de Seguridad Alimentaria',
     productDescription:
-      '19 plantillas profesionales de seguridad alimentaria para hostelería: registros de temperatura, limpieza, trazabilidad, alérgenos, HACCP, control de plagas. Obligatorio por ley en España.',
+      '19 plantillas y 3 extras para organizar el autocontrol de un restaurante. Registros con ejemplos y alertas, matriz de alérgenos y autoevaluación de higiene.',
     price: '14.00',
-    // FAQPage schema (MÁS CORTAS que las FAQ on-page — VERBATIM del Helmet)
-    faqs: [
-      {
-        q: '¿Necesito conocimientos técnicos para usar las plantillas?',
-        a: 'No. Los planes, el análisis de peligros y las fichas vienen desarrollados; los registros traen 2-3 filas de ejemplo marcadas «(ejemplo)» que te enseñan cómo se rellenan y que borras antes de usarlos.',
-      },
-      {
-        q: '¿Estas plantillas sirven para pasar la inspección de Sanidad?',
-        a: 'Sí. Cubren todos los registros que exige la normativa APPCC en España: temperaturas, limpieza, trazabilidad, alérgenos, HACCP, control de plagas, aceite y agua.',
-      },
-      {
-        q: '¿Funcionan con Google Sheets?',
-        a: 'Sí. Puedes importar los archivos .xlsx directamente a Google Sheets y todas las fórmulas se mantienen. También son compatibles con LibreOffice Calc y Apple Numbers.',
-      },
-      {
-        q: '¿Puedo personalizar las plantillas para mi restaurante?',
-        a: 'Totalmente. Puedes añadir zonas de limpieza, equipos de frío, platos a la matriz de alérgenos, peligros al análisis HACCP. Las celdas editables están marcadas en verde.',
-      },
-      {
-        q: '¿Incluye actualizaciones si cambia la normativa?',
-        a: 'Sí. Tienes acceso de por vida al dashboard online. Si hay cambios en la normativa APPCC, actualizaremos las plantillas sin coste adicional.',
-      },
-      {
-        q: '¿Para qué tipo de establecimiento sirven?',
-        a: 'Para cualquier negocio de hostelería: restaurantes, bares, cafeterías, hoteles, catering, obradores, food trucks, comedores colectivos.',
-      },
-      {
-        q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-        a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Pack APPCC» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «almacén» es «bodega» en México y «depósito» en Argentina; «albarán» es «nota de remisión» en México y «remito» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-      },
-    ],
+    faqs,
     breadcrumbName: 'Pack Plantillas APPCC',
   },
 
@@ -85,49 +71,45 @@ const data: KitExcelData = {
 
   hero: {
     badgeTone: 'gold',
-    badge: 'Obligatorio por ley — las infracciones graves se sancionan con 5.001 a 20.000 € (Ley 17/2011)',
+    badge: `Edición ${PRODUCT_CHANGELOGS['pack-appcc'].editionYear} · 19 plantillas y 3 extras`,
     titlePre: 'Pack de Plantillas ',
     titleGold: 'APPCC',
     // Forma B: subtítulo en bloque, SIN titlePost
-    titleSubtitle: 'Pasa la Inspección de Sanidad con Nota',
+    titleSubtitle: 'Del pedido al servicio, cada control en su sitio',
     description:
-      '19 registros profesionales de seguridad alimentaria + 3 bonus: temperatura, cocción, enfriamiento, anisakis, limpieza, trazabilidad, alérgenos, HACCP y más. Todo lo que exige la normativa APPCC, listo para usar en tu restaurante.',
+      'Comprueba la temperatura de una entrega, identifica el lote que llegó a cada plato y registra cómo resolviste una incidencia. Las plantillas incluyen ejemplos y referencias oficiales para España.',
     checkItems: [
-      '19 registros con alertas automáticas con semáforo en los registros de medición; planes, checklists y carteles listos para imprimir',
-      'Matriz de alérgenos con los 14 obligatorios',
-      'Análisis de Peligros HACCP pre-rellenado',
-      'Guía de los 25 puntos que revisa el inspector',
-      'Registros de temperatura con alertas OK/ALERTA',
+      '19 plantillas editables con ejemplos, planes y registros para imprimir',
+      'Matriz de los 14 grupos de alérgenos de la UE',
+      'Análisis de peligros con 21 ejemplos para adaptar a tu cocina',
+      'Autoevaluación de 25 puntos con los registros de apoyo',
+      'Avisos de tiempo, temperatura y datos pendientes',
     ],
     ctaLabel: 'COMPRAR AHORA — €14',
   },
 
   compatApps: {
-    titleHtml: 'Compatible con <span class="text-[#FFD700]">Excel</span>, Google Sheets y LibreOffice',
+    titleHtml: 'Plantillas editables en <span class="text-[#FFD700]">Excel</span>',
     subtitleHtml:
-      'Descarga, personaliza e imprime. Compatible con Excel, Google Sheets, LibreOffice y Apple Numbers: los 21 ficheros son .xlsx y salen listos para imprimir en A4 desde la propia hoja',
+      'Los 21 archivos de Excel incluyen instrucciones y formato A4. La guía de equivalencias se entrega en Word. Si usas otra aplicación, revisa las fórmulas y los desplegables tras importar.',
   },
 
   grid: {
     countGold: '19',
     headingRest: ' Plantillas de Seguridad Alimentaria',
     subtitle:
-      'Los 12 registros de medición traen Estado calculado y semáforo automático; los planes, checklists y carteles llegan desarrollados y listos para imprimir en A4.',
-    // fourCols omitido → 10 tarjetas (grid-cols-2 md:grid-cols-3), paridad SPA.
-    // La décima (COM-R2-09) nombra los 4 registros nuevos: eran el único motivo
-    // por el que la cifra sube de 17 a 19 y no aparecían en NINGÚN punto de la
-    // página de venta — sólo en el dashboard, es decir, después de pagar.
+      'Completa los registros por turno, consulta el historial de cada lote y deja constancia de las medidas correctivas. Hay ejemplos para orientar al equipo desde el primer día.',
     templates: [
-      { icon: 'Thermometer', title: 'Control de Temperaturas', desc: '2 plantillas: registro diario (cámaras, congeladores, exposición) con alertas automáticas OK/ALERTA + control en recepción de mercancías con límites por tipo de producto. Las celdas cambian cuando la temperatura sale del rango legal.' },
-      { icon: 'SprayCan', title: 'Limpieza y Desinfección', desc: 'Plan maestro L+D con 32 zonas pre-rellenadas (cocina, sala, baños, almacén, vestuarios y exterior: terraza, contenedores y cámara de residuos) + registro diario por turno con checklist imprimible. Define qué se limpia, cuándo, cómo, con qué producto y quién lo hace.' },
-      { icon: 'Truck', title: 'Recepción y Trazabilidad', desc: 'Checklist de recepción con verificación de temperatura, caducidad, etiquetado y estado del envase + registro de trazabilidad completo con lote, proveedor y destino, más la pestaña de salida y uso interno. Responde de inmediato a la autoridad: de qué proveedor vino cada lote y en qué elaboración y servicio acabó.' },
-      { icon: 'AlertTriangle', title: 'Alérgenos', desc: 'Matriz de los 14 alérgenos obligatorios × todos los platos de tu carta con desplegables S/T/N (contiene, trazas, no contiene) + fichas imprimibles de cada alérgeno para cocina y sala. Cumple el Reglamento UE 1169/2011.' },
-      { icon: 'Droplets', title: 'Aceite y Agua', desc: 'Control de aceite de fritura con test de compuestos polares y alertas (OK/VIGILAR/CAMBIAR) + registro de agua potable con niveles de cloro. Cumple la Orden de 26 de enero de 1989 y el RD 3/2023.' },
-      { icon: 'ClipboardCheck', title: 'HACCP y Acciones Correctivas', desc: 'Análisis de peligros completo pre-rellenado con 21 peligros tipo en 7 fases del proceso (recepción → servicio), cada uno con su registro del pack detrás + registro de acciones correctivas con causa, medida y verificación.' },
+      { icon: 'Thermometer', title: 'Temperaturas por turno', desc: 'Controla las cámaras, los congeladores y la exposición. Distingue la lectura del equipo de la temperatura que debes comprobar en el alimento.' },
+      { icon: 'SprayCan', title: 'Limpieza y desinfección', desc: 'Organiza las zonas y las frecuencias. Asigna responsables, consulta la ficha del producto de limpieza y firma las tareas de cada turno.' },
+      { icon: 'Truck', title: 'Recepción y trazabilidad', desc: 'Comprueba la temperatura por familia y registra el albarán y el lote. Identifica la elaboración y el servicio al que se destinó cada entrega.' },
+      { icon: 'AlertTriangle', title: 'Alérgenos', desc: 'Cruza los platos de la carta con los 14 grupos de alérgenos de la UE. Anota por separado los cereales y los frutos de cáscara y revisa la información con sala.' },
+      { icon: 'Droplets', title: 'Aceite y agua', desc: 'Vigila los componentes polares, la temperatura de fritura y la retirada del aceite. Registra el cloro libre residual y las incidencias del suministro de agua.' },
+      { icon: 'ClipboardCheck', title: 'Peligros y medidas correctivas', desc: 'Adapta los 21 ejemplos de análisis de peligros y vincula cada desviación con la acción adoptada y la comprobación de cierre.' },
       { icon: 'Bug', title: 'Control de Plagas', desc: 'Registro de actuaciones DDD (desinsectación, desratización, desinfección) con tipo, empresa, productos, zonas y certificados. Calendario de revisiones y espacio para plano de cebos.' },
-      { icon: 'ShieldCheck', title: 'Guía de Inspección', desc: 'Los 25 puntos que revisa el inspector de Sanidad con nivel de gravedad (Leve / Grave / Muy grave, Ley 17/2011). Autoevalúa tu establecimiento antes de la inspección. Incluye resumen automático de cumplimiento.' },
+      { icon: 'ShieldCheck', title: 'Autoevaluación de higiene', desc: 'Revisa 25 puntos con el equipo. Identifica los registros de apoyo y distingue lo que queda pendiente de lo que no se aplica a tu local.' },
       { icon: 'GraduationCap', title: 'Higiene y Formación', desc: 'Checklist de higiene personal imprimible para vestuario + registro de formación del personal en seguridad alimentaria. Normas de indumentaria, lavado de manos, conducta y certificaciones.' },
-      { icon: 'Flame', title: 'Cocción, Enfriamiento y Anisakis', desc: '4 registros nuevos que cierran los PCC que el análisis de peligros ya citaba y no tenían ficha detrás: temperatura en el centro del producto (≥75 °C y, en regeneración, en menos de una hora), enfriamiento de 60 a 10 °C en 2 horas, congelación preventiva de anisakis (−20 °C durante 24 h o −35 °C durante 15 h) y verificación mensual de termómetros y sondas.' },
+      { icon: 'Flame', title: 'Cocción, enfriamiento y anisakis', desc: 'Registra los segundos de mantenimiento en regeneración y el descenso de 60 a 10 °C en menos de dos horas. Documenta el tratamiento de congelación de toda la pieza y verifica las sondas.' },
     ],
   },
 
@@ -136,11 +118,11 @@ const data: KitExcelData = {
     headingGold: 'Pack',
     headingPost: '?',
     subtitle:
-      'No son plantillas genéricas. Son registros diseñados por un chef en cocina desde los 17 años y consultor gastronómico desde 2010.',
+      'Organiza el trabajo de cocina y sala con un registro para cada control y un responsable para cada incidencia.',
     reasons: [
-      { icon: 'ShieldAlert', title: 'Obligatorio por Ley', desc: 'El sistema APPCC es obligatorio para todos los establecimientos de hostelería en España. Sin estos registros, te expones a sanciones de 5.001 a 20.000 € en las graves y hasta 600.000 € en las muy graves (Ley 17/2011).' },
-      { icon: 'ClipboardCheck', title: 'Listo para Usar', desc: 'No empieces de cero. Los planes, el análisis de peligros, las fichas de alérgenos y la guía de inspección llegan desarrollados y listos para adaptar (32 zonas de limpieza, 21 peligros HACCP, límites de temperatura por familia, los 14 alérgenos); los registros traen 2-3 filas de ejemplo marcadas «(ejemplo)» que enseñan cómo se rellenan y se borran en un segundo.' },
-      { icon: 'Calculator', title: 'Fórmulas y Alertas Automáticas', desc: 'Las plantillas de temperatura cambian automáticamente entre OK y ALERTA. El control de aceite marca VIGILAR a partir del 20 % de compuestos polares y CAMBIAR al llegar al 25 % —el límite legal— o si la fritura ha pasado de 180 °C.' },
+      { icon: 'ShieldAlert', title: 'Criterios documentados', desc: 'Las instrucciones distinguen las referencias legales españolas de los objetivos internos de la cocina e incluyen enlaces a las fuentes oficiales.' },
+      { icon: 'ClipboardCheck', title: 'Ejemplos conectados', desc: 'Sigue una entrega desde el albarán hasta el plato. Si surge un problema, consulta el lote, el destino y la actuación de cada responsable.' },
+      { icon: 'Calculator', title: 'Avisos en la propia hoja', desc: 'El control de aceite avisa al alcanzar el 25 % de componentes polares. El de congelación distingue 23 h 59 min de las 24 horas completas.' },
       { icon: 'RefreshCw', title: 'Paga Una Vez, Tuyo Para Siempre', desc: 'Sin suscripciones. Acceso permanente al dashboard con todas las plantillas. Actualizaciones incluidas si cambia la normativa.' },
     ],
     compatLabel: 'Compatible con cualquier software de hojas de cálculo:',
@@ -168,7 +150,7 @@ const data: KitExcelData = {
         label: 'BONUS 1',
         title: 'Registro de Formación en Seguridad Alimentaria',
         value: '€9',
-        desc: 'Plantilla para registrar toda la formación de tu equipo: manipulador de alimentos, APPCC, alérgenos, primeros auxilios. El inspector puede pedirlo en cualquier momento.',
+        desc: 'Organiza la formación de cada persona, guarda sus justificantes y fija las fechas de revisión según el plan de tu establecimiento.',
         image: '/lovable-uploads/ai-gallery/appcc-registro-plantilla.jpeg',
       },
       {
@@ -176,7 +158,7 @@ const data: KitExcelData = {
         label: 'BONUS 2',
         title: 'Protocolo de Actuación ante Alerta Alimentaria',
         value: '€7',
-        desc: 'Cartel imprimible con los 7 pasos a seguir ante una alerta alimentaria + teléfonos de emergencia. Identificar → Aislar → Notificar → Documentar → Comunicar → Verificar → Registrar.',
+        desc: 'Cartel imprimible con siete pasos para aislar el producto, localizar lotes, informar y documentar las actuaciones del equipo.',
         image: '/lovable-uploads/ai-gallery/appcc-inspector-sanidad.jpeg',
       },
       {
@@ -184,7 +166,7 @@ const data: KitExcelData = {
         label: 'BONUS 3',
         title: 'Guía de Equivalencias para tu país',
         value: '€15',
-        desc: 'Los términos de tu producto dichos país por país en 20 países, más una ficha de una página por país con impuestos, sanidad, normas laborales, licencias y unidades.',
+        desc: 'Vocabulario y conversiones de unidades para tu equipo. Incluye ejemplos de cocina y 20 fichas de país con su fecha de consulta.',
         image: '/lovable-uploads/ai-gallery/es-guia-equivalencias.jpg',
       },
     ],
@@ -205,48 +187,18 @@ const data: KitExcelData = {
     ],
   },
 
-  // FAQ on-page (acordeón) — VERBATIM de FaqAccordion.tsx (más largas que schema.faqs)
-  faqs: [
-    {
-      q: '¿Necesito conocimientos técnicos para usar las plantillas?',
-      a: 'No. Los planes, el análisis de peligros, las fichas de alérgenos y la guía de inspección vienen completos; los registros traen 2-3 filas de ejemplo marcadas «(ejemplo)» para que veas cómo se rellenan y las borres antes de empezar. Solo tienes que personalizar con los datos de tu establecimiento: los platos de tu carta para la matriz de alérgenos, tus equipos de frío, tus zonas de limpieza. El Estado y el semáforo de los registros de medición se calculan solos.',
-    },
-    {
-      q: '¿Estas plantillas sirven para pasar la inspección de Sanidad?',
-      a: 'Sí. Cubren todos los registros que exige la normativa APPCC en España: temperaturas, limpieza, trazabilidad, alérgenos, HACCP, control de plagas, aceite y agua. Están diseñadas para cumplir los requisitos del Real Decreto 1021/2022 y el Reglamento UE 1169/2011.',
-    },
-    {
-      q: '¿Funcionan con Google Sheets?',
-      a: 'Sí. Puedes importar los archivos .xlsx directamente a Google Sheets y todas las fórmulas se mantienen. También son compatibles con LibreOffice Calc y Apple Numbers. Los documentos imprimibles están optimizados para formato A4.',
-    },
-    {
-      q: '¿Puedo personalizar las plantillas para mi restaurante?',
-      a: 'Totalmente. Puedes añadir zonas de limpieza, equipos de frío, platos a la matriz de alérgenos, peligros al análisis HACCP. Las celdas editables están marcadas en verde. Las fórmulas y alertas se adaptan automáticamente.',
-    },
-    {
-      q: '¿Incluye actualizaciones si cambia la normativa?',
-      a: 'Sí. Tienes acceso de por vida al dashboard online. Si hay cambios en la normativa APPCC, actualizaremos las plantillas y las tendrás disponibles sin coste adicional.',
-    },
-    {
-      q: '¿Para qué tipo de establecimiento sirven?',
-      a: 'Para cualquier negocio de hostelería: restaurantes, bares, cafeterías, hoteles, catering, obradores, food trucks, comedores colectivos. La normativa APPCC es obligatoria para todos.',
-    },
-    {
-      q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-      a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Pack APPCC» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «almacén» es «bodega» en México y «depósito» en Argentina; «albarán» es «nota de remisión» en México y «remito» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-    },
-  ],
+  faqs,
 
   cta: {
-    heading: 'No Esperes a que Venga el Inspector',
+    heading: 'Organiza los controles de tu próximo servicio',
     subtitle:
-      '19 plantillas profesionales por menos de lo que cuesta una consulta con un asesor de seguridad alimentaria.',
+      'Descarga el kit, conserva una copia con los ejemplos y adapta los registros a tu restaurante.',
     items: [
-      '12 registros Excel con Estado calculado y semáforo automático + 9 planes, checklists y carteles listos para imprimir',
+      '19 plantillas de seguridad alimentaria y 3 recursos adicionales',
       'Matriz de los 14 alérgenos obligatorios',
       'Análisis de Peligros HACCP pre-rellenado con 21 peligros',
-      'Plan de Limpieza completo con 32 zonas, dentro y fuera',
-      'Guía de los 25 puntos que revisa el inspector',
+      'Plan de limpieza y registro diario por turno',
+      'Autoevaluación de 25 puntos con controles de apoyo',
       'BONUS: Registro de Formación del Personal (€9)',
       'BONUS: Protocolo de Alerta Alimentaria (€7)',
       'BONUS: Guía de Equivalencias para tu país (€15)',
@@ -265,10 +217,10 @@ const data: KitExcelData = {
     priceOld: '€29',
     price: '€14',
     discountBadge: '-52%',
-    heroNote: 'Precio especial de lanzamiento. Sube pronto',
-    buyBoxNote: 'Precio especial de lanzamiento — 52% de descuento',
+    heroNote: 'Pago único. Actualizaciones incluidas',
+    buyBoxNote: 'Acceso a las plantillas y a las próximas versiones',
     bonusTotalLabel: 'Valor total del pack completo',
-    bonusSaveLine: '¡Ahorra €15 HOY!',
+    bonusSaveLine: 'Ahorra 15 €',
   },
 
   stickyLabel: 'PACK APPCC — €14',
@@ -288,7 +240,7 @@ const data: KitExcelData = {
 
   alreadyBought: {
     product: 'pack-appcc',
-    label: '¿Ya compraste el Pack APPCC? Vuelve a entrar al dashboard',
+    label: '¿Ya compraste el Pack APPCC? Recupera el acceso a tus archivos',
   },
 };
 
