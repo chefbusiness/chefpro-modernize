@@ -1,5 +1,7 @@
 import type { Handler } from '@netlify/functions';
 import { validatePurchase } from '../shared/purchase-validation';
+import { kitEmail } from '../shared/kit-email';
+import { isKit, kitByLink, findKitOrder } from '../shared/kit-orders';
 import { abrirLibro, listOrdersByEmail, maskEmail } from '../shared/crypto-orders';
 import { emailI18n, type TiendaLang } from '../shared/email-i18n';
 
@@ -32,13 +34,7 @@ const PRODUCTS: Record<string, ProductConfig> = {
     emailCta: 'Open my Library',
     lang: 'en',
   },
-  'kit-escandallos': {
-    accessPath: '/kit-escandallos-access',
-    emailSubject: 'Tu acceso al Kit de Escandallos Pro',
-    emailTitle: 'Accede a tu Kit de Escandallos Pro',
-    emailBody: 'Haz clic en el botón para acceder a tu dashboard y descargar las 13 plantillas Excel + 2 bonus:',
-    emailCta: 'Acceder a mis Plantillas',
-  },
+  'kit-escandallos': kitEmail('kit-escandallos', 'recovery'),
   // Tienda EN (2026-09-24): gemelo de kit-escandallos (ver verify-purchase.ts).
   'food-cost-templates': {
     accessPath: '/en/digital-products/food-cost-templates/access',
@@ -48,13 +44,7 @@ const PRODUCTS: Record<string, ProductConfig> = {
     emailCta: 'Access my templates',
     lang: 'en',
   },
-  'pack-appcc': {
-    accessPath: '/pack-appcc-access',
-    emailSubject: 'Tu acceso al Pack de Plantillas APPCC',
-    emailTitle: 'Accede a tu Pack de Plantillas APPCC',
-    emailBody: 'Haz clic en el botón para acceder a tu dashboard y descargar los 19 registros + 2 bonus de seguridad alimentaria:',
-    emailCta: 'Acceder a mis Plantillas APPCC',
-  },
+  'pack-appcc': kitEmail('pack-appcc', 'recovery'),
   // Tienda EN (2026-10-03): gemelo de pack-appcc (ver verify-purchase.ts).
   'haccp-templates': {
     accessPath: '/en/digital-products/haccp-templates/access',
@@ -155,13 +145,7 @@ const PRODUCTS: Record<string, ProductConfig> = {
     emailBody: 'Haz clic en el botón para acceder a tu dashboard y descargar los 9 checklists profesionales:',
     emailCta: 'Acceder a mis Checklists',
   },
-  'kit-gestion-personal': {
-    accessPath: '/kit-gestion-personal-access',
-    emailSubject: 'Tu acceso al Kit de Gestión de Personal y Turnos',
-    emailTitle: 'Accede a tu Kit de Gestión de Personal',
-    emailBody: 'Haz clic en el botón para acceder a tu dashboard y descargar las 9 plantillas de gestión de personal:',
-    emailCta: 'Acceder a mis Plantillas',
-  },
+  'kit-gestion-personal': kitEmail('kit-gestion-personal', 'recovery'),
   // Tienda EN (2026-10-03): gemelo de kit-gestion-personal (ver verify-purchase.ts).
   'restaurant-schedule-templates': {
     accessPath: '/en/digital-products/restaurant-schedule-templates/access',
@@ -845,8 +829,7 @@ async function enviarEmailAcceso(
   });
 
   if (!res.ok) {
-    const errorBody = await res.text();
-    console.error(`Resend API error (${res.status}):`, errorBody);
+    console.error('Resend API error', res.status);
     return { ok: false, status: res.status };
   }
   return { ok: true };
@@ -870,13 +853,13 @@ export const handler: Handler = async (event) => {
 
   try {
     const { email, product } = JSON.parse(event.body || '{}');
-    if (!email) {
+    if (typeof email !== 'string' || !email.trim()) {
       return { statusCode: 400, headers, body: JSON.stringify({ error: 'Email required' }) };
     }
 
     // Reject an explicitly-provided but unknown product (avoid silent fallback to pro-prompts-ebook).
     // Legacy callers that omit `product` (undefined/null) keep the pro-prompts-ebook fallback.
-    if (product != null && !PRODUCTS[product]) {
+    if (product != null && (typeof product !== 'string' || !Object.hasOwn(PRODUCTS, product))) {
       return { statusCode: 400, headers, body: JSON.stringify({ error: 'unknown_product' }) };
     }
 
@@ -884,7 +867,10 @@ export const handler: Handler = async (event) => {
     const config = PRODUCTS[productId];
 
     // El cliente teclea el email a mano en "¿Ya compraste?": normalizar espacios/mayúsculas.
-    const emailNorm = String(email).trim().toLowerCase();
+    const emailNorm = email.trim().toLowerCase();
+    if (isKit(productId) && !/^[^\s@,;<>]+@[^\s@,;<>]+$/.test(emailNorm)) {
+      return { statusCode: 400, headers, body: JSON.stringify({ error: 'Email required' }) };
+    }
 
     // ── Ruta CRIPTO, primero (2026-09-05) ─────────────────────────────────
     // Se consulta el libro de pedidos ANTES que Stripe y sin depender de
@@ -916,7 +902,20 @@ export const handler: Handler = async (event) => {
 
     // Search Stripe for completed checkout sessions with this email
     const Stripe = (await import('stripe')).default;
-    const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, { apiVersion: '2024-12-18.acacia' });
+    const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
+
+    if (isKit(productId)) {
+      const recipient = await findKitOrder(stripe, productId, email);
+      if (!recipient) {
+        return { statusCode: 404, headers, body: JSON.stringify({ error: 'No purchase found' }) };
+      }
+      const jwt = (await import('jsonwebtoken')).default;
+      const token = jwt.sign({ email: recipient, product: productId }, process.env.JWT_SECRET!, { expiresIn: '365d' });
+      const result = await enviarEmailAcceso(recipient, token, config);
+      return result.ok
+        ? { statusCode: 200, headers, body: JSON.stringify({ sent: true }) }
+        : { statusCode: 502, headers, body: JSON.stringify({ error: 'Email send failed' }) };
+    }
 
     // Se consulta Stripe con la variante normalizada Y la literal (bug "email case-sensitive",
     // catalogado en CB PRODUCTOS-DIGITALES-ROADMAP §2). Se conserva la literal para no romper
@@ -928,7 +927,7 @@ export const handler: Handler = async (event) => {
     );
     const allSessions = results.flatMap((r) => r.data);
 
-    const paidSessions = allSessions.filter((s) => s.payment_status === 'paid');
+    const paidSessions = allSessions.filter((s) => s.payment_status === 'paid' && !kitByLink(s.payment_link));
 
     if (!paidSessions.length) {
       return { statusCode: 404, headers, body: JSON.stringify({ error: 'No purchase found' }) };
@@ -971,7 +970,7 @@ export const handler: Handler = async (event) => {
     console.log('Resend-access email sent to:', email);
     return { statusCode: 200, headers, body: JSON.stringify({ sent: true }) };
   } catch (err) {
-    console.error('resend-access error:', err);
+    console.error('resend-access error', err instanceof Error ? err.name : 'unknown');
     return { statusCode: 500, headers, body: JSON.stringify({ error: 'Server error' }) };
   }
 };

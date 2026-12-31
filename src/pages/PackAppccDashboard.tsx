@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { KIT_ITEMS, kitCounts } from '../data/kit-items';
 import { Helmet } from 'react-helmet-async';
 import {
   Download, Loader2, Globe, FileSpreadsheet, ArrowLeft,
@@ -6,55 +6,43 @@ import {
   AlertTriangle, Droplets, ShieldCheck, UserCheck, GraduationCap,
   Flame, Snowflake, Fish, Gauge,
 } from 'lucide-react';
-import { useAuth } from '@/hooks/useAuth';
+import { useKitFiles } from '../hooks/useKitFiles';
 import SaasDiscoveryBanner from '@/components/shared/SaasDiscoveryBanner';
 import ProductChangelog, { ProductVersionBadge } from '@/components/shared/ProductChangelog';
 import LogoBadge from '@/components/shared/LogoBadge';
 import WhatsAppProductSupport from '@/components/shared/WhatsAppProductSupport';
 
 // ── Template metadata ────────────────────────────────────────────
-const TEMPLATES = [
-  { key: 'temp-diario', icon: Thermometer, title: 'Registro Temperaturas Diario', desc: 'Control 2x/día de cámaras, congeladores y exposición con alertas automáticas.' },
-  { key: 'temp-recepcion', icon: Thermometer, title: 'Temperaturas Recepción', desc: 'Control de temperatura en recepción de mercancías con límites por producto.' },
-  { key: 'plan-limpieza', icon: SprayCan, title: 'Plan de Limpieza y Desinfección', desc: 'Plan maestro L+D con 32 zonas pre-rellenadas y frecuencias, dentro y fuera del local.' },
-  { key: 'registro-limpieza', icon: SprayCan, title: 'Registro Limpieza Diaria', desc: 'Checklist diario por turno con verificación y firma.' },
-  { key: 'recepcion', icon: ClipboardCheck, title: 'Checklist Recepción Mercancías', desc: 'Verificación de temperatura, caducidad, etiquetado y envase.' },
-  { key: 'trazabilidad', icon: Truck, title: 'Registro de Trazabilidad', desc: 'Entrada/salida de productos con lote, proveedor y fechas.' },
-  { key: 'plagas', icon: Bug, title: 'Control de Plagas (DDD)', desc: 'Registro de actuaciones DDD con certificados y calendario.' },
-  { key: 'alergenos', icon: AlertTriangle, title: 'Matriz de Alérgenos', desc: 'Los 14 alérgenos × platos de tu carta con desplegables S/T/N.' },
-  { key: 'aceite', icon: Droplets, title: 'Control Aceite de Fritura', desc: 'Test de compuestos polares con alertas OK/VIGILAR/CAMBIAR.' },
-  { key: 'agua', icon: Droplets, title: 'Control de Agua Potable', desc: 'Cloro residual, aspecto y análisis externos.' },
-  { key: 'acciones', icon: ClipboardCheck, title: 'Acciones Correctivas', desc: 'Incidencias con causa, medida adoptada y verificación.' },
-  { key: 'haccp', icon: ShieldCheck, title: 'Análisis Peligros HACCP', desc: 'Identificación de peligros en 7 fases con PCC y límites críticos.' },
-  { key: 'higiene', icon: UserCheck, title: 'Checklist Higiene Personal', desc: 'Normas de indumentaria, manos y conducta para imprimir.' },
-  { key: 'fichas-alergenos', icon: AlertTriangle, title: 'Fichas 14 Alérgenos', desc: 'Fichas imprimibles con descripción y dónde se encuentran.' },
-  { key: 'guia-inspeccion', icon: ShieldCheck, title: 'Guía Inspección Sanidad', desc: 'Los 25 puntos que revisa el inspector con autoevaluación.' },
-  { key: 'coccion', icon: Flame, title: 'Cocción y Regeneración', desc: 'Control de temperatura en el centro del producto con alerta OK/REPETIR.' },
-  { key: 'enfriamiento', icon: Snowflake, title: 'Enfriamiento y Descongelación', desc: 'Enfriamiento en la zona de peligro (60→10 °C) y descongelación en cámara.' },
-  { key: 'anisakis', icon: Fish, title: 'Congelación Anisakis', desc: 'Registro del PCC de congelación preventiva (−20 °C 24h o −35 °C 15h).' },
-  { key: 'termometros', icon: Gauge, title: 'Verificación de Termómetros', desc: 'Comprobación mensual de sondas con hielo fundente o ebullición.' },
-  { key: 'bonus-formacion', icon: GraduationCap, title: 'BONUS: Registro Formación', desc: 'Formación del personal en seguridad alimentaria.' },
-  { key: 'bonus-protocolo', icon: AlertTriangle, title: 'BONUS: Protocolo Alerta', desc: 'Cartel imprimible con los 7 pasos ante alerta alimentaria.' },
-  { key: 'guia-equivalencias', icon: Globe, title: 'Guía de Equivalencias para tu país', desc: 'Vocabulario, impuestos, sanidad, normas laborales y unidades de 20 países para adaptar tu producto.' },
-];
+const id = 'pack-appcc';
+const icons = {
+  'temp-diario': Thermometer,
+  'temp-recepcion': Thermometer,
+  'plan-limpieza': SprayCan,
+  'registro-limpieza': SprayCan,
+  'recepcion': ClipboardCheck,
+  'trazabilidad': Truck,
+  'plagas': Bug,
+  'alergenos': AlertTriangle,
+  'aceite': Droplets,
+  'agua': Droplets,
+  'acciones': ClipboardCheck,
+  'haccp': ShieldCheck,
+  'higiene': UserCheck,
+  'fichas-alergenos': AlertTriangle,
+  'guia-inspeccion': ShieldCheck,
+  'coccion': Flame,
+  'enfriamiento': Snowflake,
+  'anisakis': Fish,
+  'termometros': Gauge,
+  'bonus-formacion': GraduationCap,
+  'bonus-protocolo': AlertTriangle,
+  'guia-equivalencias': Globe,
+};
+const TEMPLATES = KIT_ITEMS[id];
+const counts = kitCounts(id);
 
 export default function PackAppccDashboard() {
-  const { token } = useAuth('pack-appcc-jwt');
-  const [files, setFiles] = useState<Record<string, string>>({});
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    if (!token) return;
-    fetch('/.netlify/functions/get-download-urls', {
-      headers: { Authorization: `Bearer ${token}` },
-    })
-      .then((r) => r.json())
-      .then((data) => {
-        if (data.files) setFiles(data.files);
-      })
-      .catch(() => {})
-      .finally(() => setLoading(false));
-  }, [token]);
+  const { files, loading } = useKitFiles(id);
 
   return (
     <>
@@ -92,7 +80,7 @@ export default function PackAppccDashboard() {
             <ProductVersionBadge productId="pack-appcc" />
           </div>
           <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">
-            Tus 19 registros de seguridad alimentaria listos para descargar.
+            Tus {counts.main} registros de seguridad alimentaria + {counts.bonus} bonus, listos para descargar.
             Acceso de por vida — incluye futuras actualizaciones.
           </p>
         </section>
@@ -101,12 +89,12 @@ export default function PackAppccDashboard() {
         <section className="pb-16 px-4">
           <div className="max-w-5xl mx-auto">
             <p className="text-[#FFD700] text-sm font-bold uppercase tracking-wider mb-6">
-              19 Registros + 3 Bonus · Descarga Directa
+              {counts.main} Registros + {counts.bonus} Bonus · Descarga Directa
             </p>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {TEMPLATES.map((tpl, i) => {
-                const Icon = tpl.icon;
+                const Icon = icons[tpl.key];
                 const url = files[tpl.key];
                 const isPrimary = i === 0;
 
@@ -125,7 +113,7 @@ export default function PackAppccDashboard() {
                       </div>
                       <div>
                         <h3 className="text-white font-bold text-sm leading-tight">{tpl.title}</h3>
-                        <p className="text-gray-500 text-xs mt-0.5">{tpl.key === 'guia-equivalencias' ? '.docx' : '.xlsx'}</p>
+                        <p className="text-gray-500 text-xs mt-0.5">.{tpl.format}</p>
                       </div>
                     </div>
                     <p className="text-gray-400 text-sm mb-4 leading-relaxed">{tpl.desc}</p>
@@ -147,7 +135,7 @@ export default function PackAppccDashboard() {
                         Descargar
                       </a>
                     ) : (
-                      <span className="text-gray-500 text-sm">Disponible pronto</span>
+                      <button type="button" className="text-[#FFD700] text-sm" onClick={() => window.location.reload()}>Reintentar</button>
                     )}
                   </div>
                 );

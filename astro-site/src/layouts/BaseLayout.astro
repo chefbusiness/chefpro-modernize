@@ -97,6 +97,7 @@ const pageDescription = resolveDatePlaceholders(description, undefined, lang);
 // Ruta actual normalizada para el registro: con `build.format: 'file'` Astro.url.pathname
 // puede llegar como `/kit-escandallos.html`; el registro guarda `/kit-escandallos`.
 const rutaActual = (Astro.url.pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/');
+const kitAccess = /^\/(?:pack-appcc|kit-escandallos|kit-gestion-personal)-access$/.test(rutaActual);
 const miselupPlacement: 'landing' | 'dashboard' | null = PRODUCTOS_ZONA_APP.some((p) => p.landingPath === rutaActual)
   ? 'landing'
   : PRODUCTOS_ZONA_APP.some((p) => p.libraryPath === rutaActual)
@@ -225,6 +226,18 @@ const emittedSchemas = omitGlobalApp
 <html lang={lang}>
   <head>
     <meta charset="utf-8" />
+    {kitAccess && <>
+      <meta name="referrer" content="no-referrer" />
+      <!-- Eliminar los parámetros antes de que los tags lean la URL de la página. -->
+      <script is:inline>
+        (() => {
+          const query = new URLSearchParams(location.search);
+          if (!['session_id', 'token', 'jwt'].some(key => query.has(key))) return;
+          window.kitAccessQuery = query;
+          history.replaceState(history.state, '', location.pathname);
+        })();
+      </script>
+    </>}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     {/* Lo PRIMERO tras el charset: el Consent Mode tiene que fijarse antes de
         que cargue nada que pueda sembrar una cookie publicitaria. */}

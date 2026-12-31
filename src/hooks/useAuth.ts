@@ -3,7 +3,8 @@ export function useAuth(storageKey = 'pro-prompts-jwt') {
   if (!token) return { isAuthenticated: false, email: null, token: null, product: null };
 
   try {
-    const payload = JSON.parse(atob(token.split('.')[1]));
+    const base64 = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    const payload = JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(base64), c => c.charCodeAt(0))));
     if (payload.exp < Date.now() / 1000) {
       localStorage.removeItem(storageKey);
       return { isAuthenticated: false, email: null, token: null, product: null };

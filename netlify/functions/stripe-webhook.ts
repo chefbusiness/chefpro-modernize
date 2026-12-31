@@ -28,11 +28,13 @@
 // El producto se deduce del payment_link de la sesión (mapa netlify/shared/payment-links.ts); si el
 // link no está mapeado se responde 200 con `ignored` (y se loguea) para que Stripe no reintente
 // en bucle. Si el envío del email falla se responde 500 → Stripe reintenta (hasta 3 días).
-// Si el cliente además aterriza en `-access`, recibirá un segundo email idéntico: aceptado.
+// Los tres kits envían desde este webhook para ambos dominios, una sola vez por pedido.
 import type { Handler } from '@netlify/functions';
 import type Stripe from 'stripe';
 import { PRODUCTS, sendAccessEmail } from './verify-purchase';
 import { resolveSession } from '../shared/purchase-validation';
+import { kitByLink, isKit } from '../shared/kit-orders';
+import { deliverKit } from '../shared/kit-delivery';
 
 const json = (statusCode: number, body: Record<string, unknown>) => ({
   statusCode,
@@ -59,7 +61,7 @@ export const handler: Handler = async (event) => {
   }
 
   const StripeCtor = (await import('stripe')).default;
-  const stripe = new StripeCtor(process.env.STRIPE_SECRET_KEY, { apiVersion: '2024-12-18.acacia' });
+  const stripe = new StripeCtor(process.env.STRIPE_SECRET_KEY);
 
   // La firma se calcula sobre el cuerpo CRUDO: no parsear antes de verificar.
   const raw = event.isBase64Encoded ? Buffer.from(event.body || '', 'base64') : Buffer.from(event.body || '', 'utf8');
@@ -81,9 +83,20 @@ export const handler: Handler = async (event) => {
     return json(200, { ignored: 'unpaid', payment_status: session.payment_status });
   }
 
+  const kit = kitByLink(session.payment_link);
+  if (kit) {
+    try {
+      return json(200, await deliverKit(stripe, event, session.id, kit, sendAccessEmail));
+    } catch {
+      console.error('[stripe-webhook] entrega pendiente de reintento', kit);
+      return json(500, { error: 'delivery_failed', product: kit });
+    }
+  }
+
   const email = (session.customer_details?.email || session.customer_email || '').trim();
   const resolved = await resolveSession(stripe, session);
   const productId = resolved.productId;
+  if (isKit(productId)) return json(500, { error: 'unregistered_kit_link' });
   if (!productId || !PRODUCTS[productId]) {
     console.error(`[stripe-webhook] sesión ${session.id} pagada con payment_link ${resolved.linkId} (${resolved.url}) SIN producto mapeado — regenerar netlify/shared/payment-links.ts`);
     return json(200, { ignored: 'unknown_product', link: resolved.linkId });

@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { KIT_ITEMS, kitCounts } from '../data/kit-items';
 import { Helmet } from 'react-helmet-async';
 import {
   Download, Loader2, Globe, FileSpreadsheet, ArrowLeft,
@@ -6,49 +6,37 @@ import {
   BarChart3, Calculator, TrendingDown, ClipboardList, ChefHat, PartyPopper, BookOpen,
   Scale, ReceiptText,
 } from 'lucide-react';
-import { useAuth } from '@/hooks/useAuth';
+import { useKitFiles } from '../hooks/useKitFiles';
 import SaasDiscoveryBanner from '@/components/shared/SaasDiscoveryBanner';
 import ProductChangelog, { ProductVersionBadge } from '@/components/shared/ProductChangelog';
 import LogoBadge from '@/components/shared/LogoBadge';
 import WhatsAppProductSupport from '@/components/shared/WhatsAppProductSupport';
 
 // ── Template metadata (matches ContentGrid order) ───────────────
-const TEMPLATES = [
-  { key: 'estandar', icon: UtensilsCrossed, title: 'Escandallo Estándar', desc: 'Plantilla completa para platos a la carta con fórmulas automáticas.' },
-  { key: 'degustacion', icon: ChefHat, title: 'Menú Degustación', desc: 'Para menús de 5 a 9 pases con resumen de coste global.' },
-  { key: 'menu-dia', icon: ClipboardList, title: 'Menú del Día', desc: 'Primer plato, segundo, postre y extras con rotación semanal.' },
-  { key: 'cocktails', icon: Wine, title: 'Cocktails y Bebidas', desc: 'Escandallos de cocktails con medidas exactas y merma de destilados.' },
-  { key: 'pasteleria', icon: CakeSlice, title: 'Pastelería', desc: 'Mermas reales de pastelería y rendimiento por receta.' },
-  { key: 'catering', icon: PartyPopper, title: 'Catering', desc: 'Materia prima + personal + logística en un solo presupuesto.' },
-  { key: 'cafeteria', icon: Coffee, title: 'Cafetería / Brunch', desc: 'Food cost objetivo 25-30% con ejemplos reales de cafetería.' },
-  { key: 'food-truck', icon: Truck, title: 'Food Truck', desc: 'Street food con punto de equilibrio diario incluido.' },
-  { key: 'mermas', icon: TrendingDown, title: 'Control de Mermas', desc: 'Registro semanal del desperdicio en 16 categorías, con semáforo y gráfico de evolución.' },
-  { key: 'calculadora-pvp', icon: Calculator, title: 'Calculadora de PVP', desc: 'PVP recomendado para 10 tipos de establecimiento.' },
-  { key: 'dashboard', icon: BarChart3, title: 'Dashboard Mensual', desc: 'Seguimiento de food cost durante 12 meses consecutivos.' },
-  { key: 'test-rendimiento', icon: Scale, title: 'Test de Rendimiento', desc: 'Despiece y cocción: pesa la pieza y obtén la merma real que llevas a tu escandallo.' },
-  { key: 'lista-precios', icon: ReceiptText, title: 'Lista de Precios de Ingredientes', desc: 'Precios de tus proveedores en una sola hoja, con alerta cuando un ingrediente sube.' },
-  { key: 'bonus-mermas', icon: TrendingDown, title: 'BONUS: Mermas + Inventario', desc: 'Plantilla avanzada de control de mermas con inventario integrado.' },
-  { key: 'bonus-guia', icon: BookOpen, title: 'BONUS: Guía Food Cost en 30 Días', desc: 'Guía paso a paso en PDF para bajar tu food cost 3-7 puntos en un mes.' },
-  { key: 'guia-equivalencias', icon: Globe, title: 'Guía de Equivalencias para tu país', desc: 'Vocabulario, impuestos, sanidad, normas laborales y unidades de 20 países para adaptar tu producto.' },
-];
+const id = 'kit-escandallos';
+const icons = {
+  'estandar': UtensilsCrossed,
+  'degustacion': ChefHat,
+  'menu-dia': ClipboardList,
+  'cocktails': Wine,
+  'pasteleria': CakeSlice,
+  'catering': PartyPopper,
+  'cafeteria': Coffee,
+  'food-truck': Truck,
+  'mermas': TrendingDown,
+  'calculadora-pvp': Calculator,
+  'dashboard': BarChart3,
+  'test-rendimiento': Scale,
+  'lista-precios': ReceiptText,
+  'bonus-mermas': TrendingDown,
+  'bonus-guia': BookOpen,
+  'guia-equivalencias': Globe,
+};
+const TEMPLATES = KIT_ITEMS[id];
+const counts = kitCounts(id);
 
 export default function KitEscandallosDashboard() {
-  const { token } = useAuth('kit-escandallos-jwt');
-  const [files, setFiles] = useState<Record<string, string>>({});
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    if (!token) return;
-    fetch('/.netlify/functions/get-download-urls', {
-      headers: { Authorization: `Bearer ${token}` },
-    })
-      .then((r) => r.json())
-      .then((data) => {
-        if (data.files) setFiles(data.files);
-      })
-      .catch(() => {})
-      .finally(() => setLoading(false));
-  }, [token]);
+  const { files, loading } = useKitFiles(id);
 
   return (
     <>
@@ -86,7 +74,7 @@ export default function KitEscandallosDashboard() {
             <ProductVersionBadge productId="kit-escandallos" />
           </div>
           <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">
-            Tus 13 plantillas + 3 bonus, listas para descargar.
+            Tus {counts.main} plantillas + {counts.bonus} bonus, listas para descargar.
             Acceso de por vida — incluye futuras actualizaciones.
           </p>
         </section>
@@ -95,12 +83,12 @@ export default function KitEscandallosDashboard() {
         <section className="pb-16 px-4">
           <div className="max-w-5xl mx-auto">
             <p className="text-[#FFD700] text-sm font-bold uppercase tracking-wider mb-6">
-              13 Plantillas + 3 Bonus · Descarga Directa
+              {counts.main} Plantillas + {counts.bonus} Bonus · Descarga Directa
             </p>
 
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {TEMPLATES.map((tpl, i) => {
-                const Icon = tpl.icon;
+                const Icon = icons[tpl.key];
                 const url = files[tpl.key];
                 const isPrimary = i === 0;
 
@@ -119,7 +107,7 @@ export default function KitEscandallosDashboard() {
                       </div>
                       <div>
                         <h3 className="text-white font-bold text-sm leading-tight">{tpl.title}</h3>
-                        <p className="text-gray-500 text-xs mt-0.5">{tpl.key === 'bonus-guia' ? '.pdf' : tpl.key === 'guia-equivalencias' ? '.docx' : '.xlsx'}</p>
+                        <p className="text-gray-500 text-xs mt-0.5">.{tpl.format}</p>
                       </div>
                     </div>
                     <p className="text-gray-400 text-sm mb-4 leading-relaxed">{tpl.desc}</p>
@@ -141,7 +129,7 @@ export default function KitEscandallosDashboard() {
                         Descargar
                       </a>
                     ) : (
-                      <span className="text-gray-500 text-sm">Disponible pronto</span>
+                      <button type="button" className="text-[#FFD700] text-sm" onClick={() => window.location.reload()}>Reintentar</button>
                     )}
                   </div>
                 );
