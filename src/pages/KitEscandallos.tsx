@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { kitCopyrightYear } from '../data/kit-items';
 import HeroSection from '@/components/kit-escandallos/HeroSection';
 import ContentGrid from '@/components/kit-escandallos/ContentGrid';
 import WhySection from '@/components/kit-escandallos/WhySection';
@@ -62,7 +63,6 @@ export default function KitEscandallos() {
             "url": "https://aichef.pro/kit-escandallos",
             "priceCurrency": "EUR",
             "price": "12.00",
-            "priceValidUntil": "2026-12-31",
             "availability": "https://schema.org/InStock",
             "seller": { "@type": "Organization", "name": "AI Chef Pro", "url": "https://aichef.pro" }
           },
@@ -144,7 +144,7 @@ export default function KitEscandallos() {
         <footer className="py-8 pb-24 md:pb-8 px-4 border-t border-white/10">
           <div className="max-w-4xl mx-auto text-center">
             <p className="text-gray-500 text-sm mb-2">
-              © 2026 AI Chef Pro · Todos los derechos reservados
+              © {kitCopyrightYear()} AI Chef Pro · Todos los derechos reservados
             </p>
             <div className="flex flex-wrap items-center justify-center gap-2 md:gap-4 text-sm">
               <a href="https://aichef.pro" className="text-gray-500 hover:text-[#FFD700] transition-colors">aichef.pro</a>

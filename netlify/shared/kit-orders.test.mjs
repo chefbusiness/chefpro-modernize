@@ -4,7 +4,7 @@ import { execFileSync } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { KIT_LINK_IDS, isKit, kitByLink, validKitOrder, findKitOrder } from './kit-orders.ts';
-import { KIT_ITEMS, kitCounts } from '../../src/data/kit-items.ts';
+import { KIT_ITEMS, kitCounts, kitCopyrightYear } from '../../src/data/kit-items.ts';
 import { PRODUCTS_CONFIG } from '../../src/data/productos-digitales-config.ts';
 import { PRODUCT_CHANGELOGS } from '../../src/data/productos-changelog.ts';
 import { PAYMENT_LINKS } from './payment-links.ts';
@@ -45,6 +45,21 @@ test('la tienda y los tres paneles utilizan los 48 recursos de la edición vigen
     const tree = execFileSync('git', ['ls-files', '-z', '--', ...ids.map(id => 'astro-site/public/dl/' + id + '/')],
       { cwd: root, encoding: 'utf8' }).split('\0').filter(Boolean);
     assert.ok(tree.length === resources.length && resources.every(path => tree.includes(path)));
+  }
+});
+
+test('las fichas toman la edición del registro y el calendario solo cambia el copyright', async () => {
+  assert.equal(kitCopyrightYear(new Date('2026-12-31T22:59:59Z')), '2026');
+  assert.equal(kitCopyrightYear(new Date('2026-12-31T23:00:00Z')), '2027');
+  for (const id of ids) {
+    const { default: landing } = await import('../../astro-site/src/data/productos/kits/' + id + '.ts');
+    const { version, updated } = PRODUCT_CHANGELOGS[id];
+    const [year, month] = updated.split('-');
+    const monthName = new Intl.DateTimeFormat('es-ES', { month: 'long', timeZone: 'UTC' })
+      .format(new Date(year + '-' + month + '-01T12:00Z'));
+    assert.equal(landing.updateNote, 'Producto actualizado · Versión ' + version + ' · ' + monthName + ' ' + year);
+    assert.equal(landing.schema.price, id === 'kit-escandallos' ? '12.00' : '14.00');
+    assert.equal(landing.schema.priceValidUntil, undefined);
   }
 });
 

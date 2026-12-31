@@ -1,4 +1,4 @@
-import { KIT_ITEMS, kitCounts } from '../data/kit-items';
+import { KIT_ITEMS, kitCounts, kitCopyrightYear } from '../data/kit-items';
 import { Helmet } from 'react-helmet-async';
 import {
   Download, Loader2, Globe, FileSpreadsheet, ArrowLeft,
@@ -168,7 +168,7 @@ export default function KitEscandallosDashboard() {
         <footer className="py-8 px-4 border-t border-white/10">
           <div className="max-w-4xl mx-auto text-center">
             <p className="text-gray-500 text-sm mb-2">
-              © 2026 AI Chef Pro · Kit de Escandallos Pro · Todos los derechos reservados
+              © {kitCopyrightYear()} AI Chef Pro · Kit de Escandallos Pro · Todos los derechos reservados
             </p>
             <div className="flex flex-wrap items-center justify-center gap-2 md:gap-4 text-sm">
               <a href="https://aichef.pro" className="text-gray-500 hover:text-[#FFD700] transition-colors">aichef.pro</a>

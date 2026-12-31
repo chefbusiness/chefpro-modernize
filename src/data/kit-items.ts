@@ -58,6 +58,10 @@ export const KIT_ITEMS = {
 
 export type KitId = keyof typeof KIT_ITEMS;
 
+// Solo el pie sigue el calendario. La edición del kit mantiene su fecha real.
+export const kitCopyrightYear = (now = new Date()) =>
+  new Intl.DateTimeFormat('es-ES', { timeZone: 'Europe/Madrid', year: 'numeric' }).format(now);
+
 export function kitCounts(id: KitId) {
   const items = KIT_ITEMS[id];
   const bonus = items.filter(item => item.key.startsWith('bonus-') || item.key === 'guia-equivalencias').length;
