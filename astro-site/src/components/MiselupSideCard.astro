@@ -240,7 +240,24 @@ const ctaHref = `https://app.miselup.pro/signup?utm_source=aichef&utm_medium=sid
           var seen = true;
           try { seen = !!sessionStorage.getItem('miselupCardSeen'); } catch (e) { seen = true; }
           if (!seen) {
+            // En una ficha con galería, deja a la vista las capturas. Respeta las
+            // aperturas manuales y no quites el foco a quien esté usando la tarjeta.
+            var gallery = document.querySelector('product-previews');
+            var manual = false;
+            if (gallery) card.addEventListener('click', function () { manual = true; }, { once: true });
             setTimeout(function () {
+              if (gallery) {
+                var rect = gallery.getBoundingClientRect();
+                if (manual || card.contains(document.activeElement) ||
+                    (rect.top < window.innerHeight && rect.bottom > 0) || !('IntersectionObserver' in window)) return;
+                var observer = new IntersectionObserver(function (entries) {
+                  if (!entries[0].isIntersecting) return;
+                  observer.disconnect();
+                  if (manual || card.contains(document.activeElement)) return;
+                  card.classList.remove('is-open'); syncAria();
+                });
+                observer.observe(gallery);
+              }
               card.classList.add('is-open'); syncAria();
               try { sessionStorage.setItem('miselupCardSeen', '1'); } catch (e) {}
             }, 2000);
