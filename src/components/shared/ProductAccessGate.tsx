@@ -3,6 +3,7 @@ import { useSearchParams, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { Loader2 } from 'lucide-react';
 import { compraDesdeRespuesta, medirCompraVerificada } from '../../lib/medicion-compra';
+import { kitRecoveryPath } from '../../lib/kit-recovery';
 
 interface Props {
   productId: string;
@@ -47,11 +48,13 @@ export default function ProductAccessGate({
   lang = 'es',
 }: Props) {
   const t = COPY[lang === 'en' ? 'en' : 'es'];
-  const [params] = useSearchParams();
+  const [query] = useSearchParams();
+  const [params] = useState(() => (window as Window & { kitAccessQuery?: URLSearchParams }).kitAccessQuery ?? query);
   const navigate = useNavigate();
   const [status, setStatus] = useState<Status>('loading');
 
   useEffect(() => {
+    delete (window as Window & { kitAccessQuery?: URLSearchParams }).kitAccessQuery;
     const checkoutToken = params.get('session_id') || params.get('token');
     const jwtToken = params.get('jwt');
 
@@ -125,10 +128,10 @@ export default function ProductAccessGate({
               </a>
             </p>
             <a
-              href={landingPath}
+              href={kitRecoveryPath(landingPath)}
               className="inline-block px-6 py-3 bg-[#FFD700] text-black font-bold rounded-xl hover:bg-[#FFD700]/90 transition-all"
             >
-              {t.backTo}{productLabel}
+              {kitRecoveryPath(landingPath) !== landingPath ? 'Recuperar acceso' : t.backTo + productLabel}
             </a>
           </div>
         )}

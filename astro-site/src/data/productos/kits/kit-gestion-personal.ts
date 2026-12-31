@@ -29,6 +29,7 @@
 // Requirió añadir 3 iconos nuevos a Icon.astro (Euro, UserPlus, Palmtree), extraídos EXACTOS
 // de node_modules/lucide-react v0.462.0 (Palmtree es alias de TreePalm → kebab "tree-palm").
 import type { KitExcelData } from './types';
+import { kitUpdateNote } from '../../../../../src/data/productos-changelog.ts';
 
 const data: KitExcelData = {
   slug: 'kit-gestion-personal',
@@ -48,7 +49,6 @@ const data: KitExcelData = {
     productDescription:
       '9 plantillas Excel con fórmulas automáticas para gestionar turnos, horas extra, coste laboral, onboarding, vacaciones y evaluación de equipo en hostelería.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema (MÁS CORTAS que las FAQ on-page — VERBATIM del Helmet)
     faqs: [
       {
@@ -297,7 +297,7 @@ const data: KitExcelData = {
     { href: '/guia-churreria-chocolateria', label: 'Cómo Montar una Churrería-Chocolatería' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.0 · agosto 2026',
+  updateNote: kitUpdateNote('kit-gestion-personal'),
 
   alreadyBought: {
     product: 'kit-gestion-personal',

@@ -15,6 +15,7 @@
 // Interacción (acordeón FAQ, marquee de testimonios, formulario "¿ya compraste?") en
 // <script> vanilla. Idéntico enfoque y scaffold que KitTareasLandingPage.astro.
 import type { KitExcelData } from '../../data/productos/kits/types';
+import { KIT_ITEMS, kitCopyrightYear } from '../../../../src/data/kit-items';
 import Icon from '../Icon.astro';
 // Segunda puerta de pago (NOWPayments). Stripe sigue siendo el CTA dorado PRINCIPAL;
 // esto es el botón secundario para quien no tiene tarjeta internacional. Se pinta SÓLO
@@ -46,6 +47,9 @@ const { data, stripeLink, lang = 'es' } = Astro.props;
 // Diccionario de interfaz: los idiomas sin diccionario propio caen al ES.
 const UI: Partial<Record<Locale, typeof uiEs>> = { es: uiEs, en: uiEn };
 const ui = UI[lang] ?? uiEs;
+const copyright = Object.hasOwn(KIT_ITEMS, data.slug)
+  ? ui.copyright.replace(/© \d{4}/, '© ' + kitCopyrightYear())
+  : ui.copyright;
 const tienda = TIENDAS[lang] ?? TIENDAS.es;
 const landingPath = tiendaProductoPath(lang, data.slug, 'landing');
 
@@ -731,7 +735,7 @@ const nlSp = (s: string) => '\n' + s + ' ';
   {/* ===== 16. Footer + AlreadyBought ===== */}
   <footer class="py-8 pb-24 md:pb-8 px-4 border-t border-white/10">
     <div class="max-w-4xl mx-auto text-center">
-      <p class="text-gray-500 text-sm mb-2">{ui.copyright}</p>
+      <p class="text-gray-500 text-sm mb-2">{copyright}</p>
       <div class="flex flex-wrap items-center justify-center gap-2 md:gap-4 text-sm">
         {data.footerLinks.map((link, i) => (
           <Fragment>
@@ -741,12 +745,12 @@ const nlSp = (s: string) => '\n' + s + ' ';
         ))}
       </div>
       {/* AlreadyBought — fetch a /.netlify/functions/resend-access con product EXACTO */}
-      <div class="border-t border-white/10 pt-8 mt-4">
+      <div id="recuperar-acceso" class="border-t border-white/10 pt-8 mt-4">
         <div class="text-center">
           <p class="text-white font-semibold text-sm mb-1">{data.alreadyBought.label}</p>
           <p class="text-gray-500 text-xs mb-3">{ui.alreadyBoughtHelp}</p>
-          <form data-ab-form data-ab-product={data.alreadyBought.product} class="flex items-center justify-center gap-2 max-w-sm mx-auto">
-            <input type="email" name="email" placeholder={ui.alreadyBoughtPlaceholder} required class="flex-1 px-4 py-2 bg-white/5 border border-white/10 rounded-lg text-white text-sm placeholder:text-gray-500 focus:outline-none focus:border-[#FFD700]/40" />
+          <form data-ab-form data-ab-product={data.alreadyBought.product} class="flex flex-wrap items-center justify-center gap-2 max-w-sm mx-auto">
+            <input type="email" name="email" placeholder={ui.alreadyBoughtPlaceholder} required class="min-w-0 flex-auto px-4 py-2 bg-white/5 border border-white/10 rounded-lg text-white text-sm placeholder:text-gray-500 focus:outline-none focus:border-[#FFD700]/40" />
             <button type="submit" data-ab-submit class="px-4 py-2 bg-white/10 border border-white/10 text-gray-300 text-sm font-medium rounded-lg hover:bg-white/15 hover:text-white transition-all disabled:opacity-50 flex items-center gap-2">
               <Icon name="Mail" class="w-4 h-4" />
               {nl(ui.alreadyBoughtSubmit)}
@@ -756,7 +760,7 @@ const nlSp = (s: string) => '\n' + s + ' ';
             <Icon name="CheckCircle" class="w-4 h-4" />
             <span>{ui.alreadyBoughtSuccess}</span>
           </div>
-          <p data-ab-error class="hidden text-red-400 text-xs mt-2">{ui.alreadyBoughtError}</p>
+          <p data-ab-error role="alert" class="hidden text-red-400 text-xs mt-2">{ui.alreadyBoughtError}</p>
         </div>
       </div>
     </div>
@@ -880,6 +884,10 @@ const nlSp = (s: string) => '\n' + s + ' ';
     const successEl = document.querySelector('[data-ab-success]') as HTMLElement;
     const errorEl = document.querySelector('[data-ab-error]') as HTMLElement;
     const submitBtn = abForm.querySelector('[data-ab-submit]') as HTMLButtonElement;
+    const missing = errorEl.textContent;
+    const unavailable = document.documentElement.lang === 'es'
+      ? 'No se pudo reenviar el acceso. Inténtalo de nuevo o contacta con info@aichef.pro.'
+      : 'Unable to resend access. Please try again or contact info@aichef.pro.';
     abForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const emailInput = abForm.querySelector('input[name="email"]') as HTMLInputElement;
@@ -887,6 +895,7 @@ const nlSp = (s: string) => '\n' + s + ' ';
       if (!email) return;
       submitBtn.disabled = true;
       errorEl.classList.add('hidden');
+      errorEl.textContent = unavailable;
       try {
         const res = await fetch('/.netlify/functions/resend-access', {
           method: 'POST',
@@ -898,6 +907,7 @@ const nlSp = (s: string) => '\n' + s + ' ';
           successEl.classList.remove('hidden');
           successEl.classList.add('flex');
         } else {
+          if (res.status === 404) errorEl.textContent = missing;
           errorEl.classList.remove('hidden');
           submitBtn.disabled = false;
         }

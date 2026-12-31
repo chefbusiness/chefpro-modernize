@@ -2551,6 +2551,13 @@ const MESES = [
   'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre',
 ];
 
+/** Mismo registro para la nota de la ficha y el historial de descargas. */
+export function kitUpdateNote(id: import('./kit-items').KitId): string {
+  const { version, updated } = PRODUCT_CHANGELOGS[id];
+  const [year, month] = updated.split('-').map(Number);
+  return `Producto actualizado · Versión ${version} · ${MESES[month - 1]} ${year}`;
+}
+
 /** "18 de agosto de 2026" a partir de "2026-08-18" (sin depender de Intl/timezone). */
 export function formatFechaLarga(iso: string): string {
   const [y, m, d] = iso.split('-').map(Number);

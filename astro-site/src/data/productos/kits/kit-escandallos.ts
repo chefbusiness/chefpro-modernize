@@ -6,6 +6,7 @@
 //   · src/data/testimonials-escandallos.ts (10 testimonios)
 // DINERO: stripeEnvKey = VITE_STRIPE_PAYMENT_LINK_ESCANDALLOS (resuelto en el wrapper .astro).
 import type { KitExcelData } from './types';
+import { kitUpdateNote } from '../../../../../src/data/productos-changelog.ts';
 
 const data: KitExcelData = {
   slug: 'kit-escandallos',
@@ -25,7 +26,6 @@ const data: KitExcelData = {
     productDescription:
       '13 plantillas de escandallos con fórmulas automáticas, mermas precargadas y calculadora de PVP. Para chefs, gerentes y dueños de restaurante.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema (MÁS CORTAS que las FAQ on-page — VERBATIM del Helmet)
     faqs: [
       {
@@ -291,7 +291,7 @@ const data: KitExcelData = {
     { href: '/plan-negocio-hamburgueseria', label: 'Plan de Negocio: Hamburguesería Smash' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.1 · septiembre 2026',
+  updateNote: kitUpdateNote('kit-escandallos'),
 
   alreadyBought: {
     product: 'kit-escandallos',

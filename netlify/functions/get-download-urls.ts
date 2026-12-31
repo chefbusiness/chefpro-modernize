@@ -1,25 +1,9 @@
 import type { Handler } from '@netlify/functions';
+import { PRODUCTS_CONFIG } from '../../src/data/productos-digitales-config';
 
 // ── File maps per product (no env vars needed) ──────────────────
 const PRODUCT_FILES: Record<string, Record<string, string>> = {
-  'kit-escandallos': {
-    'estandar': '/dl/kit-escandallos/01-escandallo-estandar.xlsx',
-    'degustacion': '/dl/kit-escandallos/02-menu-degustacion.xlsx',
-    'menu-dia': '/dl/kit-escandallos/03-menu-del-dia.xlsx',
-    'cocktails': '/dl/kit-escandallos/04-cocktails-bebidas.xlsx',
-    'pasteleria': '/dl/kit-escandallos/05-pasteleria.xlsx',
-    'catering': '/dl/kit-escandallos/06-catering.xlsx',
-    'cafeteria': '/dl/kit-escandallos/07-cafeteria-brunch.xlsx',
-    'food-truck': '/dl/kit-escandallos/08-food-truck.xlsx',
-    'mermas': '/dl/kit-escandallos/09-control-mermas.xlsx',
-    'calculadora-pvp': '/dl/kit-escandallos/10-calculadora-pvp.xlsx',
-    'dashboard': '/dl/kit-escandallos/11-dashboard-food-cost-mensual.xlsx',
-    'test-rendimiento': '/dl/kit-escandallos/12-test-de-rendimiento.xlsx',
-    'lista-precios': '/dl/kit-escandallos/13-lista-precios-ingredientes.xlsx',
-    'bonus-mermas': '/dl/kit-escandallos/BONUS-mermas-inventario.xlsx',
-    'bonus-guia': '/dl/kit-escandallos/BONUS-guia-food-cost-30-dias.pdf',
-    'guia-equivalencias': '/dl/kit-escandallos/guia-equivalencias-kit-escandallos.docx',
-  },
+  'kit-escandallos': PRODUCTS_CONFIG['kit-escandallos'].files,
   // Tienda EN (2026-09-24): Food Cost Kit Pro. MISMAS claves que kit-escandallos (las del
   // TEMPLATES de src/pages/FoodCostKitDashboard.tsx) → ficheros EN de /dl/food-cost-templates/.
   'food-cost-templates': {
@@ -49,30 +33,7 @@ const PRODUCT_FILES: Record<string, Record<string, string>> = {
     'bonus23': '/dl/ai-prompts-for-restaurants/bonus-2-3-templates-cheat-sheet.xlsx',
     'equivalents-guide': '/dl/en-shared/hospitality-equivalents-us-uk-canada-australia.docx',
   },
-  'pack-appcc': {
-    'temp-diario': '/dl/pack-appcc/01-registro-temperaturas-diario.xlsx',
-    'temp-recepcion': '/dl/pack-appcc/02-registro-temperaturas-recepcion.xlsx',
-    'plan-limpieza': '/dl/pack-appcc/03-plan-limpieza-desinfeccion.xlsx',
-    'registro-limpieza': '/dl/pack-appcc/04-registro-limpieza-diaria.xlsx',
-    'recepcion': '/dl/pack-appcc/05-checklist-recepcion-mercancias.xlsx',
-    'trazabilidad': '/dl/pack-appcc/06-registro-trazabilidad.xlsx',
-    'plagas': '/dl/pack-appcc/07-control-plagas-ddd.xlsx',
-    'alergenos': '/dl/pack-appcc/08-matriz-alergenos.xlsx',
-    'aceite': '/dl/pack-appcc/09-control-aceite-fritura.xlsx',
-    'agua': '/dl/pack-appcc/10-control-agua-potable.xlsx',
-    'acciones': '/dl/pack-appcc/11-registro-acciones-correctivas.xlsx',
-    'haccp': '/dl/pack-appcc/12-analisis-peligros-haccp.xlsx',
-    'higiene': '/dl/pack-appcc/13-checklist-higiene-personal.xlsx',
-    'fichas-alergenos': '/dl/pack-appcc/14-fichas-14-alergenos.xlsx',
-    'guia-inspeccion': '/dl/pack-appcc/15-guia-inspeccion-sanidad.xlsx',
-    'coccion': '/dl/pack-appcc/16-registro-coccion-regeneracion.xlsx',
-    'enfriamiento': '/dl/pack-appcc/17-registro-enfriamiento-descongelacion.xlsx',
-    'anisakis': '/dl/pack-appcc/18-registro-congelacion-anisakis.xlsx',
-    'termometros': '/dl/pack-appcc/19-verificacion-termometros.xlsx',
-    'bonus-formacion': '/dl/pack-appcc/BONUS-01-registro-formacion.xlsx',
-    'bonus-protocolo': '/dl/pack-appcc/BONUS-02-protocolo-alerta-alimentaria.xlsx',
-    'guia-equivalencias': '/dl/pack-appcc/guia-equivalencias-pack-appcc.docx',
-  },
+  'pack-appcc': PRODUCTS_CONFIG['pack-appcc'].files,
   // Tienda EN (2026-10-03): HACCP Food Safety Kit Pro. MISMAS claves que pack-appcc (las del
   // TEMPLATES de src/pages/HaccpKitDashboard.tsx) → ficheros EN de /dl/haccp-templates/ (SPEC haccp-kit §2.1).
   'haccp-templates': {
@@ -303,18 +264,7 @@ const PRODUCT_FILES: Record<string, Record<string, string>> = {
     'bonus-calendario': '/dl/kit-tareas-chef-privado/BONUS-02-calendario-anual-demanda.xlsx',
     'guia-equivalencias': '/dl/kit-tareas-chef-privado/guia-equivalencias-kit-tareas-chef-privado.docx',
   },
-  'kit-gestion-personal': {
-    'cuadrante': '/dl/kit-gestion-personal/01-cuadrante-turnos-semanal.xlsx',
-    'horas-extra': '/dl/kit-gestion-personal/02-control-horas-extras.xlsx',
-    'coste-laboral': '/dl/kit-gestion-personal/03-coste-laboral-mensual.xlsx',
-    'onboarding': '/dl/kit-gestion-personal/04-onboarding-nuevo-empleado.xlsx',
-    'vacaciones': '/dl/kit-gestion-personal/05-planificacion-vacaciones.xlsx',
-    'evaluacion': '/dl/kit-gestion-personal/06-evaluacion-desempeno.xlsx',
-    'directorio': '/dl/kit-gestion-personal/07-directorio-plantilla.xlsx',
-    'bonus-briefing': '/dl/kit-gestion-personal/BONUS-01-briefing-cambio-turno.xlsx',
-    'bonus-calculadora': '/dl/kit-gestion-personal/BONUS-02-calculadora-plantilla-optima.xlsx',
-    'guia-equivalencias': '/dl/kit-gestion-personal/guia-equivalencias-kit-gestion-personal.docx',
-  },
+  'kit-gestion-personal': PRODUCTS_CONFIG['kit-gestion-personal'].files,
   // Tienda EN (2026-10-03): Restaurant Staff Scheduling Kit Pro. MISMAS claves que kit-gestion-personal
   // (las del TEMPLATES de src/pages/RestaurantScheduleKitDashboard.tsx) → ficheros EN de
   // /dl/restaurant-schedule-templates/ (SPEC staff-kit §2.1).
@@ -1568,6 +1518,7 @@ export const handler: Handler = async (event) => {
     'Content-Type': 'application/json',
     'Access-Control-Allow-Origin': '*',
     'Access-Control-Allow-Headers': 'Content-Type, Authorization',
+    'Cache-Control': 'private, no-store',
   };
 
   if (event.httpMethod === 'OPTIONS') {

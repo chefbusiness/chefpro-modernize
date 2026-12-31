@@ -14,6 +14,7 @@
 //   · stickyVariant = 'v2' (default; SPA usa px-3 max-w-screen-sm, CTA "COMPRAR")
 //   · authorBadges = default acentuado ['Consultor Gastronómico desde 2010', 'En cocina desde los 17 años'] (SPA idéntico)
 import type { KitExcelData } from './types';
+import { kitUpdateNote } from '../../../../../src/data/productos-changelog.ts';
 
 const data: KitExcelData = {
   slug: 'pack-appcc',
@@ -33,7 +34,6 @@ const data: KitExcelData = {
     productDescription:
       '19 plantillas profesionales de seguridad alimentaria para hostelería: registros de temperatura, limpieza, trazabilidad, alérgenos, HACCP, control de plagas. Obligatorio por ley en España.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema (MÁS CORTAS que las FAQ on-page — VERBATIM del Helmet)
     faqs: [
       {
@@ -284,7 +284,7 @@ const data: KitExcelData = {
     { href: '/pro-prompts-ebook', label: 'Pro Prompts eBook' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.0 · agosto 2026',
+  updateNote: kitUpdateNote('pack-appcc'),
 
   alreadyBought: {
     product: 'pack-appcc',

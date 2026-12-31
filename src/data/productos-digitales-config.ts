@@ -20,6 +20,8 @@
  *     namespace the bundled kits' downloads.
  */
 
+import { kitCounts } from './kit-items.ts';
+
 export interface ProductDigitalConfig {
   /** Slug — must match the productId used in *AccessGate wrappers. */
   id: string;
@@ -90,10 +92,10 @@ export const PRODUCTS_CONFIG: Record<string, ProductDigitalConfig> = {
     accessPath: '/kit-escandallos-access',
     emailSubject: 'Tu acceso al Kit de Escandallos Pro',
     emailTitle: '¡Gracias por tu compra!',
-    emailBodyPostPurchase: 'Tu acceso al <strong>Kit de Escandallos Pro</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar las 13 plantillas Excel + 2 bonus:',
+    emailBodyPostPurchase: `Tu acceso al <strong>Kit de Escandallos Pro</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar las ${kitCounts('kit-escandallos').main} plantillas Excel + ${kitCounts('kit-escandallos').bonus} bonus:`,
     emailCta: 'Acceder a mis Plantillas',
     emailTitleResend: 'Accede a tu Kit de Escandallos Pro',
-    emailBodyResend: 'Haz clic en el botón para acceder a tu dashboard y descargar las 13 plantillas Excel + 2 bonus:',
+    emailBodyResend: `Haz clic en el botón para acceder a tu dashboard y descargar las ${kitCounts('kit-escandallos').main} plantillas Excel + ${kitCounts('kit-escandallos').bonus} bonus:`,
     files: {
       'estandar': '/dl/kit-escandallos/01-escandallo-estandar.xlsx',
       'degustacion': '/dl/kit-escandallos/02-menu-degustacion.xlsx',
@@ -109,6 +111,8 @@ export const PRODUCTS_CONFIG: Record<string, ProductDigitalConfig> = {
       'test-rendimiento': '/dl/kit-escandallos/12-test-de-rendimiento.xlsx',
       'lista-precios': '/dl/kit-escandallos/13-lista-precios-ingredientes.xlsx',
       'bonus-mermas': '/dl/kit-escandallos/BONUS-mermas-inventario.xlsx',
+      'bonus-guia': '/dl/kit-escandallos/BONUS-guia-food-cost-30-dias.pdf',
+      'guia-equivalencias': '/dl/kit-escandallos/guia-equivalencias-kit-escandallos.docx',
     },
   },
   // International store (EN, 2026-09-24): twin of kit-escandallos, independent product.
@@ -186,10 +190,10 @@ export const PRODUCTS_CONFIG: Record<string, ProductDigitalConfig> = {
     accessPath: '/pack-appcc-access',
     emailSubject: 'Tu acceso al Pack de Plantillas APPCC',
     emailTitle: '¡Gracias por tu compra!',
-    emailBodyPostPurchase: 'Tu acceso al <strong>Pack de Plantillas APPCC</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar los 19 registros + 2 bonus de seguridad alimentaria:',
+    emailBodyPostPurchase: `Tu acceso al <strong>Pack de Plantillas APPCC</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar los ${kitCounts('pack-appcc').main} registros + ${kitCounts('pack-appcc').bonus} bonus de seguridad alimentaria:`,
     emailCta: 'Acceder a mis Plantillas APPCC',
     emailTitleResend: 'Accede a tu Pack de Plantillas APPCC',
-    emailBodyResend: 'Haz clic en el botón para acceder a tu dashboard y descargar los 19 registros + 2 bonus de seguridad alimentaria:',
+    emailBodyResend: `Haz clic en el botón para acceder a tu dashboard y descargar los ${kitCounts('pack-appcc').main} registros + ${kitCounts('pack-appcc').bonus} bonus de seguridad alimentaria:`,
     files: {
       'temp-diario': '/dl/pack-appcc/01-registro-temperaturas-diario.xlsx',
       'temp-recepcion': '/dl/pack-appcc/02-registro-temperaturas-recepcion.xlsx',
@@ -206,16 +210,13 @@ export const PRODUCTS_CONFIG: Record<string, ProductDigitalConfig> = {
       'higiene': '/dl/pack-appcc/13-checklist-higiene-personal.xlsx',
       'fichas-alergenos': '/dl/pack-appcc/14-fichas-14-alergenos.xlsx',
       'guia-inspeccion': '/dl/pack-appcc/15-guia-inspeccion-sanidad.xlsx',
-      // COM-R2-02: faltaban las 4 claves de los registros nuevos, que
-      // get-download-urls.ts sí tenía. La cabecera de este fichero declara ser
-      // la «single source of truth», así que eran dos fuentes divergentes en
-      // la ruta del dinero.
       'coccion': '/dl/pack-appcc/16-registro-coccion-regeneracion.xlsx',
       'enfriamiento': '/dl/pack-appcc/17-registro-enfriamiento-descongelacion.xlsx',
       'anisakis': '/dl/pack-appcc/18-registro-congelacion-anisakis.xlsx',
       'termometros': '/dl/pack-appcc/19-verificacion-termometros.xlsx',
       'bonus-formacion': '/dl/pack-appcc/BONUS-01-registro-formacion.xlsx',
       'bonus-protocolo': '/dl/pack-appcc/BONUS-02-protocolo-alerta-alimentaria.xlsx',
+      'guia-equivalencias': '/dl/pack-appcc/guia-equivalencias-pack-appcc.docx',
     },
   },
   'kit-tareas': {
@@ -1100,10 +1101,10 @@ export const PRODUCTS_CONFIG: Record<string, ProductDigitalConfig> = {
     accessPath: '/kit-gestion-personal-access',
     emailSubject: 'Tu acceso al Kit de Gestión de Personal y Turnos',
     emailTitle: '¡Gracias por tu compra!',
-    emailBodyPostPurchase: 'Tu acceso al <strong>Kit de Gestión de Personal y Turnos</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar las 9 plantillas de gestión de personal:',
+    emailBodyPostPurchase: `Tu acceso al <strong>Kit de Gestión de Personal y Turnos</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar las ${kitCounts('kit-gestion-personal').main} plantillas Excel + ${kitCounts('kit-gestion-personal').bonus} bonus:`,
     emailCta: 'Acceder a mis Plantillas',
     emailTitleResend: 'Accede a tu Kit de Gestión de Personal',
-    emailBodyResend: 'Haz clic en el botón para acceder a tu dashboard y descargar las 9 plantillas de gestión de personal:',
+    emailBodyResend: `Haz clic en el botón para acceder a tu dashboard y descargar las ${kitCounts('kit-gestion-personal').main} plantillas Excel + ${kitCounts('kit-gestion-personal').bonus} bonus:`,
     files: {
       'cuadrante': '/dl/kit-gestion-personal/01-cuadrante-turnos-semanal.xlsx',
       'horas-extra': '/dl/kit-gestion-personal/02-control-horas-extras.xlsx',
@@ -1114,6 +1115,7 @@ export const PRODUCTS_CONFIG: Record<string, ProductDigitalConfig> = {
       'directorio': '/dl/kit-gestion-personal/07-directorio-plantilla.xlsx',
       'bonus-briefing': '/dl/kit-gestion-personal/BONUS-01-briefing-cambio-turno.xlsx',
       'bonus-calculadora': '/dl/kit-gestion-personal/BONUS-02-calculadora-plantilla-optima.xlsx',
+      'guia-equivalencias': '/dl/kit-gestion-personal/guia-equivalencias-kit-gestion-personal.docx',
     },
   },
   // International store (EN, 2026-10-03): twin of kit-gestion-personal, independent product.

@@ -1,5 +1,7 @@
 import type { Handler } from '@netlify/functions';
 import { validatePurchase } from '../shared/purchase-validation';
+import { kitEmail } from '../shared/kit-email';
+import { isKit, kitByLink, validKitOrder } from '../shared/kit-orders';
 import { purchaseFromSession } from '../shared/purchase-measurement';
 import { emailI18n, type TiendaLang } from '../shared/email-i18n';
 
@@ -36,13 +38,7 @@ export const PRODUCTS: Record<string, ProductConfig> = {
     emailCta: 'Open my Library',
     lang: 'en',
   },
-  'kit-escandallos': {
-    accessPath: '/kit-escandallos-access',
-    emailSubject: 'Tu acceso al Kit de Escandallos Pro',
-    emailTitle: '¡Gracias por tu compra!',
-    emailBody: 'Tu acceso al <strong>Kit de Escandallos Pro</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar las 13 plantillas Excel + 2 bonus:',
-    emailCta: 'Acceder a mis Plantillas',
-  },
+  'kit-escandallos': kitEmail('kit-escandallos', 'order'),
   // Tienda EN (2026-09-24): gemelo de kit-escandallos, producto independiente con su propio
   // acceso. `lang: 'en'` elige los textos fijos del email (netlify/shared/email-i18n.ts) y la
   // página de estado cripto /en/crypto-payment (crypto-checkout.ts); precio en USD
@@ -55,13 +51,7 @@ export const PRODUCTS: Record<string, ProductConfig> = {
     emailCta: 'Access my templates',
     lang: 'en',
   },
-  'pack-appcc': {
-    accessPath: '/pack-appcc-access',
-    emailSubject: 'Tu acceso al Pack de Plantillas APPCC',
-    emailTitle: '¡Gracias por tu compra!',
-    emailBody: 'Tu acceso al <strong>Pack de Plantillas APPCC</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar los 19 registros + 2 bonus de seguridad alimentaria:',
-    emailCta: 'Acceder a mis Plantillas APPCC',
-  },
+  'pack-appcc': kitEmail('pack-appcc', 'order'),
   // Tienda EN (2026-10-03): gemelo de pack-appcc, producto independiente con su propio acceso
   // (mismo patrón que food-cost-templates y restaurant-inventory-templates). `lang: 'en'` elige los
   // textos fijos del email (netlify/shared/email-i18n.ts) y la página de estado cripto
@@ -166,13 +156,7 @@ export const PRODUCTS: Record<string, ProductConfig> = {
     emailBody: 'Tu acceso al <strong>Kit de Tareas Recurrentes: Chef Privado / Personal Chef</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar los 9 checklists profesionales:',
     emailCta: 'Acceder a mis Checklists',
   },
-  'kit-gestion-personal': {
-    accessPath: '/kit-gestion-personal-access',
-    emailSubject: 'Tu acceso al Kit de Gestión de Personal y Turnos',
-    emailTitle: '¡Gracias por tu compra!',
-    emailBody: 'Tu acceso al <strong>Kit de Gestión de Personal y Turnos</strong> está listo. Haz clic en el botón para acceder a tu dashboard y descargar las 9 plantillas de gestión de personal:',
-    emailCta: 'Acceder a mis Plantillas',
-  },
+  'kit-gestion-personal': kitEmail('kit-gestion-personal', 'order'),
   // Tienda EN (2026-10-03): gemelo de kit-gestion-personal, producto independiente con su propio
   // acceso (mismo patrón que restaurant-inventory-templates y haccp-templates). `lang: 'en'` elige
   // los textos fijos del email (netlify/shared/email-i18n.ts) y la página de estado cripto
@@ -866,6 +850,7 @@ export const handler: Handler = async (event) => {
     'Content-Type': 'application/json',
     'Access-Control-Allow-Origin': '*',
     'Access-Control-Allow-Headers': 'Content-Type',
+    'Cache-Control': 'private, no-store',
   };
 
   if (event.httpMethod === 'OPTIONS') {
@@ -880,7 +865,7 @@ export const handler: Handler = async (event) => {
     const { checkoutSessionId, existingJwt, product } = JSON.parse(event.body || '{}');
     // Reject an explicitly-provided but unknown product (avoid silent fallback to pro-prompts-ebook).
     // Legacy callers that omit `product` (undefined/null) keep the pro-prompts-ebook fallback.
-    if (product != null && !PRODUCTS[product]) {
+    if (product != null && (typeof product !== 'string' || !Object.hasOwn(PRODUCTS, product))) {
       return { statusCode: 400, headers, body: JSON.stringify({ valid: false, error: 'unknown_product' }) };
     }
     const productId = product && PRODUCTS[product] ? product : 'pro-prompts-ebook';
@@ -890,18 +875,24 @@ export const handler: Handler = async (event) => {
       const Stripe = (await import('stripe')).default;
       const jwt = (await import('jsonwebtoken')).default;
 
-      const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!, { apiVersion: '2024-12-18.acacia' });
-      const session = await stripe.checkout.sessions.retrieve(checkoutSessionId);
+      const stripe = new Stripe(process.env.STRIPE_SECRET_KEY!);
+      const session = await stripe.checkout.sessions.retrieve(checkoutSessionId,
+        isKit(productId) ? { expand: ['payment_intent.latest_charge'] } : {});
+      if (isKit(productId) ? !validKitOrder(session, productId) : !!kitByLink(session.payment_link)) {
+        return { statusCode: 403, headers, body: JSON.stringify({ valid: false, error: 'product_mismatch' }) };
+      }
 
       if (session.payment_status === 'paid') {
         // La sesión debe ser del producto pedido (no de cualquier compra): ver netlify/shared/purchase-validation.ts
-        const { verdict, mode, resolved } = await validatePurchase(stripe, session, productId, 'verify-purchase');
-        if (verdict === 'mismatch' && mode === 'strict') {
-          return {
-            statusCode: 403,
-            headers,
-            body: JSON.stringify({ valid: false, error: 'product_mismatch', paidProduct: resolved.productId }),
-          };
+        if (!isKit(productId)) {
+          const { verdict, mode, resolved } = await validatePurchase(stripe, session, productId, 'verify-purchase');
+          if (verdict === 'mismatch' && mode === 'strict') {
+            return {
+              statusCode: 403,
+              headers,
+              body: JSON.stringify({ valid: false, error: 'product_mismatch', paidProduct: resolved.productId }),
+            };
+          }
         }
         const email = session.customer_details?.email || session.customer_email || '';
         const token = jwt.sign(
@@ -910,10 +901,12 @@ export const handler: Handler = async (event) => {
           { expiresIn: '365d' }
         );
 
-        // Send access email (log errors but don't block response)
-        sendAccessEmail(email, token, productId).catch((err) => {
-          console.error('sendAccessEmail failed:', err);
-        });
+        // Un solo envío de los kits desde el webhook, incluso si se recarga el retorno.
+        if (!isKit(productId)) {
+          sendAccessEmail(email, token, productId).catch((err) => {
+            console.error('sendAccessEmail failed:', err);
+          });
+        }
 
         // Solo una Checkout Session pagada. El gate lo usa para Ads/GA4/Meta
         // y deduplica por transactionId. Sin importe o moneda no se incluye:
@@ -935,7 +928,11 @@ export const handler: Handler = async (event) => {
     if (existingJwt) {
       const jwt = (await import('jsonwebtoken')).default;
       try {
-        jwt.verify(existingJwt, process.env.JWT_SECRET!);
+        const payload = jwt.verify(existingJwt, process.env.JWT_SECRET!);
+        const granted = typeof payload === 'object' && payload.product;
+        if ((isKit(productId) || isKit(granted)) && granted !== productId) {
+          return { statusCode: 403, headers, body: JSON.stringify({ valid: false }) };
+        }
         return {
           statusCode: 200,
           headers,
@@ -948,7 +945,7 @@ export const handler: Handler = async (event) => {
 
     return { statusCode: 400, headers, body: JSON.stringify({ valid: false }) };
   } catch (err) {
-    console.error('verify-purchase error:', err);
+    console.error('verify-purchase error', err instanceof Error ? err.name : 'unknown');
     return { statusCode: 500, headers, body: JSON.stringify({ valid: false }) };
   }
 };
@@ -960,8 +957,11 @@ export const handler: Handler = async (event) => {
 // comprador marcó al pagar en cripto. Con el argumento vacío —que es como lo
 // llaman verify-purchase, stripe-webhook y admin-generate-access— el HTML
 // resultante es BYTE A BYTE el de siempre: la ruta de Stripe no cambia.
-export async function sendAccessEmail(email: string, token: string, productId: string, extraHtml = '') {
-  if (!email || !process.env.RESEND_API_KEY) return;
+export async function sendAccessEmail(email: string, token: string, productId: string, extraHtml = '', deliveryKey?: string) {
+  if (!email || !process.env.RESEND_API_KEY) {
+    if (isKit(productId)) throw new Error('Missing delivery configuration');
+    return;
+  }
 
   const config = PRODUCTS[productId] || PRODUCTS['pro-prompts-ebook'];
   const magicLink = `https://aichef.pro${config.accessPath}?jwt=${token}`;
@@ -971,6 +971,7 @@ export async function sendAccessEmail(email: string, token: string, productId: s
     headers: {
       'Content-Type': 'application/json',
       Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
+      ...(deliveryKey ? { 'Idempotency-Key': deliveryKey } : {}),
     },
     body: JSON.stringify({
       from: 'AI Chef Pro <noreply@contact.aichef.pro>',
@@ -1000,10 +1001,8 @@ export async function sendAccessEmail(email: string, token: string, productId: s
   });
 
   if (!res.ok) {
-    const errorBody = await res.text();
-    console.error(`Resend API error (${res.status}):`, errorBody);
-    throw new Error(`Resend failed: ${res.status} ${errorBody}`);
+    throw new Error(`Resend failed: ${res.status}`);
   }
 
-  console.log('Email sent successfully to:', email);
+  console.log('Access email sent:', productId);
 }
