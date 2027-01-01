@@ -17,7 +17,7 @@ const SECTIONS = [
   {
     title: 'Guía Principal',
     templates: [
-      { key: 'guia-pdf', icon: BookOpen, title: 'Guía Completa (PDF)', desc: '22 capítulos, 80+ páginas. Diseño editorial profesional.', ext: '.pdf' },
+      { key: 'guia-pdf', icon: BookOpen, title: 'Guía Completa (PDF)', desc: '22 capítulos para un restaurante de 65 plazas. Consulta al inicio las referencias de mercado y salarios para 2027.', ext: '.pdf' },
       { key: 'guia-docx', icon: FileText, title: 'Guía Completa (DOCX Editable)', desc: 'Mismo contenido en formato editable. Personaliza y presenta.', ext: '.docx' },
     ],
   },
@@ -33,7 +33,7 @@ const SECTIONS = [
       { key: 'budget-bodega', icon: Wine, title: 'Budget de Bodega', desc: 'Inventario vinos: coste, PVP, margen, rotación, stock.', ext: '.xlsx' },
       { key: 'calculadora-ticket', icon: Calculator, title: 'Calculadora Ticket Medio', desc: 'Simulador de escenarios según mix de menús y vinos.', ext: '.xlsx' },
       { key: 'cronograma-gantt', icon: Calendar, title: 'Cronograma Apertura Gantt', desc: '18 meses con fases, dependencias e hitos clave.', ext: '.xlsx' },
-      { key: 'plantilla-turnos', icon: Users, title: 'Plantilla Turnos Brigada', desc: 'Cuadrante semanal para 25 personas con coste.', ext: '.xlsx' },
+      { key: 'plantilla-turnos', icon: Users, title: 'Plantilla Turnos Brigada', desc: 'Organiza la semana de la brigada y revisa los salarios con la referencia del SMI de 2027.', ext: '.xlsx' },
     ],
   },
   {

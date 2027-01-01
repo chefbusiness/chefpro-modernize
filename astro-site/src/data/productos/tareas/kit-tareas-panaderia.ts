@@ -26,7 +26,6 @@ const data: KitTareasData = {
     productDescription:
       '11 checklists operativos pre-rellenados para panadería y obrador: turno madrugada, masas madre y pre-fermentos, hornos y cocción, expositor y venta, tareas del manager, perfiles del equipo, semanales y mensuales, eventos y temporadas, plantilla personalizable, briefing de producción diaria y calendario anual.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Incluye control de masas madre y pre-fermentos?',

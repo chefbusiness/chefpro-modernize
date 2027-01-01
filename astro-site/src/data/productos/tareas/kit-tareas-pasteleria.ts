@@ -27,7 +27,6 @@ const data: KitTareasData = {
     productDescription:
       '13 plantillas + 3 bonus para pastelería y obrador: 9 checklists pre-rellenados con las tareas reales de un obrador (masas, fermentación, cremas, decoración, vitrina) y 4 registros listos para rellenar: producción y mermas, encargos, alérgenos de vitrina (14 UE) y temperaturas.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     // = faqs on-page, mismo texto y orden (Google exige que el FAQPage sea visible tal cual)
     faqs: [
       {

@@ -7,6 +7,10 @@
 import type { GuiaData } from './types';
 
 const data: GuiaData = {
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Compara el número de comensales que puedes atender en la barra y en sala. Ajusta los turnos de preparación del pescado y calcula el coste de cada especialista.',
+  },
   slug: 'guia-restaurante-japones',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_GUIA_RESTAURANTE_JAPONES',
 
@@ -66,7 +70,7 @@ const data: GuiaData = {
     subtitle: 'Todo lo que necesitas saber para montar tu restaurante japonés en España, escrito por un chef en cocina desde los 17 años y consultor gastronómico desde 2010.',
     chapters: [
       { icon: 'Building2', num: '01', title: 'Qué es un Restaurante Japonés', desc: 'Sushi-ya, ramen-ya, izakaya, omakase, robatayaki. El universo de la cocina japonesa premium en España.' },
-      { icon: 'TrendingUp', num: '02', title: 'El Mercado Japonés en España 2026', desc: 'Crecimiento +35% en 5 años, ciudades con mayor demanda, omakase con listas de espera, público foodie.' },
+      { icon: 'TrendingUp', num: '02', title: 'El Mercado Japonés en España', desc: 'Compara la demanda de ramen, sushi y menús omakase según el barrio, el precio y el servicio.' },
       { icon: 'Briefcase', num: '03', title: 'Modelos de Negocio', desc: 'Sushi-ya, ramen-ya, izakaya, omakase premium, robatayaki, mixto y dark kitchen japonesa.' },
       { icon: 'Calculator', num: '04', title: 'Estudio de Viabilidad y Plan Financiero', desc: 'Inversión 250K-500K€, food cost 30-35%, márgenes sake/whisky 75-85%, break-even mes 10-16.' },
       { icon: 'Scale', num: '05', title: 'Requisitos Legales + Normativa Anisakis', desc: 'Licencias, congelación preventiva anti-anisakis (RD 1021/2022, art. 8.1) -20°C/24h, importación, registro sanitario.' },
@@ -77,7 +81,7 @@ const data: GuiaData = {
       { icon: 'Armchair', num: '10', title: 'Diseño de Sala: Estética Japonesa', desc: 'Wabi-sabi, ma, shibui. Madera natural, lámparas washi, jardín zen, bambú, minimalismo.' },
       { icon: 'GlassWater', num: '11', title: 'Vajilla y Presentación', desc: 'Cerámica japonesa artesanal, asimetría wabi-sabi, platos de pizarra, presentación tipo kaiseki.' },
       { icon: 'GlassWater', num: '12', title: 'Barra de Sake y Whisky Japonés', desc: 'Junmai, Ginjo, Daiginjo, Nigori + whisky Yamazaki/Hibiki. 30-50 refs, márgenes 75-85%.' },
-      { icon: 'Users', num: '13', title: 'Brigada de Cocina (8-12 personas)', desc: 'Itamae, sushi chef, ramen cook, robata cook, tempura cook. Salarios España 2026.' },
+      { icon: 'Users', num: '13', title: 'Brigada de Cocina (8-12 personas)', desc: 'Itamae y especialistas en sushi, ramen, parrilla y tempura. Contrasta los salarios del ejemplo de 2026 con el convenio de tu zona.' },
       { icon: 'UserCheck', num: '14', title: 'Equipo de Sala (5-8 personas)', desc: 'Servicio con protocolo japonés, sommelier de sake, storytelling, upselling de whisky japonés.' },
       { icon: 'UtensilsCrossed', num: '15', title: 'La Carta: Menú Engineering Japonés', desc: 'Sashimi, nigiri, maki, ramen, yakitori, tempura, katsu. Matrix de rentabilidad.' },
       { icon: 'Flame', num: '16', title: 'Proveedores: Productos Japoneses en España', desc: 'Distribuidores de pescado sashimi-grade, arroz Koshihikari, algas nori, sake, whisky japonés.' },
@@ -166,7 +170,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.2 · enero 2027',
 
   alreadyBought: {
     product: 'guia-restaurante-japones',
@@ -177,7 +181,6 @@ const data: GuiaData = {
     productName: 'Cómo Montar un Restaurante Japonés 60 Plazas — Guía Completa España',
     productDescription: 'Guía premium de 20 capítulos para montar un restaurante japonés: sushi-ya, ramen-ya, izakaya, omakase, robatayaki, proveedores de pescado sashimi-grade en España. Incluye 8 plantillas Excel, 6 checklists, business plan y manual de operaciones.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       { q: '¿Cuánto cuesta montar un restaurante japonés en España?', a: 'Entre 250.000€ y 500.000€ para 60 plazas. El equipamiento japonés específico (suihanki, vitrina sashimi, robata, teppanyaki, cuchillos japoneses) y el itamae cualificado suponen la mayor parte del coste, pero los márgenes en sake y whisky japonés (75-85%) lo compensan.' },
       { q: '¿Qué normativa debo cumplir para sushi y sashimi?', a: 'El RD 1021/2022, art. 8.1 (que derogó el RD 1420/2006) OBLIGA a congelar preventivamente todo pescado para consumo crudo a -20°C durante mínimo 24 horas en todo el producto, o -35°C durante 15 horas (anisakis). La guía incluye el PCC completo, el checklist y el protocolo de trazabilidad.' },

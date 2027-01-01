@@ -37,7 +37,6 @@ const data: KitExcelData = {
     productDescription:
       '9 restaurant inventory templates for Excel with automatic formulas to control inventory, vendors, purchase orders, receiving, food waste, FIFO and purchasing costs.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y el piloto).
     faqs: [
       {

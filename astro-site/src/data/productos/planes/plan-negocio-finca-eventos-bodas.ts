@@ -26,9 +26,11 @@
 //   montaje ..... montaje de mesas y carpa para un evento de empresa
 //   plan ........ plan de negocio y hojas de cálculo sobre una mesa de la finca
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 9 FAQ (research §6 + SPEC D11). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
+// FAQ (research §6 + SPEC D11). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Qué licencias necesito para celebrar bodas en una finca rústica?',
     a: 'Es lo primero que hay que resolver, porque en suelo rústico celebrar eventos no es un uso ordinario: suele pedir una autorización previa a la licencia municipal, que cambia según la comunidad autónoma y tiene plazos largos. El plan lo explica con ejemplos de Madrid (calificación urbanística y edificaciones existentes), Andalucía (actuación extraordinaria con prestación compensatoria), Cataluña (masías catalogadas) y la Comunidad Valenciana (declaración de interés comunitario). En el resto de comunidades te damos el método: pregunta en urbanismo qué figura usa la tuya. Por eso el contrato de arrendamiento lleva condición suspensiva de licencias y no se confirma ninguna fecha sin licencia: antes de tenerla, solo reservas condicionadas a ella, con devolución íntegra si no llega. Qué te piden exactamente en tu municipio, compruébalo en tu ayuntamiento y con tu asesoría antes de firmar.',
@@ -69,6 +71,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-finca-eventos-bodas',
+  apertura: {
+    grupo: 562,
+    ejemplo: 'Compara los ingresos por alquilar la finca con el margen de servir también el banquete. Usa los datos de catering para estudiar el servicio de comidas y calcula aparte la ocupación de la finca.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_FINCA_EVENTOS',
 
   seo: {
@@ -240,7 +246,7 @@ const data: PlanNegocioData = {
     { href: '/kit-tareas-catering', label: 'Kit de Tareas Recurrentes de Catering' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · noviembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-finca-eventos-bodas',

@@ -22,7 +22,7 @@ const TEMPLATES = [
     icon: FileSpreadsheet,
     type: '.xlsx',
     title: 'Plan Financiero Excel',
-    desc: '9 hojas: supuestos, inversión inicial (81.997 € en este plan), P&L previsional a 3 años, punto de equilibrio (41 clientes/día con ticket de 12 € sin IVA), escenarios pesimista/realista/optimista, cuadro de personal, tesorería mes a mes, plan de financiación con cuadro de amortización y DSCR, e instrucciones.',
+    desc: 'Adapta el coste del vehículo, la inversión inicial y los salarios a tu caso. Revisa las ventas por jornada, las previsiones a tres años, la tesorería y la financiación.',
   },
   {
     key: 'checklist-apertura',

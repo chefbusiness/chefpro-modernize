@@ -52,7 +52,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for pizza shops with 373 tasks already written: opening and closing for the kitchen and front of house, the pizza oven station, make line and apps & pasta, manager, duties by role, delivery and takeout, daily inventory, cleaning and maintenance schedule, events and busy nights, whole-shop opening and closing, and a cash drawer count.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN).
     faqs: [
       {

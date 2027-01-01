@@ -78,9 +78,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-dark-kitchen': {
-    version: '1.1',
-    updated: '2026-08-22',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'El documento y el PDF incluyen una referencia de mercado con su fecha de corte y distinguen los ejemplos históricos del salario mínimo de 2027.',
+        ],
+      },
       {
         version: '1.1',
         date: '2026-08-22',
@@ -95,9 +103,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-panaderia-obrador': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'El documento y el PDF incluyen una referencia de mercado con su fecha de corte y distinguen los ejemplos históricos del salario mínimo de 2027.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -120,9 +136,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-pasteleria-obrador': {
-    version: '1.0.1',
-    updated: '2026-09-12',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión salarial de 2027',
+        changes: [
+          'Actualizada la referencia salarial a 18.004 € brutos anuales a jornada completa en 2027. Comprueba la categoría, el convenio, la jornada y los complementos aplicables a tu equipo. Las hojas de cálculo incorporan la nueva referencia anual.',
+        ],
+      },
       {
         version: '1.0.1',
         date: '2026-09-12',
@@ -154,9 +178,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-chocolateria-obrador': {
-    version: '1.0',
-    updated: '2026-09-19',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión salarial de 2027',
+        changes: [
+          'Actualizada la referencia salarial a 18.004 € brutos anuales a jornada completa en 2027. Comprueba la categoría, el convenio, la jornada y los complementos aplicables a tu equipo. Las hojas de cálculo incorporan la nueva referencia anual.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-09-19',
@@ -174,9 +206,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-churreria-chocolateria': {
-    version: '1.0',
-    updated: '2026-10-03',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión salarial de 2027',
+        changes: [
+          'Actualizada la referencia salarial a 18.004 € brutos anuales a jornada completa en 2027. Comprueba la categoría, el convenio, la jornada y los complementos aplicables a tu equipo. Las hojas de cálculo incorporan la nueva referencia anual.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-03',
@@ -213,9 +253,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'manual-manager-restaurante': {
-    version: '1.0',
-    updated: '2026-09-04',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión salarial de 2027',
+        changes: [
+          'Actualizada la referencia salarial a 18.004 € brutos anuales a jornada completa en 2027. Comprueba la categoría, el convenio, la jornada y los complementos aplicables a tu equipo.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-09-04',
@@ -248,9 +296,18 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-casual': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El PDF y el Word separan los sueldos brutos de cocina y sala del coste para la empresa. Se indica cómo aplicar el SMI de 2027 y comprobar el convenio.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -274,9 +331,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-gastronomico': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El PDF y el Word separan los sueldos brutos de cocina y sala del coste para la empresa. Se indica cómo aplicar el SMI de 2027 y comprobar el convenio.',
+          'El Excel de turnos compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -299,9 +366,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-japones': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'El documento y el PDF incluyen una referencia de mercado con su fecha de corte y distinguen los ejemplos históricos del salario mínimo de 2027.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -326,9 +401,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-mexicano': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'El documento y el PDF incluyen una referencia de mercado con su fecha de corte y distinguen los ejemplos históricos del salario mínimo de 2027.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -352,9 +435,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-nikkei': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'El documento y el PDF incluyen una referencia de mercado con su fecha de corte y distinguen los ejemplos históricos del salario mínimo de 2027.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -379,9 +470,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-peruano': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'El documento y el PDF incluyen una referencia de mercado con su fecha de corte y distinguen los ejemplos históricos del salario mínimo de 2027.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -1745,9 +1844,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'kit-tareas-food-truck': {
-    version: '1.1',
-    updated: '2026-08-22',
+    version: '1.1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1.1',
+        date: '2027-01-01',
+        title: 'Encabezados de las listas de tareas',
+        changes: [
+          'Las columnas «Responsable» y «Frecuencia» de las hojas de operaciones y seguridad alimentaria se corresponden con el contenido de cada tarea. Los datos se mantienen en su sitio.',
+        ],
+      },
       {
         version: '1.1',
         date: '2026-08-22',
@@ -2011,9 +2118,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'kit-tareas-tapas-bar': {
-    version: '1.1',
-    updated: '2026-08-22',
+    version: '1.1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1.1',
+        date: '2027-01-01',
+        title: 'Encabezados de las listas de tareas',
+        changes: [
+          'Las columnas «Responsable» y «Frecuencia» de la hoja de barra y pinchos se corresponden con el contenido de cada tarea. Los datos se mantienen en su sitio.',
+        ],
+      },
       {
         version: '1.1',
         date: '2026-08-22',
@@ -2100,9 +2215,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-catering-tematico-eventos': {
-    version: '2.2',
-    updated: '2026-10-12',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-10-12',
@@ -2131,9 +2256,18 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-chef-privado-showcooking-eventos': {
-    version: '1.1',
-    updated: '2026-08-22',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+        ],
+      },
       {
         version: '1.1',
         date: '2026-08-22',
@@ -2146,9 +2280,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-bar-restaurante': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2206,9 +2350,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-cafeteria': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2238,9 +2392,18 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-cocteleria-eventos': {
-    version: '1.1',
-    updated: '2026-08-22',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+        ],
+      },
       {
         version: '1.1',
         date: '2026-08-22',
@@ -2256,9 +2419,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-food-truck': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2288,9 +2461,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-paellero-eventos': {
-    version: '2.2',
-    updated: '2026-10-12',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-10-12',
@@ -2334,9 +2517,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-panaderia': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2366,9 +2559,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-heladeria': {
-    version: '1.0',
-    updated: '2026-10-25',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-25',
@@ -2380,9 +2581,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-finca-eventos-bodas': {
-    version: '1.0',
-    updated: '2026-10-25',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-25',
@@ -2394,9 +2603,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-cafeteria-movil-eventos': {
-    version: '1.0',
-    updated: '2026-10-28',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-28',
@@ -2408,9 +2625,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-pizzeria': {
-    version: '1.0',
-    updated: '2026-10-25',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-25',
@@ -2422,9 +2647,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-taqueria': {
-    version: '1.0',
-    updated: '2026-10-29',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-29',
@@ -2436,9 +2669,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-polleria': {
-    version: '1.0',
-    updated: '2026-10-29',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-29',
@@ -2450,9 +2691,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-sushi-bar': {
-    version: '1.0',
-    updated: '2026-10-31',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-31',
@@ -2464,9 +2713,17 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-hamburgueseria': {
-    version: '1.0',
-    updated: '2026-10-31',
+    version: '1.1',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.1',
+        date: '2027-01-01',
+        title: 'Revisión de mercado y personal para 2027',
+        changes: [
+          'La nota inicial relaciona la demanda local con los datos del INE a 1 de enero de 2026. La hoja de supuestos incorpora el salario mínimo de 2027 a jornada completa y recuerda revisar el convenio aplicable.',
+        ],
+      },
       {
         version: '1.0',
         date: '2026-10-31',
@@ -2478,9 +2735,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-parrillero-asador-eventos': {
-    version: '2.2',
-    updated: '2026-10-12',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-10-12',
@@ -2509,9 +2776,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-tapas-bar': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',

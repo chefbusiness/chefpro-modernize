@@ -42,9 +42,11 @@
 //   invierno .... heladería en invierno con chocolate caliente, gofres y tartas heladas
 //   plan ........ plan de negocio y hojas de cálculo sobre el mostrador de una heladería
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 8 FAQ (research §6). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
+// FAQ (research §6). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Cuánto cuesta montar una heladería artesanal?',
     a: 'En el caso base del plan, ≈ 117.000 € de inversión en partidas (obra, instalación eléctrica, mantecadora, pasteurizador, abatidor, vitrina, mobiliario…) y ≈ 183.000 € de necesidad total de financiación al sumar el fondo de maniobra y el IVA de la inversión. Tu cifra cambiará con el local, con la obra que necesite el obrador y con si compras la maquinaria nueva o de ocasión. Por eso el Excel es editable: cambias las partidas y ves cuánto necesitas tú de verdad.',
@@ -81,6 +83,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-heladeria',
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Calcula cuántas tarrinas vendes por día de apertura y cuánto cuesta mantener las vitrinas en temporada baja. Para una heladería con servicio, compara por separado los meses de verano y los de invierno.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_HELADERIA',
 
   seo: {
@@ -254,7 +260,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-bar-restaurante', label: 'Plan Bar-Restaurante' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · noviembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-heladeria',

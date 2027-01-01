@@ -44,7 +44,6 @@ const data: KitTareasData = {
     productDescription:
       '17 templates + 2 bonuses (19 Excel files, 74 sheets) with 636 hotel tasks already written: F&B outlets (buffets, restaurant, bars, in-room dining, banquets), front desk and night audit, concierge, housekeeping, public areas, pool, patio, preventive maintenance, back office, spa, daily opening and closing rounds and a cash drawer count.',
     price: '29.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN). Sin reviews ni
     // aggregateRating (D3).
     faqs: [

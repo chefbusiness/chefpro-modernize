@@ -34,7 +34,7 @@ const data: GuiaData = {
 
   seo: {
     title: 'Manual del Manager de Restaurante | Operaciones y Equipo',
-    description: 'Para quien ya gestiona un restaurante: cuadro de mando semanal, cuadrante y registro de jornada, KPIs, quejas y cumplimiento 2026. 20 capítulos y 7 Excel.',
+    description: 'Gestiona los turnos, el registro de jornada, las quejas y los indicadores de tu restaurante con un cuadro de mando semanal, 20 capítulos y 7 plantillas de Excel.',
     keywords: 'manual del manager de restaurante, gerente de restaurante, encargado de restaurante, manual de operaciones de un restaurante, gestión de restaurantes, administrador de restaurante, jefe de sala, KPI restaurante, cuadrante de turnos, registro de jornada hostelería, convenio hostelería ALEH, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-manual-manager-restaurante.jpg',
   },
@@ -50,7 +50,7 @@ const data: GuiaData = {
     checkItems: [
       'Manual completo PDF + DOCX editable (20 capítulos, 77 páginas)',
       '7 herramientas Excel con fórmulas vivas: cuadro de mando semanal, matriz de polivalencia, quejas y reseñas, scorecard de selección, calendario de cumplimiento legal, reuniones con plan de 90 días y auditoría interna de servicio',
-      'Normativa al día a 4 de septiembre de 2026: cada tabla legal lleva norma, artículo, fuente oficial y fecha (incluida la última modificación del convenio estatal de hostelería)',
+      'Tablas legales verificadas el 4 de septiembre de 2026. Consulta la norma, el artículo y la fuente oficial antes de actualizar los datos de tu equipo.',
       'El marco legal explicado es el español, con norma, artículo y enlace citados; los parámetros viven en casillas editables para adaptarlos a tu país',
       'Bonus: 12 situaciones resueltas (28 páginas)',
     ],
@@ -199,7 +199,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Versión 1.0 · septiembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'manual-manager-restaurante',
@@ -210,7 +210,6 @@ const data: GuiaData = {
     productName: 'Manual del Manager de Restaurante',
     productDescription: 'Manual operativo de 20 capítulos para quien ya dirige un restaurante o un turno: operación del día, personas y jornada, números del turno, servicio y cumplimiento legal con cada norma citada y fechada. Incluye 7 herramientas Excel con fórmulas vivas y dos bonus: 12 situaciones resueltas y la Guía de Equivalencias para tu país.',
     price: '55.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       { q: '¿Qué hace exactamente el manager (gerente/encargado) de un restaurante?', a: 'Responde de que el servicio salga y de que el negocio aguante: operación del día, cuadrante y horas, contratación y formación, caja y compras, quejas y cumplimiento legal. En Hispanoamérica el mismo puesto se llama a menudo administrador.' },
       { q: '¿Cuáles son los rangos en un restaurante?', a: 'El convenio estatal de hostelería clasifica por áreas funcionales y grupos profesionales, no por títulos de puesto. «Encargado», «director» o «administrador» son denominaciones de uso interno, no categorías del convenio.' },

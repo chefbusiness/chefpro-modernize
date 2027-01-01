@@ -23,7 +23,7 @@ const TEMPLATES = [
     icon: FileSpreadsheet,
     type: '.xlsx',
     title: 'Plan Financiero Excel',
-    desc: 'P&L 3 años con estacionalidad de eventos, inversión inicial 18-35K EUR, break-even por nº de eventos (31/año), 3 escenarios y cuadro de personal freelance. Todas las celdas editables con fórmulas.',
+    desc: 'Calcula la inversión inicial de la barra móvil y compara tres escenarios. Revisa la estacionalidad de los eventos y su efecto en los resultados a tres años.',
   },
   {
     key: 'calculadora-pricing',
@@ -118,7 +118,7 @@ export default function PlanNegocioCocteleriaEventosDashboard() {
           <div className="mb-3">
             <ProductVersionBadge productId="plan-negocio-cocteleria-eventos" />
           </div>
-          <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">Tu kit profesional listo para descargar: 10 entregables para montar tu empresa de coctelería itinerante con barra móvil en España 2026.</p>
+          <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">Edición 2027 · Descarga los 10 archivos para preparar el servicio de coctelería con barra móvil en España.</p>
         </section>
         <section className="pb-16 px-4">
           <div className="max-w-5xl mx-auto">

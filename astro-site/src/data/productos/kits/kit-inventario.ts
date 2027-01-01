@@ -38,7 +38,6 @@ const data: KitExcelData = {
     productDescription:
       '9 plantillas Excel con formulas automaticas para controlar inventario, proveedores, pedidos, mermas, FIFO y costes de compras en hosteleria.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema (VERBATIM del Helmet — MÁS CORTAS que las FAQ on-page)
     faqs: [
       {

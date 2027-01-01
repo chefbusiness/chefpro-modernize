@@ -324,7 +324,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€85',
     name: { es: 'Guía Restaurante Gastronómico', en: 'Guide: Fine-Dining Restaurant' },
     description: {
-      es: '65 plazas, Michelin/Repsol, 20+ entregables.',
+      es: 'Edición 2027 · 22 capítulos en PDF y Word. 10 plantillas Excel y 8 listas de apertura.',
       en: '65 seats, Michelin-track, 20+ deliverables.',
     },
   },
@@ -334,7 +334,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€65',
     name: { es: 'Guía Restaurante Casual', en: 'Guide: Casual Restaurant' },
     description: {
-      es: '80 plazas, todo el roadmap para abrir un casual.',
+      es: 'Edición 2027 · 20 capítulos en PDF y Word. 9 plantillas Excel y 6 listas de apertura.',
       en: '80 seats, full roadmap to open a casual restaurant.',
     },
   },
@@ -462,7 +462,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€29',
     name: { es: 'Plan de Negocio: Cafetería', en: 'Coffee Shop Business Plan Kit' },
     description: {
-      es: 'Plan financiero Excel, inversión inicial y checklist de apertura.',
+      es: 'Edición 2027 · Plan financiero y tesorería a doce meses. Presupuesto de equipamiento y terraza.',
       en: 'Word business plan, Excel financial projections and opening checklist.',
     },
     // Tienda EN (4-oct-2026): producto propio, `coffee-shop-business-plan`, $39 USD.
@@ -475,7 +475,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€29',
     name: { es: 'Plan de Negocio: Food Truck', en: 'Food Truck Business Plan Kit' },
     description: {
-      es: 'Plan financiero Excel, inversión inicial y checklist de apertura.',
+      es: 'Edición 2027 · Plan en Word y Excel de 9 hojas. Vehículo, cocina y fondo de maniobra.',
       en: 'Word business plan, Excel financial projections and startup checklist.',
     },
     // Tienda EN (4-oct-2026): producto propio, `food-truck-business-plan`, $39 USD.
@@ -488,7 +488,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€35',
     name: { es: 'Plan de Negocio: Bar-Restaurante', en: 'Restaurant Business Plan Kit' },
     description: {
-      es: 'Plan financiero Excel, inversión inicial y checklist de apertura.',
+      es: 'Edición 2027 · Previsión a tres años y tesorería mensual. Inversión y fondo de maniobra desglosados.',
       en: 'Word business plan, Excel financial projections and opening checklist.',
     },
     // Tienda EN (4-oct-2026): producto propio, `restaurant-business-plan`, $39 USD.
@@ -501,7 +501,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€35',
     name: { es: 'Plan de Negocio: Panadería', en: 'Bakery Business Plan Kit' },
     description: {
-      es: 'Obrador incluido: plan financiero Excel e inversión inicial.',
+      es: 'Edición 2027 · Plan financiero a tres años. Horno, maquinaria y fondo de maniobra.',
       en: 'Word business plan, Excel financial projections and opening checklist.',
     },
     // Tienda EN (4-oct-2026): producto propio, `bakery-business-plan`, $39 USD.
@@ -618,7 +618,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€35',
     name: { es: 'Plan de Negocio: Tapas Bar', en: 'Bar Business Plan Kit' },
     description: {
-      es: 'Gastrobar: plan financiero Excel, DOCX y checklist de apertura.',
+      es: 'Edición 2027 · Plan en Word y Excel de 9 hojas. Inversión y fondo de maniobra.',
       en: 'Word business plan, Excel financial projections and opening checklist.',
     },
     // Tienda EN (11-oct-2026): producto propio, `bar-business-plan`, $39 USD.
@@ -631,7 +631,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€45',
     name: { es: 'Plan de Negocio: Catering Temático', en: 'Catering Business Plan Kit' },
     description: {
-      es: 'Catering y kit temático para eventos, con 11 entregables.',
+      es: 'Edición 2027 · Plan de negocio en Word y Excel de 9 hojas. 82 tareas de apertura en 6 fases.',
       en: 'Word business plan, Excel financial projections, pricing calculator and startup checklist.',
     },
     // Tienda EN (11-oct-2026): producto propio, `catering-business-plan`, $39 USD.
@@ -644,7 +644,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€45',
     name: { es: 'Plan de Negocio: Chef Privado', en: 'Business Plan: Private Chef' },
     description: {
-      es: 'Showcooking a domicilio y eventos, con 11 entregables.',
+      es: 'Edición 2027 · Plan en Word y Excel de 6 hojas. Tres presupuestos de equipamiento.',
       en: 'At-home showcooking and events, with 11 deliverables.',
     },
   },
@@ -654,7 +654,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€45',
     name: { es: 'Plan de Negocio: Paellero para Eventos', en: 'Paella Catering Business Plan Kit' },
     description: {
-      es: 'Paella para eventos: plan de negocio y kit con 11 entregables.',
+      es: 'Edición 2027 · Plan en Word y Excel de 9 hojas. 83 tareas para preparar el primer servicio.',
       en: 'Word business plan, Excel financial projections, pricing calculator and startup checklist.',
     },
     // Tienda EN (24-oct-2026): producto propio, `paella-catering-business-plan`, $39 USD.
@@ -667,7 +667,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€45',
     name: { es: 'Plan de Negocio: Parrillero para Eventos', en: 'BBQ Catering Business Plan Kit' },
     description: {
-      es: 'Asador y parrilla para eventos, con 11 entregables.',
+      es: 'Edición 2027 · Plan en Word y Excel de 9 hojas. 83 tareas de apertura en 6 fases.',
       en: 'Word business plan, Excel financial projections, pricing calculator and startup checklist.',
     },
     // Tienda EN (24-oct-2026): producto propio, `bbq-catering-business-plan`, $39 USD.
@@ -680,7 +680,7 @@ const RAW: Record<string, ProductCatalogRaw> = {
     price: '€55',
     name: { es: 'Plan de Negocio: Coctelería de Eventos', en: 'Mobile Bar Business Plan Kit' },
     description: {
-      es: 'Barra móvil y coctelería para eventos, con 9 entregables.',
+      es: 'Edición 2027 · Plan en Word y Excel de 6 hojas. 71 tareas para preparar la apertura.',
       en: 'Word business plan, Excel financial projections, pricing calculator and startup checklist.',
     },
     // Tienda EN (13-oct-2026): producto propio, `mobile-bar-business-plan`, $39 USD.

@@ -79,7 +79,7 @@ const data: GuiaData = {
       { icon: 'Layout', num: '08', title: 'Diseño y Layout de Cocina', desc: 'Flujo delivery-only: recepción, preparación, emplatado, expedición.' },
       { icon: 'Wrench', num: '09', title: 'Equipamiento y Proveedores', desc: 'Lista completa con costes: hornos, freidoras, cámaras, estanterías.' },
       { icon: 'Tablet', num: '10', title: 'Tecnología y Gestión de Pedidos', desc: 'Integradores, TPV, KDS, gestión de stock, automatización.' },
-      { icon: 'Package', num: '11', title: 'Packaging y Sostenibilidad', desc: 'Envases delivery, temperatura de llegada, branding, normativa plásticos 2026.' },
+      { icon: 'Package', num: '11', title: 'Envases y reparto', desc: 'Elección de envases, temperatura de llegada, presentación del pedido y requisitos aplicables a los plásticos.' },
       { icon: 'Rocket', num: '12', title: 'Marketing y Lanzamiento', desc: 'Alta en plataformas, fotos, promos de lanzamiento y 10 errores fatales.' },
     ],
   },
@@ -94,7 +94,7 @@ const data: GuiaData = {
     reasons: [
       { icon: 'Utensils', title: 'Escrita por un Profesional', desc: 'En cocina desde los 17 años y consultor gastronómico desde 2010. No es teoría: es experiencia real asesorando aperturas de dark kitchens.' },
       { icon: 'Calculator', title: 'Números Reales, No Fantasía', desc: 'Inversión real (30K-80K€), márgenes después de comisiones de plataformas (25-35%), y punto de equilibrio calculado con datos del mercado español.' },
-      { icon: 'ShieldCheck', title: 'Requisitos Legales Actualizados', desc: 'Licencias, APPCC, registro sanitario, seguros — todo actualizado a 2026 para España, con diferencias por comunidad autónoma.' },
+      { icon: 'ShieldCheck', title: 'Trámites de apertura', desc: 'Comprueba los permisos del local, el registro sanitario, el APPCC y los seguros con las administraciones de tu zona.' },
       { icon: 'RefreshCw', title: 'Un Consultor Cobra 3.000€. Esto es 24€', desc: 'La misma información que reciben los clientes de consultoría, pero en formato guía por un pago único. Sin suscripción.' },
     ],
   },
@@ -124,7 +124,7 @@ const data: GuiaData = {
   },
 
   faqs: [
-    { q: '¿Incluye los requisitos legales actualizados a 2026?', a: 'Sí. La guía cubre licencias de actividad, registro sanitario, alta en Hacienda, APPCC obligatorio, seguros y normativa de plásticos 2026. Actualizada para España con diferencias por CCAA.' },
+    { q: '¿Qué trámites debo revisar antes de abrir una cocina de reparto?', a: 'La edición de agosto de 2026 aborda la licencia de actividad, el alta fiscal, el registro sanitario, el APPCC, los seguros y los envases. Antes de firmar el alquiler, confirma con el ayuntamiento y la autoridad sanitaria de tu comunidad los requisitos vigentes para el local y tu forma de reparto.' },
     { q: '¿El DOCX es editable? ¿Puedo personalizarlo?', a: 'Sí. Recibes dos versiones: el PDF editorial (diseño profesional para leer) y el DOCX editable (para personalizar, añadir notas, adaptar a tu proyecto y presentar a socios o bancos).' },
     { q: '¿Las plantillas Excel incluyen fórmulas?', a: 'Sí. La calculadora de viabilidad calcula automáticamente el punto de equilibrio, márgenes tras comisiones de plataformas y proyecciones a 12 meses. Los checklists tienen validación de datos y estados.' },
     { q: '¿Sirve si ya tengo un restaurante y quiero expandir a delivery?', a: 'Especialmente para eso. El capítulo 3 explica los modelos de negocio: marca propia, multi-marca desde tu cocina existente, o cocina satélite. Muchos restaurantes usan dark kitchens como extensión.' },
@@ -159,7 +159,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.2 · enero 2027',
 
   alreadyBought: {
     product: 'guia-dark-kitchen',
@@ -170,10 +170,9 @@ const data: GuiaData = {
     productName: 'Cómo Montar una Dark Kitchen en España — Guía Completa',
     productDescription: 'Guía completa de 12 capítulos para montar una dark kitchen: requisitos legales, plan financiero, diseño, tecnología, marketing. Incluye 3 checklists Excel y calculadora de viabilidad.',
     price: '24.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       { q: '¿Cuánto cuesta montar una dark kitchen?', a: 'Entre 30.000€ y 80.000€ dependiendo de ubicación, equipamiento y número de marcas. La guía desglosa cada partida.' },
-      { q: '¿Incluye los requisitos legales actualizados?', a: 'Sí. Licencias, APPCC, registro sanitario, seguros, normativa plásticos 2026. Actualizada para España.' },
+      { q: '¿Qué trámites debo revisar antes de abrir una cocina de reparto?', a: 'La edición de agosto de 2026 aborda la licencia de actividad, el alta fiscal, el registro sanitario, el APPCC, los seguros y los envases. Antes de firmar el alquiler, confirma con el ayuntamiento y la autoridad sanitaria de tu comunidad los requisitos vigentes para el local y tu forma de reparto.' },
       { q: '¿El DOCX es editable?', a: 'Sí. Recibes PDF editorial + DOCX editable para personalizar y presentar a socios o bancos.' },
       { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Dark Kitchen» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «escandallo» es «costeo de recetas» en México y «receta estándar» en Colombia; «beneficio» es «utilidad» en México y «ganancia» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },
     ],

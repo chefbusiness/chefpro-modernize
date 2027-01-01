@@ -26,7 +26,6 @@ const data: KitTareasData = {
     productDescription:
       '11 checklists operativos pre-rellenados para tapas bar y gastrobar: barra de pinchos y tapas frías, cocina de raciones, cerveza de grifo, vinos por copa y vermut, rotación de carta, terraza, perfiles y eventos.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Sirve para un gastrobar moderno?',
@@ -314,7 +313,7 @@ const data: KitTareasData = {
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.1.1 · enero 2027',
 
   alreadyBought: {
     product: 'kit-tareas-tapas-bar',

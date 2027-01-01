@@ -27,7 +27,6 @@ const data: KitTareasData = {
     productDescription:
       '11 checklists operativos pre-rellenados para asador y parrilla con horno Josper: encendido y mantenimiento de brasas, maduración dry-age y despiece, temperaturas por corte, pescados y verduras a la brasa, eventos y temporadas.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Incluye el protocolo del horno Josper?',

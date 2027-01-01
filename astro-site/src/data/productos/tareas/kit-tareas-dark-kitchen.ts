@@ -29,7 +29,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros): checklists operativos pre-rellenados para dark kitchen multi-marca con 331 tareas ya escritas — estaciones de producción, empaquetado, plataformas delivery, riders, perfiles y eventos.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para dark kitchen multi-marca?',

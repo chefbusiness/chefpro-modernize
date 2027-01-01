@@ -8,6 +8,10 @@
 import type { GuiaData } from './types';
 
 const data: GuiaData = {
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Presupuesta por separado la barra de sushi, la parrilla y la cocina fría. Para cada turno, compara la venta prevista con las horas de preparación y servicio.',
+  },
   slug: 'guia-restaurante-nikkei',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_GUIA_RESTAURANTE_NIKKEI',
 
@@ -66,7 +70,7 @@ const data: GuiaData = {
     subtitle: 'Todo lo que necesitas saber para montar tu restaurante nikkei en España, escrito por un chef en cocina desde los 17 años y consultor gastronómico desde 2010.',
     chapters: [
       { icon: 'Building2', num: '01', title: 'Qué es la Cocina Nikkei', desc: 'Fusión peruano-japonesa nacida en Perú (siglo XIX). Referentes: Nobu, Maido, Osaka, Pakta. Identidad y técnica.' },
-      { icon: 'TrendingUp', num: '02', title: 'El Mercado Nikkei en España 2026', desc: 'Tendencia premium alcista, ciudades clave, omakase nikkei con lista de espera, público foodie 30-50.' },
+      { icon: 'TrendingUp', num: '02', title: 'El Mercado Nikkei en España', desc: 'Contrasta la demanda de menús degustación y servicio a la carta con la oferta y los precios de la zona.' },
       { icon: 'Briefcase', num: '03', title: 'Modelos de Negocio Nikkei', desc: 'Barra de tiraditos, cevichería nikkei, robata nikkei, omakase premium, casual premium, dark kitchen nikkei.' },
       { icon: 'Calculator', num: '04', title: 'Estudio de Viabilidad y Plan Financiero', desc: 'Inversión 280K-520K€, food cost 32-34%, márgenes pisco/sake 75-85%, break-even mes 10-16.' },
       { icon: 'Scale', num: '05', title: 'Requisitos Legales + Normativa Anisakis', desc: 'Licencias, congelación preventiva anti-anisakis (RD 1021/2022, art. 8.1) -20°C/24h para tiraditos, importación peruana, registro sanitario.' },
@@ -165,7 +169,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.2 · enero 2027',
 
   alreadyBought: {
     product: 'guia-restaurante-nikkei',
@@ -176,7 +180,6 @@ const data: GuiaData = {
     productName: 'Cómo Montar un Restaurante Nikkei 60 Plazas — Guía Completa España',
     productDescription: 'Guía premium de 20 capítulos para montar un restaurante nikkei (fusión peruano-japonesa): tiraditos, ceviches nikkei, omakase, barra de pisco y sake, proveedores de ají amarillo, rocoto y pescado sashimi-grade en España. Incluye 9 plantillas Excel, 6 checklists, business plan y manual de operaciones.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       { q: '¿Cuánto cuesta montar un restaurante nikkei en España?', a: 'Entre 280.000€ y 520.000€ para 60 plazas. El equipamiento mixto (barra de tiraditos, robata/josper, wok station, licuadoras para leches de tigre, cuchillos yanagiba y molcajete) y la brigada especializada son el mayor coste, pero los márgenes en pisco, sake y coctelería nikkei (75-85%) lo compensan.' },
       { q: '¿Qué normativa de anisakis aplica a tiraditos y leches de tigre?', a: 'El RD 1021/2022, art. 8.1 (que derogó el RD 1420/2006) OBLIGA a congelar preventivamente todo pescado para consumo crudo (incluidos tiraditos, ceviches nikkei y marinados en leche de tigre) a -20°C durante mínimo 24 horas en todo el producto, o -35°C durante 15 horas. La guía incluye PCC específico, checklist y protocolo de trazabilidad.' },

@@ -26,7 +26,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros): checklists operativos para cafetería y brunch con 500 tareas ya escritas — apertura, cierre, barista, vitrina de pastelería, arqueo de caja, brunch dominical, manager, perfiles, eventos y festivos.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para cafetería?',

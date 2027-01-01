@@ -53,7 +53,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for bread bakeries with 135 tasks already written: opening and closing on the overnight bake shift, the sourdough starter and fermentation, deck and rack ovens with a bake table in °F, the display case and counter with labels and allergens, the manager, duties by role, weekly and monthly cleaning and maintenance, seasons and holidays, a daily production sheet and an annual calendar.',
     price: '15.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page. Sin reviews ni aggregateRating (D3).
     faqs: [
       {

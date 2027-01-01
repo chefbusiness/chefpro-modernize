@@ -16,14 +16,14 @@ const TEMPLATES = [
     icon: FileText,
     type: '.docx',
     title: 'Plan de Negocio (Word)',
-    desc: 'DOCX completo de 60+ páginas: análisis mercado España 2026, segmentación dual B2C íntimo + B2B corporate, modelo sin local fijo, anexo regulación CCAA catering itinerante, financiero 3 años, riesgos y roadmap.',
+    desc: 'Plan en Word para cenas privadas y eventos de empresa. Incluye referencias de mercado y salarios para 2027, previsiones a tres años y un anexo sobre catering itinerante.',
   },
   {
     key: 'plan-financiero',
     icon: FileSpreadsheet,
     type: '.xlsx',
     title: 'Plan Financiero Excel',
-    desc: 'P&L 3 años con mix B2C 40 % + B2B 60 %, inversión 4.500-30.000 EUR según escenario, sin estacionalidad fuerte, break-even 9-12 eventos/mes año 1.',
+    desc: 'Compara tres escenarios de inversión inicial y revisa cómo cambia el resultado al combinar cenas privadas y eventos de empresa.',
   },
   {
     key: 'calculadora-pricing',
@@ -132,7 +132,7 @@ export default function PlanChefPrivadoShowcookingEventosDashboard() {
           <div className="mb-3">
             <ProductVersionBadge productId="plan-chef-privado-showcooking-eventos" />
           </div>
-          <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">Tu kit profesional listo para descargar: 12 entregables para montar tu servicio premium de chef privado y showcooking a domicilio en España 2026.</p>
+          <p className="text-gray-400 text-base md:text-lg max-w-2xl mx-auto">Edición 2027 · Descarga los 12 archivos para organizar cenas privadas y sesiones de showcooking a domicilio.</p>
         </section>
         <section className="pb-16 px-4">
           <div className="max-w-5xl mx-auto">

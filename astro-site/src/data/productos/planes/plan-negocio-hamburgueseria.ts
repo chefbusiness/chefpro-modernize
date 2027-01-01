@@ -30,10 +30,12 @@
 //   equipo ...... el equipo en la línea de montaje durante el servicio, de espaldas
 //   plan ........ plan de negocio, portátil y calculadora sobre el mostrador de la hamburguesería cerrada
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 11 FAQ (research §6 + la del carrito → Plan de Negocio: Food Truck). Una sola fuente: el acordeón de la página y el
+// FAQ (research §6 + la del carrito → Plan de Negocio: Food Truck). Una sola fuente: el acordeón de la página y el
 // FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Cuánto cuesta montar una hamburguesería?',
     a: 'Depende del local, de la salida de humos y de la plancha, que son las partidas que más mueven la cuenta. En el caso del plan (un local alquilado de 90 m² con 36 plazas y el 24 % de las ventas por plataforma) salen 104.350 € en partidas de obra, equipos, licencias, marca y stock inicial, imprevistos incluidos; 162.144 € de inversión una vez sumados la fianza, la renta previa y el fondo de maniobra de tres meses, y 184.057 € de necesidad total de caja con el IVA de la inversión, cubiertos en el ejemplo con 55.000 € propios y un préstamo de 130.000 €. Son cifras de ejemplo: el Excel trae la inversión por partidas (proyecto técnico, obra, conducto de extracción, plancha, freidoras, mesa refrigerada, campana, mobiliario, TPV, marca, imprevistos…), todas editables para que pongas las tuyas y veas cuánto necesitas tú. Como referencia, según emprendedores.es, una franquicia de hamburguesas como La Pepita pide 250.000 € para un local de 140 m² o más, y otras cadenas van de 200.000 a 300.000 € según los portales de franquicias.',
@@ -82,6 +84,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-hamburgueseria',
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Pesa la carne que aprovechas de cada kilo y presupuesta el coste de la hamburguesa simple y la doble. Compara el margen en sala con el que queda al pagar la comisión de reparto.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_HAMBURGUESERIA',
 
   seo: {
@@ -253,7 +259,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-food-truck', label: 'Plan de Negocio: Food Truck' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · noviembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-hamburgueseria',

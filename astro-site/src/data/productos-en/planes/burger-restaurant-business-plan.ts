@@ -170,7 +170,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Burger restaurant business plan kit for an independent smash burger restaurant with counter service, take-out and delivery: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a smash burger patty, fries and costing calculator, and an 80-task startup checklist in 6 phases covering the hood, the beef and health rules and the permits. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Burger Restaurant Business Plan Kit',
   },

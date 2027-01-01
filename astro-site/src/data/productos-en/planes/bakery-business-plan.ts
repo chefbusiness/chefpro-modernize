@@ -130,7 +130,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Bakery business plan template kit for an artisan bakery with a storefront and wholesale accounts: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions) and a 66-task opening checklist in 6 phases. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Bakery Business Plan Kit',
   },

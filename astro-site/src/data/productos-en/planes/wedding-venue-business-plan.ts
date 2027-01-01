@@ -156,7 +156,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Wedding venue business plan template kit for a barn or estate event venue with an exclusive caterer: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a pricing and quote calculator by season and day, venue rental agreement templates for couples, corporate clients and the exclusive caterer, and an 84-task startup checklist in 6 phases covering zoning, permits and the build-out. Set up for the US, with notes for the UK.',
     price: '49.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Wedding Venue Business Plan Kit',
   },

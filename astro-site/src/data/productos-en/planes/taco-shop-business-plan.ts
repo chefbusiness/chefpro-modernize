@@ -164,7 +164,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Taco shop business plan template kit for a counter-service taqueria with a trompo for al pastor: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a taco cost and trompo yield calculator with a tortilla buy-or-make comparison, and an 80-task startup checklist in 6 phases covering the hood, the gas line and the permits. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Taco Shop Business Plan Kit',
   },

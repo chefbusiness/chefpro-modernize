@@ -118,7 +118,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Coffee shop business plan template kit for a coffee shop with brunch: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions) and a 75-task opening checklist in 6 phases. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Coffee Shop Business Plan Kit',
   },

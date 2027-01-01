@@ -18,6 +18,7 @@
 //     porque BaseLayout centraliza OG en TODAS las rutas Astro (gates verdes previos).
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
+import ProductPreviewCarousel from '../components/ProductPreviewCarousel.astro';
 // Segunda puerta de pago (NOWPayments). Stripe sigue siendo el CTA verde PRINCIPAL;
 // esto es el botón secundario para quien no tiene tarjeta internacional. Se pinta SÓLO
 // si `mega-pack-tareas` está en el allowlist `CRYPTO_PRODUCTS` (env, scope builds).
@@ -107,7 +108,6 @@ const productSchema = {
     url: 'https://aichef.pro/mega-pack-tareas',
     priceCurrency: 'EUR',
     price: '89.00',
-    priceValidUntil: '2026-12-31',
     availability: 'https://schema.org/InStock',
   },
 };
@@ -228,6 +228,8 @@ const waUrl = `https://wa.me/${waPhone}?text=${waMessage}`;
         </div>
       </div>
     </section>
+
+    <ProductPreviewCarousel slug="mega-pack-tareas" kind="bundle" />
 
     {/* ===== CompatibleAppsMarquee (variant tareas, copia de KitTareasLandingPage; John 11-oct-2026) ===== */}
     <section class="py-10 md:py-14 overflow-hidden">

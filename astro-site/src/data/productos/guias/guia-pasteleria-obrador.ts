@@ -40,6 +40,7 @@
 //    wrapper. GuiaLandingPage.astro monta las tres puertas de CryptoPayButton solas
 //    cuando `cryptoEnabledFor('guia-pasteleria-obrador')` da true (env CRYPTO_PRODUCTS).
 import type { GuiaData } from './types';
+import { preguntaCosteObrador } from '../aperturas.ts';
 
 const data: GuiaData = {
   slug: 'guia-pasteleria-obrador',
@@ -257,6 +258,7 @@ const data: GuiaData = {
   // entreguen lo que prometen. En su lugar, la de garantía, que es la que cierra la
   // familia. Las de oficio y las de empleo quedan fuera: no son nuestras.
   faqs: [
+    preguntaCosteObrador,
     { q: '¿Esto no está gratis en Google?', a: 'La información suelta sí está, y por eso se contradice: las fuentes gratuitas que hemos revisado una a una dan entre 15.000 € y 200.000 € para el mismo negocio —un factor 13— y ninguna dice de qué depende ese número, ni cuántos metros, ni qué plaza, ni si el local viene vacío o traspasado. Lo que no está en Google es el orden en el que se toman las decisiones y ocho Excel donde metes TUS metros, TU plaza y TU carta y sale TU cifra, con la hipótesis escrita al lado.' },
     { q: '¿Me sirve si quiero empezar desde casa?', a: 'Sí, y es donde más aporta: hay un capítulo entero y una hoja dedicada a la ruta doméstica, con la lista de lo que la norma estatal permite elaborar en una vivienda, el contador de kilos por semana y el aviso de que tu comunidad autónoma puede haber ampliado esa lista. Y se dice lo que casi nadie dice: hay producto que por defecto NO puedes vender desde casa, empezando por la tarta rellena de nata. Mejor saberlo antes que después de una inspección.' },
     { q: '¿En qué se diferencia del Kit de Tareas Pastelería de 12 €? ¿Necesito los dos?', a: 'El Kit te dice qué hacer cada día cuando ya has abierto: producción, encargos, alérgenos de vitrina, temperaturas, apertura y cierre. Esta guía es todo lo que hay que decidir antes de abrir: el local, la inversión, el papeleo, la carta y los números. Si ya estás abierto, el Kit te vale y esta guía no te hace falta. Si vas a abrir, la guía es lo primero y el Kit es lo que usarás desde el día uno.' },
@@ -267,7 +269,7 @@ const data: GuiaData = {
     { q: '¿Y el Kit de Escandallos?', a: 'El Kit trae el escandallo unitario de tres elaboraciones de pastelería. La guía trae la carta de apertura completa de treinta referencias con el coste de la hora de obrador imputado, que es lo que decide tu precio de verdad cuando el trabajo pesa más que la materia prima. Las tres primeras coinciden a propósito, para que no veas dos costes distintos del mismo croissant.' },
     { q: '¿Los Excel funcionan en Google Sheets y en Numbers?', a: 'Sí. No usamos fórmulas volátiles ni funciones que dependan del motor de cálculo, y no hay referencias entre libros: lo que ves en Excel se recalcula igual en Google Sheets, en LibreOffice y en Numbers. Todos los parámetros van en celda verde, sin constantes escondidas dentro de las fórmulas, y los libros guardan dentro los valores ya calculados, así que también se leen bien en el móvil y en visores que no recalculan.' },
     { q: '¿Sirve si voy a abrir fuera de España?', a: 'El marco legal explicado es el español, y lo decimos en la primera pantalla. La estructura económica viaja entera —coste de apertura, capacidad de obrador, escandallo, punto muerto, campañas y tesorería son casillas editables— y el vocabulario lleva su equivalencia de Hispanoamérica en la primera mención. El bloque sanitario y de licencias hay que adaptarlo a tu país, y esa adaptación te la ofrecemos como servicio: escríbenos a info@aichef.pro y te decimos qué cambia y qué cuesta. Incluye la Guía de Equivalencias para tu país (20 países), con el vocabulario de este producto país por país; por ejemplo, «tarta» es «pastel» en México y «torta» en Argentina; «escandallo» es «costeo de recetas» en México y «receta estándar» en Colombia.' },
-    { q: '¿Qué pasa cuando cambie la normativa?', a: 'Pago único con actualizaciones incluidas: entras a tu dashboard y descargas la versión nueva sin pagar nada. Además, los parámetros legales viven en celda editable con su nota y su fecha, la guía cierra con un anexo normativo con fecha de corte y hay un apartado que enseña a comprobar la vigencia de una norma en un minuto. Y las fechas que ya sabemos que se mueven están escritas: el salario mínimo y el convenio caducan a final de 2026, y el plazo transitorio de Madrid vence en marzo de 2027.' },
+    { q: '¿Qué pasa cuando cambie la normativa?', a: 'El pago incluye las actualizaciones que puedes descargar en tu área de cliente. Los parámetros legales son editables y llevan fecha. Antes de calcular el coste de los turnos, comprueba el salario mínimo y las tablas salariales que correspondan a tu actividad, provincia y categoría profesional.' },
     { q: '¿Hay garantía de devolución?', a: '30 días de garantía completa. Si no estás satisfecho con el contenido, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones.' },
   ],
 
@@ -302,7 +304,7 @@ const data: GuiaData = {
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
 
-  updateNote: 'Versión 1.0.1 · septiembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'guia-pasteleria-obrador',
@@ -314,8 +316,8 @@ const data: GuiaData = {
     productName: 'Cómo Montar una Pastelería',
     productDescription: 'Dossier completo de apertura de una pastelería con obrador en España: 20 capítulos y un anexo normativo con fecha de corte que recorren la elección del local, el coste de apertura, la maquinaria, las licencias y el registro sanitario, la carta y el escandallo con la mano de obra dentro, el equipo y el convenio, las campañas del año y el plan financiero a tres años. Incluye 8 herramientas Excel con fórmulas vivas, un business plan modelo relleno y 12 decisiones de apertura resueltas.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
+      preguntaCosteObrador,
       { q: '¿En qué se diferencia del Kit de Tareas Pastelería de 12 €?', a: 'El Kit te dice qué hacer cada día cuando ya has abierto: producción, encargos, alérgenos de vitrina y temperaturas. Esta guía es todo lo que hay que decidir antes de abrir: el local, la inversión, el papeleo, la carta y los números.' },
       { q: '¿Sustituye al proyecto técnico o a la gestión de licencias?', a: 'No. El proyecto técnico de un obrador y la tramitación de la licencia los firma un técnico, y la guía dice lo que cuestan. Lo que hace es que llegues a esa reunión sabiendo qué pedir, qué preguntar y qué te van a cobrar, y que no firmes un alquiler antes.' },
       { q: '¿Sirve si voy a abrir fuera de España?', a: 'El marco legal explicado es el español. La estructura económica viaja entera en casillas editables y el vocabulario lleva su equivalencia de Hispanoamérica; el bloque sanitario y de licencias hay que adaptarlo, y esa adaptación la ofrecemos como servicio. Incluye la Guía de Equivalencias para tu país (20 países), con el vocabulario de este producto país por país; por ejemplo, «tarta» es «pastel» en México y «torta» en Argentina; «escandallo» es «costeo de recetas» en México y «receta estándar» en Colombia.' },

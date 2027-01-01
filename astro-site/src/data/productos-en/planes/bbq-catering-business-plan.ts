@@ -187,7 +187,6 @@ const data: PlanNegocioData = {
     productDescription:
       'BBQ catering business plan template kit for an off-site barbecue caterer with a smoker trailer: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a pricing calculator from pounds of meat per guest to quote with a meat yield and smoke schedule and a shopping list by guest count, and a 68-task startup checklist in 6 phases. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'BBQ Catering Business Plan Kit',
   },

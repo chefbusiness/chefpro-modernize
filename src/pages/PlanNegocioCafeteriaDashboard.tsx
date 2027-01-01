@@ -15,7 +15,7 @@ const TEMPLATES = [
     icon: FileSpreadsheet,
     type: '.xlsx',
     title: 'Plan Financiero Excel',
-    desc: '9 hojas: supuestos, inversión inicial, P&L previsional a 3 años, punto de equilibrio (84 clientes/día con ticket de 9,80 € sin IVA), escenarios pesimista/realista/optimista, cuadro de personal, tesorería a 12 meses con liquidación de IVA, plan de financiación con cuadro de amortización y DSCR, y hoja de instrucciones.',
+    desc: 'Plan a tres años. Ajusta la inversión, las ventas y los salarios para calcular el punto de equilibrio, la tesorería mensual y la financiación de la cafetería.',
   },
   {
     key: 'plan-negocio',
@@ -29,7 +29,7 @@ const TEMPLATES = [
     icon: ClipboardCheck,
     type: '.xlsx',
     title: 'Checklist de Apertura',
-    desc: '75 trámites en 6 fases: constitución SL, licencia inocua + registro sanitario autonómico + terraza, equipamiento, RRHH y Seg. Social, marketing pre-apertura y primeros 90 días de operación.',
+    desc: '75 tareas en 6 fases para revisar los permisos del local y la terraza, el equipamiento, el personal, la promoción y los primeros 90 días.',
   },
   {
     key: 'guia-equivalencias',

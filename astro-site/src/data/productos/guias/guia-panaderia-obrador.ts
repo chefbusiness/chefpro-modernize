@@ -12,12 +12,16 @@
 import type { GuiaData } from './types';
 
 const data: GuiaData = {
+  apertura: {
+    grupo: 107,
+    ejemplo: 'Calcula la producción por hornada y las horas de trabajo necesarias antes de abrir la tienda. Incluye la energía del horno, las mermas y la venta de pan a otros negocios.',
+  },
   slug: 'guia-panaderia-obrador',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_GUIA_PANADERIA_OBRADOR',
 
   seo: {
-    title: 'Cómo Montar una Panadería con Obrador — Guía Completa España 2026 | AI Chef Pro',
-    description: 'Guía premium para montar una panadería con obrador en España 2026: 20 capítulos, 14 páginas, plan financiero, recetario masa madre, salida de humos, APPCC obrador, alérgenos. 9 plantillas Excel + 6 checklists + business plan + manual del obrador. 65 EUR.',
+    title: 'Cómo montar una panadería con obrador en España | AI Chef Pro',
+    description: 'Calcula la inversión en el horno, los turnos y el coste de cada pan. Guía de 20 capítulos con 9 plantillas Excel, 6 listas de apertura y recetas de masa madre.',
     keywords: 'como montar panaderia, abrir panaderia con obrador, panaderia masa madre España, plan financiero panaderia, salida de humos panaderia, licencia clasificada panaderia, APPCC obrador panaderia, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-guia-panaderia-obrador.jpg',
   },
@@ -28,13 +32,13 @@ const data: GuiaData = {
     badge: 'El pan industrial cae -22% mientras el artesanal con masa madre crece +9% interanual — el momento es ahora',
     titlePre: 'Cómo Montar una ',
     titleGold: 'Panadería con Obrador',
-    subtitleLine: 'Modelo Artesanal con Masa Madre · Guía España 2026',
+    subtitleLine: 'Panadería artesanal con masa madre · España',
     description: 'Guía completa con 20 capítulos, 14 páginas, 9 plantillas Excel, 6 checklists, business plan modelo y manual del obrador. Todo para abrir tu panadería boutique con masa madre.',
     checkItems: [
       'Guía completa PDF + DOCX editable (20 capítulos, 14 páginas)',
       '9 plantillas Excel con fórmulas: plan financiero, CAPEX, escandallos por harina, plan fermentación',
       '6 checklists de apertura: legal, APPCC obrador, equipamiento, salida de humos, contratación, marketing',
-      'Business Plan modelo para bancos con números reales del sector panadería 2026',
+      'Plan de negocio editable para presentar al banco con tus previsiones de ventas y costes',
       'Manual del obrador: masa madre, fermentaciones, recetario maestro, turnos madrugada',
     ],
     ctaLabel: 'COMPRAR GUÍA — 65 EUR',
@@ -71,10 +75,10 @@ const data: GuiaData = {
     subtitle: 'Todo lo que necesitas saber para montar tu panadería con obrador en España, con recetario de masa madre y planes de fermentación 18-72h.',
     chapters: [
       { icon: 'Wheat', num: '01', title: 'Qué es una Panadería con Obrador', desc: 'Modelo artesanal con producción propia desde harina. Ticket medio 4,80-8,50€, margen 45-58%.' },
-      { icon: 'TrendingUp', num: '02', title: 'El Sector de la Panadería Artesanal 2026', desc: '30.500 establecimientos España, masa madre pasa del 14% al 26% del mercado, +9% interanual.' },
+      { icon: 'TrendingUp', num: '02', title: 'El mercado de la panadería artesanal', desc: 'Compara el precio por pieza, el surtido de masa madre y la competencia en tu zona.' },
       { icon: 'Briefcase', num: '03', title: 'Modelos de Negocio Panadería', desc: 'Obrador+tienda, despacho, panadería-bistró y boutique especializada. Inversión 35K-250K€.' },
       { icon: 'Calculator', num: '04', title: 'Estudio de Viabilidad y Plan Financiero', desc: 'Inversión 120K-200K€, food cost 18-22%, EBITDA 15-22%, break-even mes 8-14.' },
-      { icon: 'Scale', num: '05', title: 'Requisitos Legales España 2026', desc: 'RGSEAA + licencia clasificada + salida humos + APPCC + Verifactu + control horario digital.' },
+      { icon: 'Scale', num: '05', title: 'Trámites del obrador en España', desc: 'Registro sanitario, permisos, extracción de humos, APPCC, facturación y jornada. Comprueba qué requisitos se aplican al local y al canal de venta.' },
       { icon: 'ShieldCheck', num: '06', title: 'APPCC Obrador + Alérgenos Cruzados', desc: 'Trazabilidad harinas, contaminación gluten/sin gluten, control plagas en silos.' },
       { icon: 'MapPin', num: '07', title: 'Ubicación y Local', desc: 'Salida humos viable (killer), paso peatonal, 60-90 m², trifásica 30 kW mínimo.' },
       { icon: 'Layout', num: '08', title: 'Diseño del Obrador Profesional', desc: 'Flujo lineal harina → pan: amasado, división, fermentación, horneado, enfriamiento.' },
@@ -84,7 +88,7 @@ const data: GuiaData = {
       { icon: 'Croissant', num: '12', title: 'Carta de Producto: 25 Referencias', desc: '12 panes + 8 bollerías + 5 pastelerías. Rotación semanal pan especial del chef.' },
       { icon: 'FileSpreadsheet', num: '13', title: 'Pricing y Escandallos por Tipo', desc: 'Food cost real 14-26% según pan. Escandallos masa madre, baguette, croissant, sin gluten.' },
       { icon: 'Store', num: '14', title: 'Diseño de Tienda y Vitrina', desc: 'Vitrina seca pan + refrigerada bollería. Cestos mimbre, etiquetado kraft, iluminación cálida.' },
-      { icon: 'Users', num: '15', title: 'Brigada de Obrador', desc: 'Panadero of.1ª + ayudante + bollero + dependientes. Salarios España 2026 + plus nocturnidad.' },
+      { icon: 'Users', num: '15', title: 'Equipo del obrador', desc: 'Panaderos, ayudantes y personal de tienda. Adapta los salarios del ejemplo de 2026 al convenio y calcula los complementos de nocturnidad.' },
       { icon: 'Clock', num: '16', title: 'Operativa Diaria del Obrador', desc: 'Jornada 03:00-11:00: refresco masa madre, formado, fermentación final, hornadas.' },
       { icon: 'Sun', num: '17', title: 'Plan de Producción Semanal', desc: 'Ajuste tirada por día de la semana + clima + festivos. Reducir mermas con histórico.' },
       { icon: 'Recycle', num: '18', title: 'Mermas y Devoluciones Cero Residuos', desc: 'Pan del día -40% / 2 días donación Banco Alimentos. Reduce mermas 12% → 4%.' },
@@ -102,7 +106,7 @@ const data: GuiaData = {
   why: {
     reasons: [
       { icon: 'Wheat', title: 'Escrita para Panadería Real', desc: 'Recetario maestro masa madre, fermentaciones 18-72h, escandallos por tipo de harina T55/T65/T80. No es una guía genérica.' },
-      { icon: 'Calculator', title: 'Números Reales del Sector 2026', desc: 'Inversión 120K-200K€, food cost 18-22%, EBITDA 15-22%, break-even mes 8-14. Casos Levaduramadre, Panic, Crustó.' },
+      { icon: 'Calculator', title: 'Escenario de inversión y ventas', desc: 'El ejemplo parte de una inversión de 120.000 a 200.000 €. Sustituye los costes del horno, la obra, los ingredientes y la plantilla para estimar tu punto de equilibrio.' },
       { icon: 'FileSpreadsheet', title: 'Plantillas por Valor de 80€+', desc: 'Plan financiero, escandallos por pan, calculadora harinas, plan fermentación, Gantt apertura, turnos madrugada — todo Excel.' },
       { icon: 'FlaskConical', title: 'Técnica + Negocio en un mismo Documento', desc: 'Lo único que combina recetario técnico (masa madre + croissant + panettone) con plan de negocio + APPCC obrador + salida humos.' },
     ],
@@ -117,7 +121,7 @@ const data: GuiaData = {
     subtitle: 'Además de la guía PDF + DOCX, recibes estos 6 recursos — valorados en 175 EUR',
     layout: 'split',
     items: [
-      { icon: 'FileText', label: 'BONUS 1', title: 'Business Plan Modelo para Bancos', value: '49 EUR', desc: 'Plantilla rellenable con estructura profesional para presentar a bancos. Resumen ejecutivo, proyecciones financieras a 3 años específicas panadería, análisis de mercado con datos sector 2026.', image: '/lovable-uploads/ai-gallery/guia-panaderia-hero.jpg' },
+      { icon: 'FileText', label: 'BONUS 1', title: 'Plan de negocio para el banco', value: '49 EUR', desc: 'Plantilla editable con resumen ejecutivo, estudio de mercado y previsiones financieras a tres años para una panadería.', image: '/lovable-uploads/ai-gallery/guia-panaderia-hero.jpg' },
       { icon: 'BookOpen', label: 'BONUS 2', title: 'Manual del Obrador (Operaciones Completo)', value: '39 EUR', desc: 'Protocolo completo: refresco masa madre, recetario maestro (baguette, hogaza, croissant, panettone), planes de limpieza diaria/semanal/mensual, trazabilidad lotes harina.', image: '/lovable-uploads/ai-gallery/guia-panaderia-3.jpg' },
       { icon: 'FlaskConical', label: 'BONUS 3', title: 'Plan de Fermentación + Escandallos Harina', value: '29 EUR', desc: 'Excel completo con tiempos, hidrataciones, masa madre %, plegados para 15 tipos de pan. Calculadora de escandallos por harina T55/T65/T80/T110/espelta/centeno/sin gluten.', image: '/lovable-uploads/ai-gallery/guia-panaderia-2.jpg' },
       { icon: 'Wind', label: 'BONUS 4', title: 'Checklist Salida de Humos + Licencia Clasificada', value: '24 EUR', desc: 'Killer #1 de aperturas frustradas. 28 ítems pre-alquiler + proyecto técnico + licencia municipal + ejecución. Ahorra 4-6 meses de retraso.', image: '/lovable-uploads/ai-gallery/guia-panaderia-4.jpg' },
@@ -135,7 +139,7 @@ const data: GuiaData = {
   },
 
   faqs: [
-    { q: '¿Cuánto cuesta montar una panadería con obrador en España?', a: 'Entre 120.000€ y 200.000€ para un local de 60-90 m² con obrador propio. La guía desglosa cada partida en el capítulo 4 y en la calculadora CAPEX incluida (Excel): 40% equipamiento obrador, 20% obra + salida humos, 15% tienda + branding, 25% fondo maniobra + licencias.' },
+    { q: '¿Cuánto cuesta montar una panadería con obrador en España?', a: 'El ejemplo del capítulo 4 prevé de 120.000 a 200.000 € para un local de 60 a 90 m² con obrador propio. En la calculadora de inversión de Excel puedes introducir tus presupuestos de equipos, obra, extracción de humos y tienda, junto con las licencias y el fondo de maniobra.' },
     { q: '¿Sirve para cualquier modelo de panadería?', a: 'Sí. La guía cubre los 4 modelos principales: obrador propio + tienda (modelo principal), despacho con horno de regeneración, panadería-bistró (cross-sell con brunch), y boutique especializada (solo masa madre / solo ecológico / solo sin gluten). El capítulo 3 ayuda a elegir el modelo correcto para tu zona.' },
     { q: '¿Incluye recetario maestro de masa madre?', a: 'Sí. El manual de operaciones incluye recetario técnico con hidrataciones, masa madre %, plegados y tiempos de fermentación para baguette tradition, hogaza T80 masa madre, croissant clásico mantequilla, brioche, panettone y más. Incluye también el protocolo de refresco diario de masa madre líquida y sólida.' },
     { q: '¿Cubre el problema de la salida de humos y licencia clasificada?', a: 'Sí. Es el capítulo 5 + un checklist específico de 28 ítems. La salida de humos es el killer #1 de las aperturas de panadería en España. La guía te enseña a verificar la viabilidad ANTES de alquilar, qué proyectos técnicos necesitas (1.500-4.000€), y cómo resolverlo con la comunidad de vecinos.' },
@@ -171,7 +175,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.2 · enero 2027',
 
   alreadyBought: {
     product: 'guia-panaderia-obrador',
@@ -179,12 +183,11 @@ const data: GuiaData = {
   },
 
   schema: {
-    productName: 'Cómo Montar una Panadería con Obrador — Guía Completa España 2026',
+    productName: 'Cómo montar una panadería con obrador en España',
     productDescription: 'Guía premium de 20 capítulos para montar una panadería con obrador artesanal: plan financiero, recetario masa madre, salida de humos, licencia clasificada, APPCC obrador con alérgenos cruzados, planes de fermentación 18-72h. Incluye 9 plantillas Excel, 6 checklists, business plan y manual del obrador.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
-      { q: '¿Cuánto cuesta montar una panadería con obrador en España?', a: 'Entre 120.000€ y 200.000€ para 60-90 m² con obrador propio. La guía desglosa cada partida con costes reales del mercado español 2026 e incluye calculadora CAPEX en Excel.' },
+      { q: '¿Cuánto cuesta montar una panadería con obrador en España?', a: 'El ejemplo del capítulo 4 prevé de 120.000 a 200.000 € para un local de 60 a 90 m² con obrador propio. En la calculadora de inversión de Excel puedes introducir tus presupuestos de equipos, obra, extracción de humos y tienda, junto con las licencias y el fondo de maniobra.' },
       { q: '¿Incluye recetario de masa madre?', a: 'Sí. Manual del obrador con recetario técnico: baguette tradition, hogaza T80 masa madre, croissant clásico, brioche, panettone. Incluye refrescos diarios masa madre líquida y sólida.' },
       { q: '¿Cubre la salida de humos y licencia clasificada?', a: 'Sí. Capítulo 5 + checklist específico de 28 ítems con todos los pasos: verificación pre-alquiler, proyecto técnico, licencia municipal y ejecución. Killer #1 de aperturas frustradas.' },
       { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Panadería con Obrador» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «bollería» es «pan dulce» en México y «facturas» en Argentina; «salida de humos» es «ducto de extracción» en México y «conducto de extracción» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },

@@ -19,54 +19,61 @@
 //     `gallery` si se omite gridGallery, y la SPA SÍ tiene un orden distinto en ContentGrid,
 //     se declara explícitamente para paridad byte a byte (ver bloque `images` abajo).
 //
-// QUIRK VERBATIM: schema.faqs (FAQPage JSON-LD) = 4 preguntas (subconjunto), mientras que faqs
-// on-page (acordeón) = 6 preguntas. Cada bloque copiado según su origen en la SPA.
 import type { PlanNegocioData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('plan-negocio-cafeteria');
+const faqs = [
+  preguntaEdicion,
+  {
+    q: '¿Es un plan genérico o específico para cafetería?',
+    a: 'El plan contempla la barra de café, la vitrina, la venta de bollería y el servicio de brunch. Prueba cómo cambia el margen con el volumen de cada franja.',
+  },
+  {
+    q: '¿Puedo presentar este plan al banco o a inversores?',
+    a: 'Puedes usar la previsión a tres años y el desglose de la inversión para explicar el proyecto. Completa el modelo con presupuestos actuales y pregunta a tu entidad qué justificantes necesita.',
+  },
+  {
+    q: '¿Puedo modificar las cifras del Excel?',
+    a: 'Cambia los importes en la hoja de supuestos y mantén las fórmulas. Revisa las ventas, la plantilla y las partidas de inversión para adaptar el ejemplo a tu proyecto.',
+  },
+  {
+    q: '¿Qué trámites legales incluye el checklist de apertura?',
+    a: 'Las 75 tareas cubren la puesta en marcha, los permisos, el equipamiento, las contrataciones, el lanzamiento y los primeros 90 días. Confirma con tu municipio y tu comunidad qué requisitos se aplican al local y a la oferta de comida.',
+  },
+  {
+    q: '¿Cuál es la diferencia con planes de negocio gratuitos?',
+    a: 'El plan combina la previsión de clientes y ticket medio con el coste de personal, la inversión en equipamiento y un calendario de apertura.',
+  },
+  {
+    q: '¿Cómo funciona la garantía?',
+    a: '30 días. Si el plan de negocio no cumple tus expectativas, te devolvemos el 100 % de tu dinero. Sin preguntas, sin complicaciones. Queremos que abras tu cafetería con total confianza.',
+  },
+  {
+    q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
+    a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Cafetería» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «bollería» es «pan dulce» en México y «facturas» en Argentina; «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
+  },
+];
 
 const data: PlanNegocioData = {
+  apertura,
   slug: 'plan-negocio-cafeteria',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_CAFETERIA',
 
   seo: {
-    title:
-      'Plan de Negocio: Cafetería / Brunch — Plan Financiero Excel + Checklist Apertura | AI Chef Pro',
-    description:
-      'Plan de negocio completo para abrir una cafetería o brunch en España 2026. Plan financiero Excel con P&L 3 años, tesorería a 12 meses, plan de financiación, punto de equilibrio en 84 clientes/día y checklist de apertura con 75 trámites bajo licencia inocua. €29.',
+    title: apertura.title,
+    description: apertura.description,
     keywords:
-      'plan de negocio cafetería, plan financiero brunch España, abrir cafetería, checklist apertura cafetería, licencia inocua hostelería, máquina espresso profesional, AI Chef Pro',
+      'plan de negocio cafetería, plan financiero brunch España, abrir cafetería, checklist apertura cafetería, licencias de cafetería, máquina espresso profesional, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-plan-negocio-cafeteria.jpg',
   },
 
   schema: {
     productName:
       'Plan de Negocio: Cafetería / Brunch — Plan Financiero Excel, Inversión Inicial y Checklist Apertura',
-    productDescription:
-      'Plan de negocio completo para abrir una cafetería o brunch en España. Incluye plan financiero Excel de 9 hojas con P&L previsional a 3 años, inversión inicial detallada (130.176 €: 91.650 € de CAPEX más 38.526 € de fondo de maniobra), punto de equilibrio en 84 clientes/día con ticket medio de 9,80 € sin IVA (10,78 € de PVP), escenarios financieros, tesorería a 12 meses con liquidación de IVA, plan de financiación con cuadro de amortización y DSCR, cuadro de personal con Seguridad Social, checklist de apertura con 75 trámites bajo licencia de actividad inocua y registro sanitario autonómico, equipamiento específico cafetería y ratios sectoriales del mercado español 2026.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '29.00',
-    priceValidUntil: '2026-12-31',
-    // FAQPage schema (4 preguntas — subconjunto VERBATIM del Helmet; on-page tiene 6)
-    faqs: [
-      {
-        q: '¿Es un plan genérico o específico para cafetería?',
-        a: 'Es 100% específico para cafetería y brunch en España. Las partidas de inversión, los ratios financieros, los costes de personal y los trámites legales están adaptados al modelo de negocio de cafetería con barra, sala y terraza.',
-      },
-      {
-        q: '¿Puedo presentar este plan al banco o a inversores?',
-        a: 'Sí. Incluye P&L 3 años, punto de equilibrio y 3 escenarios. Es exactamente el formato que piden bancos e inversores.',
-      },
-      {
-        q: '¿Qué trámites legales incluye el checklist?',
-        a: '75 trámites en 6 fases: constitución de la SL, licencias municipales (inocua + registro sanitario autonómico + terraza), equipamiento, RRHH, marketing pre-apertura y primeros 90 días.',
-      },
-      {
-        q: '¿Hay garantía de devolución?',
-        a: '30 días de garantía completa. 100% reembolso sin preguntas.',
-      },
-      {
-        q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-        a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Cafetería» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «bollería» es «pan dulce» en México y «facturas» en Argentina; «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-      },
-    ],
+    faqs,
     breadcrumbName: 'Plan de Negocio: Cafetería / Brunch',
   },
 
@@ -95,17 +102,16 @@ const data: PlanNegocioData = {
   },
 
   hero: {
-    badge: 'El plan de negocio más completo para abrir tu cafetería o brunch',
+    badge: edicionApertura,
     titlePre: 'Plan de Negocio: ',
     titleGold: 'Cafetería / Brunch',
     titleSubtitle: 'Plan Financiero Excel, Inversión Inicial y Checklist de Apertura',
-    description:
-      'El plan de negocio completo para abrir una cafetería o brunch en España. Plan financiero Excel con P&L a 3 años, inversión inicial detallada, tesorería a 12 meses, plan de financiación, punto de equilibrio en 84 clientes/día y checklist de apertura con 75 trámites bajo licencia de actividad inocua.',
+    description: 'Calcula cuántos desayunos y servicios de brunch necesitas para cubrir gastos. Ajusta el ticket medio y comprueba si la terraza o un turno extra compensan.',
     checkItems: [
       'Plan financiero Excel: P&L previsional a 3 años con fórmulas',
-      'Inversión inicial detallada por partidas (130.176 €, fondo de maniobra incluido)',
-      'Punto de equilibrio: 84 clientes/día con ticket medio de 9,80 € sin IVA',
-      'Checklist apertura: 75 trámites y licencias España 2026',
+      'Inversión inicial y fondo de maniobra por partidas',
+      'Ventas diarias necesarias para cubrir los costes',
+      'Lista de apertura con 75 tareas',
       'Acceso inmediato + actualizaciones de por vida',
     ],
     ctaLabel: 'DESCARGAR PLAN DE NEGOCIO — €29',
@@ -113,14 +119,14 @@ const data: PlanNegocioData = {
 
   grid: {
     subtitle:
-      '9 secciones profesionales con datos reales del mercado español para construir la viabilidad financiera de tu cafetería o brunch y presentarla a banco o inversores.',
+      'Planifica las compras y los turnos según la demanda de desayunos, comidas y meriendas.',
     templates: [
-      { icon: 'FileSpreadsheet', title: 'Plan Financiero Excel (9 hojas)', desc: 'Supuestos, inversión inicial, P&L previsional a 3 años, punto de equilibrio, escenarios, cuadro de personal, tesorería a 12 meses, plan de financiación e instrucciones. 742 fórmulas enlazadas: cambias una celda verde y se recalcula el libro entero.' },
-      { icon: 'Coins', title: 'Inversión Inicial Detallada', desc: 'Local, máquina de café, horno, vitrina refrigerada, mobiliario, terraza y fondo de maniobra desglosados (130.176 € de referencia: 91.650 € de CAPEX más 38.526 € de fondo de maniobra), con el IVA soportado y la necesidad total de caja calculados aparte.' },
-      { icon: 'TrendingUp', title: 'Punto de Equilibrio (Break-Even)', desc: '84 clientes al día con ticket medio de 9,80 € sin IVA (79 en el umbral de caja, con la cuota del préstamo dentro). Cálculo de margen de seguridad, tabla de sensibilidad al ticket y al coste variable, e interpretación de resultados.' },
+      { icon: 'FileSpreadsheet', title: 'Plan financiero en Excel de 9 hojas', desc: 'Cambia las hipótesis de partida y revisa cómo afectan a la inversión, las ventas, la cuenta de resultados a tres años, el personal, la tesorería y la financiación.' },
+      { icon: 'Coins', title: 'Inversión inicial por partidas', desc: 'Separa la adecuación, el equipamiento y la reserva para hacer frente a los primeros meses. Consulta el IVA de la inversión al calcular la necesidad de caja.' },
+      { icon: 'TrendingUp', title: 'Punto de equilibrio', desc: 'Observa cómo cambia el volumen de ventas necesario si suben los costes o baja el gasto medio por compra.' },
       { icon: 'BarChart3', title: 'Escenarios Financieros', desc: 'Tres escenarios — pesimista, realista y optimista — con diferentes volúmenes de clientes y ticket medio. Útil para presentar a banco e inversores.' },
-      { icon: 'Users', title: 'Cuadro de Personal y Costes', desc: 'Seis puestos —propietario-barista, barista de mañana, camarero de tarde, ayudante de brunch, extra de fin de semana y suplencias— con salarios brutos, Seguridad Social al 33 %, 14 pagas, coste real por puesto y dos semáforos: suelo del SMI por jornada y cobertura de las horas de servicio.' },
-      { icon: 'ShieldCheck', title: 'Checklist Apertura (6 fases)', desc: 'Constitución SL, licencia de actividad inocua, RGSEAA, terraza, equipamiento, RRHH, marketing pre-apertura y primeros 90 días.' },
+      { icon: 'Users', title: 'Coste de personal', desc: 'Compara las horas contratadas y las de servicio de los seis puestos. Introduce el salario de convenio y comprueba el mínimo anual según la jornada.' },
+      { icon: 'ShieldCheck', title: 'Lista de apertura en 6 fases', desc: 'Revisa el local, los permisos municipales y sanitarios, la terraza, el equipo y las primeras semanas de servicio.' },
       { icon: 'Wrench', title: 'Equipamiento Específico Cafetería', desc: 'Máquina espresso 2 grupos, molinillo profesional, horno de convección, vitrina refrigerada para bollería y mobiliario, con marcas de referencia y precios.' },
       { icon: 'ListChecks', title: 'Ratios de Referencia Cafetería', desc: 'Food cost café 25-30 %, ticket medio €8-12, margen bruto >65 %, rotación por franja horaria (mañana / mediodía / tarde) y datos del sector.' },
       { icon: 'Banknote', title: 'Plan de Financiación', desc: 'Opciones reales: ICO, ENISA, préstamo bancario, inversores privados, business angels y subvenciones autonómicas con orden recomendado de gestión.' },
@@ -135,11 +141,11 @@ const data: PlanNegocioData = {
 
   why: {
     subtitle:
-      'No es otra plantilla genérica. Es el plan financiero profesional con datos reales del mercado español para abrir una cafetería o brunch con cabeza.',
+      'Compara cuánto debes vender por la mañana y por la tarde para sostener el alquiler y los turnos de barra.',
     reasons: [
-      { icon: 'Coffee', title: 'Plan Específico para Café', desc: 'No es una plantilla genérica. Está adaptado al modelo cafetería/brunch: máquina espresso 2 grupos, vitrina de bollería, ratios food cost de café (25-30 %) y ticket medio realista €8-12.' },
-      { icon: 'BarChart3', title: 'Datos Reales Cafetería 2026', desc: 'Ticket medio de 9,80 € sin IVA (10,78 € de PVP), food cost café 25-30 %, margen bruto del 66 %, rotación por franja horaria (mañana, mediodía, tarde) y break-even en 84 clientes/día. Cifras del mercado español real.' },
-      { icon: 'ShieldCheck', title: 'Licencia Inocua + 75 Trámites', desc: 'Cafetería entra en licencia de actividad inocua (más rápida que clasificada). Checklist con 75 trámites en 6 fases incluyendo el registro sanitario autonómico, la terraza, el RGPD y la adaptación a Veri*factu.' },
+      { icon: 'Coffee', title: 'Equipamiento para cafetería', desc: 'Estima el gasto en máquina de café, molinillo y vitrina según el servicio y la rotación de cada franja horaria.' },
+      { icon: 'BarChart3', title: 'Ejemplo de cafetería', desc: 'El modelo usa un ticket medio de 9,80 € sin IVA. Cambia las ventas o la plantilla para recalcular el punto de equilibrio.' },
+      { icon: 'ShieldCheck', title: 'Permisos y apertura', desc: 'Antes de alquilar, confirma con el ayuntamiento si puedes instalar cocina, extracción o terraza y qué trámites corresponden al local.' },
       { icon: 'Banknote', title: 'Listo para Banco e Inversores', desc: 'P&L 3 años, punto de equilibrio, 3 escenarios y plan de financiación con ICO, ENISA, banca y business angels. Pago único, sin suscripciones.' },
     ],
     compatLabel: 'Compatible con cualquier software ofimático:',
@@ -166,15 +172,15 @@ const data: PlanNegocioData = {
         label: 'BONUS 1',
         title: 'Cuadro de Personal con Seg. Social',
         value: '€19',
-        desc: 'Cuadro completo de personal con salarios brutos, Seguridad Social al 33 %, 14 pagas y coste real por puesto, con el suelo del SMI y la cobertura de horas comprobados fila a fila: propietario-barista, baristas, camareros, ayudante de brunch y suplencias.',
+        desc: 'Calcula el coste de baristas, sala y refuerzos. Actualiza salarios, jornada y cotizaciones para comparar el coste de cada turno.',
         image: '/lovable-uploads/ai-gallery/plan-cafeteria-barra.jpg',
       },
       {
         icon: 'ListChecks',
         label: 'BONUS 2',
-        title: 'Ratios de Referencia Cafetería 2026',
+        title: 'Ratios de referencia para cafetería',
         value: '€19',
-        desc: 'Datos actualizados del sector: food cost café 25-30 %, ticket medio €8-12, margen bruto >65 % y rotación por franja horaria (mañana / mediodía / tarde).',
+        desc: 'Coste de café y bollería, margen, ticket medio y rotación en el desayuno, a mediodía y por la tarde.',
         image: '/lovable-uploads/ai-gallery/plan-cafeteria-latte.jpg',
       },
       {
@@ -203,36 +209,7 @@ const data: PlanNegocioData = {
   },
 
   // FAQ on-page (acordeón) — VERBATIM de FaqAccordion.tsx (6 preguntas; distinto subconjunto/texto que schema.faqs)
-  faqs: [
-    {
-      q: '¿Es un plan genérico o específico para cafetería?',
-      a: 'Es 100 % específico para cafetería y brunch en España. Las partidas de inversión, los ratios financieros, los costes de personal y los trámites legales están adaptados al modelo de negocio de cafetería con barra, sala y terraza, incluyendo la licencia de actividad inocua y el registro sanitario de tu Comunidad Autónoma (el RGSEAA estatal no aplica al minorista que sirve al consumidor final: art. 2.2 del RD 191/2011).',
-    },
-    {
-      q: '¿Puedo presentar este plan al banco o a inversores?',
-      a: 'Sí. El plan financiero Excel incluye P&L previsional a 3 años, punto de equilibrio, análisis de viabilidad financiera y 3 escenarios. Es exactamente el formato que piden bancos e inversores para evaluar la financiación de una cafetería.',
-    },
-    {
-      q: '¿Puedo modificar las cifras del Excel?',
-      a: 'Sí. Las celdas VERDES son las que se teclean —alquiler, clientes al día, ticket medio, salarios y cualquier partida de inversión— y las 742 fórmulas del libro recalculan el resto solo. Si quieres tocar una celda calculada, Revisar → Desproteger hoja (no lleva contraseña). Incluye hoja de instrucciones.',
-    },
-    {
-      q: '¿Qué trámites legales incluye el checklist de apertura?',
-      a: '75 trámites organizados en 6 fases: constitución de la SL (notaría, registro mercantil, Hacienda, Veri*factu y registro de tratamientos del RGPD), licencias municipales (licencia inocua, registro sanitario autonómico, terraza, residuos y DDD), equipamiento (proyecto técnico, instalaciones), RRHH (contratos, Seg. Social, PRL y registro horario), marketing pre-apertura y primeros 90 días.',
-    },
-    {
-      q: '¿Cuál es la diferencia con planes de negocio gratuitos?',
-      a: 'Los planes gratuitos son plantillas genéricas sin datos reales. Este plan incluye cifras del mercado español 2026, ratios financieros específicos de cafetería (food cost café 25-30 %, ticket medio €8-12), cuadro de personal con Seg. Social y un checklist de 75 trámites verificado con la legislación vigente.',
-    },
-    {
-      q: '¿Cómo funciona la garantía?',
-      a: '30 días. Si el plan de negocio no cumple tus expectativas, te devolvemos el 100 % de tu dinero. Sin preguntas, sin complicaciones. Queremos que abras tu cafetería con total confianza.',
-    },
-    {
-      q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-      a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Cafetería» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «bollería» es «pan dulce» en México y «facturas» en Argentina; «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-    },
-  ],
+  faqs,
 
   cta: {
     headingPre: 'Es Hora de Hacer Realidad tu ',
@@ -241,13 +218,13 @@ const data: PlanNegocioData = {
       'No dejes pasar esta oportunidad. Únete a propietarios que ya abrieron su cafetería o brunch con un plan financiero profesional y un checklist de apertura completo.',
     items: [
       'Plan financiero Excel con P&L previsional 3 años',
-      'Inversión inicial detallada (130.176 € de referencia)',
-      'Punto de equilibrio: 84 clientes/día con ticket de 9,80 € sin IVA',
+      'Inversión inicial y fondo de maniobra por partidas',
+      'Ventas diarias necesarias para cubrir los costes',
       '3 escenarios financieros (pesimista/realista/optimista)',
-      'Checklist apertura con 75 trámites en 6 fases',
+      'Checklist apertura con 75 tareas en 6 fases',
       'Equipamiento específico cafetería + ratios sectoriales',
       'BONUS: Cuadro Personal con Seg. Social (€19)',
-      'BONUS: Ratios Referencia Cafetería 2026 (€19)',
+      'BONUS: Ratios de referencia para cafetería (€19)',
       'BONUS: Guía de Equivalencias para tu país (€15)',
     ],
     ctaLabel: 'SÍ, QUIERO EL PLAN — €29',
@@ -275,7 +252,7 @@ const data: PlanNegocioData = {
     { href: '/guia-churreria-chocolateria', label: 'Cómo Montar una Churrería-Chocolatería' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.2 · septiembre 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'plan-negocio-cafeteria',

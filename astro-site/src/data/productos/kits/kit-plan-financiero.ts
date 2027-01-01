@@ -59,7 +59,6 @@ const data: KitExcelData = {
     productDescription:
       '10 plantillas Excel con fórmulas automáticas: plan financiero a 3 y 5 años, punto de equilibrio, cash flow, P&L, CAPEX, ratios e informe de viabilidad para bancos.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema — v2.0 (COM-21): MISMO array que la FAQ on-page (6 preguntas), no un
     // subconjunto recortado — antes el FAQPage declaraba solo 4 de las 6 preguntas visibles.
     faqs: [

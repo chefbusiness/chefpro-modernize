@@ -64,7 +64,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for ice cream and gelato shops with 298 tasks already written: opening and closing, production (pasteurizing, aging and batch freezing), manager, duties by role, cleaning and maintenance schedule, peak season, off-season and ice cream catering, whole-shop opening and closing, and a cash drawer count.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN).
     faqs: [
       {

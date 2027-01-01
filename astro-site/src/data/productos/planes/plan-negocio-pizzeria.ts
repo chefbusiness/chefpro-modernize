@@ -25,9 +25,11 @@
 //   equipo ...... el equipo de la pizzería en la línea de montaje
 //   plan ........ plan de negocio y hojas de cálculo sobre una mesa de la pizzería
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 8 FAQ (research §6 + SPEC D11/D17). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
+// FAQ (research §6 + SPEC D11/D17). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Puedo poner «pizza napolitana» en la carta de mi pizzería?',
     a: 'Solo si tu pizza cumple el pliego y pasa la verificación oficial, porque desde diciembre de 2022 «Pizza Napoletana» es una especialidad tradicional garantizada (ETG) con reserva de nombre (Reglamento de Ejecución (UE) 2022/2313), y esa protección alcanza también al nombre traducido, así que «pizza napolitana» no es una etiqueta libre. Para usarlo hay que elaborar la pizza según el pliego (masa del día a temperatura ambiente, estirado a mano, horno de leña, ciertos quesos…) y pasar la verificación oficial antes de vender. La AVPN es una asociación privada y su certificación no sustituye a esa verificación. Qué autoridad la lleva en tu comunidad y qué cuesta, compruébalo antes de imprimir la carta. El plan te explica qué puedes poner mientras tanto («Margherita», «Marinara»…), te deja la ETG como opción razonada en el Word y te avisa de que rótulos como «estilo napolitano» pueden ser evocación: consúltalo antes de usarlos. No prometemos certificación de nada.',
@@ -64,6 +66,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-pizzeria',
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Antes de cerrar el alquiler, pide presupuesto para el horno y la extracción. Calcula cuántas pizzas puedes sacar en la hora punta y cuánto margen deja cada canal de venta.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_PIZZERIA',
 
   seo: {
@@ -234,7 +240,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-bar-restaurante', label: 'Plan Bar-Restaurante' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · octubre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-pizzeria',

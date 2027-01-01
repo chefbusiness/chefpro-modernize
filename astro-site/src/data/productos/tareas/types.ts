@@ -107,7 +107,7 @@ export interface KitTareasData {
     productName: string;
     productDescription: string;
     price: string; // "14.00" (numérico string para offers.price)
-    priceValidUntil: string; // "2026-12-31"
+    priceValidUntil?: string; // Solo cuando la oferta tiene una fecha límite confirmada.
     /** Opcionales desde 2026-08-21: sin sistema real de reseñas NO se emiten (riesgo de acción
      *  manual de Google por reseñas autoeditadas). Si se omiten, el Product schema va sin ellos. */
     aggregateRating?: {

@@ -298,7 +298,6 @@ const data: GuiaData = {
     productDescription:
       'A 20-chapter opening playbook for a pastry shop with its own production kitchen in the US, with a dated regulatory appendix: choosing the space, startup costs, equipment, permits by state and the cottage food route, the opening menu with labor costed in, the team and wage-and-hour rules, the six peaks of the year and a 3-year financial plan. Includes 8 Excel tools with live formulas, a filled-in sample business plan and 12 opening decisions, solved.',
     price: '69.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumb: [
       { name: 'AI Chef Pro', item: 'https://aichef.pro/en' },

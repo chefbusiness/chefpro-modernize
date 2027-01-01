@@ -17,7 +17,7 @@ const SECTIONS = [
   {
     title: 'Guía Principal',
     templates: [
-      { key: 'guia-pdf', icon: BookOpen, title: 'Guía Completa (PDF)', desc: '20 capítulos, 60+ páginas. Diseño editorial profesional.', ext: '.pdf' },
+      { key: 'guia-pdf', icon: BookOpen, title: 'Guía Completa (PDF)', desc: '20 capítulos para un restaurante de 80 plazas. Consulta al inicio las referencias de mercado y salarios para 2027.', ext: '.pdf' },
       { key: 'guia-docx', icon: FileText, title: 'Guía Completa (DOCX Editable)', desc: 'Mismo contenido en formato editable. Personaliza y presenta.', ext: '.docx' },
     ],
   },
@@ -25,7 +25,7 @@ const SECTIONS = [
     title: 'Plantillas Excel (9)',
     templates: [
       { key: 'plan-financiero', icon: Calculator, title: 'Plan Financiero 3 Años', desc: 'Inversión, P&L mensual y proyección a 3 años con fórmulas.', ext: '.xlsx' },
-      { key: 'calculadora-capex', icon: Calculator, title: 'Calculadora CAPEX', desc: 'Desglose inversión 150K-350K€ por categoría: obra, cocina, sala, terraza.', ext: '.xlsx' },
+      { key: 'calculadora-capex', icon: Calculator, title: 'Calculadora CAPEX', desc: 'Desglosa la inversión en obra, cocina, sala y terraza.', ext: '.xlsx' },
       { key: 'pl-mensual', icon: BarChart3, title: 'P&L Mensual con 3 Escenarios', desc: 'Pesimista, realista y optimista con costes fijos y variables.', ext: '.xlsx' },
       { key: 'cash-flow', icon: Calculator, title: 'Cash Flow y Break-Even', desc: '12 meses de cash flow + punto de equilibrio automático.', ext: '.xlsx' },
       { key: 'escandallo-maestro', icon: FileSpreadsheet, title: 'Escandallo Maestro', desc: 'Fichas técnicas: ingredientes, mermas, coste, PVP sugerido.', ext: '.xlsx' },

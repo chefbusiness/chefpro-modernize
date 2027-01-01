@@ -54,7 +54,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for food trucks with 141 tasks already written: setup and teardown, the pre-trip and vehicle check (generator, propane, fresh and wastewater tanks), food safety and health inspection prep under the FDA Food Code, permits, events and locations, the manager, duties by role, weekly and monthly cleaning and maintenance, events and seasons, a pre-event briefing and an annual calendar.',
     price: '15.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN). Sin reviews ni
     // aggregateRating (D3).
     faqs: [

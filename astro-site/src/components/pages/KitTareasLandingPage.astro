@@ -11,6 +11,7 @@
 // (acordeón FAQ, marquee de testimonios, formulario "¿ya compraste?") en <script> vanilla.
 import type { KitTareasData } from '../../data/productos/tareas/types';
 import Icon from '../Icon.astro';
+import ProductPreviewCarousel from '../ProductPreviewCarousel.astro';
 // Segunda puerta de pago (NOWPayments), piloto 2026-09-05. Stripe sigue siendo el CTA
 // dorado PRINCIPAL; esto es el botón secundario para quien no tiene tarjeta internacional.
 // Se pinta SOLO en los productos del allowlist `CRYPTO_PRODUCTS` (env, scope builds): en
@@ -339,6 +340,8 @@ const nlSp = (s: string) => '\n' + s + ' ';
       </div>
     </div>
   </section>
+
+  <ProductPreviewCarousel slug={data.slug} kind="tasks" lang={lang} />
 
   {/* ===== 3. CompatibleAppsMarquee (variant tareas) ===== */}
   <section class="py-10 md:py-14 overflow-hidden">

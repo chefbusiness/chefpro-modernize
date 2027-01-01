@@ -58,7 +58,6 @@ const data: KitTareasData = {
     productDescription:
       "11 templates + 3 bonuses (14 files): Excel checklists for fine dining restaurants with 477 tasks already written: AM opening and PM closing with modernist equipment, tasting menu mise en place by lead time and a plating bible, menu development and R&D, kitchen brigade duties by role, weekly, monthly, quarterly and annual tasks, sommelier and wine pairing, chef's table and special events, food photography, social media and press, blank templates, whole-restaurant opening and closing, a cash drawer count in US dollars, a pre-shift meeting template and an annual calendar.",
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page. Sin reviews ni aggregateRating (D3).
     faqs: [
       {

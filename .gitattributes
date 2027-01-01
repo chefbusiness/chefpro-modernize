@@ -1,0 +1,5 @@
+# Los documentos se distribuyen tal como se generaron, incluso en Windows.
+astro-site/public/dl/**/*.pdf binary
+astro-site/public/dl/**/*.xlsx binary
+astro-site/public/dl/**/*.docx binary
+astro-site/public/images/productos-digitales/**/*.webp binary

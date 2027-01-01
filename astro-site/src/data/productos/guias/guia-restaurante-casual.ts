@@ -5,14 +5,28 @@
 // bonus.layout 'split' (5 bonus, igual que gastronómico), avatarAltPrefix/testimonials.titleGold
 // = defaults de la línea ('Professional' / 'Profesionales').
 import type { GuiaData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('guia-restaurante-casual');
+const faqs = [
+  preguntaEdicion,
+  { q: '¿Cuánto cuesta montar un restaurante casual?', a: apertura.ejemplo },
+  { q: '¿Sirve para cualquier tipo de restaurante casual?', a: 'Sí. La guía cubre los 4 modelos principales: restaurante de barrio premium, gastrobar, temático (brunch, bowls, comfort food) y casual + delivery híbrido. La base financiera, legal y operativa es universal.' },
+  { q: '¿Incluye capítulos sobre delivery y terraza?', a: 'Sí. Los capítulos 17 y 18 cubren en detalle delivery (plataformas, packaging, menú delivery específico) y terraza (licencias, rentabilidad, mobiliario). Dos fuentes de ingresos clave en casual dining.' },
+  { q: '¿Qué incluyen las nueve plantillas Excel?', a: 'Puedes preparar el plan financiero, simular ventas, calcular el coste por plato, estimar el ticket medio y organizar los turnos y el calendario de apertura.' },
+  { q: '¿El DOCX es editable?', a: 'Sí. Recibes dos versiones: el PDF editorial con diseño profesional para leer y consultar, y el DOCX editable para personalizar, añadir notas, adaptar a tu proyecto y presentar a socios o inversores.' },
+  { q: '¿Hay garantía de devolución?', a: '30 días de garantía completa. Si no estás satisfecho con el contenido, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones.' },
+  { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Restaurante Casual» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «camarero» es «mesero» en México y «mozo» en Argentina; «cuadrante» es «rol de turnos» en México y «cuadro de turnos» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },
+];
 
 const data: GuiaData = {
+  apertura,
   slug: 'guia-restaurante-casual',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_GUIA_RESTAURANTE_CASUAL',
 
   seo: {
-    title: 'Cómo Montar un Restaurante Casual 80 Plazas — Guía Completa España | AI Chef Pro',
-    description: 'Guía premium para montar un restaurante casual en España: 20 capítulos, 21 páginas, plan financiero, diseño de cocina y sala, delivery, terraza, menú del día. 8 plantillas Excel + 6 checklists + business plan. 65 EUR.',
+    title: apertura.title,
+    description: apertura.description,
     keywords: 'como montar restaurante casual, abrir restaurante casual dining, plan financiero restaurante, equipamiento cocina restaurante, delivery restaurante, terraza restaurante licencia, menu del dia restaurante, AI Chef Pro',
     ogImage: 'https://aichef.pro/lovable-uploads/ai-gallery/guia-casual-hero.jpg',
   },
@@ -20,14 +34,14 @@ const data: GuiaData = {
   showCompatibleApps: true, // John 11-oct-2026: el carrusel de logos va en todas las landings
 
   hero: {
-    badge: 'El 60% de los restaurantes casuales cierra en los primeros 3 años — planificar bien marca la diferencia',
+    badge: edicionApertura,
     titlePre: 'Cómo Montar un ',
     titleGold: 'Restaurante Casual',
     subtitleLine: '80 Plazas · Guía Completa España',
-    description: 'Guía completa con 20 capítulos, 21 páginas, 8 plantillas Excel, 6 checklists, business plan modelo y manual de operaciones. Todo para abrir tu restaurante casual dining.',
+    description: 'Separa las ventas del comedor y de la terraza de los pedidos a domicilio. Comprueba qué margen deja el menú del día después de pagar la cocina y la sala.',
     checkItems: [
-      'Guía completa PDF + DOCX editable (20 capítulos, 21 páginas)',
-      '8 plantillas Excel con fórmulas: plan financiero, escandallos, menú engineering',
+      'Guía completa PDF + DOCX editable (20 capítulos)',
+      '9 plantillas Excel con fórmulas: plan financiero, escandallos, menú engineering',
       '6 checklists de apertura: legal, equipamiento, APPCC, sala, contratación, marketing',
       'Business Plan modelo para presentar a bancos e inversores',
       'Manual de operaciones: apertura, cierre, delivery, terraza, reclamaciones',
@@ -66,9 +80,9 @@ const data: GuiaData = {
     subtitle: 'Todo lo que necesitas saber para montar tu restaurante casual en España, escrito por un chef en cocina desde los 17 años y consultor gastronómico desde 2010.',
     chapters: [
       { icon: 'Building2', num: '01', title: 'Qué es un Restaurante Casual', desc: 'Definición, diferencias con fast casual y fine dining. Ticket medio 18-35€, ambiente y público objetivo.' },
-      { icon: 'TrendingUp', num: '02', title: 'El Mercado del Casual Dining en España 2026', desc: 'Datos del sector: 12.400M EUR, crecimiento +8% anual, ciudades con mayor demanda y tendencias.' },
+      { icon: 'TrendingUp', num: '02', title: 'Estudio del mercado de restauración', desc: 'Cómo analizar los precios de la zona y estimar la demanda de un comedor de 80 plazas.' },
       { icon: 'Briefcase', num: '03', title: 'Modelos de Negocio Casual', desc: 'Barrio premium, gastrobar, temático (brunch, bowls) y casual + delivery híbrido. Pros y contras.' },
-      { icon: 'Calculator', num: '04', title: 'Estudio de Viabilidad y Plan Financiero', desc: 'Inversión 150K-350K€, food cost 28-32%, EBITDA 12-18%, break-even mes 8-14.' },
+      { icon: 'Calculator', num: '04', title: 'Viabilidad y plan financiero', desc: 'Ejemplo de inversión de 150.000 a 350.000 € y cálculo del punto de equilibrio según los costes del negocio.' },
       { icon: 'Scale', num: '05', title: 'Requisitos Legales en España', desc: 'Licencias, registro sanitario, Hacienda, seguros, LOPD, terraza y alcohol.' },
       { icon: 'ShieldCheck', num: '06', title: 'APPCC y Seguridad Alimentaria', desc: 'Plan APPCC obligatorio, trazabilidad, alérgenos, control de temperaturas.' },
       { icon: 'MapPin', num: '07', title: 'Ubicación y Local', desc: 'Zonas ideales, metros para 80 plazas, salida de humos, terraza y accesibilidad.' },
@@ -77,7 +91,7 @@ const data: GuiaData = {
       { icon: 'Armchair', num: '10', title: 'Diseño de Sala para 80 Plazas', desc: 'Distribución mesas, iluminación regulable, acústica, interiorismo y terraza.' },
       { icon: 'GlassWater', num: '11', title: 'Mobiliario, Vajilla y Menaje', desc: 'Selección inteligente: porcelana reforzada, cristalería resistente, sin manteles. 3-6K€.' },
       { icon: 'GlassWater', num: '12', title: 'Carta de Bebidas y Coctelería', desc: 'Vinos, cervezas craft, cócteles signature, happy hour. Margen 65-80%.' },
-      { icon: 'Users', num: '13', title: 'Brigada de Cocina (6-10 personas)', desc: 'Organigrama compacto, salarios España 2026, turnos y polivalencia.' },
+      { icon: 'Users', num: '13', title: 'Brigada de cocina de 6 a 10 personas', desc: 'Organigrama, turnos y referencias para revisar salarios y complementos según el convenio aplicable.' },
       { icon: 'UserCheck', num: '14', title: 'Equipo de Sala (6-8 personas)', desc: 'Encargado, camareros, runner, barra. Servicio eficiente y upselling natural.' },
       { icon: 'UtensilsCrossed', num: '15', title: 'Menú Engineering y Carta', desc: 'Estructura 18-26 platos, matrix Stars/Plowhorses/Puzzles/Dogs y rotación de carta.' },
       { icon: 'Utensils', num: '16', title: 'Menú del Día y Ofertas', desc: 'Estructura, pricing 12-16€, food cost 30-35%, brunch, happy hour y noches temáticas.' },
@@ -97,7 +111,7 @@ const data: GuiaData = {
   why: {
     reasons: [
       { icon: 'UtensilsCrossed', title: 'Escrita por un Profesional', desc: 'Chef desde los 17 años y consultor desde 2010, 200+ aperturas asesoradas. Datos reales de restaurantes casuales en España, no teoría de manual.' },
-      { icon: 'Calculator', title: 'Números Reales, No Fantasía', desc: 'Inversión real (150K-350K€), food cost 28-32%, salarios España 2026, break-even calculado y 3 escenarios financieros.' },
+      { icon: 'Calculator', title: 'Escenarios de venta', desc: 'Prueba tres escenarios y compara lo que aporta cada servicio al margen después de cubrir el coste de los ingredientes y la plantilla.' },
       { icon: 'FileSpreadsheet', title: 'Incluye Plantillas por Valor de 80€+', desc: 'Plan financiero, escandallos, menú engineering, cronograma Gantt, turnos y más — todo en Excel con fórmulas automáticas.' },
       { icon: 'RefreshCw', title: 'Un Consultor Cobra 3.000-10.000€', desc: 'La misma información que reciben los clientes de consultoría gastronómica, en formato guía por un pago único de 65€.' },
     ],
@@ -129,22 +143,14 @@ const data: GuiaData = {
     text: 'Si la guía no te aporta valor real para montar tu restaurante casual, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones. Tienes 30 días para decidir.',
   },
 
-  faqs: [
-    { q: '¿Cuánto cuesta montar un restaurante casual?', a: 'Entre 150.000€ y 350.000€ dependiendo de la ubicación, nivel de acabados y si el local requiere obra completa. La guía desglosa cada partida con costes reales del mercado español en el capítulo 4 y las plantillas Excel.' },
-    { q: '¿Sirve para cualquier tipo de restaurante casual?', a: 'Sí. La guía cubre los 4 modelos principales: restaurante de barrio premium, gastrobar, temático (brunch, bowls, comfort food) y casual + delivery híbrido. La base financiera, legal y operativa es universal.' },
-    { q: '¿Incluye capítulos sobre delivery y terraza?', a: 'Sí. Los capítulos 17 y 18 cubren en detalle delivery (plataformas, packaging, menú delivery específico) y terraza (licencias, rentabilidad, mobiliario). Dos fuentes de ingresos clave en casual dining.' },
-    { q: '¿Las plantillas Excel incluyen fórmulas?', a: 'Sí. Las 8 plantillas Excel incluyen fórmulas automáticas: plan financiero con P&L y break-even, escandallos por plato, calculadora de menú engineering y menú del día, cronograma Gantt y más.' },
-    { q: '¿El DOCX es editable?', a: 'Sí. Recibes dos versiones: el PDF editorial con diseño profesional para leer y consultar, y el DOCX editable para personalizar, añadir notas, adaptar a tu proyecto y presentar a socios o inversores.' },
-    { q: '¿Hay garantía de devolución?', a: '30 días de garantía completa. Si no estás satisfecho con el contenido, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones.' },
-    { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Restaurante Casual» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «camarero» es «mesero» en México y «mozo» en Argentina; «cuadrante» es «rol de turnos» en México y «cuadro de turnos» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },
-  ],
+  faqs,
 
   cta: {
     heading: 'No Abras Tu Restaurante a Ciegas',
     subtitle: 'Todo lo que necesitas por menos de lo que cuesta una cena para dos.',
     items: [
-      'Guía completa PDF + DOCX (20 capítulos, 21 páginas)',
-      '8 plantillas Excel con fórmulas',
+      'Guía completa PDF + DOCX (20 capítulos)',
+      '9 plantillas Excel con fórmulas',
       '6 checklists de apertura completos',
       'Business Plan modelo para bancos',
       'Manual de operaciones completo',
@@ -164,7 +170,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'guia-restaurante-casual',
@@ -173,15 +179,9 @@ const data: GuiaData = {
 
   schema: {
     productName: 'Cómo Montar un Restaurante Casual 80 Plazas — Guía Completa España',
-    productDescription: 'Guía premium de 20 capítulos para montar un restaurante casual dining: plan financiero, diseño cocina y sala, delivery, terraza, menú del día. Incluye 8 plantillas Excel, 6 checklists, business plan y manual de operaciones.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '65.00',
-    priceValidUntil: '2026-12-31',
-    faqs: [
-      { q: '¿Cuánto cuesta montar un restaurante casual?', a: 'Entre 150.000€ y 350.000€ para 80 plazas dependiendo de ubicación y acabados. La guía desglosa cada partida con costes reales.' },
-      { q: '¿Incluye capítulos sobre delivery y terraza?', a: 'Sí. Los capítulos 17 y 18 cubren delivery (plataformas, packaging, menú optimizado) y terraza (licencias, rentabilidad, mobiliario).' },
-      { q: '¿Las plantillas Excel incluyen fórmulas?', a: 'Sí. Plan financiero a 3 años, escandallos, menú engineering, cash flow, break-even y calculadora de menú del día. Todo con fórmulas.' },
-      { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Restaurante Casual» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «camarero» es «mesero» en México y «mozo» en Argentina; «cuadrante» es «rol de turnos» en México y «cuadro de turnos» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },
-    ],
+    faqs,
     breadcrumb: [
       { name: 'AI Chef Pro', item: 'https://aichef.pro' },
       { name: 'Productos Digitales', item: 'https://aichef.pro/productos-digitales' },
