@@ -10,7 +10,7 @@ lang: es
 wpId: 3463
 faq:
   - q: "¿Necesito una cámara profesional o me vale el móvil?"
-    a: "El móvil actual, incluso de gama media, basta para el 90 % de las fotos de platos para Instagram. Con buena luz y una edición cuidadosa, la diferencia con una réflex solo se nota en condiciones muy extremas. Invierte el presupuesto en iluminación y en un trípode pequeño."
+    a: "El móvil actual, incluso de gama media, basta para la mayoría de las fotos de platos para Instagram. Con buena luz y una edición cuidadosa, la diferencia con una réflex solo se nota en condiciones muy extremas. Invierte el presupuesto en iluminación y en un trípode pequeño."
   - q: "¿Qué formato y tamaño uso para las fotos de comida en Instagram?"
     a: "El formato más recomendado para el feed es 4:5 vertical, a 1080 × 1350 píxeles. Ocupa más espacio en pantalla y tiene mejor rendimiento que el cuadrado. Para Stories y Reels, el formato es 9:16, a 1080 × 1920 píxeles."
   - q: "¿Cómo evito que las fotos se vean poco apetitosas?"
@@ -41,7 +41,7 @@ Antes de seguir: esto no va de generar imágenes sintéticas con IA (si quieres 
 
 La mayoría de las fotografías de platos que se publican en perfiles de restaurantes fallan por tres pilares que se descuidan una y otra vez: **luz, composición y edición**. El resultado son imágenes planas, con colores falsos o con un aspecto que no invita a comer. Y lo peor es que el problema casi nunca está en la cámara.
 
-En 2027, el móvil que llevas en el bolsillo cubre el 90 % de las necesidades de una **fotografía de comida con el móvil** para redes sociales. Los sensores actuales gestionan bien el rango dinámico, el enfoque es rápido y los modos retrato ayudan a despegar el fondo. Pero si no controlas la luz que entra en el objetivo ni la posición desde la que disparas, el mejor sensor del mercado te dará una foto mediocre.
+En 2027, el móvil que llevas en el bolsillo cubre la mayoría de las necesidades de una **fotografía de comida con el móvil** para redes sociales. Los sensores actuales gestionan bien el rango dinámico, el enfoque es rápido y los modos retrato ayudan a despegar el fondo. Pero si no controlas la luz que entra en el objetivo ni la posición desde la que haces la foto, el mejor sensor del mercado te dará una foto mediocre.
 
 La **foto gastronómica para restaurantes** que funciona en Instagram no es la que imita un catálogo de stock. Es la que transmite textura, jugosidad, temperatura y, sobre todo, honestidad. Para eso necesitas entender los fallos más comunes y corregirlos con soluciones simples y, luego, dejar que la IA te ayude a pulir detalles sin perder la naturalidad.
 
