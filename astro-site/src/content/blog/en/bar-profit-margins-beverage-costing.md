@@ -2,7 +2,7 @@
 title: "Bar Profit Margins: Complete Guide to Beverage Costing and Pricing"
 description: "Bars rank among the most profitable concepts in the hospitality industry. While traditional restaurants typically struggle to achieve net profit margins of…"
 pubDate: 2026-03-31
-modDate: 2026-10-18
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3325
@@ -307,7 +307,7 @@ faq:
 <h2>Related Reading</h2>
 <ul>
 <li><a href="https://aichef.pro/en/blog/restaurant-profit-margins-explained-benchmarks">Restaurant Profit Margins Explained: Benchmarks by Type and Size</a></li>
-<li><a href="https://aichef.pro/en/blog/best-recipe-costing-software-compared">Best Recipe Costing Software 2026: 10 Tools Compared</a></li>
+<li><a href="https://aichef.pro/en/blog/best-recipe-costing-software-compared">Best Recipe Costing Software 2027: 10 Tools Compared</a></li>
 <li><a href="https://aichef.pro/en/blog/recipe-cost-calculator-pricing-guide">Recipe Cost Calculator: How to Price Every Dish for Maximum Profit</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-menu-pricing-strategy">AI Menu Pricing Strategy: Data-Driven Pricing for Restaurants</a></li>
 <li><a href="https://aichef.pro/en/blog/restaurant-food-waste-ai-strategies">Restaurant Food Waste: 12 AI Strategies to Cut Waste by 30%</a></li>

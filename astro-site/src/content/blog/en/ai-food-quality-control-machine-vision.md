@@ -2,7 +2,7 @@
 title: "AI Food Quality Control: How Machine Vision Is Transforming Restaurant Kitchens"
 description: "The restaurant industry is undergoing a technological revolution, and ai food quality control systems are at the forefront of this transformation. Machine…"
 pubDate: 2026-04-08
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3357
@@ -301,7 +301,7 @@ faq:
 <li><a href="https://aichef.pro/en/blog/smart-kitchen-technology-commercial">Smart Kitchen Technology for Commercial Kitchens</a></li>
 <li><a href="https://aichef.pro/en/blog/restaurant-food-waste-ai-strategies">Restaurant Food Waste: 12 AI Strategies</a></li>
 <li><a href="https://aichef.pro/en/blog/kitchen-display-systems-kds-guide">Kitchen Display Systems (KDS) Guide</a></li>
-<li><a href="https://aichef.pro/en/blog/best-recipe-costing-software-compared">Best Recipe Costing Software 2026</a></li>
+<li><a href="https://aichef.pro/en/blog/best-recipe-costing-software-compared">Best Recipe Costing Software 2027</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-cooking-assistant-professional-chefs">AI Cooking Assistant for Professional Chefs</a></li>
 <li><a href="https://aichef.pro/en/blog/haccp-plan-template-restaurant-guide">HACCP Plan Template</a></li>
 <li><a href="https://aichef.pro/en/blog/haccp-food-safety-7-principles-restaurants">HACCP 7 Principles Guide</a></li>

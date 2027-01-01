@@ -2,7 +2,7 @@
 title: "HACCP Plan Template: Step-by-Step Guide for Restaurant Food Safety"
 description: "Food safety isn’t optional in today’s restaurant industry—it’s a legal requirement, a business imperative, and a fundamental responsibility to your…"
 pubDate: 2026-04-06
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3349
@@ -321,6 +321,6 @@ imageAlt: "Food safety manager checking temperature with HACCP checklist in comm
 <li><a href="https://aichef.pro/en/blog/smart-kitchen-technology-commercial">Smart Kitchen Technology for Commercial Kitchens</a></li>
 <li><a href="https://aichef.pro/en/blog/restaurant-food-waste-ai-strategies">Restaurant Food Waste: 12 AI Strategies</a></li>
 <li><a href="https://aichef.pro/en/blog/kitchen-display-systems-kds-guide">Kitchen Display Systems (KDS) Guide</a></li>
-<li><a href="https://aichef.pro/en/blog/best-recipe-costing-software-compared">Best Recipe Costing Software 2026</a></li>
+<li><a href="https://aichef.pro/en/blog/best-recipe-costing-software-compared">Best Recipe Costing Software 2027</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-cooking-assistant-professional-chefs">AI Cooking Assistant for Professional Chefs</a></li>
 </ul>
