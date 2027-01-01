@@ -2,7 +2,7 @@
 title: "Restaurant SEO: The Complete Guide to Ranking Your Restaurant on Google"
 description: "46% of all Google searches have local intent. 76% of people who search for a restaurant nearby visit within 24 hours. Yet most restaurants ignore SEO. This…"
 pubDate: 2026-04-10
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3368
@@ -354,7 +354,7 @@ imageAlt: "Restaurant manager looking at Google search results for restaurant on
 <li><a href="https://aichef.pro/en/blog/restaurant-technology-2026-guide">Restaurant Technology 2026: The Definitive Guide</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-menu-pricing-strategy">AI Menu Pricing Strategy: Data-Driven Restaurant Pricing</a></li>
 <li><a href="https://aichef.pro/en/blog/restaurant-profit-margins-explained-benchmarks">Restaurant Profit Margins Explained</a></li>
-<li><a href="https://aichef.pro/en/blog/ghost-kitchen-complete-guide">Ghost Kitchen Guide 2026</a></li>
+<li><a href="https://aichef.pro/en/blog/ghost-kitchen-complete-guide">Ghost Kitchen Guide 2027</a></li>
 <li><a href="https://aichef.pro/en/blog/best-restaurant-management-software-2026">Best Restaurant Management Software 2026</a></li>
 <li><a href="https://aichef.pro/en/blog/restaurant-food-waste-ai-strategies">Restaurant Food Waste: 12 AI Strategies</a></li>
 <li><a href="https://aichef.pro/en/blog/restaurant-marketing-strategy-2026">Restaurant Marketing Strategy 2026</a></li>

@@ -2,7 +2,7 @@
 title: "Restaurant Profit Margins Explained: Benchmarks by Type, Size, and Location"
 description: "Running a restaurant is as much about understanding financial fundamentals as it is about crafting exceptional dishes. While culinary skills will always be…"
 pubDate: 2026-03-27
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3309
@@ -579,7 +579,7 @@ imageAlt: "Restaurant owner reviewing financial reports and profit margin charts
 <li><a href="https://aichef.pro/en/blog/ai-menu-pricing-strategy">AI Menu Pricing Strategy</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-menu-engineering-software">AI Menu Engineering Software</a></li>
 <li><a href="https://aichef.pro/en/blog/break-even-analysis-restaurants-ai">Break-Even Analysis for Restaurants</a></li>
-<li><a href="https://aichef.pro/en/blog/ghost-kitchen-complete-guide">Ghost Kitchen Guide 2026</a></li>
+<li><a href="https://aichef.pro/en/blog/ghost-kitchen-complete-guide">Ghost Kitchen Guide 2027</a></li>
 <li><a href="https://aichef.pro/en/blog/smart-kitchen-technology-commercial">Smart Kitchen Technology</a></li>
 </ul>
 <div style="background:#f8f6f0;border-left:4px solid #f0c040;padding:24px;margin:32px 0;">

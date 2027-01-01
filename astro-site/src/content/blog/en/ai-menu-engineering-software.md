@@ -2,7 +2,7 @@
 title: "AI Menu Engineering Software: How Artificial Intelligence Optimizes Restaurant Menus"
 description: "How AI menu engineering works: the popularity and margin matrix, what a model can suggest, and why the recipe cost comes first. The product comparison is a different page."
 pubDate: 2026-03-10
-modDate: 2026-10-22
+modDate: 2027-01-01
 category: ai-chef-pro
 lang: en
 wpId: 3241
@@ -200,7 +200,7 @@ faq:
 <p>CV models analyze customer eye-tracking data and heatmap simulations to score menu layouts against the golden triangle principle—the area where eyes naturally land first, typically the upper-right quadrant of a menu page. AI quantifies exactly how much visibility each item receives and recommends positioning that maximizes profit-per-view, moving beyond designer intuition to data-driven layout decisions.</p>
 <h3>4. Contribution Margin Optimization with Linear Programming</h3>
 <p>Linear programming solves the multi-constraint pricing problem: maximize profit while respecting competitor price bounds, ingredient availability windows, kitchen capacity limits, and labor scheduling. What was research-only a decade ago—accessible only to academic institutions and Fortune 500 operations—is now consumer-grade technology. Modern AI platforms run these complex optimizations in minutes, not weeks.</p>
-<p>These four components rarely exist in isolation in enterprise solutions, which is why many restaurants experience piecemeal results. <a href="https://aichef.pro/en" target="_blank" rel="noopener">AI Chef Pro</a> combines all four technical layers inside a single interface, treating menu engineering as an integrated system rather than separate problems. For a tool-by-tool comparison of specific software options, you can also read our <a href="https://aichef.pro/en/blog/menu-engineering-software-complete-guide">Best Menu Engineering Software 2026: 10 Tools Compared</a> guide.</p>
+<p>These four components rarely exist in isolation in enterprise solutions, which is why many restaurants experience piecemeal results. <a href="https://aichef.pro/en" target="_blank" rel="noopener">AI Chef Pro</a> combines all four technical layers inside a single interface, treating menu engineering as an integrated system rather than separate problems. For a tool-by-tool comparison of specific software options, you can also read our <a href="https://aichef.pro/en/blog/menu-engineering-software-complete-guide">Best Menu Engineering Software 2027: 10 Tools Compared</a> guide.</p>
 <h2>AI Menu Engineering vs Traditional Menu Engineering: The Capability Gap</h2>
 <p>The gap between traditional menu engineering and AI-driven approaches isn&#8217;t just technological—it&#8217;s operational and financial. Understanding what each methodology delivers helps restaurant owners and chefs make informed investment decisions.</p>
 <div class="table-scroll"><table>

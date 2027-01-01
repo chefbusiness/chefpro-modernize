@@ -2,7 +2,7 @@
 title: "AI Cooking Assistant for Professional Chefs: Beyond Home Kitchen Gadgets"
 description: "# AI Cooking Assistant for Professional Chefs: Beyond Home Kitchen Gadgets The professional kitchen has undergone a technological transformation that would…"
 pubDate: 2026-03-19
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3285
@@ -356,7 +356,7 @@ imageAlt: "Professional chef using AI tablet assistant in modern commercial kitc
 <ul>
 <li><a href="https://aichef.pro/en/blog/ai-recipe-scaling-guide">AI Recipe Scaling: How to Scale Any Recipe Perfectly</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-menu-pricing-strategy">AI Menu Pricing Strategy: Data-Driven Pricing for Restaurants</a></li>
-<li><a href="https://aichef.pro/en/blog/smart-kitchen-technology-commercial">Smart Kitchen Technology for Commercial Kitchens: 2026 Guide</a></li>
+<li><a href="https://aichef.pro/en/blog/smart-kitchen-technology-commercial">Smart Kitchen Technology for Commercial Kitchens: 2027 Guide</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-menu-engineering-software">AI Menu Engineering Software: The Complete Guide</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-food-cost-calculator-reduce-costs">AI Food Cost Calculator: Reduce Costs Instantly</a></li>
 <li><a href="https://aichef.pro/en/blog/best-ai-tools-for-chefs-2026">AI agents for chefs: how to use AI in a working kitchen</a></li>
