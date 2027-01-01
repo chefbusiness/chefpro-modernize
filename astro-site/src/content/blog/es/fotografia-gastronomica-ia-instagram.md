@@ -2,7 +2,7 @@
 title: "Fotografía Gastronómica para Instagram con IA (Guía {year})"
 description: "Fotografía gastronómica para Instagram: luz, composición y ángulos para fotos de platos reales, más edición con IA, tabla de errores y checklist de sesión."
 pubDate: 2026-04-04
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/b7-1.jpg
 imageAlt: "Chef emplatando mientras un fotógrafo captura con cámara en trípode"
@@ -27,7 +27,7 @@ faq:
 
 Si llevas un restaurante o una cocina profesional, ya sabes que Instagram es hoy el escaparate más potente para mostrar lo que sale de tus fogones. Pero también habrás comprobado que una foto mal hecha hunde un plato que, en la mesa, brillaba. La **fotografía gastronómica para Instagram** no es cuestión de equipo caro ni de filtros mágicos: se trata de luz, composición y una edición con cabeza. Y, justo ahora, la inteligencia artificial se ha convertido en el segundo par de manos que todo chef necesita para editar, planificar y publicar sin perder el ritmo de la cocina.
 
-Con un móvil de gama media de 2026, una ventana y las herramientas de IA que tienes a tu alcance —incluida la suite de AI Chef Pro— puedes conseguir **fotos de platos para Instagram** que reflejen el sabor real de tu cocina, sin necesidad de contratar a un fotógrafo cada semana. No es teoría: es aplicar una serie de pasos que cualquier hostelero puede repetir mañana mismo.
+Con un móvil de gama media de 2027, una ventana y las herramientas de IA que tienes a tu alcance —incluida la suite de AI Chef Pro— puedes conseguir **fotos de platos para Instagram** que reflejen el sabor real de tu cocina, sin necesidad de contratar a un fotógrafo cada semana. No es teoría: es aplicar una serie de pasos que cualquier hostelero puede repetir mañana mismo.
 
 
 
@@ -41,7 +41,7 @@ Antes de seguir: esto no va de generar imágenes sintéticas con IA (si quieres 
 
 La mayoría de las fotografías de platos que se publican en perfiles de restaurantes fallan por tres pilares que se descuidan una y otra vez: **luz, composición y edición**. El resultado son imágenes planas, con colores falsos o con un aspecto que no invita a comer. Y lo peor es que el problema casi nunca está en la cámara.
 
-En 2026, el móvil que llevas en el bolsillo cubre el 90 % de las necesidades de una **fotografía de comida con el móvil** para redes sociales. Los sensores actuales gestionan bien el rango dinámico, el enfoque es rápido y los modos retrato ayudan a despegar el fondo. Pero si no controlas la luz que entra en el objetivo ni la posición desde la que disparas, el mejor sensor del mercado te dará una foto mediocre.
+En 2027, el móvil que llevas en el bolsillo cubre el 90 % de las necesidades de una **fotografía de comida con el móvil** para redes sociales. Los sensores actuales gestionan bien el rango dinámico, el enfoque es rápido y los modos retrato ayudan a despegar el fondo. Pero si no controlas la luz que entra en el objetivo ni la posición desde la que disparas, el mejor sensor del mercado te dará una foto mediocre.
 
 La **foto gastronómica para restaurantes** que funciona en Instagram no es la que imita un catálogo de stock. Es la que transmite textura, jugosidad, temperatura y, sobre todo, honestidad. Para eso necesitas entender los fallos más comunes y corregirlos con soluciones simples y, luego, dejar que la IA te ayude a pulir detalles sin perder la naturalidad.
 

@@ -2,7 +2,7 @@
 title: "Qué Son las Mermas en Cocina: Tipos, Cálculo y Fórmulas"
 description: "Qué son las mermas en cocina, sus tipos con tabla, las fórmulas para calcularlas paso a paso y el rendimiento real de cada producto. Guía de chef."
 pubDate: 2024-10-19
-modDate: 2026-09-06
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2024/10/que-es-la-merma-blog-ai-chef-pro.png
 imageAlt: "que es la merma en cocina"
@@ -111,7 +111,7 @@ Cada plato que vendes tiene un coste teórico que nace de tu ficha técnica. Si 
 
 Ese desfase se multiplica por cada servicio. Si vendes 30 raciones al día, la diferencia diaria es de 72 €. Al mes, más de 2.000 € que creías que eran margen y en realidad eran pérdida. Por eso insisto tanto en que el cálculo de la merma no es un ejercicio académico: es la base de un escandallo honesto y de un *food cost* controlado. La buena noticia es que hoy puedes afinar esos números sin depender de hojas de cálculo eternas; con un asistente como AI Chef Pro puedes calcular mermas, rendimientos y precios limpios en minutos, y lo que es mejor, trasladarlos directamente a tus recetas.
 
-## Controlar la merma en 2026: tecnología y sentido común
+## Controlar la merma en 2027: tecnología y sentido común
 
 Llevo casi tres décadas en cocina y sé que el ojo del chef es insustituible. Pero también sé que las herramientas digitales han llegado para quedarse, sobre todo cuando hablamos de control de costes. En 2026, con la presión sobre los márgenes, no podemos permitirnos llevar el control de mermas en una libreta o, peor aún, no llevarlo.
 

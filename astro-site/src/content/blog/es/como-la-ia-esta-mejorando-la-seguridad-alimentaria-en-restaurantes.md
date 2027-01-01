@@ -2,7 +2,7 @@
 title: "Seguridad Alimentaria en Restaurantes: APPCC e IA {year}"
 description: "Guía práctica de seguridad alimentaria en restaurantes: riesgos, cadena de frío, temperaturas críticas verificadas, trazabilidad y registros APPCC con IA."
 pubDate: 2025-02-24
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/02/Como-la-IA-Esta-Mejorando-la-Seguridad-Alimentaria-en-Restaurantes.jpg
 imageAlt: "Cómo la IA Está Mejorando la Seguridad Alimentaria en Restaurantes"
@@ -102,7 +102,7 @@ Para que funcione, cada producto que entra debe estar correctamente etiquetado c
 
 El talón de Aquiles del APPCC en hostelería siempre ha sido el papeleo. Planillas en papel colgadas de un clip en la pared de la cámara, rellenadas a boli al final del turno, muchas veces de memoria, y archivadas en una carpeta que solo se abre cuando llega el inspector. Ese sistema tiene tres problemas graves: no previene, solo registra tarde; no alerta; y se puede perder, mojar o manipular.
 
-La digitalización del APPCC cambia las reglas. En 2026 la tendencia del sector es clara: cada vez más cadenas y establecimientos independientes sustituyen el papel por sistemas digitales que capturan datos en tiempo real, emiten alertas cuando algo se sale de rango y generan informes listos para la inspección. Según estudios del sector, el mercado global de IA aplicada a la seguridad y la trazabilidad alimentaria crecerá con fuerza durante los próximos años, con tasas de crecimiento anual de dos dígitos. No es una moda pasajera: es la respuesta a una necesidad real de control y eficiencia.
+La digitalización del APPCC cambia las reglas. En 2027 la tendencia del sector es clara: cada vez más cadenas y establecimientos independientes sustituyen el papel por sistemas digitales que capturan datos en tiempo real, emiten alertas cuando algo se sale de rango y generan informes listos para la inspección. Según estudios del sector, el mercado global de IA aplicada a la seguridad y la trazabilidad alimentaria crecerá con fuerza durante los próximos años, con tasas de crecimiento anual de dos dígitos. No es una moda pasajera: es la respuesta a una necesidad real de control y eficiencia.
 
 ¿Qué aporta la inteligencia artificial a estos sistemas? Varias cosas muy prácticas:
 

@@ -1,15 +1,15 @@
 ---
-title: "Dark Kitchen Rentabilidad: Los Números Reales de 2026"
-description: "¿Es rentable una dark kitchen en 2026? Estructura de costes real frente a un restaurante tradicional, cuándo sí, cuándo no y el papel de la IA sin humo."
+title: "Dark Kitchen Rentabilidad: Los Números Reales de {year}"
+description: "¿Es rentable una dark kitchen en {year}? Estructura de costes real frente a un restaurante tradicional, cuándo sí, cuándo no y el papel de la IA sin humo."
 pubDate: 2026-03-14
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/dark-kitchen-ia-cocina-fantasma-madrid-2026.jpg
 imageAlt: "Dark kitchen moderna en Madrid con equipo preparando pedidos delivery con pantallas de gestión IA"
 lang: es
 wpId: 3373
 faq:
-  - q: "¿Es rentable una dark kitchen en 2026?"
+  - q: "¿Es rentable una dark kitchen en 2027?"
     a: "Puede serlo si se gestiona con disciplina. Los márgenes netos reales oscilan entre el 8% y el 15% para la mayoría de los operadores. Solo con control de food cost, estrategia multi-marca y uso de datos se alcanza el 20-25%. La comisión de las plataformas y las mermas sin control son los mayores enemigos de la rentabilidad."
   - q: "¿Cuánto se gana de media con una cocina fantasma?"
     a: "Sobre una facturación de 20.000 € al mes, un operador con buena gestión puede obtener un margen neto de 1.600 a 3.000 € (8-15%). Con un control muy fino y multi-marca, se puede llegar a 4.000-5.000 €. Sin embargo, muchos no superan el punto de equilibrio y acaban cerrando en el primer año."

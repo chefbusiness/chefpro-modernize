@@ -2,7 +2,7 @@
 title: "Carta Digital Restaurante QR: Guía Práctica {year}"
 description: "Cómo hacer bien una carta digital con QR: qué debe tener, errores típicos, normativa de alérgenos 2026 y actualización del menú con IA. Práctica y sin humo."
 pubDate: 2026-01-08
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/12/carta-digital-dinamica-con-ia-3.jpeg
 imageAlt: "Carta Digital Dinámica con IA: Guía Práctica para Gestionar tu Restaurante"
@@ -23,9 +23,9 @@ faq:
     a: "Puedes empezar con una inversión pequeña. AI Chef Pro parte del plan Premium Pro: 25 € al mes con 85.000 créditos, suficiente para generar descripciones, fichas de alérgenos y traducciones de una carta pequeña. Si necesitas más volumen, los planes superiores arrancan en 50 €/mes."
 ---
 
-## Carta digital restaurante QR: guía práctica para hosteleros en 2026
+## Carta digital restaurante QR: guía práctica para hosteleros en 2027
 
-Una carta digital restaurante QR bien hecha en 2026 no es un PDF colgado en una web ni una imagen escaneada que obliga a hacer zoom. Es un menú vivo, diseñado para móvil, que se carga en menos de dos segundos, muestra los platos con fotos ligeras, los alérgenos actualizados al momento y los precios reales que quieres cobrar hoy. Si tu QR lleva al mismo PDF de hace tres meses, no tienes una carta digital: tienes un problema de imagen y, probablemente, un riesgo legal con los alérgenos. Aquí vamos al grano: qué necesita, qué errores la tiran por tierra, cómo cumplir la normativa sin miedo y cómo la IA te ahorra horas de papeleo para que la carta trabaje por ti.
+Una carta digital restaurante QR bien hecha en 2027 no es un PDF colgado en una web ni una imagen escaneada que obliga a hacer zoom. Es un menú vivo, diseñado para móvil, que se carga en menos de dos segundos, muestra los platos con fotos ligeras, los alérgenos actualizados al momento y los precios reales que quieres cobrar hoy. Si tu QR lleva al mismo PDF de hace tres meses, no tienes una carta digital: tienes un problema de imagen y, probablemente, un riesgo legal con los alérgenos. Aquí vamos al grano: qué necesita, qué errores la tiran por tierra, cómo cumplir la normativa sin miedo y cómo la IA te ahorra horas de papeleo para que la carta trabaje por ti.
 
 
 
@@ -33,7 +33,7 @@ Una carta digital restaurante QR bien hecha en 2026 no es un PDF colgado en una 
 
 
 
-## Qué debe tener una carta digital QR bien hecha en 2026
+## Qué debe tener una carta digital QR bien hecha en 2027
 
 Después de ver cientos de cartas QR en restaurantes de todo tipo, la diferencia entre una que suma y una que espanta clientes se reduce a unos pocos elementos. No es opinión: es funcionalidad probada en sala.
 
@@ -87,7 +87,7 @@ Si para ver la carta obligas a instalar una aplicación, pierdes a la mitad de l
 
 ## Alérgenos y normativa 2026: lo que no puedes ignorar
 
-La obligación de informar sobre alérgenos no es nueva, pero en 2026 la inspección ya no pasa por alto las cartas digitales chapuceras. Los datos clave que debes manejar:
+La obligación de informar sobre alérgenos no es nueva, pero en 2027 la inspección ya no pasa por alto las cartas digitales chapuceras. Los datos clave que debes manejar:
 
 - El **Reglamento (UE) 1169/2011** y el **Real Decreto 126/2015** exigen informar de los 14 alérgenos de declaración obligatoria siempre que estén presentes en el plato, incluso como ingrediente compuesto.
 - Los 14 alérgenos son: gluten, crustáceos, huevos, pescado, cacahuetes, soja, lácteos, frutos secos, apio, mostaza, granos de sésamo, dióxido de azufre y sulfitos, altramuces y moluscos.

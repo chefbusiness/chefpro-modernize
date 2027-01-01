@@ -2,7 +2,7 @@
 title: "Marketing para Restaurantes en Redes Sociales: Plan IA {year}"
 description: "Plan de marketing para restaurantes en redes sociales con IA: calendario mensual por canal (Instagram, TikTok, Google Business, email) y prompts de copys."
 pubDate: 2026-03-16
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/marketing-restaurantes-ia-analytics-redes-sociales.jpg
 imageAlt: "Gerente de restaurante analizando métricas de marketing digital y redes sociales con inteligencia artificial en tablet"
@@ -36,7 +36,7 @@ El sistema que te propongo se basa en cuatro pilares: **Instagram**, **TikTok**,
 
 
 
-## Marketing para Restaurantes en Redes Sociales: el Plan por Canales (2026)
+## Marketing para Restaurantes en Redes Sociales: el Plan por Canales (2027)
 
 Hacer marketing digital para un restaurante no consiste en publicar ocurrencias cuando hay un hueco. Es un sistema semanal por lotes que se repite y se afina. Con este plan activas los cuatro canales que realmente mueven reservas y pedidos: Instagram para imagen y descubrimiento, TikTok para alcance masivo y cercanía, Google Business Profile para captar a quien busca “restaurante [tipo] cerca de mí” y el email para fidelizar sin depender de ningún algoritmo.
 

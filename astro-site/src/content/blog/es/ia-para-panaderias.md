@@ -2,10 +2,10 @@
 title: "IA para Panaderías: Guía Completa para tu Obrador {year}"
 description: "IA para panaderías: casos prácticos por proceso —fermentación, escandallo por pieza, mermas y marketing local— para producir mejor y tirar menos pan."
 pubDate: 2026-02-03
-modDate: 2026-09-10
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/02/ia-para-panaderias-1.jpeg
-imageAlt: "IA para Panaderías: Guía Completa de Inteligencia Artificial para Panaderos Profesionales [2026]"
+imageAlt: "IA para Panaderías: Guía Completa de Inteligencia Artificial para Panaderos Profesionales [2027]"
 translations:
   en: "ai-for-bakeries"
 lang: es
@@ -78,7 +78,7 @@ Con este desglose, el panadero ve que la mano de obra pesa muchísimo más que l
 
 
 
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="574" data-attachment-id="2598" data-orig-file="/blog-assets/2026/02/ia-para-panaderias-2.jpeg" data-orig-size="1312,736" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;1770061034&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="ia-para-panaderias-2" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2026/02/ia-para-panaderias-2.jpeg" src="/blog-assets/2026/02/ia-para-panaderias-2.jpeg" alt="IA para Panaderías: Guía Completa de Inteligencia Artificial para Panaderos Profesionales [2026]" class="wp-image-2598" /></figure>
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="574" data-attachment-id="2598" data-orig-file="/blog-assets/2026/02/ia-para-panaderias-2.jpeg" data-orig-size="1312,736" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;1770061034&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="ia-para-panaderias-2" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2026/02/ia-para-panaderias-2.jpeg" src="/blog-assets/2026/02/ia-para-panaderias-2.jpeg" alt="IA para Panaderías: Guía Completa de Inteligencia Artificial para Panaderos Profesionales [2027]" class="wp-image-2598" /></figure>
 
 
 

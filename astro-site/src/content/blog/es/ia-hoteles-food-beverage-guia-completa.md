@@ -1,8 +1,8 @@
 ---
-title: "F&B Hoteles: Gestión con IA por Outlet y KPIs 2026"
-description: "Gestión F&B en hoteles con IA: predicción de demanda por outlet (buffet, room service, banquetes), escandallos multi-outlet y tabla de KPIs 2026."
+title: "F&B Hoteles: Gestión con IA por Outlet y KPIs {year}"
+description: "Gestión F&B en hoteles con IA: predicción de demanda por outlet (buffet, room service, banquetes), escandallos multi-outlet y tabla de KPIs {year}."
 pubDate: 2026-03-18
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/ia-hoteles-fb-img1-hero.jpg
 imageAlt: "Directora de Food and Beverage en hotel revisando dashboard de inteligencia artificial con datos de costes y demanda"

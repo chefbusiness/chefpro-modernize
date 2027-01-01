@@ -2,7 +2,7 @@
 title: "Recursos Gratis de IA para Gastronomía: 30 Herramientas {year}"
 description: "Las 30 mejores herramientas y recursos gratis de IA para gastronomía en {year}: food cost, alérgenos, cartas y menús. En español, más AI Chef Pro desde 25 €."
 pubDate: 2026-02-12
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/02/recursos-gratuitos-ia-gastronomia-2.jpeg
 imageAlt: "30 Recursos Gratuitos de IA para Profesionales de la Gastronomía: Guía Completa"
@@ -197,7 +197,7 @@ La clave con estas herramientas externas es probar la versión gratuita sin mied
 
 ## ¿Cuándo conviene pasar a un plan de pago?
 
-Las herramientas gratuitas cubren mucho, pero tienen un techo. Si empiezas a notar que los límites de créditos, consultas o funciones te ralentizan, es el momento de considerar un plan de pago. Por ejemplo, cuando en pleno cambio de temporada necesitas recalcular el escandallo de veinte platos y los créditos de tu plan actual se te quedan cortos a mitad de la jornada, un plan superior te permite terminar todo en una tarde, sin estrés. En 2026, la adopción de IA en hostelería ha crecido de forma notable y, según estimaciones del sector, los restaurantes que la integran reportan reducciones de mermas de entre el 25 y el 30%. Subir de plan suele amortizarse en horas de trabajo y en decisiones más afinadas.
+Las herramientas gratuitas cubren mucho, pero tienen un techo. Si empiezas a notar que los límites de créditos, consultas o funciones te ralentizan, es el momento de considerar un plan de pago. Por ejemplo, cuando en pleno cambio de temporada necesitas recalcular el escandallo de veinte platos y los créditos de tu plan actual se te quedan cortos a mitad de la jornada, un plan superior te permite terminar todo en una tarde, sin estrés. En 2027, la adopción de IA en hostelería ha crecido de forma notable y, según estimaciones del sector, los restaurantes que la integran reportan reducciones de mermas de entre el 25 y el 30%. Subir de plan suele amortizarse en horas de trabajo y en decisiones más afinadas.
 
 Aquí tienes los planes de AI Chef Pro, sin letra pequeña:
 

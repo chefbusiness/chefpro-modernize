@@ -2,7 +2,7 @@
 title: "Crear la Carta de tu Restaurante con IA: Guía en 6 Pasos"
 description: "Crea la carta de tu restaurante con IA paso a paso: estructura, número de platos, descripciones que venden, precios, diseño y QR. Guía práctica {year}."
 pubDate: 2026-01-09
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/01/crear-carta-restaurante-con-ia-1.jpg
 imageAlt: "Cómo Crear la Carta de tu Restaurante con IA"
@@ -25,7 +25,7 @@ faq:
 
 ## Cómo crear la carta de un restaurante desde cero con IA: guía en 6 pasos
 
-Crear la carta de un restaurante con inteligencia artificial se resume en 6 pasos claros: definir la estructura y el número de platos, redactar descripciones que venden, fijar los precios, ordenar el layout, diseñar el visual y digitalizarla con código QR. En esta guía ejecutamos cada paso con ejemplos reales, sin teoría vacía. Si lo que buscas es componer menús cerrados —un menú del día, un degustación o un maridaje— aquí no profundizamos en eso porque ya tenemos un artículo específico sobre [cómo crear menús con IA](https://aichef.pro/blog/ia-para-crear-menus). Aquí el foco es la carta como pieza completa, desde el folio en blanco hasta el QR que escanea el comensal en 2026.
+Crear la carta de un restaurante con inteligencia artificial se resume en 6 pasos claros: definir la estructura y el número de platos, redactar descripciones que venden, fijar los precios, ordenar el layout, diseñar el visual y digitalizarla con código QR. En esta guía ejecutamos cada paso con ejemplos reales, sin teoría vacía. Si lo que buscas es componer menús cerrados —un menú del día, un degustación o un maridaje— aquí no profundizamos en eso porque ya tenemos un artículo específico sobre [cómo crear menús con IA](https://aichef.pro/blog/ia-para-crear-menus). Aquí el foco es la carta como pieza completa, desde el folio en blanco hasta el QR que escanea el comensal en 2027.
 
 Soy chef y sé que la carta es mucho más que una lista de platos: es el vendedor silencioso que trabaja cuando tú estás en cocina. En estos años la IA ha dejado de ser una rareza para convertirse en un miembro más del equipo, y hoy te voy a explicar cómo la uso para que cada plato de la carta tenga sentido, venda más y te quite horas de trabajo repetitivo. Vamos al lío.
 
@@ -56,7 +56,7 @@ El primer paso para crear la carta de un restaurante con IA es pedirle que te ay
 
 Cómo lo hago: le digo al asistente de IA el tipo de local, el ticket medio estimado, el tamaño de la cocina y el estilo de servicio. Por ejemplo: “Soy un restaurante de cocina de mercado en el centro de una ciudad mediana, ticket medio 35 €, cocina de 3 personas, quiero una carta de 24 platos más postres”. La IA me devuelve una propuesta de distribución por secciones, me sugiere cuántos pescados, cuántas carnes y cuántos vegetales para que la carta respire, y me alerta si estoy metiendo demasiados platos que compiten entre sí.
 
-Esa misma lógica sirve para ajustar la carta a temporada sin desmontar la estructura. En 2026, con los sobrecostes que todos conocemos, acertar con el número de referencias es pura rentabilidad operativa.
+Esa misma lógica sirve para ajustar la carta a temporada sin desmontar la estructura. En 2027, con los sobrecostes que todos conocemos, acertar con el número de referencias es pura rentabilidad operativa.
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Tareas: Chocolatería</h3><p class="mt-2 text-muted-foreground">Temperado, moldeado, ensamble, packaging.</p><a href="/kit-tareas-chocolateria?utm_source=blog&amp;utm_medium=banner&amp;utm_content=crear-carta-restaurante-con-ia" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Tareas: Chocolatería por €12</a></aside>
 
@@ -133,7 +133,7 @@ En la Unión Europea, desde hace años es obligatorio declarar los 14 alérgenos
 
 Si trabajas en zona turística, la carta multilingüe ya no es un lujo: es una expectativa. La IA traduce a 7 idiomas manteniendo el matiz gastronómico, sin perder el detalle que hace que una descripción venda. No es lo mismo traducir “meloso” que “creamy” o “onctueux”, y la IA entrenada en cocina lo entiende.
 
-Por último, la digitalización con código QR. En 2026, el QR está completamente normalizado: el comensal escanea, ve la carta actualizada en su móvil, consulta alérgenos e incluso puede pedir desde la mesa. La carta física y la digital conviven, y la IA te permite generar ambas versiones desde una misma base, sin duplicar trabajo.
+Por último, la digitalización con código QR. En 2027, el QR está completamente normalizado: el comensal escanea, ve la carta actualizada en su móvil, consulta alérgenos e incluso puede pedir desde la mesa. La carta física y la digital conviven, y la IA te permite generar ambas versiones desde una misma base, sin duplicar trabajo.
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Guía Restaurante Casual</h3><p class="mt-2 text-muted-foreground">80 plazas, todo el roadmap para abrir un casual.</p><a href="/guia-restaurante-casual?utm_source=blog&amp;utm_medium=banner&amp;utm_content=crear-carta-restaurante-con-ia" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Guía Restaurante Casual por €65</a></aside>
 
@@ -161,7 +161,7 @@ Con el plan AI Chef Premium Pro puedes crear tu primera carta completa y probar 
 - **Precios a ojo**: fijar el PVP sin calcular el coste real del plato. La fórmula coste / 0,35 es tu salvavidas.
 - **Diseño ilegible**: tipografía pequeña, contraste bajo o precios alineados en columna. La carta debe guiar la mirada, no confundirla.
 - **Ignorar alérgenos**: una inspección o una reacción alérgica te puede cerrar el negocio. La IA cruza ingredientes y genera la declaración obligatoria.
-- **No digitalizar**: en 2026, no tener QR es perder comensales que quieren consultar la carta antes de sentarse. La versión digital cuesta minutos con IA.
+- **No digitalizar**: en 2027, no tener QR es perder comensales que quieren consultar la carta antes de sentarse. La versión digital cuesta minutos con IA.
 
 ---
 

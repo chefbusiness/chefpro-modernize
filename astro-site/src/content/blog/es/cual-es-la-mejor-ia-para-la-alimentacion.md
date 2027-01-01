@@ -2,7 +2,7 @@
 title: "Mejor IA para la Alimentación: Guía por Ámbitos {year}"
 description: "La mejor IA para la alimentación depende del ámbito: cocina profesional, nutrición, industria y agricultura. Guía comparativa y precios de AI Chef Pro."
 pubDate: 2025-09-10
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/09/mejor-ia-para-alientacion-2.jpeg
 imageAlt: "¿Cuál es la Mejor IA para la Alimentación? Guía Definitiva para Profesionales Gastronómicos"
@@ -65,7 +65,7 @@ Estas son algunas tareas que resuelve a diario en una cocina real, con el detall
 - **Gestión de alérgenos**: adaptación de recetas y cartas a las 14 familias de alérgenos de declaración obligatoria según la normativa europea, con fichas técnicas que cruzan cada ingrediente con su familia de alérgenos correspondiente.
 - **Traducción de cartas y fichas** a varios idiomas manteniendo el sentido culinario, no una traducción literal que convierte "callos a la madrileña" en algo irreconocible para un comensal extranjero.
 
-Si tu foco está en la restauración, tengo dos guías que profundizan: una sobre la [mejor IA para restaurantes](https://aichef.pro/blog/mejor-ia-para-restaurantes) y otra con [las mejores IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026). Además, puedes ver [casos de uso reales](https://aichef.pro/usos) de cocineros que ya integran estas herramientas en su día a día para ahorrar horas de trabajo de oficina después del servicio.
+Si tu foco está en la restauración, tengo dos guías que profundizan: una sobre la [mejor IA para restaurantes](https://aichef.pro/blog/mejor-ia-para-restaurantes) y otra con [las mejores IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2026). Además, puedes ver [casos de uso reales](https://aichef.pro/usos) de cocineros que ya integran estas herramientas en su día a día para ahorrar horas de trabajo de oficina después del servicio.
 
 
 

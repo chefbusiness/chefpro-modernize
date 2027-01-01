@@ -1,8 +1,8 @@
 ---
 title: "IA para Hacer Imágenes de Comida: Guía y Prompts {year}"
-description: "Genera imágenes de comida con IA: herramientas 2026, prompts listos para copiar y el límite legal: son referencia, no la foto del plato que sirves."
+description: "Genera imágenes de comida con IA: herramientas {year}, prompts listos para copiar y el límite legal: son referencia, no la foto del plato que sirves."
 pubDate: 2025-09-03
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/09/ia-para-imagenes-de-comida-2.jpeg
 imageAlt: "IA para Hacer Imágenes de Comida"
@@ -48,7 +48,7 @@ Si tu necesidad es tomar la foto de tu hamburguesa real y mejorar la iluminació
 
 La generación de imágenes desde texto ha avanzado muchísimo, pero no es magia. Tú describes un plato con palabras, la IA interpreta esa descripción y te devuelve una imagen. A veces el resultado es espectacular; otras, el queso fundido parece plástico o la hamburguesa tiene una estructura que desafía la física. Por eso, la clave está en saber para qué sirve realmente en un restaurante.
 
-## Herramientas 2026 para Generar Imágenes de Comida con IA
+## Herramientas 2027 para Generar Imágenes de Comida con IA
 
 El abanico de herramientas de **ia para hacer imagenes de comida** ha crecido, y cada una tiene su punto fuerte. Como cocinero, sabes que no hay un solo cuchillo para todo: necesitas el de chef, el de deshuesar, el mondador. Lo mismo ocurre con estas herramientas. No te voy a hablar de precios porque cambian constantemente y cada una tiene sus propios planes gratuitos con marca de agua o de pago por suscripción. Me centro en lo que te interesa: qué hace cada una y para qué te sirve en la cocina.
 

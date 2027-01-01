@@ -1,15 +1,15 @@
 ---
 title: "Food Truck Rentable: Costes, Márgenes y Previsión con IA"
-description: "Rentabiliza tu food truck en 2026: costes frente a un local fijo, ubicaciones y eventos, carta corta de alta rotación y previsión de demanda con IA."
+description: "Rentabiliza tu food truck en {year}: costes frente a un local fijo, ubicaciones y eventos, carta corta de alta rotación y previsión de demanda con IA."
 pubDate: 2026-03-23
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/food-truck-ia-1.jpg
 imageAlt: "Food truck gourmet en calle de Madrid con cola de clientes y chef visible"
 lang: es
 wpId: 3413
 faq:
-  - q: "¿Es rentable un food truck en España en 2026?"
+  - q: "¿Es rentable un food truck en España en 2027?"
     a: "Sí, con una gestión rigurosa de tres palancas: agenda continua, control de costes y operativa rápida en hora punta. Los márgenes brutos pueden alcanzar el 60–70 % y la rentabilidad neta anual ronda el 10–15 % en proyectos bien afinados, con una inversión inicial muy inferior a la de un local fijo."
   - q: "¿Cuánto dinero se necesita para montar un food truck?"
     a: "La inversión inicial oscila entre 15.000 y 80.000 euros según el tipo de vehículo y equipamiento. Un remolque básico parte de unos 15.000 €; un camión completamente equipado con campana, plancha, freidora y cámara frigorífica se sitúa entre 30.000 y 80.000 €."
@@ -23,7 +23,7 @@ faq:
     a: "La IA cruza datos históricos de ventas, calendario de eventos, meteorología y estacionalidad para afinar las previsiones de demanda por ubicación y día. Así reduces roturas de stock y mermas, ajustas las compras y dimensionas el personal. También sirve para escandallar cartas con food cost controlado y aplicar pricing dinámico."
 ---
 
-## Cómo rentabilizar un food truck en 2026: estructura de costes frente a un local fijo, ubicaciones, eventos, carta corta y previsión de demanda con IA
+## Cómo rentabilizar un food truck en 2027: estructura de costes frente a un local fijo, ubicaciones, eventos, carta corta y previsión de demanda con IA
 
 Un food truck bien gestionado en España puede alcanzar márgenes brutos del 60–70 % y una rentabilidad neta anual que ronda el 10–15 % en los casos más afinados. La inversión inicial es muy inferior a la de un local fijo: por cada euro que metes en un restaurante de ladrillo, el food truck te pide una fracción. Eso está claro.
 

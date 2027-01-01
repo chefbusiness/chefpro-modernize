@@ -2,7 +2,7 @@
 title: "Asistentes Virtuales para Cocinas: Tu Copiloto IA {year}"
 description: "Guía de asistentes virtuales para cocinas: qué son, los 3 tipos, qué delegar y qué no, y cómo empezar con AI Chef Pro y sus +70 agentes IA."
 pubDate: 2025-03-02
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/03/Guia-Completa-de-Asistentes-Virtuales-para-Cocinas-Profesionales.jpg
 imageAlt: "Guía Completa de Asistentes Virtuales para Cocinas Profesionales"
@@ -33,7 +33,7 @@ Un asistente virtual para cocinas profesionales es un copiloto de inteligencia a
 
 ## Qué es un Asistente Virtual de Cocina Profesional (y qué no es)
 
-Cuando un cocinero oye "asistente virtual" a menudo imagina un brazo robótico friendo huevos. La realidad en 2026 es mucho más práctica y ya está en muchas cocinas: hablamos de un software con inteligencia artificial que dialoga contigo, entiende tus procesos y te quita de encima trabajo repetitivo de oficina. No cocina, no limpia, no sustituye al instinto del chef. Lo que sí hace es redactar borradores de cartas, calcular escandallos, detectar alérgenos, traducir platos a varios idiomas, planificar la comida de personal o controlar mermas, todo en segundos.
+Cuando un cocinero oye "asistente virtual" a menudo imagina un brazo robótico friendo huevos. La realidad en 2027 es mucho más práctica y ya está en muchas cocinas: hablamos de un software con inteligencia artificial que dialoga contigo, entiende tus procesos y te quita de encima trabajo repetitivo de oficina. No cocina, no limpia, no sustituye al instinto del chef. Lo que sí hace es redactar borradores de cartas, calcular escandallos, detectar alérgenos, traducir platos a varios idiomas, planificar la comida de personal o controlar mermas, todo en segundos.
 
 Esa capacidad de respuesta inmediata es lo que los informes del sector identifican como el cambio de 2025 a 2026: la hostelería está pasando de usar herramientas de IA sueltas a integrar auténticos copilotos de cocina. Ya no abres cinco pestañas, copias y pegas prompts a un chat genérico; ahora tienes agentes que hablan el argot de partida, conocen las fichas técnicas y te devuelven resultados listos para validar. Es un apoyo silencioso que convierte horas de Excel en minutos de revisión.
 
@@ -187,4 +187,4 @@ El plan Premium Pro es el de entrada y no tiene permanencia. Para una cocina pro
 
 El modelo de pago por uso real evita la sensación de estar pagando una licencia que no aprovechas. En temporada alta, cuando el movimiento lo justifica, consumes más. En semanas de menor actividad, el consumo baja. Y el plan AI Chef Premium Pro, sin permanencia, te permite probar sin comprometerte a nada.
 
-Si todavía tienes dudas sobre qué IA encaja mejor en tu restaurante, échale un vistazo a la [guía de las mejores IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026). Y si quieres empezar a delegar tareas esta misma semana, la opción más rápida es abrir una cuenta con el plan AI Chef Premium Pro en AI Chef Pro y poner a trabajar el primer agente. Sin instalaciones, con tarjeta, sin letra pequeña. Tú cocinas; el copiloto se encarga del resto.
+Si todavía tienes dudas sobre qué IA encaja mejor en tu restaurante, échale un vistazo a la [guía de las mejores IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2026). Y si quieres empezar a delegar tareas esta misma semana, la opción más rápida es abrir una cuenta con el plan AI Chef Premium Pro en AI Chef Pro y poner a trabajar el primer agente. Sin instalaciones, con tarjeta, sin letra pequeña. Tú cocinas; el copiloto se encarga del resto.

@@ -2,7 +2,7 @@
 title: "Prompt Engineering para Chefs: Guía Práctica de Prompts {year}"
 description: "Domina el prompt engineering para chefs: anatomía de un buen prompt (rol, contexto, tarea, formato), 10 ejemplos antes/después y errores a evitar."
 pubDate: 2026-03-10
-modDate: 2026-12-03
+modDate: 2027-01-01
 category: glosario-ia
 image: /blog-assets/2026/12/prompt-engineering-chefs-guia-destacada.jpg
 imageAlt: "Chef con chaqueta blanca escribiendo instrucciones en un cuaderno junto a un portátil en una cocina profesional"
@@ -27,7 +27,7 @@ faq:
 
 El *prompt engineering* aplicado a una cocina profesional es tan sencillo como esto: la instrucción que le das a la IA funciona igual que la comanda que le pasas a tu partida. Si la comanda dice “un pescado”, el cocinero improvisa y el resultado es una lotería. Si dice “lomo de lubina salvaje, vuelta y vuelta, punto jugoso, guarnición de verduras de temporada salteadas, sin ajo”, el plato sale exacto. Con la inteligencia artificial pasa lo mismo. Un buen prompt —rol + contexto + tarea + formato— cambia la respuesta de genérica a utilizable en un pase real.
 
-En 2026, herramientas como ChatGPT y los asistentes culinarios especializados ya forman parte del día a día de muchos restaurantes. Pero la mayoría de chefs y jefes de cocina siguen obteniendo recetas de andar por casa, escandallos irreales o textos que no se pueden publicar. El problema casi nunca es la IA; es la instrucción de entrada. Si aprendes a estructurar lo que pides, la máquina trabaja como un miembro más de tu equipo, con tu criterio, tu contexto y el formato que necesitas para ejecutar.
+En 2027, herramientas como ChatGPT y los asistentes culinarios especializados ya forman parte del día a día de muchos restaurantes. Pero la mayoría de chefs y jefes de cocina siguen obteniendo recetas de andar por casa, escandallos irreales o textos que no se pueden publicar. El problema casi nunca es la IA; es la instrucción de entrada. Si aprendes a estructurar lo que pides, la máquina trabaja como un miembro más de tu equipo, con tu criterio, tu contexto y el formato que necesitas para ejecutar.
 
 
 
@@ -118,7 +118,7 @@ Este método convierte a la IA en un asistente que aprende de tus correcciones d
 ## Ponlo en práctica en AI Chef Pro
 Aplicar el *prompt engineering* en tu día a día no significa que tengas que diseñar cada instrucción desde cero. En [AI Chef Pro](https://app.aichef.pro/?utm_source=blog&utm_medium=body&utm_content=prompt-engineering) hemos reunido **+70 agentes de IA culinarios** con prompts ya optimizados por chefs en activo, traducidos a 7 idiomas y con español nativo. Cada agente cubre una tarea concreta —escandallos, fichas técnicas, ingeniería de menú, control de alérgenos, copy para redes, formación de personal— y ya incluye el rol, el contexto base y el formato de salida que necesitas. Tú solo añades los detalles de tu restaurante y el agente responde con criterio de cocina, no con recetas genéricas.
 
-Estos son los planes disponibles en 2026:
+Estos son los planes disponibles en 2027:
 
 - **AI Chef Premium Pro**: 25 €/mes, 85.000 créditos, con tarjeta, acceso a todos los agentes.
 - **Plus**: 50 €/mes (175.000 créditos).

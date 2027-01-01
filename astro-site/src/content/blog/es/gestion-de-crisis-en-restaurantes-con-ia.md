@@ -2,7 +2,7 @@
 title: "Gestión de Crisis Restaurante: Manual con IA por Escenario"
 description: "Manual de gestión de crisis en restaurantes: protocolo por escenario (intoxicación, reseña viral, inspección) y cómo la IA ayuda a responder en minutos."
 pubDate: 2026-01-02
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/01/gestion-de-crisis-en-restaurantes-con-ia-4.jpeg
 imageAlt: "Gestión de Crisis en Restaurantes con IA: Manual Completo para Prevenir y Superar Situaciones Críticas"
@@ -46,7 +46,7 @@ Un manual de crisis es un documento vivo que detalla quién hace qué, cuándo y
 
 Los datos del sector son claros. Según Delectatech, en 2024 se registraron unos 37,5 cierres diarios de establecimientos de restauración en España. La hostelería supone en torno al 3,9 % del VAB nacional, con más de 300 000 empresas y cerca de 1,85 millones de trabajadores. En un ecosistema tan grande y competitivo, un solo incidente mal gestionado puede ser la diferencia entre seguir abierto o engrosar esa estadística.
 
-Además, en 2026 la velocidad de propagación en redes sociales hace que la ventana de respuesta se mida en horas, no en días. Si no tienes un protocolo escrito antes de que ocurra, el tiempo que pierdes decidiendo qué hacer es tiempo que la crisis escala.
+Además, en 2027 la velocidad de propagación en redes sociales hace que la ventana de respuesta se mida en horas, no en días. Si no tienes un protocolo escrito antes de que ocurra, el tiempo que pierdes decidiendo qué hacer es tiempo que la crisis escala.
 
 ## Los 5 escenarios de crisis y su protocolo (con tabla)
 

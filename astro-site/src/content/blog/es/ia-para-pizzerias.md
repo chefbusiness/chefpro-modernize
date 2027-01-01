@@ -2,7 +2,7 @@
 title: "IA para Pizzerías: Masa, Food Cost y Delivery en {year}"
 description: "IA para pizzerías proceso a proceso: masas y fermentación, food cost por pizza, cartas, delivery y marketing local. Empieza con AI Chef Pro."
 pubDate: 2026-01-27
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/01/ia-para-pizzerias-4.jpeg
 imageAlt: "IA para Pizzerías: Masa, Food Cost y Delivery con Inteligencia Artificial"
@@ -25,7 +25,7 @@ faq:
 
 ## Qué resuelve la IA en una pizzería (y qué no)
 
-La IA para pizzerías no cocina por ti ni sustituye tu oficio. Son herramientas que te ayudan a calcular el coste real de cada pizza, predecir cuánta masa vas a necesitar el viernes noche, redactar cartas que venden más, revisar los alérgenos de la carta o automatizar el marketing local. Todo bajo tu criterio, tú decides hasta dónde apoyarte. AI Chef Pro reúne más de 80 agentes de IA culinarios pensados para hostelería. En 2026, con los márgenes cada vez más apretados, contar con este tipo de apoyo marca la diferencia entre un negocio que respira y otro que pierde dinero en cada masa sin saberlo.
+La IA para pizzerías no cocina por ti ni sustituye tu oficio. Son herramientas que te ayudan a calcular el coste real de cada pizza, predecir cuánta masa vas a necesitar el viernes noche, redactar cartas que venden más, revisar los alérgenos de la carta o automatizar el marketing local. Todo bajo tu criterio, tú decides hasta dónde apoyarte. AI Chef Pro reúne más de 80 agentes de IA culinarios pensados para hostelería. En 2027, con los márgenes cada vez más apretados, contar con este tipo de apoyo marca la diferencia entre un negocio que respira y otro que pierde dinero en cada masa sin saberlo.
 
 | Proceso | Qué hace la IA | Resultado esperado |
 | :--- | :--- | :--- |

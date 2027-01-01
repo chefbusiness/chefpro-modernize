@@ -2,7 +2,7 @@
 title: "APPCC: qué es, ejemplo en un restaurante y plantilla gratis"
 description: "Qué es el APPCC, sus 7 principios, un ejemplo de plan en un restaurante con sus PCC, los registros que pide Sanidad y una plantilla gratis de temperaturas."
 pubDate: 2026-04-03
-modDate: 2026-11-24
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/b6-1.jpg
 imageAlt: "Chef comprobando la temperatura de los alimentos con termómetro digital"
@@ -12,7 +12,7 @@ faq:
   - q: "¿Es obligatorio el APPCC en mi restaurante?"
     a: "Sí. Desde 2006, toda empresa alimentaria de la Unión Europea (salvo la producción primaria) debe tener implantado un sistema de autocontrol basado en los principios del APPCC. No importa si tienes un bar de tapas, un restaurante gastronómico o una cafetería: la obligación es la misma. La Agencia Española de Seguridad Alimentaria y Nutrición exige documentación proporcional al tamaño de tu negocio, pero no exime a nadie."
   - q: "¿Qué prerrequisitos necesito?"
-    a: "Los nueve prerrequisitos esenciales son: plan de limpieza y desinfección, control de agua, control de plagas, formación de manipuladores, mantenimiento de instalaciones y equipos, trazabilidad, gestión de residuos, control de proveedores y gestión de alérgenos. Todos deben estar documentados y con registros activos. En 2026, alérgenos y trazabilidad son los que más revisan las inspecciones de Sanidad."
+    a: "Los nueve prerrequisitos esenciales son: plan de limpieza y desinfección, control de agua, control de plagas, formación de manipuladores, mantenimiento de instalaciones y equipos, trazabilidad, gestión de residuos, control de proveedores y gestión de alérgenos. Todos deben estar documentados y con registros activos. En 2027, alérgenos y trazabilidad son los que más revisan las inspecciones de Sanidad."
   - q: "¿Cuáles son los PCC de una cocina?"
     a: "Depende de tu carta y tus procesos, pero los más habituales son: recepción de materia prima, almacenamiento en refrigeración (≤ 4 °C), almacenamiento en congelación (≤ -18 °C), cocinado (≥ 72 °C en el centro), enfriamiento rápido (de 65 °C a 10 °C en menos de 2 horas) y mantenimiento en caliente (≥ 65 °C). Cada restaurante debe determinarlos aplicando el árbol de decisiones del Codex."
   - q: "¿Puedo llevar los registros solo en digital?"
@@ -41,7 +41,7 @@ También te suena a marrón si no lo tienes al día.
 
 Voy al grano: es **el sistema de autocontrol obligatorio para cualquier negocio que manipule alimentos** en España y en toda la Unión Europea. No es un capricho ni una recomendación. Lo exige el Reglamento (CE) 852/2004 y, si no lo tienes montado y funcionando, te arriesgas a sanciones que duelen: desde multas de varios miles de euros hasta el cierre cautelar del local.
 
-En este artículo te cuento, chef a chef, qué necesitas exactamente para tener tu **plan APPCC** listo en 2026: los prerrequisitos que no fallan, cómo identificar tus puntos de control crítico, qué registros te van a pedir sí o sí, y cómo la inteligencia artificial puede generarte los borradores y automatizar la parte más tediosa.
+En este artículo te cuento, chef a chef, qué necesitas exactamente para tener tu **plan APPCC** listo en 2027: los prerrequisitos que no fallan, cómo identificar tus puntos de control crítico, qué registros te van a pedir sí o sí, y cómo la inteligencia artificial puede generarte los borradores y automatizar la parte más tediosa.
 
 Sin teoría de consultor aburrida. Solo lo que funciona en la cocina real.
 
@@ -108,7 +108,7 @@ Aquí van los planes de prerrequisito que necesitas documentar y mantener actual
 | Control de proveedores | Homologación previa, criterios de aceptación, auditorías si procede. Solo entran materias primas de fuentes controladas | Lista de proveedores homologados, fichas de recepción |
 | Gestión de alérgenos | Ficha de alérgenos por plato, protocolo de sustitución, servicio en sala: información al cliente y prevención de contacto cruzado | Ficha de alérgenos actualizada, registro de formación específica |
 
-Si hoy tuviera que señalar los dos prerrequisitos que más miran las inspecciones en 2026, serían la gestión de alérgenos y la trazabilidad. Con las alergias alimentarias creciendo en prevalencia y la normativa de información al consumidor más exigente, la ficha de alérgenos ya no es un papel orientativo: es un documento legal que te protege a ti y a tu cliente. Si necesitas montar este prerrequisito desde cero, puedes apoyarte en un [detector de alérgenos por plato, con la revisión de los 14 alérgenos y la validación final del cocinero](https://aichef.pro/detector-alergenos-restaurante) a partir de tu recetario.
+Si hoy tuviera que señalar los dos prerrequisitos que más miran las inspecciones en 2027, serían la gestión de alérgenos y la trazabilidad. Con las alergias alimentarias creciendo en prevalencia y la normativa de información al consumidor más exigente, la ficha de alérgenos ya no es un papel orientativo: es un documento legal que te protege a ti y a tu cliente. Si necesitas montar este prerrequisito desde cero, puedes apoyarte en un [detector de alérgenos por plato, con la revisión de los 14 alérgenos y la validación final del cocinero](https://aichef.pro/detector-alergenos-restaurante) a partir de tu recetario.
 
 
 
@@ -217,4 +217,4 @@ Después de 15 años acompañando cocinas en inspecciones, te dejo el checklist 
 - **Fichas de alérgenos accesibles**: en cocina y en sala. El personal de sala debe saber dónde están y cómo interpretarlas para responder a un cliente con alergia.
 - **Trazabilidad de un lote de ejemplo de principio a fin**: escoge un plato, coge el albarán de entrada de uno de sus ingredientes y demuestra que puedes seguir el rastro hasta el plato servido. Si el inspector te pide un ejercicio de trazabilidad y lo resuelves en menos de 15 minutos, has ganado mucho terreno.
 
-Mira, sé que el papeleo del APPCC no es lo que te llevó a meterte en esta profesión. A nadie le apasiona rellenar hojas de temperatura. Pero tenerlo al día es lo que te permite cocinar tranquilo, dormir sin sobresaltos y, cuando llegue la inspección, recibir al inspector con la documentación en la mesa en lugar de esconderte en la cámara. La buena noticia es que hoy tienes herramientas que te quitan la carga pesada de encima. Si quieres ver hasta dónde puede ayudarte la IA en este y en otros frentes de tu restaurante, échale un vistazo a [las mejores herramientas de IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026).
+Mira, sé que el papeleo del APPCC no es lo que te llevó a meterte en esta profesión. A nadie le apasiona rellenar hojas de temperatura. Pero tenerlo al día es lo que te permite cocinar tranquilo, dormir sin sobresaltos y, cuando llegue la inspección, recibir al inspector con la documentación en la mesa en lugar de esconderte en la cámara. La buena noticia es que hoy tienes herramientas que te quitan la carga pesada de encima. Si quieres ver hasta dónde puede ayudarte la IA en este y en otros frentes de tu restaurante, échale un vistazo a [las mejores herramientas de IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2026).
