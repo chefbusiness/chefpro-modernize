@@ -50,10 +50,10 @@ export interface PSeoSectionTemplate {
 export const PSEO_CONTENT_ES: Record<PSeoModifier, PSeoModifierContent> = {
   'abrir-restaurante': {
     modifier: 'abrir-restaurante',
-    metaTitle: 'Cómo Abrir un Restaurante en {city} en 2026: Coste, Licencias y Pasos Completos',
-    metaDescription: 'Guía actualizada 2026 para abrir un restaurante en {city}: inversión real ({totalRange}), licencias específicas, salarios sector y mejores barrios. Plantillas profesionales incluidas.',
+    metaTitle: 'Cómo Abrir un Restaurante en {city} en {year}: Coste, Licencias y Pasos Completos',
+    metaDescription: 'Guía actualizada 2027 para abrir un restaurante en {city}: inversión real ({totalRange}), licencias específicas, salarios sector y mejores barrios. Plantillas profesionales incluidas.',
     keywords: 'abrir restaurante {city}, montar restaurante {city}, cómo abrir un restaurante en {city}, coste abrir restaurante {city}, licencia restaurante {city}',
-    h1Template: 'Cómo Abrir un Restaurante en {city} (2026): Guía Completa con Costes Reales',
+    h1Template: 'Cómo Abrir un Restaurante en {city} ({year}): Guía Completa con Costes Reales',
     heroSubtitle: 'Inversión real, licencias paso a paso, salarios del sector y los mejores barrios para tu concepto. Datos verificados y plantillas profesionales para reducir 6 meses de planificación a 1.',
     heroBadge: 'Guía 2026 Verificada',
     introTitle: 'Lo Que Realmente Cuesta Abrir un Restaurante en {city}',
@@ -131,12 +131,12 @@ export const PSEO_CONTENT_ES: Record<PSeoModifier, PSeoModifierContent> = {
 
   'licencia-restaurante': {
     modifier: 'licencia-restaurante',
-    metaTitle: 'Licencia para Abrir un Restaurante en {city} 2026: Trámites, Tiempos y Coste Real',
+    metaTitle: 'Licencia para Abrir un Restaurante en {city} {year}: Trámites, Tiempos y Coste Real',
     metaDescription: 'Todo sobre la licencia de restaurante en {city}: tipo de licencia, organismos involucrados, documentación exigida, tiempos reales y coste total. Marco regulatorio {country} actualizado.',
     keywords: 'licencia restaurante {city}, licencia apertura restaurante {city}, permisos restaurante {city}, sanidad restaurante {city}, declaración responsable restaurante {city}',
-    h1Template: 'Licencia para Abrir un Restaurante en {city}: Guía Trámites 2026',
+    h1Template: 'Licencia para Abrir un Restaurante en {city}: Guía Trámites {year}',
     heroSubtitle: 'Tipo de licencia exacta, organismos a visitar, documentación obligatoria, tiempos reales y coste total. Evita los errores que retrasan 6 meses una apertura.',
-    heroBadge: 'Marco Regulatorio 2026',
+    heroBadge: 'Marco Regulatorio 2027',
     introTitle: 'Tipo de Licencia que Necesitas en {city}',
     introBody: 'La pregunta más cara que te puedes hacer al abrir un restaurante en {city} es "¿qué licencia necesito?", porque elegir el régimen incorrecto puede retrasar tu apertura 4-9 meses, o peor, paralizarla con sanciones. {country} y específicamente {city} tienen normativa propia que se superpone a la europea/federal. Esta guía detalla exactamente qué tramitar, en qué orden, en qué organismo y con qué documentación.',
     sections: [
@@ -188,10 +188,10 @@ export const PSEO_CONTENT_ES: Record<PSeoModifier, PSeoModifierContent> = {
 
   'software-gestion-restaurante': {
     modifier: 'software-gestion-restaurante',
-    metaTitle: 'Software de Gestión para Restaurantes en {city}: Comparativa, Precio y Mejor Opción 2026',
+    metaTitle: 'Software de Gestión para Restaurantes en {city}: Comparativa, Precio y Mejor Opción {year}',
     metaDescription: 'Análisis del mejor software de gestión de restaurantes para {city}: TPV, escandallos, APPCC, inventario, IA. Precios, integraciones y por qué AI Chef Pro lidera en {country}.',
     keywords: 'software restaurante {city}, software gestión restaurante {city}, programa restaurante {city}, software TPV {city}, agente IA gestión restaurante {city}',
-    h1Template: 'Software de Gestión para Restaurantes en {city}: Mejor Opción 2026',
+    h1Template: 'Software de Gestión para Restaurantes en {city}: Mejor Opción {year}',
     heroSubtitle: 'Comparativa real de plataformas adaptadas a la regulación de {country}: APPCC digital, escandallos, IA generativa para cartas, control de inventario y gestión de personal. Prueba AI Chef Pro desde 25 €: 85.000 créditos al mes.',
     heroBadge: 'Comparativa Verificada 2026',
     introTitle: 'Por Qué tu Restaurante en {city} Necesita Software Especializado',
@@ -224,7 +224,7 @@ export const PSEO_CONTENT_ES: Record<PSeoModifier, PSeoModifierContent> = {
     faqs: [
       {
         q: '¿Qué software de gestión es mejor para un restaurante en {city}?',
-        a: 'Depende del tamaño y complejidad. Para gestión integral con IA (escandallos, cartas, APPCC, RRHH, marketing) — AI Chef Pro lidera en {country} por adaptación a normativa local y equipo en español. Para solo TPV (cobro mesa) — Revel, Ágora, TPV Profesional. La tendencia 2026 es plataforma única en lugar de 5 software desconectados.',
+        a: 'Depende del tamaño y complejidad. Para gestión integral con IA (escandallos, cartas, APPCC, RRHH, marketing) — AI Chef Pro lidera en {country} por adaptación a normativa local y equipo en español. Para solo TPV (cobro mesa) — Revel, Ágora, TPV Profesional. La tendencia 2027 es plataforma única en lugar de 5 software desconectados.',
       },
       {
         q: '¿Cuánto cuesta el software de gestión para un restaurante mediano en {city}?',
@@ -241,12 +241,12 @@ export const PSEO_CONTENT_ES: Record<PSeoModifier, PSeoModifierContent> = {
 
   'escandallo-restaurante': {
     modifier: 'escandallo-restaurante',
-    metaTitle: 'Escandallo de Restaurante en {city}: Cómo Calcular Costes y Precio Real 2026',
+    metaTitle: 'Escandallo de Restaurante en {city}: Cómo Calcular Costes y Precio Real {year}',
     metaDescription: 'Aprende a hacer escandallos en {city} con precios reales del mercado {country}. Plantilla profesional Excel + calculadora IA. Aumenta margen 8-15 puntos.',
     keywords: 'escandallo restaurante {city}, escandallo platos {city}, food cost {city}, calcular precio plato {city}, plantilla escandallo restaurante',
-    h1Template: 'Escandallo de Restaurante en {city}: Calcula Costes Reales y Margen 2026',
+    h1Template: 'Escandallo de Restaurante en {city}: Calcula Costes Reales y Margen {year}',
     heroSubtitle: 'Plantilla profesional Excel + calculadora IA para escandallar tus platos con precios actualizados de proveedores en {country}. Aumenta margen 8-15 puntos sin tocar el ticket.',
-    heroBadge: 'Plantilla Profesional 2026',
+    heroBadge: 'Plantilla Profesional 2027',
     introTitle: 'Por Qué el Escandallo es la Diferencia Entre Beneficio y Pérdida',
     introBody: 'En {city}, los precios de proveedor suben de media un 6-9% anual. Los restaurantes que NO escandallan al menos cada 6 meses pierden 5-12 puntos de margen sin darse cuenta. Esta guía te enseña a escandallar profesionalmente — con la metodología real (no la del Excel del cuñado) — y te da las plantillas que usan los consultores de hostelería con 15+ años de experiencia.',
     sections: [
@@ -289,12 +289,12 @@ export const PSEO_CONTENT_ES: Record<PSeoModifier, PSeoModifierContent> = {
 
   'plan-negocio-restaurante': {
     modifier: 'plan-negocio-restaurante',
-    metaTitle: 'Plan de Negocio para Restaurante en {city} 2026: Plantilla Excel y Cifras Reales',
+    metaTitle: 'Plan de Negocio para Restaurante en {city} {year}: Plantilla Excel y Cifras Reales',
     metaDescription: 'Plantilla de plan de negocio para restaurante en {city} con cifras reales del mercado {country}: P&L, inversión, break-even, ratios bancarios. Lista para banco/inversor.',
     keywords: 'plan de negocio restaurante {city}, business plan restaurante {city}, plan empresarial restaurante {city}, plantilla plan negocio hostelería',
-    h1Template: 'Plan de Negocio para Restaurante en {city} (2026): Plantilla y Cifras Reales',
+    h1Template: 'Plan de Negocio para Restaurante en {city} ({year}): Plantilla y Cifras Reales',
     heroSubtitle: 'Plantilla Excel profesional con P&L mensual, inversión CAPEX, break-even, ratios bancarios y cash flow. Cifras de mercado {country} validadas. Lista para presentar a banco o inversor.',
-    heroBadge: 'Plantilla Bancaria 2026',
+    heroBadge: 'Plantilla Bancaria 2027',
     introTitle: 'El Plan de Negocio que tu Banco Quiere Ver',
     introBody: 'En {city}, los bancos rechazan el 70% de las solicitudes de financiación hostelera por planes de negocio mal estructurados o con cifras sin fundamento. Esta guía te muestra cómo construir un plan de negocio bancable para tu restaurante: las cifras que el comité de riesgos espera ver, el formato de los estados financieros previsionales y los ratios mínimos de viabilidad. Plantilla Excel profesional incluida.',
     sections: [
