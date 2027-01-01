@@ -2,7 +2,7 @@
 title: "Cuánto Tiempo Ahorra la IA en un Restaurante (Por Tarea)"
 description: "¿Cuánto tiempo ahorra la IA en un restaurante? Horas semanales por tarea en rangos honestos (cartas, escandallos, redes) y cómo calcular tu propio caso."
 pubDate: 2025-09-29
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/09/cuantas-horas-ahorras-con-aichefpro-1.jpeg
 imageAlt: "Calculadora de Tiempo: ¿Cuántas Horas Semanales Te Ahorra AI Chef Pro?"
@@ -41,7 +41,7 @@ He asesorado a más de sesenta restaurantes en la última década y te aseguro q
 
 **Tu tolerancia a delegar en un primer borrador.** He visto chefs que no sueltan ni la redacción de un correo a proveedores. Si eres de ese perfil, la IA te ahorrará menos tiempo porque revisarás cada coma tres veces. Si confías en un buen borrador que luego afinas, el ahorro se dispara.
 
-El sector en 2026 avanza hacia una integración progresiva de herramientas de IA generativa en tareas administrativas y creativas de hostelería, pero la adopción es desigual. Los restaurantes que miden sus tiempos antes y después son los que de verdad optimizan. Los que copian cifras de un anuncio se llevan decepciones.
+El sector en 2027 avanza hacia una integración progresiva de herramientas de IA generativa en tareas administrativas y creativas de hostelería, pero la adopción es desigual. Los restaurantes que miden sus tiempos antes y después son los que de verdad optimizan. Los que copian cifras de un anuncio se llevan decepciones.
 
 ## Desglose por tarea: cuántas horas a la semana se te van y cuántas recuperas
 

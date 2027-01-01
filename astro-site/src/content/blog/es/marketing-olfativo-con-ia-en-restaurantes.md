@@ -1,8 +1,8 @@
 ---
-title: "Marketing Olfativo en Restaurantes: Guía y Costes 2026"
+title: "Marketing Olfativo en Restaurantes: Guía y Costes {year}"
 description: "Qué es el marketing olfativo en restaurantes: aplicaciones por zona del local, coste orientativo real y el papel honesto de la IA para decidir y medir."
 pubDate: 2025-12-24
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/12/marketing-olfativo-con-ia-en-restaurantes-1.jpeg
 imageAlt: "Marketing olfativo en restaurantes: aroma ambiente en la sala de un local"

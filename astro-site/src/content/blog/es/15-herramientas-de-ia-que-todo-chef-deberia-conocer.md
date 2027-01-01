@@ -2,10 +2,10 @@
 title: "15 Herramientas de IA para Chefs que Sí Usarás en {year}"
 description: "Las 15 herramientas de IA para chefs por oficio: creatividad, escandallos, fotografía, gestión y formación. AI Chef Premium Pro: 25 €/mes con 85.000 créditos."
 pubDate: 2025-12-26
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-1.jpeg
-imageAlt: "15 Herramientas de IA que Todo Chef Debería Conocer en 2026 | AI Chef Pro"
+imageAlt: "15 Herramientas de IA que Todo Chef Debería Conocer en 2027 | AI Chef Pro"
 lang: es
 wpId: 1915
 faq:
@@ -97,7 +97,7 @@ A partir de una descripción o de una foto tomada con el móvil, estas herramien
 
 
 
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="559" data-attachment-id="1920" data-orig-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-2.jpeg" data-orig-size="1408,768" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="15-herramientas-ia-para-chefs-2026-2" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-2.jpeg" src="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-2.jpeg" alt="15 Herramientas de IA que Todo Chef Debería Conocer en 2026 | AI Chef Pro" class="wp-image-1920" /></figure>
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="559" data-attachment-id="1920" data-orig-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-2.jpeg" data-orig-size="1408,768" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="15-herramientas-ia-para-chefs-2026-2" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-2.jpeg" src="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-2.jpeg" alt="15 Herramientas de IA que Todo Chef Debería Conocer en 2027 | AI Chef Pro" class="wp-image-1920" /></figure>
 
 
 
@@ -147,7 +147,7 @@ Desde preparar el temario de una oposición a la hostelería hasta practicar voc
 
 
 
-<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="559" data-attachment-id="1921" data-orig-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-4.jpeg" data-orig-size="1408,768" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="15-herramientas-ia-para-chefs-2026-4" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-4.jpeg" src="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-4.jpeg" alt="15 Herramientas de IA que Todo Chef Debería Conocer en 2026 | AI Chef Pro" class="wp-image-1921" /></figure>
+<figure class="wp-block-image size-large"><img data-recalc-dims="1" loading="lazy" decoding="async" width="1024" height="559" data-attachment-id="1921" data-orig-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-4.jpeg" data-orig-size="1408,768" data-comments-opened="1" data-image-meta="{&quot;aperture&quot;:&quot;0&quot;,&quot;credit&quot;:&quot;&quot;,&quot;camera&quot;:&quot;&quot;,&quot;caption&quot;:&quot;&quot;,&quot;created_timestamp&quot;:&quot;0&quot;,&quot;copyright&quot;:&quot;&quot;,&quot;focal_length&quot;:&quot;0&quot;,&quot;iso&quot;:&quot;0&quot;,&quot;shutter_speed&quot;:&quot;0&quot;,&quot;title&quot;:&quot;&quot;,&quot;orientation&quot;:&quot;0&quot;}" data-image-title="15-herramientas-ia-para-chefs-2026-4" data-image-description="" data-image-caption="" data-large-file="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-4.jpeg" src="/blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-4.jpeg" alt="15 Herramientas de IA que Todo Chef Debería Conocer en 2027 | AI Chef Pro" class="wp-image-1921" /></figure>
 
 
 

@@ -1,8 +1,8 @@
 ---
-title: "Gestor de Redes Sociales para Restaurantes con IA (2026)"
+title: "Gestor de Redes Sociales para Restaurantes con IA ({year})"
 description: "Gestor de redes sociales con IA para restaurantes: AI Chef Pro escribe el contenido y Clautia lo programa en Instagram, Google y más. Qué hace y qué no."
 pubDate: 2026-11-23
-modDate: 2026-11-23
+modDate: 2027-01-01
 category: ia-en-gastronomia
 tags:
   - gestor de redes sociales para restaurantes con IA

@@ -1,8 +1,8 @@
 ---
-title: "Menús para Colectividades: IA, Nutrición y Costes 2026"
+title: "Menús para Colectividades: IA, Nutrición y Costes {year}"
 description: "Cómo planificar menús para colectividades con IA: requisitos nutricionales por colectivo, frecuencias del RD 315/2025, alérgenos y food cost ajustado."
 pubDate: 2026-03-22
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/colectividades-ia-1.jpg
 imageAlt: "Cocina industrial de colectividades preparando cientos de raciones con IA"
@@ -25,7 +25,7 @@ faq:
 
 Cuando hablamos de **menús para colectividades** no hablamos de una carta de restaurante, ni de un menú del día, ni de personalizar platos para cada comensal. Hablamos de planificar cientos o miles de raciones diarias con un coste por cubierto cerrado, una normativa nutricional cada vez más exigente y una logística de cocina central que no perdona los errores. La inteligencia artificial, aplicada a este contexto, actúa como un asistente de planificación que cruza en segundos las frecuencias obligatorias de grupos de alimentos, los alérgenos de cada plato, el escandallo de cada receta y el perfil nutricional del comensal tipo, generando ciclos de menú completos y documentados.
 
-En este artículo voy a explicar cómo se construyen menús para colectividades en 2026, qué ha cambiado con el Real Decreto 315/2025 y cómo herramientas como AI Chef Pro permiten a los responsables de cocina ganar tiempo, reducir el desperdicio y cumplir con la normativa sin volverse locos. Todo desde la experiencia de quien ha pasado más de dos décadas entre fogones de alta hostelería y otras tantas asesorando cocinas de colegios, residencias y hospitales.
+En este artículo voy a explicar cómo se construyen menús para colectividades en 2027, qué ha cambiado con el Real Decreto 315/2025 y cómo herramientas como AI Chef Pro permiten a los responsables de cocina ganar tiempo, reducir el desperdicio y cumplir con la normativa sin volverse locos. Todo desde la experiencia de quien ha pasado más de dos décadas entre fogones de alta hostelería y otras tantas asesorando cocinas de colegios, residencias y hospitales.
 
 
 
@@ -62,11 +62,11 @@ Cada colectivo tiene un perfil nutricional distinto y una normativa de referenci
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Kit de Escandallos Pro</h3><p class="mt-2 text-muted-foreground">Plantillas Excel para escandallar en minutos con food cost real.</p><a href="/kit-escandallos?utm_source=blog&amp;utm_medium=banner&amp;utm_content=ia-colectividades-comedores-menus-nutricion" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Kit de Escandallos Pro por €12</a></aside>
 
-## El Real Decreto 315/2025 y las frecuencias obligatorias: qué cambia en 2026
+## El Real Decreto 315/2025 y las frecuencias obligatorias: qué cambia en 2027
 
 El RD 315/2025, en vigor desde abril de 2025, ha marcado un antes y un después en la restauración colectiva escolar. Por primera vez una norma estatal fija frecuencias mínimas y máximas de consumo por grupos de alimentos, obliga a que los menús estén supervisados por profesionales titulados en nutrición humana y dietética y exige publicar mensualmente el menú completo con ingredientes, alérgenos y técnicas culinarias, además de recomendaciones para las cenas.
 
-En 2026 esta filosofía se está extendiendo a hospitales y residencias, incluyendo la eliminación de ultraprocesados en menús infantiles hospitalarios y el control de desayunos y meriendas escolares. Para los responsables de cocina, esto significa que ya no basta con «comer sano»: hay que documentar frecuencias, gramajes y perfiles nutricionales cada mes.
+En 2027 esta filosofía se está extendiendo a hospitales y residencias, incluyendo la eliminación de ultraprocesados en menús infantiles hospitalarios y el control de desayunos y meriendas escolares. Para los responsables de cocina, esto significa que ya no basta con «comer sano»: hay que documentar frecuencias, gramajes y perfiles nutricionales cada mes.
 
 
 

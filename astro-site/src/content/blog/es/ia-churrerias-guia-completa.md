@@ -1,15 +1,15 @@
 ---
-title: "Cómo Montar una Churrería Rentable en 2026: Guía con Números"
+title: "Cómo Montar una Churrería Rentable en {year}: Guía con Números"
 description: "Cuánto cuesta montar una churrería, qué maquinaria necesitas, el punto de equilibrio y precios reales 2026, con tabla de inversión y dónde ayuda la IA."
 pubDate: 2026-03-29
-modDate: 2026-10-03
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/b1-1.jpg
 imageAlt: "Churrería tradicional con churros friéndose en aceite dorado"
 lang: es
 wpId: 3439
 faq:
-  - q: "¿Cuánto cuesta montar una churrería en España en 2026?"
+  - q: "¿Cuánto cuesta montar una churrería en España en 2027?"
     a: "No hay una cifra única: depende del formato (despacho para llevar, local con sala o caseta de feria) y de los metros. Lo que sí tiene precio publicado es la maquinaria: de unos 4.200 € para un despacho a unos 8.600 € para un local con sala, sin IVA y sin contar la obra de la salida de humos, la cafetera, la vitrina ni el TPV. A eso se suman la obra, las licencias, el traspaso si lo hay y el fondo de maniobra, que dependen de tu local y de tu ayuntamiento."
   - q: "¿Es rentable montar una churrería? ¿Cuánto se gana?"
     a: "Depende de tus gastos fijos y de cuántas raciones vendas por encima de ellos. Mira dos márgenes, no uno: el margen sobre materia prima sale alto porque la masa es barata, pero lo que paga el local es lo que queda después del aceite y la mano de obra. En el caso modelado de nuestra guía, el primero es del 86,9 % y el segundo del 41,2 %. La estacionalidad hace el resto: el verano cae y hay que planificarlo."
@@ -37,7 +37,7 @@ Vengo de 29 años en alta hostelería y 15 asesorando negocios. He visto churrer
 
 
 
-## El negocio de la churrería en 2026: por qué atrae y dónde está la trampa
+## El negocio de la churrería en 2027: por qué atrae y dónde está la trampa
 
 Los números macro dan confianza. La churrería es un formato de negocio que no exige una inversión inicial descabellada comparada con un restaurante completo, y el producto es universal: gusta a niños, abuelos y a cualquiera que pase por delante del escaparate un domingo por la mañana. La materia prima es barata —harina, agua, sal, aceite— y el margen sobre materia prima sale alto.
 

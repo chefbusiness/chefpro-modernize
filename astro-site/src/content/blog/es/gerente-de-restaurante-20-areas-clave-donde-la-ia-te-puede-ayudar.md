@@ -2,7 +2,7 @@
 title: "Gerente de Restaurante: Funciones + 20 Áreas Clave con IA"
 description: "Descubre las funciones del gerente de restaurante: 20 áreas de gestión organizadas por bloques, cada una con una acción concreta de IA y KPIs de 2026."
 pubDate: 2026-02-07
-modDate: 2026-09-04
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/02/gerente-de-restaurante-ia-gestion-aichefpro-1.jpeg
 imageAlt: "Gerente de Restaurante: 20 Áreas Clave donde la IA te Puede Ayudar a Mejorar la Gestión de tu Negocio"
@@ -143,7 +143,7 @@ El sueño de cualquier gerente es que el cliente sienta que le conocen. Con un h
 ### 20. Crecimiento y nuevas líneas de ingreso
 ¿Merece la pena lanzar delivery? ¿Organizar eventos corporativos? ¿Un menú ejecutivo de fin de semana? La IA analiza datos del barrio, competencia y márgenes para estimar la viabilidad de cada nueva línea. El gerente toma la decisión con números, no solo con ilusión.
 
-## KPIs de referencia para el gerente en 2026
+## KPIs de referencia para el gerente en 2027
 
 | KPI | Rango saludable | Qué vigilar |
 | :--- | :--- | :--- |

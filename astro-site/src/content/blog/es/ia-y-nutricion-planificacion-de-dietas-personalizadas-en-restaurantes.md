@@ -2,7 +2,7 @@
 title: "Menús Personalizados por Nutrición en tu Restaurante con IA"
 description: "Diseña menús personalizados por nutrición en tu restaurante: dietas, alérgenos y colectividades con IA. La IA orienta; el nutricionista colegiado valida."
 pubDate: 2025-02-27
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/02/IA-y-Nutricion-Planificacion-de-Dietas-Personalizadas-en-Restaurantes.jpg
 imageAlt: "IA y Nutrición: Planificación de Dietas Personalizadas en Restaurantes"
@@ -23,7 +23,7 @@ faq:
     a: "Sí, y de forma muy práctica. La IA agiliza la generación de cartas para distintas líneas de dieta, calcula raciones por edad, adapta texturas para disfagia y redacta fichas de alérgenos de cada elaboración. Sin embargo, toda dieta terapéutica o menú de colectividad debe ser supervisado y validado por un dietista-nutricionista colegiado, que es quien asume la responsabilidad técnica."
 ---
 
-Cada vez que un comensal te dice "¿tiene gluten?" o "soy vegano estricto, ¿qué puedo pedir?", se abre una conversación que va mucho más allá de señalar un plato en la carta. Personalizar un menú por nutrición no es capricho ni postureo: es entender que detrás de cada restricción hay una persona que quiere sentirse segura y disfrutar exactamente igual que cualquier otro cliente. En 2026, un restaurante que no sepa leer esas necesidades está dejando pasar una ventaja competitiva enorme, y además se arriesga a problemas legales que ningún negocio quiere.
+Cada vez que un comensal te dice "¿tiene gluten?" o "soy vegano estricto, ¿qué puedo pedir?", se abre una conversación que va mucho más allá de señalar un plato en la carta. Personalizar un menú por nutrición no es capricho ni postureo: es entender que detrás de cada restricción hay una persona que quiere sentirse segura y disfrutar exactamente igual que cualquier otro cliente. En 2027, un restaurante que no sepa leer esas necesidades está dejando pasar una ventaja competitiva enorme, y además se arriesga a problemas legales que ningún negocio quiere.
 
 Aquí la pregunta de fondo no es si debes ofrecer opciones, sino cómo hacerlo sin que la cocina colapse. Tener cartas paralelas, calcular valores nutricionales a mano o perseguir trazas en cada elaboración puede convertirse en una pesadilla operativa. Ahí es donde herramientas como AI Chef Pro —una suite de más de 70 agentes de inteligencia artificial culinarios que trabaja en siete idiomas, español nativo incluido— entran como un copiloto de cocina, no como un sustituto del criterio profesional. La IA orienta, estructura y acelera; no diagnostica ni receta, y nunca debe reemplazar a un dietista-nutricionista colegiado ni a un médico.
 
@@ -31,7 +31,7 @@ Voy a contarte desde la trinchera del restaurante cómo abordar la personalizaci
 
 ## Qué demanda hoy el comensal (perfiles reales)
 
-El comensal de 2026 llega informado, compara cartas desde el móvil y elige dónde comer en función de si se siente comprendido. No se trata de ofrecer un menú para "dietas especiales" como quien prepara un plato de penitencia. Se trata de adaptar tu oferta con lógica de cocina para que cada perfil coma igual de bien.
+El comensal de 2027 llega informado, compara cartas desde el móvil y elige dónde comer en función de si se siente comprendido. No se trata de ofrecer un menú para "dietas especiales" como quien prepara un plato de penitencia. Se trata de adaptar tu oferta con lógica de cocina para que cada perfil coma igual de bien.
 
 Estos son los perfiles que cualquier jefe de cocina debería tener en el radar porque aparecen cada servicio:
 
@@ -57,7 +57,7 @@ Aquí es donde conviene marcar una distinción que en cocina salva vidas: no es 
 
 Tener esto claro en tu equipo es el primer paso para que la personalización no sea un acto de fe, sino un proceso riguroso.
 
-## Los 14 alérgenos y la información nutricional: obligación legal en 2026
+## Los 14 alérgenos y la información nutricional: obligación legal en 2027
 
 La hostelería no puede mirar hacia otro lado. El Reglamento (UE) 1169/2011 y el Real Decreto 126/2015 establecen en España la obligación de informar sobre los **14 alérgenos de declaración obligatoria** en todos los alimentos que se sirven sin envasar, lo que afecta de lleno a restaurantes, bares, comedores escolares y colectividades.
 
@@ -87,7 +87,7 @@ La información debe estar disponible, bien en soporte físico (carta, cartel, f
 
 Las sanciones por incumplimiento no son ninguna broma. Según la legislación española, las infracciones en materia de seguridad alimentaria y etiquetado se clasifican en leves (hasta 5.000 €), graves (de 5.001 a 20.000 €) y muy graves (de 20.001 a 600.000 €, con posibilidad de cierre temporal del establecimiento de hasta cinco años). La responsabilidad legal recae completamente sobre el negocio, no sobre el proveedor ni sobre ninguna herramienta informática.
 
-En 2026, la tendencia del sector no se queda solo en declarar alérgenos: cada vez más restaurantes incorporan información nutricional (kilocalorías, macronutrientes, sal, fibra) en sus cartas digitales, y muchos comensales filtran los platos antes de elegir mesa. No es una moda pasajera; es la evolución natural hacia una hostelería más transparente y consciente.
+En 2027, la tendencia del sector no se queda solo en declarar alérgenos: cada vez más restaurantes incorporan información nutricional (kilocalorías, macronutrientes, sal, fibra) en sus cartas digitales, y muchos comensales filtran los platos antes de elegir mesa. No es una moda pasajera; es la evolución natural hacia una hostelería más transparente y consciente.
 
 Si quieres profundizar en cómo blindar tu restaurante ante inspecciones sin perder agilidad en cocina, te recomiendo leer [gestión de alérgenos con IA en hostelería](https://aichef.pro/blog/ia-gestion-alergenos-hosteleria).
 
