@@ -10,11 +10,11 @@ lang: es
 wpId: 1404
 translations:
   es: las-7-mejores-apps-de-ia-para-crear-recetas-de-cocina-en-2025-comparativa-completa
-  fr: meilleures-applications-ia-recettes-2026
-  de: beste-ki-apps-rezepte-2026
-  it: migliori-app-ia-ricette-2026
-  pt: melhores-aplicacoes-ia-receitas-2026
-  nl: beste-ai-apps-recepten-2026
+  fr: meilleures-applications-ia-recettes-2027
+  de: beste-ki-apps-rezepte-2027
+  it: migliori-app-ia-ricette-2027
+  pt: melhores-aplicacoes-ia-receitas-2027
+  nl: beste-ai-apps-recepten-2027
 faq:
   - q: "¿Cuál es la mejor app de IA para crear recetas en 2027?"
     a: "Depende de tu perfil. Para cocina casera de aprovechamiento, SuperCook o Mr. Cook son muy ágiles. Si controlas macros y menús semanales, ChefGPT destaca. Y para hostelería profesional, la suite más completa es AI Chef Pro, con escandallos, alérgenos y desarrollo de carta en español."

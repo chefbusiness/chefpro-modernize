@@ -145,7 +145,7 @@ No necesitas un máster en finanzas. Con estos seis indicadores controlas lo que
 | Desviación teórico vs real | Diferencia entre lo que los escandallos dicen y lo que se consume | ((Consumo real - Teórico) / Teórico) × 100 | ±2 % (ajustar escandallos si supera) |
 | Valor de inventario | Capital inmovilizado en stock | Suma de existencias × PMP | Debe estar alineado con el presupuesto y las ventas semanales |
 
-Para vigilar estos KPIs sin volverte loco, las [mejores IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026) integran inventario, escandallos y pedidos en un solo panel. Así no tienes que saltar de un Excel a una app de compras y a un cuaderno de mermas.
+Para vigilar estos KPIs sin volverte loco, las [mejores IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2027) integran inventario, escandallos y pedidos en un solo panel. Así no tienes que saltar de un Excel a una app de compras y a un cuaderno de mermas.
 
 ## Inventario fantasma y desviación entre consumo teórico y real
 

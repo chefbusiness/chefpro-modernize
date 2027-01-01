@@ -2,7 +2,7 @@
 title: "Les 7 meilleures applications d'IA pour créer des recettes en {year}"
 description: "Comparatif {year} des applications d'IA pour créer des recettes, relu avec les agents IA. Sept outils, le métier de chacun, et ce qu'une cuisine pro doit vérifier."
 pubDate: 2026-10-22
-modDate: 2026-10-22
+modDate: 2027-01-01
 category: ia-en-gastronomie
 tags: ["applications ia recettes", "agents ia cuisine", "ia recette cuisine"]
 image: /blog-assets/2026/10/fr-7-apps-ia-featured.jpg
@@ -10,13 +10,13 @@ imageAlt: "Sept assiettes dressées sur le passe d'une cuisine professionnelle, 
 lang: fr
 translations:
   es: las-7-mejores-apps-de-ia-para-crear-recetas-de-cocina-en-2025-comparativa-completa
-  fr: meilleures-applications-ia-recettes-2026
-  de: beste-ki-apps-rezepte-2026
-  it: migliori-app-ia-ricette-2026
-  pt: melhores-aplicacoes-ia-receitas-2026
-  nl: beste-ai-apps-recepten-2026
+  fr: meilleures-applications-ia-recettes-2027
+  de: beste-ki-apps-rezepte-2027
+  it: migliori-app-ia-ricette-2027
+  pt: melhores-aplicacoes-ia-receitas-2027
+  nl: beste-ai-apps-recepten-2027
 faq:
-  - q: "Quelle est la meilleure application d'IA pour créer des recettes en 2026 ?"
+  - q: "Quelle est la meilleure application d'IA pour créer des recettes en 2027 ?"
     a: "Cela dépend de la cuisine. Pour une idée du soir, un assistant général comme ChatGPT ou une appli de garde-manger suffit. Pour un restaurant, il faut un agent qui sort une fiche technique, les allergènes et un coût matière. AI Chef Pro est conçu pour ce second métier : le plan Premium Pro est à 25 € par mois, 85 000 crédits, sans engagement. Nous ne publions pas de note : nous n'avons pas refait un banc d'essai chiffré des six autres outils."
   - q: "Existe-t-il une IA recette cuisine gratuite ?"
     a: "Plusieurs assistants généraux ont un accès gratuit limité. ChefGPT se télécharge gratuitement, mais son éditeur indique sur l'App Store que l'accès aux fonctions demande un abonnement. AI Chef Pro n'a pas de plan gratuit : le premier plan est le Premium Pro, à 25 € par mois. Une recette gratuite qui oublie un allergène coûte plus cher qu'un abonnement."
@@ -30,7 +30,7 @@ faq:
     a: "Les assistants généraux répondent en français, avec parfois un vocabulaire traduit. AI Chef Pro a un espace français (frapp.aichef.pro) et annonce 75+ agents culinaires. Le compte exact dépend de l'espace : la page tarifs française est la source, pas un chiffre inventé ici."
 ---
 
-Si vous cherchez les 7 meilleures applications d'IA pour créer des recettes en 2026, la réponse courte est celle-ci : six des noms qui occupent Google sont faits pour la maison, et un seul est une suite d'agents pour la restauration. ChatGPT, ChefGPT, SuperCook, Samsung Food, DishGen et Jow aident à décider du dîner. AI Chef Pro sert à produire une fiche, un coût et une carte. Ce n'est pas la même commande.
+Si vous cherchez les 7 meilleures applications d'IA pour créer des recettes en 2027, la réponse courte est celle-ci : six des noms qui occupent Google sont faits pour la maison, et un seul est une suite d'agents pour la restauration. ChatGPT, ChefGPT, SuperCook, Samsung Food, DishGen et Jow aident à décider du dîner. AI Chef Pro sert à produire une fiche, un coût et une carte. Ce n'est pas la même commande.
 
 Nous n'avons pas noté ces outils sur 5, et nous ne recopions pas les prix lus sur des comparatifs affiliés. Ce qui suit décrit le métier de chaque produit, à partir de ce que son éditeur ou la page de résultats montre en octobre 2026. Le prix que nous citons est le nôtre, publié sur [les tarifs](https://aichef.pro/fr/tarifs) : plan Premium Pro à 25 € par mois, 85 000 crédits, sans engagement. Les autres tarifs se lisent chez l'éditeur, le jour où vous vous inscrivez.
 
@@ -38,7 +38,7 @@ Nous n'avons pas noté ces outils sur 5, et nous ne recopions pas les prix lus s
 
 ## Une application de recettes n'est pas un agent IA
 
-En 2026, « IA recette cuisine » mélange trois familles.
+En 2027, « IA recette cuisine » mélange trois familles.
 
 La première est le chatbot général. Vous décrivez le frigo, il propose un plat. Il ne garde pas vos fiches, il ne connaît pas votre fournisseur, et il oublie la conversation.
 

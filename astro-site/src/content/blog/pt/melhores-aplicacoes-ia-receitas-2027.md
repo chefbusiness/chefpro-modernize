@@ -2,7 +2,7 @@
 title: "As 7 melhores aplicações de IA para criar receitas em {year}"
 description: "As 7 melhores aplicações de IA para receitas em {year}, em português de Portugal. Agentes de IA, sem notas inventadas, e o que um restaurante deve confirmar."
 pubDate: 2026-10-22
-modDate: 2026-10-22
+modDate: 2027-01-01
 category: ia-na-gastronomia
 tags: ["aplicações ia receitas", "ia para receitas", "ia de receitas", "agentes de ia"]
 image: /blog-assets/2026/10/pt-7-apps-ia-featured.jpg
@@ -10,27 +10,27 @@ imageAlt: "Sete pratos no passe de uma cozinha profissional, sem pessoas na imag
 lang: pt
 translations:
   es: las-7-mejores-apps-de-ia-para-crear-recetas-de-cocina-en-2025-comparativa-completa
-  fr: meilleures-applications-ia-recettes-2026
-  de: beste-ki-apps-rezepte-2026
-  it: migliori-app-ia-ricette-2026
-  pt: melhores-aplicacoes-ia-receitas-2026
-  nl: beste-ai-apps-recepten-2026
+  fr: meilleures-applications-ia-recettes-2027
+  de: beste-ki-apps-rezepte-2027
+  it: migliori-app-ia-ricette-2027
+  pt: melhores-aplicacoes-ia-receitas-2027
+  nl: beste-ai-apps-recepten-2027
 faq:
-  - q: "Qual é a melhor aplicação de IA para criar receitas em 2026?"
+  - q: "Qual é a melhor aplicação de IA para criar receitas em 2027?"
     a: "Depende de quem cozinha. Para uma ideia ao jantar, chegam o ChatGPT ou uma aplicação de despensa. Para um restaurante, faz falta um agente que entregue ficha técnica, alergénios e food cost. O AI Chef Pro foi feito para esse ofício: plano Premium Pro a 25 € por mês, 85 000 créditos, sem fidelização. Não publicamos uma nota sobre as outras: não repetimos um teste com pontuação."
   - q: "Aplicações ou aplicativos: qual é a pesquisa certa?"
     a: "Em Portugal diz-se aplicações. No Brasil, aplicativos. A pesquisa antiga do blog («os 7 melhores aplicativos») vinha das duas grafias. Esta página está em português de Portugal e responde às duas: ia para receitas, ia de receitas e melhor ia para receitas são a mesma intenção."
   - q: "Existe uma IA de receitas grátis?"
     a: "Os assistentes gerais têm um acesso gratuito com limites. O ChefGPT descarrega-se grátis, mas o editor indica na App Store que as funções pedem uma subscrição. O AI Chef Pro não tem plano gratuito: o primeiro é o Premium Pro, a 25 € por mês."
   - q: "Qual é a diferença entre uma aplicação de receitas e um agente de IA?"
-    a: "A aplicação sugere um prato, quase sempre para casa. O agente de IA culinário cumpre uma tarefa de cozinha profissional: ficha, ementa, custo, alergénios do Regulamento 1169/2011. Em 2026 a pesquisa mistura as duas coisas."
+    a: "A aplicação sugere um prato, quase sempre para casa. O agente de IA culinário cumpre uma tarefa de cozinha profissional: ficha, ementa, custo, alergénios do Regulamento 1169/2011. Em 2027 a pesquisa mistura as duas coisas."
   - q: "Estas aplicações servem num restaurante?"
     a: "As de casa servem para inspiração, não para o serviço. Para a restauração comece por um agente e pela calculadora de food cost, e valide o prato na cozinha."
   - q: "As receitas geradas são fiáveis?"
     a: "São um rascunho. Doses, cozeduras e alergénios confirmam-se na cozinha. Nenhum instrumento desta lista, incluindo o AI Chef Pro, substitui quem prova e assina."
 ---
 
-Se procura as 7 melhores aplicações de IA para criar receitas em 2026, a resposta curta é esta: a pesquisa — também escrita «aplicativos», «ia para receitas» e «ia de receitas» — está cheia de ferramentas de casa. Seis nomes ajudam a decidir o jantar. Um é uma suite de agentes para a restauração.
+Se procura as 7 melhores aplicações de IA para criar receitas em 2027, a resposta curta é esta: a pesquisa — também escrita «aplicativos», «ia para receitas» e «ia de receitas» — está cheia de ferramentas de casa. Seis nomes ajudam a decidir o jantar. Um é uma suite de agentes para a restauração.
 
 Não damos notas nem copiamos preços de comparativos de afiliados. Descrevemos o ofício de cada produto, como se apresenta em outubro de 2026. O único preço que citamos é o nosso, na página de [preços](https://aichef.pro/pt/precos): plano Premium Pro a 25 € por mês, 85 000 créditos, sem fidelização.
 
@@ -38,7 +38,7 @@ Não damos notas nem copiamos preços de comparativos de afiliados. Descrevemos 
 
 ## Uma aplicação de receitas não é um agente de IA
 
-Em 2026, «melhor ia para receitas» mistura três famílias.
+Em 2027, «melhor ia para receitas» mistura três famílias.
 
 A primeira é o chatbot geral. Descreve o frigorífico e ele propõe um prato. Não guarda fichas nem conhece o seu fornecedor.
 
@@ -119,7 +119,7 @@ Os critérios, por esta ordem:
 
 **Para quem.** Quem já tem receitas e quer guardá-las, em vez de as inventar.
 
-**O que é.** Um gestor de receitas que aparece nos comparativos de 2026 como arquivo, não como agente. Nomeá-lo evita a confusão: importar uma receita não é o mesmo que calcular o food cost.
+**O que é.** Um gestor de receitas que aparece nos comparativos de 2027 como arquivo, não como agente. Nomeá-lo evita a confusão: importar uma receita não é o mesmo que calcular o food cost.
 
 <figure>
 <img src="/blog-assets/2026/10/pt-7-apps-ia-mise.jpg" alt="Grão, hortaliça, azeite e bacalhau em recipientes de aço, vistos de cima, sem pessoas" width="1200" height="900" loading="lazy" decoding="async" />

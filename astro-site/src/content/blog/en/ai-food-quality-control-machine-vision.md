@@ -297,7 +297,7 @@ faq:
 <hr style="margin: 48px 0;" />
 <h2>Related Reading</h2>
 <ul>
-<li><a href="https://aichef.pro/en/blog/restaurant-technology-2026-guide">Restaurant Technology 2026: The Definitive Guide</a></li>
+<li><a href="https://aichef.pro/en/blog/restaurant-technology-2027-guide">Restaurant Technology 2027: The Definitive Guide</a></li>
 <li><a href="https://aichef.pro/en/blog/smart-kitchen-technology-commercial">Smart Kitchen Technology for Commercial Kitchens</a></li>
 <li><a href="https://aichef.pro/en/blog/restaurant-food-waste-ai-strategies">Restaurant Food Waste: 12 AI Strategies</a></li>
 <li><a href="https://aichef.pro/en/blog/kitchen-display-systems-kds-guide">Kitchen Display Systems (KDS) Guide</a></li>

@@ -379,7 +379,7 @@ function score(postTopics, product) {
  * otro trabajo del artículo (la carta), y no es ninguno de esos dos kits.
  */
 const PAGE_ADD_OVERRIDES = {
-  'en/best-ai-tools-for-chefs-2026': ['food-cost-menu-engineering-guide'],
+  'en/best-ai-tools-for-chefs-2027': ['food-cost-menu-engineering-guide'],
 };
 
 function applyPageOverrides(posts, products, counts, chosen) {

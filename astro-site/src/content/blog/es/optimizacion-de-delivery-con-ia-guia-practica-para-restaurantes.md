@@ -2,7 +2,7 @@
 title: "Delivery Rentable en tu Restaurante: Comisiones vs Propio"
 description: "Haz rentable el delivery de tu restaurante: comisiones de agregadores frente a canal propio, empaquetado, menú específico e IA para previsión y precios."
 pubDate: 2025-12-29
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/12/optimizacion-delivery-con-ia-5.jpeg
 imageAlt: "Optimización de Delivery con IA: Guía Práctica para Restaurantes"
@@ -133,7 +133,7 @@ La hoja de ruta de la rentabilidad no es la misma para un bar de barrio, un rest
 | Mediano (2–4 locales, 30 %–50 % de ventas en delivery) | Negocia bajadas de comisión por volumen con los agregadores, pero centraliza la fidelización en tu canal propio. Usa los datos de los agregadores solo para identificar tendencias y platos estrella. Automatiza la previsión de demanda con IA para afinar la producción y reducir mermas. | La combinación puede llevar el margen operativo del delivery al 12 %–15 %, frente al 5 %–8 % de quien solo usa agregadores. |
 | Dark kitchen (100 % delivery) | El canal propio es tu supervivencia. Construye una marca con identidad, packaging premium y estrategia de retargeting digital. La IA te ayuda a calcular el precio óptimo, a predecir la demanda por hora y a ajustar el menú por rentabilidad. Cada punto de comisión que ahorras es margen neto. | Rentabilidad sostenible por encima del 15 % si trabajas con cocina centralizada y datos en tiempo real. |
 
-Si estás montando una cocina oscura o quieres profundizar en cómo la IA mejora la rentabilidad de ese modelo, te recomiendo la [guía de dark kitchen](https://aichef.pro/guia-dark-kitchen) y el artículo sobre [dark kitchens con IA y su rentabilidad](https://aichef.pro/blog/dark-kitchen-ia-rentabilidad). También tienes una radiografía completa de los [KPIs y métricas de rentabilidad del restaurante 2026](https://aichef.pro/blog/rentabilidad-restaurante-kpis-metricas-2026) para no perder de vista ningún número importante.
+Si estás montando una cocina oscura o quieres profundizar en cómo la IA mejora la rentabilidad de ese modelo, te recomiendo la [guía de dark kitchen](https://aichef.pro/guia-dark-kitchen) y el artículo sobre [dark kitchens con IA y su rentabilidad](https://aichef.pro/blog/dark-kitchen-ia-rentabilidad). También tienes una radiografía completa de los [KPIs y métricas de rentabilidad del restaurante 2027](https://aichef.pro/blog/rentabilidad-restaurante-kpis-metricas-2027) para no perder de vista ningún número importante.
 
 ## Plan de acción en tres pasos
 
