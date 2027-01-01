@@ -5,7 +5,7 @@ pubDate: 2026-04-06
 modDate: 2027-01-01
 category: tutoriales
 image: /blog-assets/2026/03/ia-restaurante-vegano-chef-madrid.jpg
-imageAlt: "Chef preparando platos veganos con inteligencia artificial en restaurante plant-based Madrid 2026"
+imageAlt: "Chef preparando platos veganos con inteligencia artificial en restaurante plant-based Madrid 2027"
 lang: es
 wpId: 3490
 ---

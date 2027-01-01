@@ -2,7 +2,7 @@
 title: "Diseño de Vajilla con IA: Revoluciona la Experiencia Gastronómica en tu Restaurante"
 description: "En la gastronomía contemporánea, cada detalle cuenta. La vajilla ha dejado de ser un simple recipiente para convertirse en un lienzo que complementa y eleva…"
 pubDate: 2026-02-10
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: tutoriales
 image: /blog-assets/2026/02/diseno-de-vajilla-con-ia-aichefpro-2.jpeg
 imageAlt: "Diseño de Vajilla con IA: Revoluciona la Experiencia Gastronómica en tu Restaurante"
@@ -243,7 +243,7 @@ wpId: 2676
 
 
 
-<figure class="wp-block-table is-style-stripes"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th>Tendencia 2026</th><th>Características</th><th>Aplicación ideal</th><th>Compatibilidad IA</th></tr></thead><tbody><tr><td>Esmaltes reactivos</td><td>Acabados únicos, aspecto artesanal</td><td>Cocina de autor, gastrobares</td><td>Análisis de armonía cromática</td></tr><tr><td>Texturas naturales</td><td>Materiales orgánicos, tonos tierra</td><td>Cocina mediterránea, farm-to-table</td><td>Food Pairing visual</td></tr><tr><td>Formas asimétricas</td><td>Bordes irregulares, curvas orgánicas</td><td>Alta cocina contemporánea</td><td>Generación de prototipos</td></tr><tr><td>Sostenibilidad</td><td>Materiales reciclables, producción responsable</td><td>Restaurantes con compromiso ecológico</td><td>Análisis de proveedores</td></tr><tr><td>Personalización artesanal</td><td>Piezas únicas diseñadas para el chef</td><td>Restaurantes gastronómicos, estrella Michelin</td><td>Diseño generativo</td></tr></tbody></table></div></figure>
+<figure class="wp-block-table is-style-stripes"><div class="table-scroll"><table class="has-fixed-layout"><thead><tr><th>Tendencia 2027</th><th>Características</th><th>Aplicación ideal</th><th>Compatibilidad IA</th></tr></thead><tbody><tr><td>Esmaltes reactivos</td><td>Acabados únicos, aspecto artesanal</td><td>Cocina de autor, gastrobares</td><td>Análisis de armonía cromática</td></tr><tr><td>Texturas naturales</td><td>Materiales orgánicos, tonos tierra</td><td>Cocina mediterránea, farm-to-table</td><td>Food Pairing visual</td></tr><tr><td>Formas asimétricas</td><td>Bordes irregulares, curvas orgánicas</td><td>Alta cocina contemporánea</td><td>Generación de prototipos</td></tr><tr><td>Sostenibilidad</td><td>Materiales reciclables, producción responsable</td><td>Restaurantes con compromiso ecológico</td><td>Análisis de proveedores</td></tr><tr><td>Personalización artesanal</td><td>Piezas únicas diseñadas para el chef</td><td>Restaurantes gastronómicos, estrella Michelin</td><td>Diseño generativo</td></tr></tbody></table></div></figure>
 
 
 
@@ -587,7 +587,7 @@ wpId: 2676
 
 
 
-<h3 class="wp-block-heading">¿Cuáles son las tendencias en vajilla para 2026?</h3>
+<h3 class="wp-block-heading">¿Cuáles son las tendencias en vajilla para 2027?</h3>
 
 
 

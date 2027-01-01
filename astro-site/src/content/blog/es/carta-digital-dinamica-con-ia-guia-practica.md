@@ -1,6 +1,6 @@
 ---
 title: "Carta Digital Restaurante QR: Guía Práctica {year}"
-description: "Cómo hacer bien una carta digital con QR: qué debe tener, errores típicos, normativa de alérgenos 2026 y actualización del menú con IA. Práctica y sin humo."
+description: "Cómo hacer bien una carta digital con QR: qué debe tener, errores típicos, normativa de alérgenos 2027 y actualización del menú con IA. Práctica y sin humo."
 pubDate: 2026-01-08
 modDate: 2027-01-01
 category: ia-en-gastronomia
@@ -85,7 +85,7 @@ Si para ver la carta obligas a instalar una aplicación, pierdes a la mitad de l
 
 
 
-## Alérgenos y normativa 2026: lo que no puedes ignorar
+## Alérgenos y normativa 2027: lo que no puedes ignorar
 
 La obligación de informar sobre alérgenos no es nueva, pero en 2027 la inspección ya no pasa por alto las cartas digitales chapuceras. Los datos clave que debes manejar:
 
