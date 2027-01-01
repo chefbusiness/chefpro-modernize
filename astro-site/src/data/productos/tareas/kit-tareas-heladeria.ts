@@ -22,7 +22,6 @@ const data: KitTareasData = {
     productName: 'Kit de Tareas Recurrentes — Checklists Operativos para Heladería Artesanal',
     productDescription: '9 plantillas + 3 bonus (12 ficheros): checklists operativos para heladería artesanal con 298 tareas ya escritas — producción, vitrina, servicio, gestión y temporada.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para heladería?',

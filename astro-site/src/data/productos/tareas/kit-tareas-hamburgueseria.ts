@@ -26,7 +26,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros): checklists operativos para hamburguesería con 346 tareas ya escritas — plancha/grill, smash burgers, freidora, línea de montaje, delivery, perfiles y eventos.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para hamburguesería?',

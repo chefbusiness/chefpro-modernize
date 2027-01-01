@@ -39,7 +39,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for bars and cocktail bars with 342 tasks already written: bar opening and closing, whole venue, cash drawer, cocktail, draft beer and wine stations, bar manager, duties by role, weekly inventory, cleaning and maintenance, events and holidays.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN).
     faqs: [
       {

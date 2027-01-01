@@ -8,6 +8,10 @@
 import type { GuiaData } from './types';
 
 const data: GuiaData = {
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Revisa cuánto pescado aprovechas por kilo y cuántos platos puede servir cada partida en la hora punta. Ajusta las compras y los turnos al volumen previsto.',
+  },
   slug: 'guia-restaurante-peruano',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_GUIA_RESTAURANTE_PERUANO',
 
@@ -67,7 +71,7 @@ const data: GuiaData = {
     subtitle: 'Todo lo que necesitas saber para montar tu restaurante peruano en España, escrito por un chef en cocina desde los 17 años y consultor gastronómico desde 2010.',
     chapters: [
       { icon: 'Building2', num: '01', title: 'Qué es un Restaurante Peruano', desc: 'Cevichería, criollo, Nikkei, Chifa, Novoandino. El fenómeno de la cocina peruana en el mundo y en España.' },
-      { icon: 'TrendingUp', num: '02', title: 'El Mercado de la Cocina Peruana en España 2026', desc: 'Crecimiento +40% en 5 años, ciudades con mayor demanda, perfil del cliente y competencia actual.' },
+      { icon: 'TrendingUp', num: '02', title: 'El Mercado de la Cocina Peruana en España', desc: 'Estudia la demanda local de ceviches y platos calientes, el perfil del cliente y los precios de la competencia.' },
       { icon: 'Briefcase', num: '03', title: 'Modelos de Negocio', desc: 'Cevichería pura, restaurante criollo, Nikkei fusion, pollería, chifa, casual peruano y dark kitchen.' },
       { icon: 'Calculator', num: '04', title: 'Estudio de Viabilidad y Plan Financiero', desc: 'Inversión 130K-300K€, food cost 28-32%, márgenes pisco sour 78%, break-even mes 8-14.' },
       { icon: 'Scale', num: '05', title: 'Requisitos Legales en España', desc: 'Licencias, importación de productos peruanos (ají, pisco), registro sanitario, terraza.' },
@@ -78,7 +82,7 @@ const data: GuiaData = {
       { icon: 'Armchair', num: '10', title: 'Diseño de Sala: Ambiente Peruano', desc: 'Interiorismo moderno con toques peruanos: textiles andinos, cerámica, madera, colores tierra, barra abierta.' },
       { icon: 'GlassWater', num: '11', title: 'Vajilla y Presentación', desc: 'Platos de piedra para ceviche, cuencos de cerámica, vasos de pisco, presentación tipo Lima gourmet.' },
       { icon: 'GlassWater', num: '12', title: 'Barra de Piscos y Coctelería', desc: 'Pisco sour, chilcano, capitán, maracuyá sour. 20-30 referencias de pisco, márgenes 75-80%.' },
-      { icon: 'Users', num: '13', title: 'Brigada de Cocina (6-10 personas)', desc: 'Cevichero, wokero, parrillero, cocineros. Salarios España 2026, formación en cocina peruana.' },
+      { icon: 'Users', num: '13', title: 'Brigada de Cocina (6-10 personas)', desc: 'Cevicheros, especialistas en wok y parrilleros. Revisa las referencias salariales de 2026 y el coste de formar al equipo antes de abrir.' },
       { icon: 'UserCheck', num: '14', title: 'Equipo de Sala (6-8 personas)', desc: 'Servicio con conocimiento de pisco, maridaje, storytelling de platos peruanos, upselling.' },
       { icon: 'UtensilsCrossed', num: '15', title: 'La Carta: Menú Engineering Peruano', desc: 'Ceviches, tiraditos, causas, lomo saltado, ají de gallina, anticuchos. Matrix de rentabilidad.' },
       { icon: 'Flame', num: '16', title: 'Proveedores: Productos Peruanos en España', desc: 'Importadores de ají amarillo, rocoto, maíz morado, pisco, chicha morada. Proveedores nacionales.' },
@@ -166,7 +170,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.2 · enero 2027',
 
   alreadyBought: {
     product: 'guia-restaurante-peruano',
@@ -177,7 +181,6 @@ const data: GuiaData = {
     productName: 'Cómo Montar un Restaurante Peruano 80 Plazas — Guía Completa España',
     productDescription: 'Guía premium de 20 capítulos para montar un restaurante peruano: cevichería, Nikkei, barra de piscos, proveedores peruanos en España. Incluye 8 plantillas Excel, 6 checklists, business plan y manual de operaciones.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       { q: '¿Cuánto cuesta montar un restaurante peruano en España?', a: 'Entre 130.000€ y 300.000€ para 80 plazas. La estación de ceviche y barra de piscos añaden inversión, pero los márgenes en coctelería (78%) compensan.' },
       { q: '¿Dónde consigo productos peruanos auténticos en España?', a: 'La guía incluye un capítulo completo con proveedores de ají amarillo, rocoto, maíz morado, pisco y chicha morada con distribución nacional.' },

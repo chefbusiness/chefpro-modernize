@@ -131,7 +131,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Bar business plan template kit for a neighborhood bar with small plates: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions) and a 73-task opening checklist in 6 phases, liquor license included. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Bar Business Plan Kit',
   },

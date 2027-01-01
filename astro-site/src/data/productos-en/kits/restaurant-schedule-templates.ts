@@ -50,7 +50,6 @@ const data: KitExcelData = {
     productDescription:
       '9 Excel templates with automatic formulas to schedule restaurant staff and manage overtime, labor cost, onboarding, PTO, performance reviews and an employee directory.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN).
     faqs: [
       {

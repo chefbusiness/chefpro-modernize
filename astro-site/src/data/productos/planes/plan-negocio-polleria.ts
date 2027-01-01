@@ -26,9 +26,11 @@
 //   equipo ...... el equipo de la pollería en la línea de servicio
 //   plan ........ plan de negocio y hojas de cálculo sobre el mostrador de la pollería
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 9 FAQ (research §6 + patrón de la línea). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
+// FAQ (research §6 + patrón de la línea). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Cuánto cuesta montar una pollería o un asador de pollos?',
     a: 'Depende del local, de la salida de humos, de la potencia eléctrica y del asador, que son las partidas que más mueven la cuenta. En el caso del plan (un local alquilado de 80 m² con 20 plazas, un asador de gas de 12 espadas y el 72 % de las ventas fuera del local) salen unos 93.100 € en partidas de obra y equipos, imprevistos incluidos, y unos 161.600 € de necesidad total de caja una vez sumados la fianza, la renta previa, el fondo de maniobra de tres meses y el IVA de la inversión. Son cifras de ejemplo: el Excel trae la inversión por partidas (obra, conducto de humos, campana, asador, vitrina, freidora, frío, mobiliario, TPV, marca, imprevistos…) todas editables para que pongas las tuyas y veas cuánto necesitas tú.',
@@ -69,6 +71,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-polleria',
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Cuenta cuántos pollos puedes asar por tanda y cuántas tandas caben antes de la hora de recogida. Descuenta la merma de cocción y el coste de los envases para fijar el precio.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_POLLERIA',
 
   seo: {
@@ -240,7 +246,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-sushi-bar', label: 'Plan de Negocio: Sushi Bar' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · noviembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-polleria',

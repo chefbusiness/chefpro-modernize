@@ -17,6 +17,7 @@
 // FAQ, marquee de testimonios, formulario "¿ya compraste?") en <script> vanilla.
 import type { GuiaData } from '../../data/productos/guias/types';
 import Icon from '../Icon.astro';
+import ProductPreviewCarousel from '../ProductPreviewCarousel.astro';
 import EjemploApertura from './EjemploApertura.astro';
 // Segunda puerta de pago (NOWPayments). Stripe sigue siendo el CTA dorado PRINCIPAL; esto es el
 // botón secundario para quien no tiene tarjeta internacional. Se pinta SÓLO en los productos del
@@ -348,6 +349,8 @@ const nlSp = (s: string) => '\n' + s + ' ';
       </div>
     </div>
   </section>
+
+  <ProductPreviewCarousel slug={data.slug} kind={data.slug.startsWith('manual-') ? 'manual' : 'guide'} lang={lang} />
 
   {lang === 'es' && data.apertura && <EjemploApertura caso={data.apertura} />}
 

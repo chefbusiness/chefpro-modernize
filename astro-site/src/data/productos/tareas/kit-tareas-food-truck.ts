@@ -26,7 +26,6 @@ const data: KitTareasData = {
     productDescription:
       '11 checklists operativos pre-rellenados para food truck: setup y teardown, operaciones móviles y vehículo, APPCC seguridad alimentaria móvil, permisos y licencias, gestión de eventos, perfiles y calendario anual.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Incluye gestión de permisos y licencias?',
@@ -318,7 +317,7 @@ const data: KitTareasData = {
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.1.1 · enero 2027',
 
   alreadyBought: {
     product: 'kit-tareas-food-truck',

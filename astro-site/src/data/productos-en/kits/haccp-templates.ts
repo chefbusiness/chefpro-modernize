@@ -45,7 +45,6 @@ const data: KitExcelData = {
     productDescription:
       '19 HACCP and food safety templates for Excel plus 3 bonuses: HACCP plan with hazard analysis, temperature, receiving, cooking and cooling logs, cleaning schedule, allergen matrix and a health inspection self-checklist, with FDA Food Code 2022 limits in °F.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los kits EN hermanos).
     faqs: [
       {

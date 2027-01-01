@@ -116,7 +116,6 @@ const data: KitExcelData = {
     productDescription:
       '10 Excel templates with automatic formulas for restaurant financial planning: 3- and 5-year projections, break-even, cash flow, startup costs, monthly P&L budget vs actual, KPI ratios and a lender and investor summary with IRR, NPV, payback and DSCR.',
     price: '49.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Restaurant Financial Plan Kit Pro',
   },

@@ -27,7 +27,6 @@ const data: KitTareasData = {
     productDescription:
       '11 checklists operativos pre-rellenados para taquería mexicana: apertura y cierre, trompo al pastor, nixtamal y tortillería, barra de salsas, APPCC (HACCP) y alérgenos, tareas por perfil y calendario anual de tareas.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Incluye las temperaturas y el registro APPCC obligatorios por ley?',

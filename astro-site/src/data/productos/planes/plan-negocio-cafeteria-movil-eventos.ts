@@ -28,9 +28,11 @@
 //   equipo ...... equipo de baristas de la cafetería móvil
 //   plan ........ plan de negocio y hojas de cálculo sobre una mesa
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 9 FAQ (research §0 y §6 + SPEC D10, D11, D16). Una sola fuente: el acordeón y el FAQPage del JSON-LD deben coincidir.
+// FAQ (research §0 y §6 + SPEC D10, D11, D16). Una sola fuente: el acordeón y el FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Cuánto cobra una barra de café para eventos: por invitado o por evento?',
     a: 'El mercado cobra por evento y con un mínimo (una tarifa por unas horas de servicio y hasta cierto número de invitados), más extras como horas adicionales y desplazamiento. Casi nadie publica precio por invitado y hora, y ahí está el hueco. La calculadora del plan te da las dos lecturas: calcula la logística según los invitados y las horas (baristas, máquinas, café, leche, vasos y toma eléctrica), suma el coste directo y te devuelve el precio por invitado con su equivalente por hora y por taza, con el margen que tú fijes para particulares, empresas y ferias. Así presupuestas con números y puedes explicar al cliente por qué hay un mínimo.',
@@ -71,6 +73,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-cafeteria-movil-eventos',
+  apertura: {
+    grupo: 562,
+    ejemplo: 'Calcula cuánto te cuesta llevar la barra hasta el evento, montarla y recogerla. Compara el precio por invitado con una tarifa mínima por servicio.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_CAFETERIA_MOVIL',
 
   seo: {
@@ -242,7 +248,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-cocteleria-eventos', label: 'Plan de Negocio Coctelería para Eventos' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · octubre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-cafeteria-movil-eventos',

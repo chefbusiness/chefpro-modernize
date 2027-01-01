@@ -33,10 +33,12 @@
 //   equipo ...... el itamae y el sushiman en la barra durante el servicio, de espaldas
 //   plan ........ plan de negocio, portátil y calculadora sobre la barra del sushi bar cerrado
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 10 FAQ (research §6 + la del remolque de la SPEC + la de Latinoamérica). Una sola fuente: el acordeón de la página y el
+// FAQ (research §6 + la del remolque de la SPEC + la de Latinoamérica). Una sola fuente: el acordeón de la página y el
 // FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Cuánto cuesta montar un sushi bar?',
     a: 'Depende del local, de la salida de humos, del frío y de la barra, que son las partidas que más mueven la cuenta. En el caso del plan (un local alquilado de 95 m² con 36 plazas, 8 de ellas en la barra de sushi, y el 24 % de las ventas por plataforma) salen unos 103.400 € en partidas de obra, equipos, licencias, marca y stock inicial, imprevistos incluidos, y unos 185.400 € de necesidad total de caja una vez sumados la fianza, la renta previa, el fondo de maniobra de tres meses y el IVA de la inversión. Son cifras de ejemplo: el Excel trae la inversión por partidas (obra con la barra, conducto de extracción, vitrina refrigerada de sushi, arroceras y hangiri, congelador de −20 °C, cocina caliente, frío, mobiliario, TPV, marca, imprevistos…) todas editables para que pongas las tuyas y veas cuánto necesitas tú. Como referencia, según emprendedores.es, una franquicia de quiosco para llevar pide 39.950 € más la obra y una de restaurante de 180 m², unos 300.000 €.',
@@ -51,7 +53,7 @@ const FAQS: PlanNegocioFaq[] = [
   },
   {
     q: '¿Cuánto gana un sushiman?',
-    a: 'Las ofertas de sushiman o sushiwoman de los portales de empleo van de 12.000 a 22.000 € brutos al año, muchas a media jornada, y las de un omakase de Ibiza parten de 2.500 € al mes. En el caso del plan, el sushiman cobra 1.650 € brutos al mes en 14 pagas, y tú, como itamae (el jefe de barra) y gerente, 2.200 €. El sueldo depende del convenio provincial de hostelería y de tu ciudad: la hoja Personal te deja poner los tuyos y ver qué le hacen a la cuenta. Y un consejo del plan: contrata al itamae antes de la obra y no dependas de uno solo, porque si falta no abre la barra.',
+    a: 'En el ejemplo, el especialista en sushi cobra 1.650 € brutos al mes en 14 pagas, equivalentes a 23.100 € brutos al año. Para el jefe de barra que dirige el local se presupuestan 2.200 € al mes. En la hoja de personal introduce la jornada y el salario que corresponden a cada categoría según el convenio aplicable. Presupuesta también quién cubrirá la barra en descansos y vacaciones.',
   },
   {
     q: '¿Qué dice la ley del anisakis?',
@@ -81,6 +83,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-sushi-bar',
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Compara el peso del pescado comprado con el que aprovechas para cada pieza. Ajusta el escandallo y calcula el coste de cubrir la barra si falta el responsable de turno.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_SUSHI_BAR',
 
   seo: {
@@ -252,7 +258,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-hamburgueseria', label: 'Plan de Negocio: Hamburguesería Smash' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · noviembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-sushi-bar',

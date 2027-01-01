@@ -108,7 +108,7 @@ const FAQS: PlanNegocioFaq[] = [
   },
   {
     q: `How much does a sushi chef make? Do I need a head sushi chef?`,
-    a: `Indeed puts the average sushi chef pay at $20.72 an hour in June 2026, within a range of $14.48 to $29.64, and a head sushi chef is paid above that. In the example the head sushi chef (itamae) is a hire at $5,199 a month, about $30 an hour, who buys, breaks down and cuts the fish and runs the bar; a sushi chef earns about $21 an hour and a part-time sushi chef about $20 for dinners and weekends. In all, 10 people counting you, 8.60 full-time equivalents and $384,226 in year 1 with employer payroll taxes, ${CASO.personalPct} of sales. The plan's advice: hire the head sushi chef before the build-out and train a second person who can cut, because if the only person who can run the bar is out, the bar does not open.`,
+    a: `The example budgets $5,199 a month for a head sushi chef (itamae), about $30 an hour. This person buys and cuts the fish and runs the bar. The model also budgets about $21 an hour for a sushi chef and $20 for a part-time chef covering dinners and weekends. With 10 people including you, or 8.60 full-time equivalents, first-year payroll including employer taxes comes to $384,226, or ${CASO.personalPct} of sales. Check local job listings and applicable wage rates before setting your budget. Hire the lead chef before the build-out and train a second person to cover the bar.`,
   },
   {
     q: `How does the Sushi Fish, Rice & Costing Calculator work?`,
@@ -174,7 +174,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Sushi restaurant business plan kit for a neighborhood sushi bar with tables, take-out and delivery: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a fish yield, sushi rice and per-piece costing calculator, and an 80-task startup checklist in 6 phases covering the hood, the raw-fish rules and the permits. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Sushi Restaurant Business Plan Kit',
   },

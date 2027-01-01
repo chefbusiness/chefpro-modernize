@@ -25,7 +25,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros): checklists operativos para bar y cocktail bar con 342 tareas ya escritas — apertura, cierre, negocio, caja, coctelería, cerveza de grifo, vinos por copa, terraza, inventario y eventos.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para bar?',

@@ -27,7 +27,6 @@ const data: KitTareasData = {
     productDescription:
       '9 checklists operativos pre-rellenados para chef privado: ficha de cliente, equipo, APPCC móvil, servicio, fidelización y administración.',
     price: '18.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para chef privado?',

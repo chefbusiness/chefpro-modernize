@@ -54,7 +54,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for catering companies with 347 tasks already written: off-site prep and production, transport and delivery, event manager, staff by role, setup and breakdown, weddings, corporate events, cocktail receptions and outdoor events, commissary opening and closing, and deposits, invoicing and payments by event.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN).
     faqs: [
       {

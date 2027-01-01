@@ -220,7 +220,6 @@ const data: GuiaData = {
     productName: 'Manual del Chef Ejecutivo',
     productDescription: 'Manual operativo de 20 capítulos para quien ya dirige una cocina: brigada y partidas, planificación de producción, fichas técnicas de proceso, indicadores de cocina, seguridad alimentaria, alérgenos, prevención de riesgos y desarrollo de carta, con cada norma citada y fechada. Incluye 7 herramientas Excel con fórmulas vivas y dos bonus: 12 situaciones resueltas en cocina y la Guía de Equivalencias para tu país.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       { q: '¿En qué se diferencia del Manual del Manager de Restaurante? ¿Necesito los dos?', a: 'El Manager lleva el negocio: sala, caja, contratación, jornada y cumplimiento legal transversal. El Chef Ejecutivo lleva la cocina: brigada y partidas, producción, estandarización, seguridad alimentaria y carta. Si sólo diriges la cocina, con éste basta; si diriges las dos cosas, necesitas los dos.' },
       { q: '¿Qué diferencia hay entre un chef ejecutivo y un jefe de cocina, y cuál soy yo?', a: 'El jefe de cocina (chef de cocina) responde del día a día de una cocina; el chef ejecutivo (chef corporativo, cuando dirige varias) responde del criterio y del estándar por encima del servicio. El convenio clasifica por áreas y grupos, no por títulos de puesto: el manual sirve a los dos.' },

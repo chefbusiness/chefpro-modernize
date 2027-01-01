@@ -26,7 +26,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros) con 338 tareas ya escritas para chocolatería artesanal: producción, apertura y cierre de negocio, arqueo de caja, vitrina, servicio, gestión y temporada.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para chocolatería?',

@@ -56,7 +56,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for taco shops with 298 tasks already written: opening and closing, the trompo, griddle and comal, temperature logs and receiving, the salsa bar and allergens, nixtamal, masa, tortillas and guisados, the manager, duties by role, weekly and monthly cleaning and upkeep, events and seasonal ingredients, a pre-shift meeting template and an annual calendar.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN). Sin reviews ni
     // aggregateRating (D3).
     faqs: [

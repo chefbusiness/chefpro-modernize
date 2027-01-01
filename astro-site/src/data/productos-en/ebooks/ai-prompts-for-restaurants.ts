@@ -37,7 +37,6 @@ const data = {
     productDescription:
       'eBook with 300+ AI prompts built for restaurants and hospitality: creative cooking, pastry, catering, management, leadership, marketing and more.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     breadcrumbName: 'Gastro Pro Prompts eBook',
   },
 

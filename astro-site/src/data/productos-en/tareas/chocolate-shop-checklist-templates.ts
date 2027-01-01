@@ -64,7 +64,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for chocolate shops and chocolatiers with 338 tasks already written: opening and closing, tempering dark, milk and white chocolate, molding bonbons and bars, manager, duties by role, cleaning, inventory and maintenance schedule, holiday season, Valentine\'s Day and Easter, whole-shop opening and closing, and a cash drawer count with sales by weight.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN).
     faqs: [
       {

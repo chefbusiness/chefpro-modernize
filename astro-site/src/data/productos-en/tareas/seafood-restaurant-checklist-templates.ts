@@ -61,7 +61,6 @@ const data: KitTareasData = {
     productDescription:
       '9 templates + 3 bonuses (12 files): Excel checklists for seafood restaurants with 165 tasks already written: opening and closing for the live tank, display, kitchen and dining room, the live tank and seafood receiving, HACCP and traceability with shellfish tags and 5 critical control points, the raw bar and ice display, the manager, duties by role, weekly and monthly upkeep, seafood seasons and events, a pre-shift meeting template and an annual calendar.',
     price: '15.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page. Sin reviews ni aggregateRating (D3).
     faqs: [
       {

@@ -25,9 +25,11 @@
 //   equipo ...... el equipo de la taquería en la línea de servicio
 //   plan ........ plan de negocio y hojas de cálculo sobre el mostrador de la taquería
 import type { PlanNegocioData, PlanNegocioFaq } from './types';
+import { preguntaEdicion } from '../aperturas.ts';
 
-// Las 8 FAQ (research §6). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
+// FAQ (research §6). Una sola fuente: el acordeón de la página y el FAQPage del JSON-LD deben coincidir.
 const FAQS: PlanNegocioFaq[] = [
+  preguntaEdicion,
   {
     q: '¿Cuánto cuesta montar una taquería?',
     a: 'Depende del local, de la salida de humos y de la cocina, que son las partidas que más mueven la cuenta. En el caso del plan (un local alquilado de 80 m² con 32 plazas y 16 más de terraza) salen unos 100.000 € en partidas de obra y equipos, imprevistos incluidos, y unos 172.000 € de necesidad total de caja una vez sumados la fianza, la renta previa, el fondo de maniobra de tres meses y el IVA de la inversión. Son cifras de ejemplo: el Excel trae la inversión por partidas (obra, conducto de humos, campana, trompo, plancha, freidora, frío, mobiliario, TPV, marca, imprevistos…) todas editables para que pongas las tuyas y veas cuánto necesitas tú.',
@@ -64,6 +66,10 @@ const FAQS: PlanNegocioFaq[] = [
 
 const data: PlanNegocioData = {
   slug: 'plan-negocio-taqueria',
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Mide cuántas raciones salen del trompo después de la cocción y cuánto relleno lleva cada taco. Compara el coste de hacer las tortillas en el local con el de comprarlas.',
+  },
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_TAQUERIA',
 
   seo: {
@@ -235,7 +241,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-polleria', label: 'Plan de Negocio: Pollería y Asador de Pollos' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto nuevo · Versión 1.0 · noviembre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'plan-negocio-taqueria',

@@ -14,6 +14,11 @@ export const preguntaEdicion = {
   a: 'Al inicio del documento principal encontrarás las cifras de empresas activas del INE y el salario mínimo de 2027 en España. Los ejemplos se basan en el modelo de cada negocio. Los datos históricos conservan su fecha. Antes de decidir, revisa los presupuestos, el convenio, las cotizaciones y los permisos aplicables al proyecto.',
 };
 
+export const preguntaCosteObrador = {
+  q: '¿Qué salario uso para presupuestar la plantilla del obrador en 2027?',
+  a: 'En España, el salario mínimo de 2027 a jornada completa es de 18.004 € brutos anuales, equivalentes a 1.286 € en 14 pagas (Real Decreto 1013/2026, artículos 1 a 3). Para cada puesto revisa la jornada, la categoría, el convenio aplicable y los complementos de nocturnidad o festivos. Añade las cotizaciones a cargo de la empresa para calcular el coste del puesto.',
+};
+
 export interface EjemploApertura {
   grupo: keyof typeof indicadoresDirce;
   ejemplo: string;

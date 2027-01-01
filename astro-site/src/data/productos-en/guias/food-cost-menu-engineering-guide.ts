@@ -281,7 +281,6 @@ const data: GuiaData = {
     productDescription:
       'A 20-chapter guide to cost recipes, price your menu and decide what to do with each dish in a restaurant that is already open: sales tax, VAT and GST by channel, measured trim loss, four menu engineering methods, third-party delivery, beverage cost and prime cost. Includes 8 Excel tools with live formulas and 12 solved exercises.',
     price: '59.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumb: [
       { name: 'AI Chef Pro', item: 'https://aichef.pro/en' },

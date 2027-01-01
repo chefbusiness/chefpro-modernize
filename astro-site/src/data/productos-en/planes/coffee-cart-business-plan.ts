@@ -159,7 +159,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Coffee cart business plan template kit for a mobile espresso bar and coffee catering company (cart, trailer or truck formats): a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a pricing calculator from cost per drink to quote per guest, a 68-task startup checklist and a coffee catering service agreement template, set up for the US on Letter paper.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Coffee Cart Business Plan Kit',
   },

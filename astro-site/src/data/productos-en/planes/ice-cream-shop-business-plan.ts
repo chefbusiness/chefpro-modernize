@@ -163,7 +163,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Ice cream shop business plan template kit for a neighborhood shop that makes its own ice cream: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow starting in March, financing with a loan schedule and DSCR, and instructions) and an 80-task startup checklist in 6 phases covering permits, production and health, staff and food safety, brand and menu, and opening and the season. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Ice Cream Shop Business Plan Kit',
   },

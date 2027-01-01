@@ -17,6 +17,7 @@
 import type { KitExcelData } from '../../data/productos/kits/types';
 import { KIT_ITEMS, kitCopyrightYear } from '../../../../src/data/kit-items';
 import Icon from '../Icon.astro';
+import ProductPreviewCarousel from '../ProductPreviewCarousel.astro';
 // Segunda puerta de pago (NOWPayments). Stripe sigue siendo el CTA dorado PRINCIPAL;
 // esto es el botón secundario para quien no tiene tarjeta internacional. Se pinta SÓLO
 // en los productos del allowlist `CRYPTO_PRODUCTS` (env, scope builds): en las demás
@@ -334,7 +335,9 @@ const nlSp = (s: string) => '\n' + s + ' ';
     </div>
   </section>
 
-  <slot name="previews" />
+  <slot name="previews">
+    <ProductPreviewCarousel slug={data.slug} kind="kit" lang={lang} />
+  </slot>
 
   {/* ===== 3. CompatibleAppsMarquee (título/subtítulo por variant vía data.compatApps) ===== */}
   <section class="py-10 md:py-14 overflow-hidden">

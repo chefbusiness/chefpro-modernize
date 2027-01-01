@@ -34,7 +34,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros): checklists operativos para restaurante casual con 491 tareas ya escritas — apertura, cierre, caja, partidas de cocina, manager, perfiles profesionales, eventos y festivos.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas?',

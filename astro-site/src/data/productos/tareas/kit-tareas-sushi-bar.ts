@@ -27,7 +27,6 @@ const data: KitTareasData = {
     productDescription:
       '11 checklists operativos pre-rellenados para sushi bar: barra sushi, preparación arroz con control pH, protocolo anisakis APPCC obligatorio, vitrina neta case, perfiles itamae, temporadas pescado y omakase.',
     price: '14.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Incluye el protocolo de anisakis obligatorio por ley?',

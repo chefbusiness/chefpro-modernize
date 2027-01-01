@@ -30,7 +30,6 @@ const data: KitTareasData = {
     productDescription:
       '53 checklists operativos en 19 ficheros Excel con 636 tareas ya escritas para 11 departamentos de hotel: F&B (6 outlets), recepción, housekeeping, piscina, terraza, mantenimiento, administración y spa.',
     price: '18.50',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para hotel?',

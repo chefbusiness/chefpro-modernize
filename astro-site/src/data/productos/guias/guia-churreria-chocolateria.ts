@@ -34,6 +34,7 @@
 //  · CRIPTO: nada que tocar aquí. GuiaLandingPage.astro monta las tres puertas de
 //    CryptoPayButton solas cuando `cryptoEnabledFor('guia-churreria-chocolateria')` da true.
 import type { GuiaData } from './types';
+import { preguntaCosteObrador } from '../aperturas.ts';
 
 const data: GuiaData = {
   slug: 'guia-churreria-chocolateria',
@@ -247,6 +248,7 @@ const data: GuiaData = {
   // atribuidos; la 6 sobre la receta; la 7 con la condición de obra; la 11 sin la
   // causalidad falsa de Sheets. Las de oficio y las de consumidor quedan fuera.
   faqs: [
+    preguntaCosteObrador,
     { q: '¿Esto no está gratis en Google?', a: 'Lo suelto sí está, pero las guías gratuitas que hemos leído se copian los mismos tramos, y ninguna de las que hemos leído desglosa el coste de apertura partida a partida, cuantifica la temporada o trata a fondo los humos y el aceite. Lo que no está en Google es el orden en el que se toman las decisiones y ocho Excel donde metes TUS metros, TU carta y TU precio de aceite y sale TU cifra, con la hipótesis escrita al lado.' },
     { q: '¿En qué se diferencia de la guía de Chocolatería Boutique & Atelier? ¿Necesito las dos?', a: 'Aquella es bombonería con obrador y sin freidora; esta es churro frito y chocolate a la taza, con freidora, y la freidora cambia la licencia, los humos, el gas y el aceite. Son dos negocios distintos y cada guía cubre el suyo. Si vas a hacer las dos cosas, se enlazan: cada una te dice dónde acaba y dónde empieza la otra.' },
     { q: '¿Me enseña a hacer churros?', a: 'No, y lo decimos antes de que pagues. Esta guía no es un recetario ni un curso de churrero: eso es oficio y se aprende al lado de un maestro. Para eso hay cursos presenciales de pago en Madrid. Lo que sí hace la guía es ayudarte a elegir uno, a pedir lo que importa en un traspaso con maestro saliente y a que las cuentas de tu churrería salgan antes de abrir.' },
@@ -294,7 +296,7 @@ const data: GuiaData = {
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
 
-  updateNote: 'Versión 1.0 · octubre 2026',
+  updateNote: 'Versión 1.1 · enero 2027',
 
   alreadyBought: {
     product: 'guia-churreria-chocolateria',
@@ -306,8 +308,8 @@ const data: GuiaData = {
     productName: 'Cómo Montar una Churrería-Chocolatería',
     productDescription: 'Dossier completo de apertura de una churrería-chocolatería en España: 16 capítulos y un anexo normativo con fecha de corte que recorren la elección del local, los humos y el fuego de aceite, la maquinaria, el coste de apertura, el alta fiscal y sanitaria, el aceite de fritura, el escandallo del churro y de la porra, el equipo y la madrugada, la temporada y las ferias, la franquicia y el plan financiero a tres años. Incluye 8 herramientas Excel con fórmulas vivas, un business plan modelo relleno y 12 decisiones de apertura resueltas.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
+      preguntaCosteObrador,
       { q: '¿Esto no está gratis en Google?', a: 'Lo suelto sí está, pero las guías gratuitas que hemos leído se copian los mismos tramos, y ninguna de las que hemos leído desglosa el coste de apertura partida a partida, cuantifica la temporada o trata a fondo los humos y el aceite. Lo que no está en Google es el orden en el que se toman las decisiones y ocho Excel donde metes TUS metros, TU carta y TU precio de aceite y sale TU cifra.' },
       { q: '¿En qué se diferencia de la guía de Chocolatería Boutique & Atelier? ¿Necesito las dos?', a: 'Aquella es bombonería con obrador y sin freidora; esta es churro frito y chocolate a la taza, con freidora, y la freidora cambia la licencia, los humos, el gas y el aceite. Son dos negocios distintos y cada guía cubre el suyo.' },
       { q: '¿Me enseña a hacer churros?', a: 'No, y lo decimos antes de que pagues: no es un recetario ni un curso de churrero. Lo que hace la guía es ayudarte a elegir un curso, a pedir lo que importa en un traspaso con maestro saliente y a que las cuentas de tu churrería salgan antes de abrir.' },

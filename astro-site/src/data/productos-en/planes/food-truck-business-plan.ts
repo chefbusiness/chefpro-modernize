@@ -142,7 +142,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Food truck business plan template kit: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions) and a 68-task startup checklist in 6 phases. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Food Truck Business Plan Kit',
   },

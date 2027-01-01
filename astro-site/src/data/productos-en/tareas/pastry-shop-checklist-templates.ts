@@ -62,7 +62,6 @@ const data: KitTareasData = {
     productDescription:
       '13 templates + 3 bonuses (16 files) for pastry shops and bakeries: 413 tasks already written in 9 Excel checklists and the pre-shift huddle (doughs and fermentation, creams and fillings, decorating, the bakery case, manager, roles, cleaning, holidays and celebration cakes, whole-shop opening and closing, cash drawer) and 4 logs ready to fill in: production schedule and waste log, cake order form and order log, bakery allergen chart (9 major allergens, UK 14) and food temperature and receiving logs.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES y los hermanos EN).
     faqs: [
       {

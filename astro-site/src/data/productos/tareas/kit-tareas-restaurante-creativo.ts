@@ -30,7 +30,6 @@ const data: KitTareasData = {
     productDescription:
       '11 plantillas + 3 bonus (14 ficheros): checklists operativos para restaurante creativo con 477 tareas ya escritas — I+D, menú degustación, brigada creativa, sumiller, apertura y cierre de negocio, arqueo de caja y eventos.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para restaurante creativo?',

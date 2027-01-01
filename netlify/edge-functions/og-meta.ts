@@ -255,8 +255,8 @@ const OG_DATA: Record<string, { title: string; description: string; image: strin
     price: '65.00',
   },
   '/guia-panaderia-obrador': {
-    title: 'Cómo Montar una Panadería con Obrador — Guía Completa España 2026 | AI Chef Pro',
-    description: 'Guía premium 14 págs: 20 capítulos, recetario masa madre, salida de humos, APPCC obrador con alérgenos, plan fermentación 18-72h. 9 plantillas Excel + 6 checklists + business plan + manual del obrador. 65 EUR.',
+    title: 'Cómo montar una panadería con obrador en España | AI Chef Pro',
+    description: 'Calcula la inversión en el horno, los turnos y el coste de cada pan. Guía de 20 capítulos con 9 plantillas Excel, 6 listas de apertura y recetas de masa madre.',
     image: 'https://aichef.pro/og-guia-panaderia-obrador.jpg',
     price: '65.00',
   },

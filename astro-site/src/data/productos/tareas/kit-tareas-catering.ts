@@ -26,7 +26,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros): checklists operativos para catering y eventos con 347 tareas ya escritas — producción off-site, transporte, apertura y cierre de negocio, cobros y facturación por evento (anticipos, liquidación y saldos), montaje, servicio, desmontaje y post-evento.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para catering?',

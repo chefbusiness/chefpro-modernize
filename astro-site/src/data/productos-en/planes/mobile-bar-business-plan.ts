@@ -152,7 +152,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Mobile bar business plan template kit for a dry hire mobile bartending company: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a pricing calculator from cost per guest to quote with a shopping list for the host and 10 signature cocktail specs, and a 68-task startup checklist in 6 phases. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Mobile Bar Business Plan Kit',
   },

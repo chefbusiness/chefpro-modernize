@@ -169,7 +169,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Rotisserie chicken restaurant business plan kit for a counter-service pollo a la brasa shop with two gas rotisseries: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a chicken yield, rotisserie and plate costing calculator, and an 80-task startup checklist in 6 phases covering the hood, the gas line and the permits. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Rotisserie Chicken Restaurant Business Plan Kit',
   },

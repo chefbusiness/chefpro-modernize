@@ -216,7 +216,6 @@ const data: GuiaData = {
     productName: 'Guía Food Cost + Ingeniería de Menú',
     productDescription: 'Guía para calcular el food cost de cada plato, leer la ingeniería de menú y clasificar la carta con la matriz BCG: estrellas, caballos de batalla, puzzles y perros. 20 capítulos, 8 Excel y 12 ejercicios resueltos. Pago único de 55 EUR, aparte de la suscripción de AI Chef Pro.',
     price: '55.00',
-    priceValidUntil: '2026-12-31',
     faqs,
     breadcrumb: [
       { name: 'AI Chef Pro', item: 'https://aichef.pro' },

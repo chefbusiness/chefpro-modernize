@@ -8,6 +8,10 @@
 import type { GuiaData } from './types';
 
 const data: GuiaData = {
+  apertura: {
+    grupo: 561,
+    ejemplo: 'Calcula el coste de preparar tortillas y salsas en el local y compara las horas de cocina que exige cada opción. Ajusta el equipo a las ventas de mediodía y de noche.',
+  },
   slug: 'guia-restaurante-mexicano',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_GUIA_RESTAURANTE_MEXICANO',
 
@@ -67,7 +71,7 @@ const data: GuiaData = {
     subtitle: 'Todo lo que necesitas saber para montar tu restaurante mexicano en España, escrito por un chef en cocina desde los 17 años y consultor gastronómico desde 2010.',
     chapters: [
       { icon: 'Building2', num: '01', title: 'Qué es un Restaurante Mexicano en España', desc: 'Diferencia entre mexicano auténtico, tex-mex y fusion. Posicionamiento, público objetivo y ticket medio 18-30€.' },
-      { icon: 'TrendingUp', num: '02', title: 'El Mercado de la Cocina Mexicana en España 2026', desc: 'Datos del sector, crecimiento de la demanda, ciudades con mayor oportunidad y competencia actual.' },
+      { icon: 'TrendingUp', num: '02', title: 'El Mercado de la Cocina Mexicana en España', desc: 'Compara la oferta de taquerías y restaurantes mexicanos de tu zona por carta, ticket y clientela.' },
       { icon: 'Briefcase', num: '03', title: 'Modelos de Negocio', desc: 'Taquería gourmet, cantina mexicana, casual mexicano, cocina de autor mexicana y dark kitchen de tacos.' },
       { icon: 'Calculator', num: '04', title: 'Estudio de Viabilidad y Plan Financiero', desc: 'Inversión 120K-280K€, food cost 28-33%, márgenes en bebidas (tequila/mezcal 75-80%), break-even.' },
       { icon: 'Scale', num: '05', title: 'Requisitos Legales en España', desc: 'Licencias, registro sanitario, importación de productos mexicanos, licencia de alcohol, terraza.' },
@@ -78,7 +82,7 @@ const data: GuiaData = {
       { icon: 'Armchair', num: '10', title: 'Diseño de Sala: Ambiente Mexicano', desc: 'Interiorismo auténtico: colores vivos, azulejos Talavera, plantas, luces de verbena, arte mexicano.' },
       { icon: 'GlassWater', num: '11', title: 'Vajilla, Menaje y Presentación', desc: 'Platos de barro, cazuelas, vasos de vidrio soplado, cestitas para totopos. Autenticidad en cada detalle.' },
       { icon: 'GlassWater', num: '12', title: 'Barra de Tequilas y Mezcales', desc: 'Selección de 30-50 referencias, coctelería mexicana (margarita, paloma, michelada), márgenes 75-80%.' },
-      { icon: 'Users', num: '13', title: 'Brigada de Cocina (6-10 personas)', desc: 'Taquero, parrillero, salsero, cocineros polivalentes. Salarios España 2026 y formación en cocina mexicana.' },
+      { icon: 'Users', num: '13', title: 'Brigada de Cocina (6-10 personas)', desc: 'Taqueros, parrilleros y cocineros polivalentes. Ajusta las referencias salariales de 2026 al convenio y presupuesta la formación.' },
       { icon: 'UserCheck', num: '14', title: 'Equipo de Sala (6-8 personas)', desc: 'Servicio cercano y festivo, conocimiento de tequilas/mezcales, upselling de margaritas y guacamole.' },
       { icon: 'UtensilsCrossed', num: '15', title: 'La Carta: Menú Engineering Mexicano', desc: 'Tacos, burritos, enchiladas, quesadillas, ceviches, guacamole. Matrix de rentabilidad por plato.' },
       { icon: 'Flame', num: '16', title: 'Proveedores: Productos Mexicanos en España', desc: 'Importadores de chiles, masa de maíz, tortillas, salsas, tequila, mezcal. Proveedores nacionales y directos.' },
@@ -167,7 +171,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: 'Versión 1.2 · enero 2027',
 
   alreadyBought: {
     product: 'guia-restaurante-mexicano',
@@ -178,7 +182,6 @@ const data: GuiaData = {
     productName: 'Cómo Montar un Restaurante Mexicano 80 Plazas — Guía Completa España',
     productDescription: 'Guía premium de 20 capítulos para montar un restaurante mexicano: plan financiero, proveedores de productos mexicanos, barra de tequilas, escandallos de tacos. Incluye 8 plantillas Excel, 6 checklists, business plan y manual de operaciones.',
     price: '65.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       { q: '¿Cuánto cuesta montar un restaurante mexicano en España?', a: 'Entre 120.000€ y 280.000€ para 80 plazas. La cocina mexicana requiere equipamiento específico (comal, tortillera) pero es más económica que otros conceptos.' },
       { q: '¿Dónde consigo productos mexicanos auténticos en España?', a: 'La guía incluye un capítulo completo con proveedores de importación de chiles, masa de maíz, tortillas, tequila y mezcal con distribución nacional.' },

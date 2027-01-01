@@ -190,7 +190,6 @@ const data: PlanNegocioData = {
     productDescription:
       'Paella catering business plan template kit for a live paella and Spanish catering company: a 10-section business plan in Word, an Excel financial model with 9 sheets (assumptions, startup costs, 3-year P&L, break-even, scenarios, staffing, 12-month cash flow, financing with a loan schedule and DSCR, and instructions), a pricing calculator from paella pans, rice and price per guest to quote with a paella yield and pan sizing table and a shopping list by guest count, and a 68-task startup checklist in 6 phases. Set up for the US, with notes for the UK.',
     price: '39.00',
-    priceValidUntil: '2026-12-31',
     faqs: FAQS,
     breadcrumbName: 'Paella Catering Business Plan Kit',
   },

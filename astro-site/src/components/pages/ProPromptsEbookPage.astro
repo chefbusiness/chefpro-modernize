@@ -14,6 +14,7 @@
 // DINERO: `stripeLink` llega YA resuelto del wrapper (import.meta.env.VITE_STRIPE_PAYMENT_LINK ||
 // '#comprar' — MISMA env var y MISMO fallback que TODOS los componentes ebook/* de la SPA).
 import Icon from '../Icon.astro';
+import ProductPreviewCarousel from '../ProductPreviewCarousel.astro';
 // Segunda puerta de pago (NOWPayments). El componente se monta en las TRES puertas como en el
 // resto de plantillas, pero este producto va en `CRYPTO_PRODUCTS_EXCLUDE` (9 € < mínimo por
 // transacción de NOWPayments, PAGOS_CRYPTO_NOWPAYMENTS.md § Mínimos): mientras esté ahí el
@@ -55,7 +56,6 @@ const productSchema = {
     url: 'https://aichef.pro/pro-prompts-ebook',
     priceCurrency: 'EUR',
     price: '9.00',
-    priceValidUntil: '2026-12-31',
     availability: 'https://schema.org/InStock',
     seller: { '@type': 'Organization', name: 'AI Chef Pro', url: 'https://aichef.pro' },
   },
@@ -315,6 +315,8 @@ const waUrl = `https://wa.me/${waPhone}?text=${waMessage}`;
       </div>
     </div>
   </section>
+
+  <ProductPreviewCarousel slug="pro-prompts-ebook" kind="ebook" />
 
   {/* ===== 3. BookCover ===== */}
   <section class="py-16 md:py-24 px-4 relative overflow-hidden">

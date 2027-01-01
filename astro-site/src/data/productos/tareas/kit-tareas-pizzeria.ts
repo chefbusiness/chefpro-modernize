@@ -25,7 +25,6 @@ const data: KitTareasData = {
     productDescription:
       '9 plantillas + 3 bonus (12 ficheros): checklists operativos para pizzería con 373 tareas ya escritas — horno de leña/piedra, masa napolitana, línea de montaje, delivery, perfiles y eventos.',
     price: '12.00',
-    priceValidUntil: '2026-12-31',
     faqs: [
       {
         q: '¿Las tareas vienen ya rellenadas para pizzería?',

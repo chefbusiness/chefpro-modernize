@@ -33,7 +33,6 @@ const data: KitExcelData = {
     productDescription:
       '13 food cost templates for Excel with automatic formulas, preloaded trim-loss rates and a menu pricing calculator. For chefs, managers and restaurant owners.',
     price: '19.00',
-    priceValidUntil: '2026-12-31',
     // FAQPage schema: versiones CORTAS de las FAQ on-page (mismo patrón que el ES).
     faqs: [
       {
