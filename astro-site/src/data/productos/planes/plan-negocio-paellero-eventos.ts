@@ -1,6 +1,6 @@
 // astro-site/src/data/productos/planes/plan-negocio-paellero-eventos.ts
 // LÍNEA PLANES (sub-línea B "planes de eventos") — usa el MISMO template único PlanNegocioLandingPage
-// (ver types.ts para el veredicto del diff). Copy VERBATIM de la SPA:
+// (ver types.ts para el veredicto del diff). Punto de partida de la SPA:
 //   · src/pages/PlanNegocioPaelleroEventos.tsx (Helmet: SEO + 3 JSON-LD, orden de secciones, footer, AlreadyBought)
 //   · src/components/plan-negocio-paellero-eventos/*  (los 10 componentes)
 //   · src/data/testimonials-plan-paellero-eventos.ts (8 testimonios)
@@ -17,19 +17,54 @@
 // QUIRKS VERBATIM:
 //   · titlePre / seo.title / schema.productName llevan un '&' literal (la SPA lo escribe '&amp;' en JSX y
 //     como '&' en JSON.stringify; aquí se escribe '&' y el template/BaseLayout lo escapan igual en HTML).
-//   · schema.faqs (FAQPage JSON-LD) = 5 preguntas (subconjunto VERBATIM del Helmet); faqs on-page
-//     (acordeón) = 7, más largas y en orden distinto (schema NO es un prefijo del acordeón).
 import type { PlanNegocioData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('plan-negocio-paellero-eventos');
+const faqs = [
+  preguntaEdicion,
+  {
+    q: '¿Para quién está pensado este plan?',
+    a: 'Para profesionales del arroz y la paella — mestres arrossers valencianos, paelleros murcianos, alicantinos, paelleros corporate de cualquier zona o emprendedores españoles con dominio del producto — que quieren montar un servicio premium itinerante de paella para eventos en España. Cubre tanto el cliente final particular (cumpleaños, comuniones, bautizos, bodas íntimas en finca) como el cliente B2B (wedding planners, agencias de eventos, hoteles 4-5 estrellas, ayuntamientos con fiestas populares, empresas que contratan team-building gastronómico).',
+  },
+  {
+    q: '¿Sirve si nunca he montado mi propio negocio antes?',
+    a: 'Sí. Las 83 tareas se agrupan en seis fases. Empieza por los recursos y permisos que requiere el servicio. Después, prepara el equipo, las contrataciones, la captación y el primer evento.',
+  },
+  {
+    q: '¿Qué diferencia hay con un Plan de Negocio de Restaurante de Arroces con local fijo?',
+    a: 'Todo. Modelo itinerante sin local propio: la mise en place, los caldos y el almacén de paelleras y bombonas van en una cocina de apoyo autorizada (compartida por horas u obrador), y cada evento lleva sus permisos (ayuntamiento o recinto y, en época de peligro, el uso del fuego). Ayudantes contratados como fijos discontinuos, nunca como autónomos que te facturan; ingresos concentrados de mayo a octubre; captación con wedding planners, empresas y ayuntamientos. El Excel modela todo eso: el caso de ejemplo necesita unos 63.000 € de inversión total, con el fondo de maniobra incluido, y alcanza el punto de equilibrio en torno a 90 eventos al año.',
+  },
+  {
+    q: '¿Cómo cubre el plan la regulación del fuego al aire libre por CCAA?',
+    a: 'El anexo reúne referencias por comunidad autónoma. Antes de confirmar la fecha, verifica con el ayuntamiento y la autoridad competente las restricciones de uso del fuego para el lugar y el día del servicio.',
+  },
+  {
+    q: '¿Qué incluye la plantilla de 88 proveedores?',
+    a: 'Cada proveedor lleva web, zona de cobertura y notas operativas, y una columna de estado que arranca en «Por verificar» para que lleves tu seguimiento. Arroceros DO Valencia (Tartana, J. Sendra, Marjal, La Fallera) + arroz Bomba Calasparra DO + carniceros mayoristas (Hidalgo, Casa López Mercamadrid, Tres Jotas Mercabarna), mariscos del Mediterráneo (Pescaderías Coruñesas, Mariscos Linamar, Mariscos Castellet, Mariscos Nardín gamba roja DO Denia), verduras DO Levante (garrofó, ferraura, alcachofa), azafrán DO La Mancha y pimentón DO Vera, equipamiento Garcima/Vaello/GGM, vajilla Pordamsa/Steelite. Confirma disponibilidad y condiciones con cada uno antes de pedir.',
+  },
+  {
+    q: '¿Sirve para presentar al banco si necesito financiación?',
+    a: 'Puedes usar la previsión a tres años y el desglose de la inversión para explicar el proyecto. Completa el modelo con presupuestos actuales y pregunta a tu entidad qué justificantes necesita.',
+  },
+  {
+    q: '¿Cómo funciona la garantía?',
+    a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
+  },
+  {
+    q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
+    a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Paellero / Paella Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «ración» es «orden» en México y «porción» en Argentina; «fogón» es «quemador» en México y «hornilla» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
+  },
+];
 
 const data: PlanNegocioData = {
+  apertura,
   slug: 'plan-negocio-paellero-eventos',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_PAELLERO',
 
   seo: {
-    title:
-      'Plan de Negocio & Kit Paellero / Paella para Eventos — 11 Entregables | AI Chef Pro',
-    description:
-      'Plan + kit profesional completo para montar tu servicio premium itinerante de paella y arroces para eventos en España 2026. Modelo híbrido para particulares, empresas y ayuntamientos. 11 entregables: plan de negocio en Word de 10 secciones con anexo del fuego al aire libre + plan financiero Excel de 9 hojas + calculadora de presupuestos por evento + checklist de apertura de 83 tareas + 88 proveedores DO Valencia + catálogo de equipamiento + manual técnico del fuego y el socarrat + carta de 12 paellas + contratos B2C/B2B + guía de 8 sistemas y roadmap de food truck arrocero. €45.',
+    title: apertura.title,
+    description: apertura.description,
     keywords:
       'plan de negocio paellero, paella eventos, arroz para eventos, mestre arrosser, paella valenciana premium, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-plan-negocio-paellero-eventos.jpg',
@@ -38,37 +73,9 @@ const data: PlanNegocioData = {
   schema: {
     productName:
       'Plan de Negocio & Kit de Paellero / Paella para Eventos — 11 Entregables',
-    productDescription:
-      'Plan + kit profesional completo para montar un servicio premium itinerante de paella y arroces para eventos en España 2026. Modelo híbrido para particulares (bodas, comuniones, cumpleaños, peñas) y empresas (wedding planners, agencias, hoteles 4-5*, empresas team-building y ayuntamientos con fiestas populares). Incluye plan de negocio en Word de 10 secciones con anexo del fuego al aire libre en 8 comunidades, plan financiero Excel de 9 hojas (PyG 3 años, punto de equilibrio, escenarios, personal, tesorería 12 meses y financiación), calculadora de presupuestos por evento con IVA al 10 %, checklist de apertura de 83 tareas en 6 fases, plantilla de 88 proveedores DO Valencia + Calasparra, catálogo de equipamiento y menaje, manual técnico paellero (técnica del fuego + socarrat + 6 arroces + 4 caldos + 12 paellas), carta de 12 paellas, modelos de contrato B2C + B2B, 10 experiencias temáticas y guía de 8 sistemas con roadmap de food truck arrocero.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '45.00',
-    priceValidUntil: '2026-12-31',
-    // FAQPage schema (5 preguntas — subconjunto VERBATIM del Helmet; on-page tiene 7, más largas)
-    faqs: [
-      {
-        q: '¿Para quién está pensado este plan?',
-        a: 'Para profesionales del arroz y la paella — mestres arrossers valencianos, paelleros murcianos, alicantinos, paelleros corporate o emprendedores españoles — que quieren montar un servicio premium itinerante para eventos en España. Cubre cliente final particular (bodas íntimas, cumpleaños, comuniones, fiestas del pueblo) y B2B (wedding planners, agencias, hoteles, ayuntamientos, empresas team-building).',
-      },
-      {
-        q: '¿Qué diferencia hay con un Restaurante de Arroces con local fijo?',
-        a: 'Modelo itinerante sin local propio: trabajas desde una cocina de apoyo autorizada (compartida por horas u obrador) y pides los permisos de cada evento. Ayudantes contratados como fijos discontinuos, ingresos concentrados de mayo a octubre y captación con wedding planners, empresas y ayuntamientos. El Excel calcula tu caso: inversión, punto de equilibrio y tesorería mes a mes.',
-      },
-      {
-        q: '¿Cómo cubre la regulación del fuego al aire libre por CCAA?',
-        a: 'Con un anexo del plan de negocio para 8 comunidades: su plan de incendios forestales (INFOMA, INFOCAT, INFOBAL, INFOCA, PLADIGA, INFOCAL y los planes valenciano y vasco), la época de peligro, la franja alrededor del monte y la autorización que se pide. En terreno forestal o en esa franja la restricción se aplica aunque la finca tenga licencia, y los contratos llevan cláusula de fuerza mayor y plan B.',
-      },
-      {
-        q: '¿Sirve para presentar al banco?',
-        a: 'Sí. Plan financiero Excel de 9 hojas con PyG a 3 años, punto de equilibrio, escenarios pesimista y optimista, tesorería de 12 meses y financiación con préstamo, carencia, cuadro de amortización y DSCR. El plan de negocio en Word cuenta las mismas cifras. La aprobación siempre depende de la entidad.',
-      },
-      {
-        q: '¿Cómo funciona la garantía?',
-        a: '30 días de devolución completa sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-      },
-      {
-        q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-        a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Paellero / Paella Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «ración» es «orden» en México y «porción» en Argentina; «fogón» es «quemador» en México y «hornilla» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-      },
-    ],
+    faqs,
     breadcrumbName: 'Plan de Negocio Paellero / Paella Eventos',
   },
 
@@ -97,14 +104,13 @@ const data: PlanNegocioData = {
   },
 
   hero: {
-    badge: 'El plan más completo de España para montar tu servicio premium de paella y arroces para eventos',
+    badge: edicionApertura,
     titlePre: 'Plan de Negocio & Kit de ',
     titleGold: 'Paellero / Paella',
     titleSubtitle: 'para Eventos — 11 Entregables Profesionales',
-    description:
-      'El kit profesional para montar tu empresa itinerante de paella y arroces para eventos en España. Modelo híbrido para particulares (bodas, comuniones, cumpleaños, peñas) y empresas (wedding planners, agencias, hoteles 4-5*, empresas team-building y ayuntamientos con fiestas populares), con 88 proveedores DO Valencia + Calasparra. Sin local propio: el modelo trabaja desde una cocina de apoyo autorizada, compartida por horas u obrador.',
+    description: 'Presupuesta una paella para una boda o una fiesta popular. Suma el transporte, las horas de preparación y el equipo de cocción al coste por ración.',
     checkItems: [
-      'Plan de negocio en Word: 10 secciones + anexo del fuego al aire libre en 8 CCAA (más de 7.000 palabras), con las mismas cifras que el Excel',
+      'Plan en Word con 10 secciones y anexo sobre fuego al aire libre',
       'Plan financiero Excel de 9 hojas: eventos × raciones por evento × precio por ración, PyG 3 años, tesorería y financiación',
       'Calculadora de presupuestos: paelleras por diámetro, arroz, gas, kilómetros, IVA, anticipo del 30 % y margen calculado',
       'Checklist de apertura de 83 tareas en 6 fases: cocina de apoyo, gas, fuego, permisos y factura a ayuntamientos por FACe',
@@ -126,7 +132,7 @@ const data: PlanNegocioData = {
       { icon: 'Calculator', title: 'Calculadora de Presupuestos por Evento', desc: 'De los invitados y el diámetro de paellera a las paelleras y los paelleros que necesitas, los kilos de arroz, los litros de caldo y el gas. Suma materia prima, menaje, personal con su Seguridad Social y alquileres, y da el precio por invitado sin IVA y con IVA (10 %), el desplazamiento a 0,95 €/km, el anticipo del 30 %, los importes por tramo de cancelación y el margen calculado. 3 presupuestos de ejemplo: boda, empresa y fiesta popular.' },
       { icon: 'Truck', title: 'Plantilla de 88 Proveedores', desc: 'Arroceros DO Valencia (Tartana, J. Sendra, Calasparra), carniceros, mariscos Mediterráneo, verduras Levante (garrofó, ferraura), azafrán DO La Mancha, equipamiento Garcima/Vaello, vajilla Pordamsa. Con web, zona y una columna de estado que arranca en «Por verificar».' },
       { icon: 'Wrench', title: 'Catálogo Equipamiento + Menaje', desc: 'Paelleras Garcima 60-90-120 cm + paellero Vaello 4 fuegos 50 kW + trípode leña + cuchillería Arcos + vajilla Pordamsa + EPI Texfire. SKU + URL + precio orientativo.' },
-      { icon: 'ShieldCheck', title: 'Checklist de Apertura (83 Tareas)', desc: 'Seis fases: constitución y fiscalidad (IAE 677.9, Veri*factu, IVA al 10 %) · cocina de apoyo autorizada, registro sanitario autonómico, APPCC, gas y extintores, época de peligro de incendios, seguros y permisos · equipamiento y proveedores · personal y formación en higiene alimentaria · marca y captación, con los ayuntamientos por contrato menor y factura por FACe · primer evento y primeros 90 días.' },
+      { icon: 'ShieldCheck', title: 'Lista de apertura de 83 tareas', desc: 'Seis fases para organizar las altas, la cocina de apoyo, los permisos, el personal, la captación y el primer evento.' },
       { icon: 'Utensils', title: 'Carta 12 Paellas y Arroces', desc: 'Valenciana DO + marisco premium + senyoret + arroz negro + mixta + arroz a banda + fideuá + meloso bogavante + caldoso bogavante + montaña + alicantina con costra + vegetal DO. Receta + food cost por ración + maridaje, con PVP orientativo por ración y precios de fiesta popular por volumen.' },
       { icon: 'ScrollText', title: 'Modelos Contrato B2C + B2B', desc: 'Plantillas editables y orientativas (revísalas con tu asesor): B2C particular (cumpleaños, bautizos, bodas íntimas) + B2B profesional (wedding planners y agencias) con anexo tarifario, briefing y SLA. IVA al 10 %, anticipo del 30 %, cancelación escalonada y fuerza mayor si una alerta de incendios prohíbe el fuego o el gas.' },
       { icon: 'Sparkles', title: '10 Experiencias Temáticas', desc: 'Boda en finca · corporate showcooking · fiesta del pueblo popular · bautizo familiar · cumpleaños senyoret · Falles + festes · boda exclusiva 5* · hotel show cooking · vegetal DO inclusive · brunch banda + fideuá.' },
@@ -143,12 +149,12 @@ const data: PlanNegocioData = {
 
   why: {
     subtitle:
-      'No es otra plantilla genérica. Es el único plan completo de España para montar tu empresa premium de paella y arroces para eventos: 11 entregables, un plan financiero de 9 hojas con la fiscalidad española, un checklist de apertura de 83 tareas, el anexo del fuego al aire libre por comunidad y un modelo híbrido para particulares, empresas y ayuntamientos.',
+      'Estudia cómo afectan el aforo, las raciones por tanda y el equipo de cocción al presupuesto de cada celebración.',
     reasons: [
-      { icon: 'Flame', title: 'Único Plan España con Marco CCAA Fuego', desc: 'Anexo para 8 comunidades con su plan de incendios forestales (INFOMA, INFOCAT, INFOBAL, INFOCA, PLADIGA, INFOCAL y los planes valenciano y vasco), la época de peligro y la autorización que se pide. En terreno forestal o en su franja, la restricción se aplica aunque la finca tenga licencia; las paellas de Fallas y de las fiestas patronales en la calle dependen del bando de cada municipio. Vital para paelleros del Levante.' },
+      { icon: 'Flame', title: 'Uso del fuego al aire libre', desc: 'El anexo reúne referencias de ocho comunidades. Comprueba los avisos del día y la autorización del recinto antes de elegir el sistema de cocción.' },
       { icon: 'BarChart3', title: 'Modelo Híbrido: Particulares, Empresas y Ayuntamientos', desc: 'Caso de ejemplo con 105 eventos al año: 15 bodas, 30 comidas de empresa, 50 fiestas privadas (cumpleaños, comuniones, peñas) y 10 fiestas populares de ayuntamiento. Calculadora con selector particular / empresa (tramos de cancelación de cada canal) y modelos de contrato para cada uno; los ayuntamientos, por contrato menor y factura electrónica por FACe.' },
       { icon: 'ShieldCheck', title: '88 Proveedores DO Valencia y Calasparra', desc: 'Arroceros DO Valencia (Tartana, J. Sendra, Marjal, La Fallera) + Bomba Calasparra DO, mariscos Mediterráneo (Linamar, Castellet, Nardín DO Denia), verduras Levante DO, azafrán DO La Mancha, equipamiento Garcima/Vaello, vajilla Pordamsa/Steelite. Cada uno con web y zona, y su estado en «Por verificar» para que lleves tu seguimiento.' },
-      { icon: 'Banknote', title: 'Caso Calculado, sin Local Propio', desc: 'El caso de ejemplo factura 157.920 € sin IVA el primer año: 105 eventos con una media de 94 raciones a 16 € por ración sin IVA, la media de 28 € en bodas, 24 € en empresas, 18 € en fiestas privadas y 5 € en fiestas populares de 400 raciones. Alcanza el punto de equilibrio en torno a 90 eventos al año. Unos 63.000 € de inversión total, fondo de maniobra incluido: furgoneta isoterma, paelleras, quemadores, equipo de gas y seguridad y lanzamiento, trabajando desde una cocina de apoyo autorizada. Pago único, sin suscripciones.' },
+      { icon: 'Banknote', title: 'Ejemplo de arroces para eventos', desc: 'Prueba varios tamaños de encargo y comprueba cuándo el precio por ración cubre los desplazamientos y los costes de preparación.' },
     ],
     compatLabel: 'Compatible con cualquier software ofimático:',
     compatPills: [
@@ -211,40 +217,7 @@ const data: PlanNegocioData = {
   },
 
   // FAQ on-page (acordeón) — VERBATIM de FaqAccordion.tsx (7 preguntas; distinto orden/redacción que schema.faqs)
-  faqs: [
-    {
-      q: '¿Para quién está pensado este plan?',
-      a: 'Para profesionales del arroz y la paella — mestres arrossers valencianos, paelleros murcianos, alicantinos, paelleros corporate de cualquier zona o emprendedores españoles con dominio del producto — que quieren montar un servicio premium itinerante de paella para eventos en España. Cubre tanto el cliente final particular (cumpleaños, comuniones, bautizos, bodas íntimas en finca) como el cliente B2B (wedding planners, agencias de eventos, hoteles 4-5 estrellas, ayuntamientos con fiestas populares, empresas que contratan team-building gastronómico).',
-    },
-    {
-      q: '¿Sirve si nunca he montado mi propio negocio antes?',
-      a: 'Sí. El plan está pensado para emprendedores que arrancan desde cero. El checklist de apertura reúne 83 tareas en 6 fases: SL o autónomo (con la cuota reducida de inicio de actividad, si te aplica), alta en el epígrafe 677.9 del IAE, facturación Veri*factu, IVA al 10 %, cocina de apoyo autorizada (para eventos no se puede preparar en casa, RD 1021/2022), registro sanitario de tu comunidad autónoma, APPCC, gas y extintores, época de peligro de incendios y seguro de responsabilidad civil con cobertura de intoxicación alimentaria. Cada tarea, con responsable, plazo y nota.',
-    },
-    {
-      q: '¿Qué diferencia hay con un Plan de Negocio de Restaurante de Arroces con local fijo?',
-      a: 'Todo. Modelo itinerante sin local propio: la mise en place, los caldos y el almacén de paelleras y bombonas van en una cocina de apoyo autorizada (compartida por horas u obrador), y cada evento lleva sus permisos (ayuntamiento o recinto y, en época de peligro, el uso del fuego). Ayudantes contratados como fijos discontinuos, nunca como autónomos que te facturan; ingresos concentrados de mayo a octubre; captación con wedding planners, empresas y ayuntamientos. El Excel modela todo eso: el caso de ejemplo necesita unos 63.000 € de inversión total, con el fondo de maniobra incluido, y alcanza el punto de equilibrio en torno a 90 eventos al año.',
-    },
-    {
-      q: '¿Cómo cubre el plan la regulación del fuego al aire libre por CCAA?',
-      a: 'Con un anexo dedicado dentro del plan de negocio, una guía de partida para 8 comunidades (Madrid, Cataluña, Baleares, Andalucía, Comunidad Valenciana, País Vasco, Galicia y Castilla y León): su plan de incendios forestales (INFOMA, INFOCAT, INFOBAL, INFOCA, el plan valenciano, el vasco, PLADIGA e INFOCAL), la época de peligro, la franja alrededor del terreno forestal y la autorización que se pide. Ojo: en terreno forestal o en esa franja, la restricción se aplica aunque la finca tenga licencia, y en los niveles de alerta máximos quedan sin efecto las autorizaciones (algunas alertas prohíben también el gas). Las paellas de Fallas y de las fiestas patronales en la calle se rigen por el bando de cada municipio. Por eso los contratos llevan una cláusula de fuerza mayor y el checklist, un plan B. Confirma siempre con el ayuntamiento y con la comunidad antes de cada evento.',
-    },
-    {
-      q: '¿Qué incluye la plantilla de 88 proveedores?',
-      a: 'Cada proveedor lleva web, zona de cobertura y notas operativas, y una columna de estado que arranca en «Por verificar» para que lleves tu seguimiento. Arroceros DO Valencia (Tartana, J. Sendra, Marjal, La Fallera) + arroz Bomba Calasparra DO + carniceros mayoristas (Hidalgo, Casa López Mercamadrid, Tres Jotas Mercabarna), mariscos del Mediterráneo (Pescaderías Coruñesas, Mariscos Linamar, Mariscos Castellet, Mariscos Nardín gamba roja DO Denia), verduras DO Levante (garrofó, ferraura, alcachofa), azafrán DO La Mancha y pimentón DO Vera, equipamiento Garcima/Vaello/GGM, vajilla Pordamsa/Steelite. Confirma disponibilidad y condiciones con cada uno antes de pedir.',
-    },
-    {
-      q: '¿Sirve para presentar al banco si necesito financiación?',
-      a: 'Sí. El plan financiero Excel tiene 9 hojas: inversión inicial, PyG previsional a 3 años, punto de equilibrio en raciones por evento y en ingresos (el plan en Word lo traduce a eventos al año), escenarios pesimista y optimista, personal, tesorería de 12 meses con el IVA trimestral y financiación con recursos propios, préstamo con carencia, cuadro de amortización y DSCR. El plan de negocio en Word cuenta las mismas cifras. Sirve para presentarlo al banco, aunque la aprobación siempre depende de la entidad.',
-    },
-    {
-      q: '¿Cómo funciona la garantía?',
-      a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-    },
-    {
-      q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-      a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Paellero / Paella Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «ración» es «orden» en México y «porción» en Argentina; «fogón» es «quemador» en México y «hornilla» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-    },
-  ],
+  faqs,
 
   cta: {
     headingPre: 'Es Hora de Lanzar tu ',
@@ -282,7 +255,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-cocteleria-eventos', label: 'Plan Coctelería Eventos' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.2 · octubre 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'plan-negocio-paellero-eventos',

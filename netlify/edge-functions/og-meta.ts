@@ -4,6 +4,7 @@
 // No está declarada en netlify.toml desde el cutover (el HTML de Astro ya lleva
 // las metas). Si se volviera a publicar, {year} y {month} se resuelven al
 // generar este HTML, con la misma función que el build y la fecha de Madrid.
+import { aperturas } from '../../astro-site/src/data/productos/aperturas.ts';
 import { resolveDatePlaceholders } from '../../astro-site/src/lib/date-placeholders.mjs';
 
 const OG_DATA: Record<string, { title: string; description: string; image: string; price?: string }> = {
@@ -146,62 +147,62 @@ const OG_DATA: Record<string, { title: string; description: string; image: strin
     price: '14.00',
   },
   '/plan-negocio-bar-restaurante': {
-    title: 'Plan de Negocio: Bar-Restaurante — Plan Financiero Excel + Checklist Apertura | AI Chef Pro',
-    description: 'Plan financiero Excel con P&L 3 años, inversión inicial, punto de equilibrio, escenarios y checklist apertura con 50+ trámites España 2026. 35 EUR.',
+    title: aperturas['plan-negocio-bar-restaurante'].title,
+    description: aperturas['plan-negocio-bar-restaurante'].description,
     image: 'https://aichef.pro/og-plan-negocio-bar-restaurante.jpg',
     price: '35.00',
   },
   '/plan-negocio-tapas-bar': {
-    title: 'Plan de Negocio: Tapas Bar / Gastrobar — DOCX + Excel + Checklist 63 trámites | AI Chef Pro',
-    description: 'Documento DOCX 10 secciones + plan financiero Excel con P&L 3 años + checklist apertura 63 trámites con licencia clasificada y salida de humos. España 2026. 35 EUR.',
+    title: aperturas['plan-negocio-tapas-bar'].title,
+    description: aperturas['plan-negocio-tapas-bar'].description,
     image: 'https://aichef.pro/og-plan-negocio-tapas-bar.jpg',
     price: '35.00',
   },
   '/plan-negocio-cafeteria': {
-    title: 'Plan de Negocio: Cafetería / Brunch — Plan Financiero + Checklist 65 trámites | AI Chef Pro',
-    description: 'Plan financiero Excel con P&L 3 años + plan negocio Word + checklist apertura 65 trámites bajo licencia inocua y RGSEAA. Cafetería o brunch España 2026. 29 EUR.',
+    title: aperturas['plan-negocio-cafeteria'].title,
+    description: aperturas['plan-negocio-cafeteria'].description,
     image: 'https://aichef.pro/og-plan-negocio-cafeteria.jpg',
     price: '29.00',
   },
   '/plan-negocio-panaderia': {
-    title: 'Plan de Negocio: Panadería / Obrador — Plan Financiero + Checklist RGSEAA Obrador | AI Chef Pro',
-    description: 'Plan financiero Excel con P&L 3 años + estacionalidad navideña + checklist apertura 60 trámites incluyendo RGSEAA obrador y salida de humos. España 2026. 35 EUR.',
+    title: aperturas['plan-negocio-panaderia'].title,
+    description: aperturas['plan-negocio-panaderia'].description,
     image: 'https://aichef.pro/og-plan-negocio-panaderia.jpg',
     price: '35.00',
   },
   '/plan-negocio-food-truck': {
-    title: 'Plan de Negocio: Food Truck — DOCX + Excel + Checklist 59 trámites | AI Chef Pro',
-    description: 'DOCX 10 secciones + plan financiero Excel con P&L 3 años + checklist apertura 59 trámites con licencia venta ambulante e ITV vehículo adaptado. España 2026. 29 EUR.',
+    title: aperturas['plan-negocio-food-truck'].title,
+    description: aperturas['plan-negocio-food-truck'].description,
     image: 'https://aichef.pro/og-plan-negocio-food-truck.jpg',
     price: '29.00',
   },
   '/plan-negocio-cocteleria-eventos': {
-    title: 'Plan de Negocio Coctelería de Eventos / Barra Móvil — 9 Entregables | AI Chef Pro',
-    description: 'Kit profesional para montar tu empresa de coctelería itinerante en España 2026. DOCX 10 secciones + Plan Financiero Excel + 96 proveedores + 15 cocktails + 10 experiencias + Modelo contrato + Checklist 71 trámites. Inversión 18-35K EUR. 55 EUR.',
+    title: aperturas['plan-negocio-cocteleria-eventos'].title,
+    description: aperturas['plan-negocio-cocteleria-eventos'].description,
     image: 'https://aichef.pro/og-plan-negocio-cocteleria-eventos.jpg',
     price: '55.00',
   },
   '/plan-negocio-parrillero-asador-eventos': {
-    title: 'Plan de Negocio Parrillero / Asador para Eventos — 11 Entregables | AI Chef Pro',
-    description: 'Kit profesional para montar tu servicio premium itinerante de parrilla en España 2026. Modelo B2C+B2B. DOCX 60+ pp + Plan Financiero Excel + 96 proveedores + Manual técnico + 12 cortes + Modelos contrato B2C/B2B + Guía 8 sistemas + Roadmap food truck. Inversión desde 3.500 EUR. 45 EUR.',
+    title: aperturas['plan-negocio-parrillero-asador-eventos'].title,
+    description: aperturas['plan-negocio-parrillero-asador-eventos'].description,
     image: 'https://aichef.pro/og-plan-negocio-parrillero-asador-eventos.jpg',
     price: '45.00',
   },
   '/plan-negocio-paellero-eventos': {
-    title: 'Plan de Negocio Paellero / Paella para Eventos — 11 Entregables | AI Chef Pro',
-    description: 'Kit profesional para montar tu servicio premium itinerante de paella y arroces en España 2026. Modelo B2C+B2B. DOCX 60+ pp + Plan Financiero Excel + 88 proveedores DO Valencia + Manual técnico del fuego + socarrat + 12 paellas + Modelos contrato + Guía 8 sistemas + Roadmap food truck arrocería. Inversión desde 3.500 EUR. 45 EUR.',
+    title: aperturas['plan-negocio-paellero-eventos'].title,
+    description: aperturas['plan-negocio-paellero-eventos'].description,
     image: 'https://aichef.pro/og-plan-negocio-paellero-eventos.jpg',
     price: '45.00',
   },
   '/plan-chef-privado-showcooking-eventos': {
-    title: 'Plan de Negocio Chef Privado / Showcooking a Domicilio — 11 Entregables | AI Chef Pro',
-    description: 'Kit profesional para montar tu servicio premium de chef privado y showcooking a domicilio en España 2026. Modelo B2C íntimo + B2B corporate. DOCX 60+ pp + Plan Financiero Excel + 96 proveedores premium (cuchillería japonesa, AOVE DO, caviar Riofrío) + Manual técnico APPCC móvil + 12 menús temáticos + Modelos contrato + Guía sistemas. Inversión desde 4.500 EUR. 45 EUR.',
+    title: aperturas['plan-chef-privado-showcooking-eventos'].title,
+    description: aperturas['plan-chef-privado-showcooking-eventos'].description,
     image: 'https://aichef.pro/og-plan-chef-privado-showcooking-eventos.jpg',
     price: '45.00',
   },
   '/plan-catering-tematico-eventos': {
-    title: 'Plan de Negocio para Catering & Kit Temático para Eventos — 11 Entregables | AI Chef Pro',
-    description: 'Plan + kit profesional para montar tu servicio premium de catering temático multi-concepto para eventos en España 2026. El único kit que enseña a montar 5 conceptos en paralelo (sushi-bar, tacos al pastor, pizza al horno de leña, asado argentino, ceviche peruano, vegano premium, BBQ texano, tandoor indio…). Modelo dual B2C bodas multiculturales + B2B corporate brand events. 11 entregables. Inversión desde 5.500 EUR. 45 EUR.',
+    title: aperturas['plan-catering-tematico-eventos'].title,
+    description: aperturas['plan-catering-tematico-eventos'].description,
     image: 'https://aichef.pro/og-plan-catering-tematico-eventos.jpg',
     price: '45.00',
   },
@@ -236,14 +237,14 @@ const OG_DATA: Record<string, { title: string; description: string; image: strin
     price: '12.00',
   },
   '/guia-restaurante-gastronomico': {
-    title: 'Cómo Montar un Restaurante Gastronómico 65 Plazas — Guía España (Michelin · Sol Repsol) | AI Chef Pro',
-    description: 'Guía premium 24 págs: 22 capítulos, plan financiero, diseño cocina, brigada, bodega, Michelin, Repsol. 10 plantillas Excel + 8 checklists + business plan. 85 EUR.',
+    title: aperturas['guia-restaurante-gastronomico'].title,
+    description: aperturas['guia-restaurante-gastronomico'].description,
     image: 'https://aichef.pro/lovable-uploads/ai-gallery/guia-gastro-hero.jpg',
     price: '85.00',
   },
   '/guia-restaurante-casual': {
-    title: 'Cómo Montar un Restaurante Casual 80 Plazas — Guía Completa España | AI Chef Pro',
-    description: 'Guía premium 21 págs: 20 capítulos, plan financiero, delivery, terraza, menú del día. 8 plantillas Excel + 6 checklists + business plan. 65 EUR.',
+    title: aperturas['guia-restaurante-casual'].title,
+    description: aperturas['guia-restaurante-casual'].description,
     image: 'https://aichef.pro/lovable-uploads/ai-gallery/guia-casual-hero.jpg',
     price: '65.00',
   },

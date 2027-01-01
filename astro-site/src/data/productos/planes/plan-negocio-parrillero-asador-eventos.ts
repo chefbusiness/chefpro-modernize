@@ -1,6 +1,6 @@
 // astro-site/src/data/productos/planes/plan-negocio-parrillero-asador-eventos.ts
 // LÍNEA PLANES (sub-línea B "planes de eventos") — usa el MISMO template único PlanNegocioLandingPage
-// (ver types.ts para el veredicto del diff). Copy VERBATIM de la SPA:
+// (ver types.ts para el veredicto del diff). Punto de partida de la SPA:
 //   · src/pages/PlanNegocioParrilleroAsadorEventos.tsx (Helmet: SEO + 3 JSON-LD, orden de secciones, footer, AlreadyBought)
 //   · src/components/plan-negocio-parrillero-asador-eventos/*  (los 10 componentes)
 //   · src/data/testimonials-plan-parrillero-asador-eventos.ts (8 testimonios)
@@ -17,19 +17,54 @@
 // QUIRKS VERBATIM:
 //   · titlePre / seo.title / schema.productName llevan un '&' literal (la SPA lo escribe '&amp;' en JSX y
 //     como '&' en JSON.stringify; aquí se escribe '&' y el template/BaseLayout lo escapan igual en HTML).
-//   · schema.faqs (FAQPage JSON-LD) = 5 preguntas (subconjunto VERBATIM del Helmet); faqs on-page
-//     (acordeón) = 7, más largas y en orden distinto (schema NO es un prefijo del acordeón).
 import type { PlanNegocioData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('plan-negocio-parrillero-asador-eventos');
+const faqs = [
+  preguntaEdicion,
+  {
+    q: '¿Para quién está pensado este plan?',
+    a: 'Para profesionales de la parrilla — argentinos, uruguayos, colombianos, asadores castellanos o emprendedores españoles con dominio del producto — que quieren montar un servicio premium itinerante de parrilla para eventos en España. Cubre tanto el cliente final particular (cumpleaños, bautizos, bodas en finca) como el cliente B2B (wedding planners, agencias de eventos, hoteles, empresas, restaurantes que contratan show cooking en directo).',
+  },
+  {
+    q: '¿Sirve si nunca he montado mi propio negocio antes?',
+    a: 'Sí. Las 83 tareas se agrupan en seis fases. Empieza por los recursos y permisos que requiere el servicio. Después, prepara el equipo, las contrataciones, la captación y el primer evento.',
+  },
+  {
+    q: '¿Qué diferencia hay con un Plan de Negocio de Asador con local fijo?',
+    a: 'Todo. Modelo itinerante sin local propio: la mise en place y el almacén van en una cocina de apoyo autorizada (compartida por horas u obrador) y cada evento lleva sus permisos. Ayudantes contratados como fijos discontinuos, nunca como autónomos que te facturan; ingresos concentrados en la temporada de bodas y fiestas; captación con wedding planners y empresas. El Excel modela todo eso: el caso de ejemplo necesita unos 77.000 € de inversión total, con el fondo de maniobra incluido.',
+  },
+  {
+    q: '¿Cómo cubre el plan la regulación del fuego al aire libre por CCAA?',
+    a: 'El anexo reúne referencias por comunidad autónoma. Antes de aceptar el encargo, consulta las restricciones locales, las alertas por riesgo de incendio y los permisos para el lugar y el día de la celebración.',
+  },
+  {
+    q: '¿Qué incluye la plantilla de 93 proveedores?',
+    a: 'Cada proveedor lleva web, zona de cobertura y notas operativas, y una columna de estado que arranca en «Por verificar» para que lleves tu seguimiento. Carniceros mayoristas (Hidalgo, Casa López Mercamadrid, Tres Jotas Mercabarna), proveedores de carbón quebracho (Tienda Biomasa, Ricosan Carborec), GGM Gastro España, Brogas 1958, Texfire EPI y seguros Hiscox/Mapfre.',
+  },
+  {
+    q: '¿Sirve para presentar al banco si necesito financiación?',
+    a: 'Puedes usar la previsión a tres años y el desglose de la inversión para explicar el proyecto. Completa el modelo con presupuestos actuales y pregunta a tu entidad qué justificantes necesita.',
+  },
+  {
+    q: '¿Cómo funciona la garantía?',
+    a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
+  },
+  {
+    q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
+    a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Parrillero / Asador Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «asador» es «asadero» en México y «parrilla» en Argentina; «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
+  },
+];
 
 const data: PlanNegocioData = {
+  apertura,
   slug: 'plan-negocio-parrillero-asador-eventos',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_PARRILLERO',
 
   seo: {
-    title:
-      'Plan de Negocio & Kit Parrillero / Asador para Eventos — 11 Entregables | AI Chef Pro',
-    description:
-      'Plan + kit profesional completo para montar tu servicio premium itinerante de parrilla y asado para eventos en España. Modelo híbrido para particulares y empresas. 11 entregables: plan de negocio en Word de 10 secciones con anexo del fuego al aire libre + plan financiero Excel de 9 hojas + calculadora de presupuestos por evento + checklist de apertura de 83 tareas + 93 proveedores + catálogo de equipamiento + manual técnico del parrillero + carta de 12 cortes + contratos B2C/B2B + guía de 8 sistemas y roadmap de food truck. €45.',
+    title: apertura.title,
+    description: apertura.description,
     keywords:
       'plan de negocio parrillero, parrilla eventos, asador a la cruz, BBQ pitmaster España, parrilla itinerante, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-plan-negocio-parrillero-asador-eventos.jpg',
@@ -38,37 +73,9 @@ const data: PlanNegocioData = {
   schema: {
     productName:
       'Plan de Negocio & Kit de Parrillero / Asador para Eventos — 11 Entregables',
-    productDescription:
-      'Plan + kit profesional completo para montar un servicio premium itinerante de parrilla y asado para eventos en España. Modelo híbrido B2C particular (bodas, cumpleaños, bautizos) + B2B (wedding planners, agencias, hoteles, empresas, restaurantes show cooking). Incluye plan de negocio en Word de 10 secciones con anexo del fuego al aire libre en 8 comunidades, plan financiero Excel de 9 hojas, calculadora de presupuestos por evento con IVA, escalado y tramos de cancelación, plantilla de 93 proveedores, catálogo de equipamiento + menaje, manual técnico del parrillero (8 salmueras + 12 marinados + 18 cortes + escalado), carta de 12 cortes, modelos de contrato B2C+B2B, 10 experiencias temáticas, guía de 8 sistemas + roadmap food truck y checklist de apertura de 83 tareas.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '45.00',
-    priceValidUntil: '2026-12-31',
-    // FAQPage schema (5 preguntas — subconjunto VERBATIM del Helmet; on-page tiene 7, más largas)
-    faqs: [
-      {
-        q: '¿Para quién está pensado este plan?',
-        a: 'Para profesionales de la parrilla — argentinos, uruguayos, colombianos, asadores castellanos o emprendedores españoles — que quieren montar un servicio premium itinerante para eventos en España. Cubre cliente final particular (bodas, cumpleaños, bautizos) y B2B (wedding planners, agencias, hoteles, restaurantes show cooking).',
-      },
-      {
-        q: '¿Qué diferencia hay con un Plan de Asador con local fijo?',
-        a: 'Modelo itinerante sin local propio: trabajas desde una cocina de apoyo autorizada y pides los permisos de cada evento. Ayudantes contratados como fijos discontinuos, ingresos concentrados en la temporada de bodas y fiestas y captación con wedding planners y empresas. El Excel calcula tu caso: inversión, punto de equilibrio y tesorería mes a mes.',
-      },
-      {
-        q: '¿Cómo cubre la regulación del fuego al aire libre por CCAA?',
-        a: 'Anexo dedicado en el plan de negocio para 8 comunidades: su plan de incendios forestales, la época de peligro, la franja alrededor del monte y la autorización que se pide. En terreno forestal o en esa franja la restricción se aplica aunque la finca tenga licencia, y los contratos llevan fuerza mayor con plan B.',
-      },
-      {
-        q: '¿Sirve para presentar al banco?',
-        a: 'Sí. Plan financiero Excel de 9 hojas con cuenta de resultados a 3 años, punto de equilibrio, escenarios pesimista y optimista, tesorería de 12 meses y financiación con préstamo, cuadro de amortización y DSCR. La aprobación siempre depende de la entidad.',
-      },
-      {
-        q: '¿Cómo funciona la garantía?',
-        a: '30 días de devolución completa sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-      },
-      {
-        q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-        a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Parrillero / Asador Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «asador» es «asadero» en México y «parrilla» en Argentina; «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-      },
-    ],
+    faqs,
     breadcrumbName: 'Plan de Negocio Parrillero / Asador Eventos',
   },
 
@@ -97,12 +104,11 @@ const data: PlanNegocioData = {
   },
 
   hero: {
-    badge: 'El plan más completo para montar tu servicio premium de parrilla itinerante',
+    badge: edicionApertura,
     titlePre: 'Plan de Negocio & Kit de ',
     titleGold: 'Parrillero / Asador',
     titleSubtitle: 'para Eventos — 11 Entregables Profesionales',
-    description:
-      'El kit profesional para montar tu servicio premium itinerante de parrilla y asado para eventos en España. Modelo híbrido B2C particular (bodas, cumpleaños, bautizos) + B2B (wedding planners, agencias, hoteles, empresas, restaurantes show cooking). Con el caso calculado en un Excel de 9 hojas.',
+    description: 'Calcula el precio por comensal de un asado a domicilio. Compara cortes, rendimientos, transporte y personal antes de reservar la fecha del evento.',
     checkItems: [
       'Plan de negocio en Word de 10 secciones con anexo del fuego al aire libre en 8 comunidades',
       'Plan financiero Excel de 9 hojas: cuenta de resultados, IVA, préstamo y tesorería de 12 meses',
@@ -125,7 +131,7 @@ const data: PlanNegocioData = {
       { icon: 'Calculator', title: 'Calculadora de Presupuestos por Evento', desc: 'De los invitados a la carne cruda, las parrillas, los parrilleros y el carbón que necesitas, con el precio por invitado sin IVA y con IVA (10 %), cobro y tramos de cancelación para particular o empresa. 3 presupuestos de ejemplo calculados: boda de 110 invitados, evento de empresa de 70 y fiesta municipal de 300.' },
       { icon: 'Truck', title: 'Plantilla de 93 Proveedores', desc: 'Carniceros mayoristas (Hidalgo, Casa López, Tres Jotas), GGM Gastro (parrillas), Tienda Biomasa (carbón quebracho), Texfire (EPI), Hosply.pro y más. Con web y zona, y una columna de estado que arranca en «Por verificar».' },
       { icon: 'Wrench', title: 'Catálogo Equipamiento + Menaje', desc: 'Parrilla GGM KGE1200 709 EUR + Brogas asador cruz + Comander COMPER-M ahumador + cuchillería Arcos + vajilla eventos + EPI Texfire. SKU + URL + precio orientativo.' },
-      { icon: 'ShieldCheck', title: 'Checklist de Apertura (83 Tareas)', desc: 'Seis fases: constitución y fiscalidad (SL o autónomo, IAE, IVA al 10 %) · cocina de apoyo autorizada, registro sanitario, APPCC, fuego y permisos, seguros · equipamiento y proveedores · personal y formación · marca y captación · primer evento y primeros 90 días.' },
+      { icon: 'ShieldCheck', title: 'Lista de apertura de 83 tareas', desc: 'Seis fases para organizar las altas, la cocina de apoyo, los permisos, el personal, la captación y el primer evento.' },
       { icon: 'Beef', title: 'Carta 12 Cortes de Carne', desc: 'Argentinos (asado tira, bife chorizo, vacío) + castellanos (cordero a la cruz, cochinillo) + picaña y tomahawk + BBQ texano (brisket, ribs). Técnica + Tº + merma + maridaje.' },
       { icon: 'ScrollText', title: 'Modelos Contrato B2C + B2B', desc: 'Plantillas editables y orientativas (revísalas con tu asesor): B2C particular (cumpleaños, bautizos, bodas) + B2B profesional (wedding planners, agencias) con anexo tarifario. IVA al 10 %, cancelación por tramos, sin derecho de desistimiento en un servicio con fecha y fuerza mayor con plan B de gas.' },
       { icon: 'Sparkles', title: '10 Experiencias Temáticas', desc: 'Asado argentino, asador a la cruz, parrilla uruguaya, BBQ texano, rodizio brasileño, asador criollo, mediterránea, llanera, show de fuego y brunch parrillero corporate.' },
@@ -142,12 +148,12 @@ const data: PlanNegocioData = {
 
   why: {
     subtitle:
-      'No es otra plantilla genérica. Es un plan completo para montar tu servicio premium itinerante de parrilla, con el caso calculado en Excel y el marco del fuego al aire libre por comunidades.',
+      'Compara el coste de los cortes de carne y el combustible con el precio que puedes ofrecer por comensal.',
     reasons: [
-      { icon: 'Flame', title: 'Anexo del Fuego en 8 Comunidades', desc: 'Anexo en el plan de negocio con la autorización que se pide, la época de peligro y la franja alrededor del monte en 8 comunidades. En terreno forestal o en esa franja la restricción se aplica aunque la finca tenga licencia; por eso los contratos llevan fuerza mayor con plan B.' },
+      { icon: 'Flame', title: 'Uso del fuego en ocho comunidades', desc: 'Contrasta el emplazamiento con los avisos de riesgo y las condiciones vigentes para cocinar con fuego en la fecha del evento.' },
       { icon: 'BarChart3', title: 'Modelo Híbrido B2C + B2B', desc: 'Particulares (bodas, cumpleaños, bautizos) y empresas (wedding planners, agencias, hoteles, show cooking). La calculadora tiene selector particular / empresa con los tramos de cancelación de cada canal, y hay modelos de contrato para cada uno.' },
       { icon: 'ShieldCheck', title: '93 Proveedores para Empezar', desc: 'Carniceros mayoristas (Hidalgo, Casa López, Tres Jotas), Tienda Biomasa (quebracho), GGM Gastro España, Brogas 1958, Texfire EPI, Hiscox/Mapfre. Con web y zona, y su estado en «Por verificar» para que lleves tu seguimiento.' },
-      { icon: 'Banknote', title: 'Caso Calculado, sin Local Propio', desc: 'El caso de ejemplo necesita unos 77.000 € de inversión total, fondo de maniobra incluido, y alcanza el punto de equilibrio en torno a 80 eventos al año, trabajando desde una cocina de apoyo autorizada. Cambia los supuestos y el Excel recalcula tu caso. Pago único, sin suscripciones.' },
+      { icon: 'Banknote', title: 'Inversión del ejemplo', desc: 'Revisa los importes de equipo, transporte y fondo de maniobra según el número de acontecimientos que prevés atender.' },
     ],
     compatLabel: 'Compatible con cualquier software ofimático:',
     compatPills: [
@@ -210,40 +216,7 @@ const data: PlanNegocioData = {
   },
 
   // FAQ on-page (acordeón) — VERBATIM de FaqAccordion.tsx (7 preguntas; distinto orden/redacción que schema.faqs)
-  faqs: [
-    {
-      q: '¿Para quién está pensado este plan?',
-      a: 'Para profesionales de la parrilla — argentinos, uruguayos, colombianos, asadores castellanos o emprendedores españoles con dominio del producto — que quieren montar un servicio premium itinerante de parrilla para eventos en España. Cubre tanto el cliente final particular (cumpleaños, bautizos, bodas en finca) como el cliente B2B (wedding planners, agencias de eventos, hoteles, empresas, restaurantes que contratan show cooking en directo).',
-    },
-    {
-      q: '¿Sirve si nunca he montado mi propio negocio antes?',
-      a: 'Sí. El plan está pensado para emprendedores que arrancan desde cero. El checklist de apertura reúne 83 tareas en 6 fases: SL o autónomo (con la cuota reducida de inicio de actividad, si te aplica), alta en el IAE, IVA al 10 %, cocina de apoyo autorizada, registro sanitario de tu comunidad autónoma, APPCC, gas, extintores y permisos de fuego, y seguro de responsabilidad civil. Cada tarea, con responsable, plazo y nota.',
-    },
-    {
-      q: '¿Qué diferencia hay con un Plan de Negocio de Asador con local fijo?',
-      a: 'Todo. Modelo itinerante sin local propio: la mise en place y el almacén van en una cocina de apoyo autorizada (compartida por horas u obrador) y cada evento lleva sus permisos. Ayudantes contratados como fijos discontinuos, nunca como autónomos que te facturan; ingresos concentrados en la temporada de bodas y fiestas; captación con wedding planners y empresas. El Excel modela todo eso: el caso de ejemplo necesita unos 77.000 € de inversión total, con el fondo de maniobra incluido.',
-    },
-    {
-      q: '¿Cómo cubre el plan la regulación del fuego al aire libre por CCAA?',
-      a: 'Con un anexo dedicado dentro del plan de negocio, una guía de partida para 8 comunidades (Madrid, Cataluña, Baleares, Andalucía, Valencia, País Vasco, Galicia y Castilla y León): su plan de incendios forestales, la época de peligro, la franja alrededor del terreno forestal y la autorización que se pide. Ojo: en terreno forestal o en esa franja la restricción se aplica aunque la finca tenga licencia, y en los niveles de alerta máximos pueden quedar sin efecto las autorizaciones. Por eso los contratos llevan cláusula de fuerza mayor y plan B de gas.',
-    },
-    {
-      q: '¿Qué incluye la plantilla de 93 proveedores?',
-      a: 'Cada proveedor lleva web, zona de cobertura y notas operativas, y una columna de estado que arranca en «Por verificar» para que lleves tu seguimiento. Carniceros mayoristas (Hidalgo, Casa López Mercamadrid, Tres Jotas Mercabarna), proveedores de carbón quebracho (Tienda Biomasa, Ricosan Carborec), GGM Gastro España, Brogas 1958, Texfire EPI y seguros Hiscox/Mapfre.',
-    },
-    {
-      q: '¿Sirve para presentar al banco si necesito financiación?',
-      a: 'Sí. El plan financiero Excel tiene 9 hojas: inversión inicial, cuenta de resultados a 3 años, punto de equilibrio en invitados por evento y en ingresos (el plan en Word lo traduce a eventos al año), escenarios pesimista y optimista, personal, tesorería de 12 meses con el IVA trimestral y financiación con recursos propios, préstamo con carencia, cuadro de amortización y DSCR. Sirve para presentarlo al banco, aunque la aprobación siempre depende de la entidad.',
-    },
-    {
-      q: '¿Cómo funciona la garantía?',
-      a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-    },
-    {
-      q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-      a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Parrillero / Asador Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «asador» es «asadero» en México y «parrilla» en Argentina; «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Colombia. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-    },
-  ],
+  faqs,
 
   cta: {
     headingPre: 'Es Hora de Lanzar tu ',
@@ -281,7 +254,7 @@ const data: PlanNegocioData = {
     { href: '/kit-tareas-asador', label: 'Kit Tareas Asador' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.2 · octubre 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'plan-negocio-parrillero-asador-eventos',

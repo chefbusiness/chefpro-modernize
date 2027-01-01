@@ -1,6 +1,6 @@
 // astro-site/src/data/productos/planes/plan-catering-tematico-eventos.ts
 // LÍNEA PLANES (sub-línea B "planes de eventos") — mismo template único que bar-restaurante (A)
-// y cocteleria-eventos (B). Copy VERBATIM de la SPA:
+// y cocteleria-eventos (B). Punto de partida de la SPA:
 //   · src/pages/PlanCateringTematicoEventos.tsx (Helmet: SEO + 3 JSON-LD, orden de secciones, footer, AlreadyBought)
 //   · src/components/plan-catering-tematico-eventos/*  (los 10 componentes)
 //   · src/data/testimonials-plan-catering-tematico-eventos.ts (8 testimonios + checkItems del hero)
@@ -16,20 +16,60 @@
 // QUIRKS VERBATIM:
 //   · titlePre / seo.title / schema.productName llevan un '&' literal (la SPA lo escribe '&amp;' en JSX y
 //     como '&' en JSON.stringify; aquí se escribe '&' y el template/BaseLayout lo escapan igual en HTML).
-//   · schema.faqs (FAQPage JSON-LD) = 5 preguntas más cortas; faqs on-page (acordeón) = 8, más largas.
 //   · images.gallery (hero, empieza en -hero.jpg y sigue -1..-5) DIFIERE de images.gridGallery
 //     (ContentGrid, -1..-6, sin -hero) — igual que cocteleria-eventos.
 import type { PlanNegocioData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('plan-catering-tematico-eventos');
+const faqs = [
+  preguntaEdicion,
+  {
+    q: '¿Para quién está pensado este plan?',
+    a: 'Para chefs y emprendedores en España que quieren montar un servicio premium de catering temático para eventos especializado en cocinas del mundo (japonés, mexicano, italiano, argentino, peruano, indio, vegano, BBQ texano, mediterráneo, etc.). Cubre tanto el cliente B2C (bodas multiculturales, cumpleaños temáticos, aniversarios) como el B2B (corporate brand events, embajadas, wedding planners, agencias eventos, hoteles boutique 4-5 estrellas, festivales gastronómicos). Es el único plan del mercado español enfocado en multi-concepto, no en monoproducto.',
+  },
+  {
+    q: '¿Qué hace este kit diferente del Parrillero, Paellero o Chef Privado?',
+    a: 'El plan de catering permite combinar varias propuestas de cocina en una misma celebración. Presupuesta por estación y calcula el coste conjunto del servicio.',
+  },
+  {
+    q: '¿Sirve si nunca he montado mi propio negocio antes?',
+    a: 'Sí. Las 82 tareas se agrupan en seis fases. Empieza por los recursos y permisos que requiere el servicio. Después, prepara el equipo, las contrataciones, la captación y el primer evento.',
+  },
+  {
+    q: '¿Cuántos conceptos temáticos cubre el plan?',
+    a: 'El plan documenta 12 conceptos pre-empaquetados (sushi-bar omakase, tacos al pastor + trompo móvil, trattoria italiana, asado argentino, ceviche peruano, marisquería gallega, tandoor indio, mediterráneo griego/turco, plant-based premium, brasileño rodízio, BBQ texano slow-smoked, brunch internacional). Cada uno con menú propuesto + equipamiento clave + ambientación + operativa y precio orientativo. La guía de especialización te orienta cómo elegir cuáles dominar primero según tu perfil y zona.',
+  },
+  {
+    q: '¿Qué incluye la plantilla de 96 proveedores?',
+    a: 'Cada proveedor lleva web, zona de cobertura y notas operativas, y una columna de estado que arranca en «Por verificar» para que lleves el seguimiento. 12 bloques: importadores asiáticos premium (EMB Food, Cominport, Garmiko, Janax) + latinos/mexicanos (Importaciones Cuesta, CMA, Jasa Internacional, Maíz Maya) + italiano/mediterráneo (Caputo Harinas, Italfoods, Galbani) + indio/tandoor (Spice Box, Patak\'s, TRS Foods, Bombay Spices, iCatering Indian) + BBQ texano (ALEXS BBQ, Dame la Brasa, Smokefire) + carniceros premium (Cesáreo Gómez, Discarlux, El Capricho León, Treviño) + pescaderías + vegano + equipamiento (Wokinox, Josper, Pizza Party, Sammic) + vajilla (Pordamsa, Steelite, Schönwald) + plataformas. Confirma disponibilidad y condiciones con cada uno antes de pedir.',
+  },
+  {
+    q: '¿Cómo cubre el plan la normativa sanitaria del catering?',
+    a: 'El plan y la lista de apertura repasan la cocina de apoyo, el transporte y el servicio. Confirma los requisitos con la autoridad sanitaria de tu comunidad y el organizador antes de cerrar cada evento.',
+  },
+  {
+    q: '¿Sirve para presentar al banco si necesito financiación?',
+    a: 'Puedes usar la previsión a tres años y el desglose de la inversión para explicar el proyecto. Completa el modelo con presupuestos actuales y pregunta a tu entidad qué justificantes necesita.',
+  },
+  {
+    q: '¿Cómo funciona la garantía?',
+    a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
+  },
+  {
+    q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
+    a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio para Catering & Kit Temático para Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
+  },
+];
 
 const data: PlanNegocioData = {
+  apertura,
   slug: 'plan-catering-tematico-eventos',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_CATERING_TEMATICO',
 
   seo: {
-    title:
-      'Plan de Negocio para Catering & Kit Temático para Eventos — 11 Entregables | AI Chef Pro',
-    description:
-      'Plan + kit profesional para montar tu servicio premium de catering temático multi-concepto para eventos en España 2026. El único kit que enseña a montar 5 conceptos en paralelo (sushi-bar, tacos al pastor, pizza al horno de leña, asado argentino, ceviche peruano, vegano premium, BBQ texano, tandoor indio…). Modelo dual B2C bodas multiculturales + B2B corporate brand events. 11 entregables: plan de negocio en Word, plan financiero Excel de 9 hojas, calculadora de precios por invitado y checklist de 82 tareas. €45.',
+    title: apertura.title,
+    description: apertura.description,
     keywords:
       'plan negocio catering temático, catering eventos multi-concepto, catering bodas multiculturales, brand events corporate, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-plan-catering-tematico-eventos.jpg',
@@ -38,37 +78,9 @@ const data: PlanNegocioData = {
   schema: {
     productName:
       'Plan de Negocio para Catering & Kit Temático para Eventos — 11 Entregables',
-    productDescription:
-      'Plan + kit profesional completo para montar un servicio premium de catering temático multi-concepto para eventos en España 2026. El único kit del mercado español enfocado en multi-concepto (3-5 cocinas del mundo en paralelo en un mismo evento). Modelo dual B2C bodas multiculturales + B2B corporate brand events. Incluye plan de negocio en Word de 10 secciones, plan financiero Excel de 9 hojas (PyG 3 años, punto de equilibrio, escenarios, tesorería 12 meses y financiación), calculadora de precios por invitado con IVA al 10 %, plantilla de 96 proveedores especializados en 12 cocinas del mundo (importadores asiáticos, latinos, italianos, BBQ texano, indios), catálogo equipamiento multi-cocina (cuchillería japonesa, horno leña, tandoor, smoker, wok), 12 conceptos pre-empaquetados, carta 12 menús cocinas del mundo, manual técnico APPCC multi-concepto, modelos contrato B2C + B2B corporate, guía especialización progresiva y checklist de apertura de 82 tareas en 6 fases.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '45.00',
-    priceValidUntil: '2026-12-31',
-    // FAQPage schema (5 preguntas — subconjunto VERBATIM del Helmet; on-page tiene 8, más largas)
-    faqs: [
-      {
-        q: '¿Para quién está pensado este plan?',
-        a: 'Para chefs y emprendedores en España que quieren montar un servicio premium de catering temático multi-concepto para eventos especializado en 12 cocinas del mundo. Cubre B2C (bodas multiculturales, cumpleaños temáticos, aniversarios) y B2B (corporate brand events, embajadas, wedding planners, festivales gastronómicos). Es el único plan del mercado español enfocado en multi-concepto.',
-      },
-      {
-        q: '¿Qué hace este kit diferente del Parrillero, Paellero o Chef Privado?',
-        a: 'Esos productos son monoconcepto. Este es el ÚNICO multi-concepto: enseña a montar 3-5 cocinas del mundo en paralelo en un mismo evento (sushi-bar + pizza al horno de leña + asado argentino simultáneamente). La calculadora suma el coste de cada estación temática en directo y te da el precio por invitado con el margen que tú fijes.',
-      },
-      {
-        q: '¿Cuántos conceptos temáticos cubre?',
-        a: '12 conceptos pre-empaquetados: sushi-bar omakase, tacos al pastor, trattoria italiana, asado argentino, ceviche peruano, marisquería gallega, tandoor indio, mediterráneo griego/turco, plant-based premium, brasileño rodízio, BBQ texano slow-smoked, brunch internacional. Cada uno con menú propuesto, equipamiento clave, ambientación, operativa y precio orientativo.',
-      },
-      {
-        q: '¿Cómo cubre la normativa sanitaria del catering?',
-        a: 'El plan de negocio (sección de aspectos legales) y el checklist explican lo que pide la norma estatal: cocina central autorizada (cocinar en casa para eventos está prohibido, RD 1021/2022), registro sanitario de tu comunidad autónoma previa declaración responsable (el RGSEAA, sólo si suministras a otros establecimientos), APPCC, transporte en vehículo ATP y seguros. Los trámites y plazos concretos los fija tu comunidad y tu ayuntamiento.',
-      },
-      {
-        q: '¿Cómo funciona la garantía?',
-        a: '30 días de devolución completa sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-      },
-      {
-        q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-        a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio para Catering & Kit Temático para Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-      },
-    ],
+    faqs,
     breadcrumbName: 'Plan de Negocio Catering Temático Eventos',
   },
 
@@ -97,15 +109,13 @@ const data: PlanNegocioData = {
   },
 
   hero: {
-    badge:
-      'El único kit que enseña a montar 5 conceptos en paralelo, no uno solo. Catering temático multi-cocina del mundo',
+    badge: edicionApertura,
     titlePre: 'Plan de Negocio para ',
     titleGold: 'Catering & Kit Temático',
     titleSubtitle: 'para Eventos — 11 Entregables Profesionales',
-    description:
-      'El kit profesional para montar tu servicio premium de catering temático multi-concepto para eventos en España. Modelo dual B2C bodas multiculturales + B2B corporate brand events, con 11 entregables y 96 proveedores especializados en 12 cocinas del mundo (sushi-bar, tacos al pastor, pizza al horno de leña, asado argentino, ceviche peruano, vegano premium, BBQ texano, tandoor indio…). Sin obra de cocina propia: el modelo trabaja desde una cocina central compartida y autorizada.',
+    description: 'Diseña varias estaciones de cocina para un mismo evento. Calcula el presupuesto por invitado y el personal que necesitarás para servir a todos a tiempo.',
     checkItems: [
-      'Plan de negocio en Word: 10 secciones (más de 7.000 palabras) con las mismas cifras que el Excel',
+      'Plan de negocio en Word con 10 secciones y ejemplo financiero',
       'Plan financiero Excel de 9 hojas: eventos × invitados × precio por invitado, PyG 3 años, tesorería y financiación',
       'Plantilla 96 proveedores reales (12 cocinas del mundo + equipamiento + servicios)',
       'Catálogo equipamiento multi-cocina: cuchillería japonesa, horno leña, tandoor, smoker, wok',
@@ -127,7 +137,7 @@ const data: PlanNegocioData = {
       { icon: 'Calculator', title: 'Calculadora de Precios por Invitado', desc: 'Del escandallo de comida y bebida, el personal del evento con su Seguridad Social, el número de estaciones temáticas en directo, los kilómetros de ida y vuelta y los alquileres, al precio por invitado sin IVA y con IVA (10 %). Particular o empresa, mínimo facturable, anticipo del 40 %, importes por tramo de cancelación y margen bruto calculado; la propina voluntaria queda fuera del total. 3 presupuestos de ejemplo calculados.' },
       { icon: 'Truck', title: 'Plantilla 96 Proveedores · 12 Cocinas', desc: 'Importadores asiáticos (EMB Food, Cominport, Garmiko) + latinos (Imp. Cuesta, CMA, Jasa, Maíz Maya) + italiano (Caputo, Italfoods) + indio (Spice Box, Patak\'s, TRS) + BBQ (ALEXS, Smokefire) + carniceros premium + pescaderías + vegano + equipamiento + plataformas.' },
       { icon: 'Wrench', title: 'Catálogo Equipamiento Multi-cocina', desc: 'Por concepto: cuchillería japonesa sushi (Tojiro, Yoshihiro) + horno leña pizza (Pizza Party, Ooni Pro) + parrilla argentina + trompo pastor + tandoor portátil + smoker offset texano + wok pro (Wokinox) + sous-vide (Anova, Sammic) + vajilla premium.' },
-      { icon: 'ShieldCheck', title: 'Checklist de Apertura (82 Tareas)', desc: 'Seis fases: constitución y fiscalidad (IAE 677.9, Veri*factu, IVA al 10 %, RGPD y LSSI) · cocina central autorizada, registro sanitario autonómico, APPCC, seguros RC con intoxicación y permisos · equipamiento y proveedores · personal y formación · marca y captación B2C + B2B · primer evento y primeros 90 días.' },
+      { icon: 'ShieldCheck', title: 'Lista de apertura de 82 tareas', desc: 'Seis fases para organizar las altas, la cocina de apoyo, los permisos, el personal, la captación y el primer evento.' },
       { icon: 'LayoutGrid', title: '12 Conceptos Temáticos Pre-empaquetados', desc: 'Sushi-bar omakase + tacos al pastor + trattoria italiana + asado argentino + ceviche peruano + marisquería gallega + tandoor indio + mediterráneo + vegano premium + brasileño rodízio + BBQ texano + brunch internacional. Cada uno con menú + ambientación + equipamiento + operativa.' },
       { icon: 'ScrollText', title: 'Modelos Contrato B2C + B2B Corporate', desc: 'Plantillas legales editables: B2C particular (boda multicultural, cumpleaños temático, aniversarios) + B2B corporate (brand event, embajada, festival gastronómico, planner) con MSA acuerdo marco anual, confidencialidad y propiedad intelectual del menú multi-concepto.' },
       { icon: 'Utensils', title: 'Carta 12 Menús Cocinas del Mundo', desc: 'Boda multicultural premium 6 estaciones + activación previa + tasting Asia 7 pasos + mexicano Día de Muertos + italiano trattoria + argentino tradicional + peruano Lima + indio Bollywood + griego/turco + vegano premium + BBQ texano + brunch internacional + mariscada gallega.' },
@@ -144,12 +154,12 @@ const data: PlanNegocioData = {
 
   why: {
     subtitle:
-      'No es otra plantilla genérica. Es el único plan completo del mercado español para montar tu catering temático multi-concepto premium: 11 entregables con 12 cocinas del mundo, 96 proveedores especializados (importadores asiáticos, latinos, italianos, BBQ texano), un plan financiero de 9 hojas con la fiscalidad española y un checklist de apertura de 82 tareas.',
+      'Decide cuántas estaciones de cocina puedes ofrecer con el personal y el equipo que tienes. Ajusta el presupuesto si cambian los invitados o la duración del servicio.',
     reasons: [
-      { icon: 'Globe', title: 'Único Plan España con Modelo Multi-concepto', desc: 'El ÚNICO plan del mercado español que enseña a montar 3-5 cocinas del mundo en paralelo en un mismo evento (sushi-bar + pizza al horno de leña + asado argentino simultáneamente), no monoconcepto. La calculadora suma el coste de cada estación temática en directo y te da el precio por invitado con el margen que tú fijes.' },
+      { icon: 'Globe', title: 'Varias cocinas en un evento', desc: 'Cruza la carta de cada estación con el equipo necesario y comprueba qué preparaciones puedes adelantar en la cocina central.' },
       { icon: 'BarChart3', title: 'Modelo Dual B2C Bodas Multiculturales + B2B Corporate', desc: 'Caso de ejemplo con 130 eventos al año: 45 de particulares (bodas multiculturales, cumpleaños temáticos, aniversarios) y 85 de empresa (corporate brand events, coffee breaks, cócteles, comidas y Navidad). Calculadora con selector particular / empresa (precio con IVA o «+ IVA» y tramos de cancelación de cada canal) y modelos de contrato para cada uno.' },
       { icon: 'ShieldCheck', title: '96 Proveedores · 12 Cocinas del Mundo', desc: 'Importadores asiáticos premium (EMB Food, Cominport, Garmiko) + latinos/mexicanos (Importaciones Cuesta, CMA, Jasa, Maíz Maya) + italiano (Caputo, Italfoods) + indio (Spice Box, Patak\'s, TRS) + BBQ texano (ALEXS, Smokefire) + carniceros premium + pescaderías + vegano + equipamiento + plataformas.' },
-      { icon: 'Banknote', title: 'Caso Calculado, sin Obra de Cocina', desc: 'El caso de ejemplo factura 447.850 € sin IVA el primer año (130 eventos de 65 invitados a 53 € sin IVA) y alcanza el punto de equilibrio en torno a 108 eventos al año. Unos 130.000 € de inversión total, fondo de maniobra incluido: furgoneta frigorífica, estaciones temáticas, menaje y lanzamiento, trabajando desde una cocina central compartida y autorizada. Pago único, sin suscripciones.' },
+      { icon: 'Banknote', title: 'Ejemplo de catering', desc: 'Compara la facturación de varios eventos con los gastos de alquiler de la cocina compartida y el coste de cada estación.' },
     ],
     compatLabel: 'Compatible con cualquier software ofimático:',
     compatPills: [
@@ -212,44 +222,7 @@ const data: PlanNegocioData = {
   },
 
   // FAQ on-page (acordeón) — VERBATIM de FaqAccordion.tsx (8 preguntas; más largas que schema.faqs)
-  faqs: [
-    {
-      q: '¿Para quién está pensado este plan?',
-      a: 'Para chefs y emprendedores en España que quieren montar un servicio premium de catering temático para eventos especializado en cocinas del mundo (japonés, mexicano, italiano, argentino, peruano, indio, vegano, BBQ texano, mediterráneo, etc.). Cubre tanto el cliente B2C (bodas multiculturales, cumpleaños temáticos, aniversarios) como el B2B (corporate brand events, embajadas, wedding planners, agencias eventos, hoteles boutique 4-5 estrellas, festivales gastronómicos). Es el único plan del mercado español enfocado en multi-concepto, no en monoproducto.',
-    },
-    {
-      q: '¿Qué hace este kit diferente del Parrillero, Paellero o Chef Privado?',
-      a: 'Esos productos son monoconcepto (un único producto/servicio: parrilla, paella o chef privado). Este es el ÚNICO multi-concepto: enseña a montar 3-5 cocinas del mundo en paralelo en un mismo evento (ejemplo: sushi-bar + pizza al horno de leña + asado argentino simultáneamente). Cada estación temática en directo suma su coste (gas, montaje y menaje específico) y la calculadora te sugiere un cocinero más por estación; con eso te da el precio por invitado con el margen que tú fijes. Pensado para emprendedores que quieren un sistema operativo, no una receta.',
-    },
-    {
-      q: '¿Sirve si nunca he montado mi propio negocio antes?',
-      a: 'Sí. El plan está pensado para chefs que arrancan desde cero. El checklist de apertura reúne 82 tareas en 6 fases: SL o autónomo (con la cuota reducida de inicio de actividad, si te aplica), alta en el epígrafe 677.9 del IAE, facturación Veri*factu, IVA al 10 %, contrato de cocina central autorizada, registro sanitario autonómico, APPCC y seguro de responsabilidad civil con cobertura de intoxicación alimentaria. La guía de especialización progresiva te orienta para empezar con 1-2 conceptos dominados y añadir 1-2/año.',
-    },
-    {
-      q: '¿Cuántos conceptos temáticos cubre el plan?',
-      a: 'El plan documenta 12 conceptos pre-empaquetados (sushi-bar omakase, tacos al pastor + trompo móvil, trattoria italiana, asado argentino, ceviche peruano, marisquería gallega, tandoor indio, mediterráneo griego/turco, plant-based premium, brasileño rodízio, BBQ texano slow-smoked, brunch internacional). Cada uno con menú propuesto + equipamiento clave + ambientación + operativa y precio orientativo. La guía de especialización te orienta cómo elegir cuáles dominar primero según tu perfil y zona.',
-    },
-    {
-      q: '¿Qué incluye la plantilla de 96 proveedores?',
-      a: 'Cada proveedor lleva web, zona de cobertura y notas operativas, y una columna de estado que arranca en «Por verificar» para que lleves el seguimiento. 12 bloques: importadores asiáticos premium (EMB Food, Cominport, Garmiko, Janax) + latinos/mexicanos (Importaciones Cuesta, CMA, Jasa Internacional, Maíz Maya) + italiano/mediterráneo (Caputo Harinas, Italfoods, Galbani) + indio/tandoor (Spice Box, Patak\'s, TRS Foods, Bombay Spices, iCatering Indian) + BBQ texano (ALEXS BBQ, Dame la Brasa, Smokefire) + carniceros premium (Cesáreo Gómez, Discarlux, El Capricho León, Treviño) + pescaderías + vegano + equipamiento (Wokinox, Josper, Pizza Party, Sammic) + vajilla (Pordamsa, Steelite, Schönwald) + plataformas. Confirma disponibilidad y condiciones con cada uno antes de pedir.',
-    },
-    {
-      q: '¿Cómo cubre el plan la normativa sanitaria del catering?',
-      a: 'Con la sección de aspectos legales del plan de negocio y la fase 2 del checklist: cocina central autorizada (para eventos no se puede cocinar en casa, RD 1021/2022), inscripción en el registro sanitario de tu comunidad autónoma previa declaración responsable (el RGSEAA, sólo si suministras a otros establecimientos), transporte en vehículo ATP, seguros y permisos de evento. Los trámites y plazos concretos los fija tu comunidad y tu ayuntamiento: confírmalos antes de abrir. Además, el manual técnico trae el APPCC multi-concepto (cada concepto tiene riesgos distintos: pescado crudo sushi vs cordero asado argentino vs tandoor indio).',
-    },
-    {
-      q: '¿Sirve para presentar al banco si necesito financiación?',
-      a: 'Sí. El plan financiero Excel tiene 9 hojas: inversión inicial, PyG previsional a 3 años, punto de equilibrio en invitados por evento y en ingresos (el plan en Word lo traduce a eventos al año), escenarios pesimista y optimista, personal, tesorería de 12 meses con el IVA trimestral y financiación con recursos propios, préstamo con carencia, cuadro de amortización y DSCR. El plan de negocio en Word cuenta las mismas cifras. Sirve para presentarlo al banco, aunque la aprobación siempre depende de la entidad.',
-    },
-    {
-      q: '¿Cómo funciona la garantía?',
-      a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-    },
-    {
-      q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-      a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio para Catering & Kit Temático para Eventos» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-    },
-  ],
+  faqs,
 
   cta: {
     headingPre: 'Es Hora de Lanzar tu ',
@@ -289,7 +262,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-finca-eventos-bodas', label: 'Plan Finca de Eventos y Bodas' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.2 · octubre 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'plan-catering-tematico-eventos',

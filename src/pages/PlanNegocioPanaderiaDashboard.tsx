@@ -22,7 +22,7 @@ const TEMPLATES = [
     icon: FileText,
     type: '.docx',
     title: 'Plan de Negocio (Word)',
-    desc: 'Documento Word de 10 secciones: resumen ejecutivo, concepto y propuesta de valor, análisis de mercado, análisis competitivo, plan de marketing y captación, plan de operaciones, estructura organizativa y RRHH, plan financiero, aspectos legales y licencias, y conclusiones y plan de acción. El documento sigue en la versión anterior: sus cifras (facturación, inversión, plantilla) no coinciden todavía con el Excel actualizado — mientras tanto, las cifras válidas son las del plan financiero Excel.',
+    desc: 'Consulta al inicio del plan de 2027 las referencias de mercado y salarios. Las diez secciones conservan ejemplos históricos. Para calcular la inversión, las ventas y los costes de personal de tu panadería, utiliza el Excel financiero.',
   },
   {
     key: 'checklist-apertura',

@@ -17,6 +17,7 @@
 // scaffold/convenciones que KitExcelLandingPage.astro.
 import type { PlanNegocioData } from '../../data/productos/planes/types';
 import Icon from '../Icon.astro';
+import EjemploApertura from './EjemploApertura.astro';
 // Segunda puerta de pago (NOWPayments). Stripe sigue siendo el CTA dorado PRINCIPAL;
 // esto es el botón secundario para quien no tiene tarjeta internacional. Se pinta SÓLO
 // en los productos del allowlist `CRYPTO_PRODUCTS` (env, scope builds): en las demás
@@ -357,6 +358,8 @@ const nlPre = (s: string) => '\n' + s;
       </div>
     </div>
   </section>
+
+  {lang === 'es' && data.apertura && <EjemploApertura caso={data.apertura} />}
 
   {/* ===== 3. CompatibleAppsMarquee (variant="tareas" — título/subtítulo CONSTANTES en la línea) ===== */}
   <section class="py-10 md:py-14 overflow-hidden">

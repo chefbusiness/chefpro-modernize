@@ -1,6 +1,6 @@
 // astro-site/src/data/productos/planes/plan-chef-privado-showcooking-eventos.ts
 // LÍNEA PLANES (sub-línea B "planes de eventos") — mismo template único que bar-restaurante (A) y
-// cocteleria-eventos (B): esqueleto DOM IDÉNTICO, solo cambia el copy. Copy VERBATIM de la SPA:
+// cocteleria-eventos (B): esqueleto DOM IDÉNTICO, solo cambia el copy. Punto de partida de la SPA:
 //   · src/pages/PlanChefPrivadoShowcookingEventos.tsx (Helmet: SEO + 3 JSON-LD, orden de secciones, footer, AlreadyBought)
 //   · src/components/plan-chef-privado-showcooking-eventos/*  (los 10 componentes)
 //   · src/data/testimonials-plan-chef-privado-showcooking-eventos.ts (8 testimonios)
@@ -21,19 +21,55 @@
 // QUIRKS VERBATIM:
 //   · seo.title / hero.titlePre llevan un '&' literal (la SPA lo escribe '&amp;' en JSX Helmet y '&' en
 //     JSON.stringify de los schemas; aquí se escribe '&' y BaseLayout/el template lo escapan igual en HTML).
-//   · schema.faqs (FAQPage JSON-LD) = 5 preguntas (subconjunto corto); faqs on-page (acordeón) = 7, más largas.
 //   · Todas las imágenes del producto son .jpg (no .jpeg como en cocteleria-eventos).
 import type { PlanNegocioData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('plan-chef-privado-showcooking-eventos');
+const faqs = [
+  preguntaEdicion,
+  {
+    q: '¿Para quién está pensado este plan?',
+    a: 'Para chefs profesionales que quieren montar un servicio premium de chef privado y showcooking a domicilio en España. Cubre desde el cliente final particular (cumpleaños, aniversarios, San Valentín, brunch privado, cenas ejecutivas) hasta el cliente B2B (empresas con showcooking corporate, hoteles boutique 4-5 estrellas con servicio in-suite, wedding planners con cenas de ensayo y pre-bodas, agencias de eventos con cooking class team-building y cenas de directiva fin de año).',
+  },
+  {
+    q: '¿Sirve si nunca he montado mi propio negocio antes?',
+    a: 'Sí. El plan está pensado para chefs solopreneurs que arrancan desde cero. Incluye constitución como autónomo (tarifa plana 80 EUR/mes primer año), alta IAE 677.9, plan APPCC móvil adaptado a servicio domiciliario, RGSEAA, seguro RC profesional eventos con cláusula intoxicación. El checklist de 6 fases con 108 hitos no deja que se te escape nada.',
+  },
+  {
+    q: '¿Qué diferencia hay con un Personal Chef o un Caterer?',
+    a: 'El servicio de chef privado se contrata por evento. El chef personal atiende a un cliente de forma recurrente. El catering puede trabajar con una cocina de apoyo y ampliar la dotación en función del aforo.',
+  },
+  {
+    q: '¿Cómo cubre el plan la regulación de catering itinerante por CCAA?',
+    a: 'El anexo organiza las cuestiones que tendrás que consultar en tu comunidad, desde el registro sanitario hasta el transporte de alimentos. Confirma las condiciones vigentes del servicio y del lugar de preparación.',
+  },
+  {
+    q: '¿La plantilla de 96 proveedores incluye contactos verificables?',
+    a: 'Sí. Cada proveedor lleva web, zona de cobertura, notas operativas y estado (validado / investigar). Cuchillería japonesa (Tojiro, Yoshihiro Cutlery, Kai Shun, Misono, Sakai Takayuki) + sous-vide Anova/Polyscience/Sammic + vajilla blanca premium (Pordamsa, Steelite, Schönwald, Villeroy & Boch, Rosenthal) + carniceros premium (Cesáreo Gómez, Discarlux, Treviño, El Capricho León) + pescaderías Coruñesas + microbrotes (Aitana, MyHerbs, Petras) + caviar Riofrío + trufa Soria + AOVE DO (Castillo de Canena, Oro Bailén, Núñez de Prado). Verifica con cada uno antes de cerrar acuerdos.',
+  },
+  {
+    q: '¿Sirve para presentar al banco si necesito financiación?',
+    a: 'Puedes usar la previsión a tres años y el desglose de la inversión para explicar el proyecto. Completa el modelo con presupuestos actuales y pregunta a tu entidad qué justificantes necesita.',
+  },
+  {
+    q: '¿Cómo funciona la garantía?',
+    a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
+  },
+  {
+    q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
+    a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Chef Privado / Showcooking a Domicilio» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tarta» es «pastel» en México y «torta» en Argentina; «nevera» es «refrigerador» en México y «heladera» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
+  },
+];
 
 const data: PlanNegocioData = {
+  apertura,
   slug: 'plan-chef-privado-showcooking-eventos',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_CHEF_PRIVADO_SHOWCOOKING',
 
   seo: {
-    title:
-      'Plan de Negocio & Kit Chef Privado / Showcooking a Domicilio — 11 Entregables | AI Chef Pro',
-    description:
-      'Plan + kit profesional completo para montar tu servicio premium de chef privado y showcooking a domicilio en España 2026. Modelo dual B2C íntimo + B2B corporate. 11 entregables: DOCX 60+ pp + Plan Financiero Excel + 96 proveedores premium + Catálogo cuchillería japonesa + Manual técnico APPCC móvil + Carta 12 menús + Modelos contrato B2C/B2B + Guía sistemas Chef Privado vs Personal Chef vs Caterer. Inversión desde 4.500 EUR. €45.',
+    title: apertura.title,
+    description: apertura.description,
     keywords:
       'plan de negocio chef privado, showcooking a domicilio, personal chef España, cena privada premium, chef boda boutique, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-plan-chef-privado-showcooking-eventos.jpg',
@@ -42,37 +78,9 @@ const data: PlanNegocioData = {
   schema: {
     productName:
       'Plan de Negocio & Kit de Chef Privado / Showcooking a Domicilio — 11 Entregables',
-    productDescription:
-      'Plan + kit profesional completo para montar un servicio premium de chef privado y showcooking a domicilio en España 2026. Modelo dual B2C íntimo (cenas en pareja, cumpleaños, aniversarios, brunch privado) + B2B corporate (showcooking empresa, hoteles boutique, wedding planners, cooking class team-building, cena directiva fin de año). Incluye DOCX 60+ pp, Plan Financiero Excel con mix B2C+B2B, Calculadora Pricing dual, plantilla de 96 proveedores premium (cuchillería japonesa, vajilla Pordamsa, AOVE DO, caviar Riofrío), catálogo equipamiento + cuchillería, manual técnico servicio domicilio APPCC móvil con 7 PCC, carta de 12 menús temáticos, modelos de contrato B2C+B2B con confidencialidad y MSA, 10 experiencias temáticas, guía sistemas Chef Privado vs Personal Chef vs Caterer y checklist de apertura con anexo regulación CCAA catering itinerante.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '45.00',
-    priceValidUntil: '2026-12-31',
-    // FAQPage schema (5 preguntas — subconjunto VERBATIM del Helmet; on-page tiene 7, más largas)
-    faqs: [
-      {
-        q: '¿Para quién está pensado este plan?',
-        a: 'Para chefs profesionales que quieren montar un servicio premium de chef privado y showcooking a domicilio en España. Cubre cliente final particular (cumpleaños, aniversarios, San Valentín, brunch privado) y B2B (showcooking corporate, hoteles boutique 4-5*, wedding planners, agencias con cooking class team-building y cenas directiva fin de año).',
-      },
-      {
-        q: '¿Qué diferencia hay con un Personal Chef o un Caterer?',
-        a: 'Mucha. Chef Privado (modelo por evento, ticket 580-2.200 EUR, marca personal, multi-cliente), Personal Chef (recurrente con 1-3 clientes high-net-worth, 1.800-4.500 EUR/mes), Caterer (escalable con cocina central y plantilla, 8.000-150.000 EUR por evento). El plan recomienda empezar siempre por chef privado y pivotar después si encaja con tu vida y negocio.',
-      },
-      {
-        q: '¿Cómo cubre la regulación de catering itinerante por CCAA?',
-        a: 'Anexo dedicado con resumen operativo de 17 CCAA: tipo de Registro Sanitario + RGSEAA, requisitos cocina del cliente, normativa transporte alimentos, etiquetado bilingüe Cataluña/País Vasco, trámites telemáticos vs presenciales y plazos por CCAA.',
-      },
-      {
-        q: '¿Sirve para presentar al banco?',
-        a: 'Sí. Plan Financiero Excel con P&L 3 años, break-even 9-12 eventos/mes año 1, 3 escenarios de inversión (4.500 / 11.500 / 30.000 EUR), mix B2C+B2B desglosado y plan de cashflow con picos diciembre y verano. Formato ICO/microcrédito.',
-      },
-      {
-        q: '¿Cómo funciona la garantía?',
-        a: '30 días de devolución completa sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-      },
-      {
-        q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-        a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Chef Privado / Showcooking a Domicilio» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tarta» es «pastel» en México y «torta» en Argentina; «nevera» es «refrigerador» en México y «heladera» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-      },
-    ],
+    faqs,
     breadcrumbName: 'Plan de Negocio Chef Privado / Showcooking',
   },
 
@@ -101,17 +109,16 @@ const data: PlanNegocioData = {
   },
 
   hero: {
-    badge: 'El plan más completo de España para montar tu servicio premium de chef privado y showcooking a domicilio',
+    badge: edicionApertura,
     titlePre: 'Plan de Negocio & Kit de ',
     titleGold: 'Chef Privado / Showcooking',
     titleSubtitle: 'a Domicilio — 11 Entregables Profesionales',
-    description:
-      'El kit profesional para montar tu empresa de chef privado y showcooking a domicilio en España. Modelo dual B2C íntimo (cenas en pareja, cumpleaños, aniversarios, brunch privado) + B2B corporate (showcooking empresa, hoteles boutique, wedding planners, cooking class team-building), con 96 proveedores premium validados. Inversión 5-9x menor que un restaurante con local fijo.',
+    description: 'Presupuesta una cena privada y un servicio de cocina en directo para una empresa. Compara el equipo, los desplazamientos y las horas de trabajo de cada encargo.',
     checkItems: [
-      'Plan de negocio DOCX completo (60+ pp.) con anexo regulación CCAA catering itinerante',
+      'Plan de negocio en Word con anexo sobre catering itinerante',
       'Plan Financiero Excel: P&L 3 años con mix B2C 40 % + B2B 60 % sin estacionalidad fuerte',
       'Plantilla 96 proveedores reales (cuchillería japonesa, vajilla premium, AOVE DO, microbrotes)',
-      'Catálogo equipamiento + cuchillería + vajilla con marcas y modelos validados',
+      'Catálogo de cuchillería, vajilla y equipamiento para el servicio',
       'Manual técnico servicio domicilio: 7 PCC APPCC móvil + cronograma + estaciones de trabajo',
       '10 experiencias temáticas + Guía sistemas Chef Privado vs Personal Chef vs Caterer',
       '2 modelos de contrato (B2C particular + B2B corporate con confidencialidad y MSA)',
@@ -122,10 +129,10 @@ const data: PlanNegocioData = {
 
   grid: {
     subtitle:
-      '11 entregables profesionales con datos reales del mercado español 2026 para validar la viabilidad de tu servicio premium de chef privado y showcooking a domicilio.',
+      'Organiza el servicio en casa del cliente, desde la primera propuesta hasta el cierre de la cuenta.',
     templates: [
-      { icon: 'FileText', title: 'Plan de Negocio DOCX (60+ pp.)', desc: 'Análisis mercado España 2026, segmentación dual B2C íntimo + B2B corporate, modelo sin local fijo, anexo regulación CCAA catering itinerante, financiero 3 años, riesgos, roadmap.' },
-      { icon: 'Coins', title: 'Plan Financiero Excel (6 hojas)', desc: 'P&L 3 años con mix B2C 40 % + B2B 60 %, inversión 4.500-30.000 EUR según escenario, sin estacionalidad fuerte (picos diciembre + verano), break-even por número de eventos.' },
+      { icon: 'FileText', title: 'Plan de negocio en Word', desc: 'Estudio del mercado, cenas privadas y eventos de empresa, operativa sin local fijo y requisitos por comunidad autónoma.' },
+      { icon: 'Coins', title: 'Plan financiero en Excel de 6 hojas', desc: 'Presupuesto de inversión, ingresos de particulares y empresas, proyección a tres años y punto de equilibrio por número de eventos.' },
       { icon: 'Calculator', title: 'Calculadora Pricing B2C + B2B', desc: 'Excel con fórmulas duales B2C cena íntima + B2B corporate showcooking. Inputs: pax, distancia, tipo experiencia, nivel menú (estándar/premium/exclusivo), pairing, branded ⇒ precio sugerido + margen. 10 ejemplos validados.' },
       { icon: 'Truck', title: 'Plantilla 96 Proveedores Reales', desc: 'Cuchillería japonesa (Tojiro, Yoshihiro, Kai Shun) + sous-vide Anova/Polyscience + vajilla Pordamsa/Steelite/Schönwald + carniceros premium (Cesáreo Gómez, Discarlux) + AOVE DO Castillo de Canena + microbrotes + caviar Riofrío + trufa Soria.' },
       { icon: 'Wrench', title: 'Catálogo Equipamiento + Cuchillería', desc: 'Cuchillería japonesa (gyuto, petty, sujihiki) + inducción portátil Vollrath/Iwatani + sous-vide + vajilla blanca premium + cristalería + uniformidad chef + furgoneta. Marcas, modelos y precios validados.' },
@@ -146,12 +153,12 @@ const data: PlanNegocioData = {
 
   why: {
     subtitle:
-      'No es otra plantilla genérica. Es el único plan completo de España para montar tu empresa premium de chef privado y showcooking a domicilio: 11 entregables reales con datos del mercado 2026, anexo regulación CCAA catering itinerante y modelo dual B2C íntimo + B2B corporate.',
+      'Calcula si te conviene aceptar un encargo teniendo en cuenta las compras, el trayecto y la preparación de la cocina del cliente.',
     reasons: [
-      { icon: 'Home', title: 'Único Plan España con Anexo CCAA Catering Itinerante', desc: 'Anexo dedicado con resumen operativo de 17 comunidades autónomas: tipo de Registro Sanitario CCAA + RGSEAA, requisitos sobre la cocina del cliente, normativa de transporte de alimentos, etiquetado bilingüe (Cataluña, País Vasco) y plazos de trámites por CCAA.' },
+      { icon: 'Home', title: 'Preparación del servicio', desc: 'Revisa con la autoridad competente las condiciones sanitarias de la elaboración, el transporte y el servicio en destino.' },
       { icon: 'BarChart3', title: 'Modelo Dual B2C Íntimo + B2B Corporate', desc: 'Mix B2C 40 % (cenas en pareja, cumpleaños, aniversarios, brunch privado) + B2B 60 % (showcooking corporate, hoteles boutique 4-5*, wedding planners, cooking class team-building, cena directiva fin de año). Calculadora pricing dual y modelos de contrato para cada canal.' },
-      { icon: 'ShieldCheck', title: '96 Proveedores Premium Validados', desc: 'Cuchillería japonesa (Tojiro, Yoshihiro, Kai Shun, Misono, Sakai Takayuki) + sous-vide Anova/Polyscience/Sammic + vajilla Pordamsa/Steelite/Schönwald + carniceros premium Cesáreo Gómez/Discarlux/El Capricho León + caviar Riofrío + trufa Soria + AOVE DO Castillo de Canena.' },
-      { icon: 'Banknote', title: 'Inversión Mínima 4.500 EUR', desc: '5-9x menor que un restaurante con local fijo (70-130K EUR). Escenario mínimo viable, recomendado 11.500 EUR o premium hasta 30.000 EUR. Break-even 9-12 eventos/mes año 1. Pago único, sin suscripciones.' },
+      { icon: 'ShieldCheck', title: 'Directorio de proveedores', desc: 'Contrasta precios, disponibilidad y zonas de reparto de proveedores de menaje, equipo y producto.' },
+      { icon: 'Banknote', title: 'Tres opciones de inversión', desc: 'Compara las partidas de vehículo, vajilla, cuchillería, frío portátil y captación de clientes de cada escenario.' },
     ],
     compatLabel: 'Compatible con cualquier software ofimático:',
     compatPills: [
@@ -214,40 +221,7 @@ const data: PlanNegocioData = {
   },
 
   // FAQ on-page (acordeón) — VERBATIM de FaqAccordion.tsx (7 preguntas; más largas que schema.faqs)
-  faqs: [
-    {
-      q: '¿Para quién está pensado este plan?',
-      a: 'Para chefs profesionales que quieren montar un servicio premium de chef privado y showcooking a domicilio en España. Cubre desde el cliente final particular (cumpleaños, aniversarios, San Valentín, brunch privado, cenas ejecutivas) hasta el cliente B2B (empresas con showcooking corporate, hoteles boutique 4-5 estrellas con servicio in-suite, wedding planners con cenas de ensayo y pre-bodas, agencias de eventos con cooking class team-building y cenas de directiva fin de año).',
-    },
-    {
-      q: '¿Sirve si nunca he montado mi propio negocio antes?',
-      a: 'Sí. El plan está pensado para chefs solopreneurs que arrancan desde cero. Incluye constitución como autónomo (tarifa plana 80 EUR/mes primer año), alta IAE 677.9, plan APPCC móvil adaptado a servicio domiciliario, RGSEAA, seguro RC profesional eventos con cláusula intoxicación. El checklist de 6 fases con 108 hitos no deja que se te escape nada.',
-    },
-    {
-      q: '¿Qué diferencia hay con un Personal Chef o un Caterer?',
-      a: 'Mucha. El plan incluye una guía dedicada que clarifica las tres figuras: Chef Privado (modelo por evento, ticket 580-2.200 EUR, marca personal, multi-cliente), Personal Chef (recurrente con 1-3 clientes fijos high-net-worth, 1.800-4.500 EUR/mes, exclusividad parcial) y Caterer (escalable con cocina central y plantilla, 8.000-150.000 EUR por evento). El plan recomienda empezar siempre por chef privado y pivotar después si encaja con tu vida y negocio.',
-    },
-    {
-      q: '¿Cómo cubre el plan la regulación de catering itinerante por CCAA?',
-      a: 'Con un anexo dedicado dentro del Plan de Negocio. Resumen operativo de 17 comunidades autónomas con: tipo de Registro Sanitario CCAA + RGSEAA, requisitos sobre la cocina del cliente, cumplimiento normativa transporte alimentos, etiquetado bilingüe (Cataluña, País Vasco), trámites telemáticos vs presenciales y plazos por CCAA. Plus orientación regulatoria sobre la cocina del cliente final.',
-    },
-    {
-      q: '¿La plantilla de 96 proveedores incluye contactos verificables?',
-      a: 'Sí. Cada proveedor lleva web, zona de cobertura, notas operativas y estado (validado / investigar). Cuchillería japonesa (Tojiro, Yoshihiro Cutlery, Kai Shun, Misono, Sakai Takayuki) + sous-vide Anova/Polyscience/Sammic + vajilla blanca premium (Pordamsa, Steelite, Schönwald, Villeroy & Boch, Rosenthal) + carniceros premium (Cesáreo Gómez, Discarlux, Treviño, El Capricho León) + pescaderías Coruñesas + microbrotes (Aitana, MyHerbs, Petras) + caviar Riofrío + trufa Soria + AOVE DO (Castillo de Canena, Oro Bailén, Núñez de Prado). Verifica con cada uno antes de cerrar acuerdos.',
-    },
-    {
-      q: '¿Sirve para presentar al banco si necesito financiación?',
-      a: 'Sí. El Plan Financiero Excel incluye P&L previsional 3 años, punto de equilibrio (9-12 eventos/mes break-even año 1), 3 escenarios de inversión (4.500 € mínimo viable / 11.500 € recomendado / 30.000 € premium), mix B2C+B2B desglosado, plan de cashflow con picos diciembre y verano. Es el formato estándar que piden bancos para microcrédito o ICO emprendedores.',
-    },
-    {
-      q: '¿Cómo funciona la garantía?',
-      a: '30 días de devolución completa. Si el plan no cumple tus expectativas, te devolvemos el 100 % del importe sin preguntas. Los 11 entregables son tuyos para siempre + actualizaciones gratuitas.',
-    },
-    {
-      q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-      a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Chef Privado / Showcooking a Domicilio» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tarta» es «pastel» en México y «torta» en Argentina; «nevera» es «refrigerador» en México y «heladera» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-    },
-  ],
+  faqs,
 
   cta: {
     headingPre: 'Es Hora de Lanzar tu ',
@@ -255,9 +229,9 @@ const data: PlanNegocioData = {
     subtitle:
       'No dejes pasar esta oportunidad. Únete a chefs privados, personal chefs y showcookers corporate que ya escalaron su servicio a domicilio con un plan adaptado al mercado español premium.',
     items: [
-      'Plan de Negocio DOCX 60+ pp. + Plan Financiero Excel 6 hojas',
+      'Plan de negocio en Word y plan financiero en Excel de 6 hojas',
       'Calculadora Pricing B2C íntimo + B2B corporate + Plantilla 96 proveedores premium',
-      'Catálogo cuchillería japonesa + vajilla + sous-vide (marcas y precios validados)',
+      'Catálogo de cuchillería, vajilla y equipo de cocción al vacío',
       'Manual técnico APPCC móvil + Carta 12 menús temáticos + 10 experiencias',
       'Modelos contrato B2C + B2B + Guía sistemas Chef Privado vs Personal Chef vs Caterer',
       'Checklist apertura 6 fases + anexo regulación CCAA catering itinerante',
@@ -285,7 +259,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-parrillero-asador-eventos', label: 'Plan Parrillero Eventos' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'plan-chef-privado-showcooking-eventos',

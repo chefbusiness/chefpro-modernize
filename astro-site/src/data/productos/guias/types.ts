@@ -158,7 +158,7 @@ export interface GuiaData {
     productName: string;
     productDescription: string;
     price: string;          // "85.00"
-    priceValidUntil: string; // "2026-12-31"
+    priceValidUntil?: string; // Solo cuando la oferta tiene una fecha límite confirmada.
     /** Opcional desde 2026-08-21: sin sistema real de reseñas NO se emite (riesgo de acción
      *  manual de Google por reseñas autoeditadas). Si se omite, el Product schema va sin él. */
     aggregateRating?: { ratingValue: string; reviewCount: string; bestRating: string; worstRating: string };
@@ -172,4 +172,5 @@ export interface GuiaData {
    *  «Producto actualizado · Versión 2.0 · agosto 2026». Solo la pintan los kits que
    *  la definen; el resto no cambia. */
   updateNote?: string;
+  apertura?: import('../aperturas').EjemploApertura;
 }

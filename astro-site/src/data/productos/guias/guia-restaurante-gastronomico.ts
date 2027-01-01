@@ -3,14 +3,28 @@
 // src/components/guia-restaurante-gastronomico/* + data/testimonials-guia-restaurante-gastronomico.ts.
 // Avatares de testimonios: import '@/assets/avatars/avatar-N.jpg' → ruta pública '/avatars/avatar-N.jpg'.
 import type { GuiaData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('guia-restaurante-gastronomico');
+const faqs = [
+  preguntaEdicion,
+  { q: '¿Cuánto cuesta montar un restaurante gastronómico?', a: apertura.ejemplo },
+  { q: '¿Sirve para cualquier tipo de restaurante?', a: 'Está diseñada específicamente para restaurantes de alta cocina y fine dining (65 plazas). Dicho esto, la base de planificación financiera, legal y operativa es aplicable a cualquier restaurante de nivel medio-alto que aspire a la excelencia.' },
+  { q: '¿Incluye información sobre cómo aspirar a Estrella Michelin?', a: "Sí. Los capítulos 17, 18 y 19 cubren en detalle cómo aspirar a Estrella Michelin, Sol Repsol y The World's 50 Best. Incluye criterios de evaluación, qué buscan los inspectores y un checklist de 45 ítems como bonus." },
+  { q: '¿Las plantillas Excel incluyen fórmulas?', a: 'Sí. Las 10 plantillas Excel incluyen fórmulas automáticas: plan financiero con P&L y break-even, escandallos por plato, calculadora de menú engineering (matrix Stars/Plowhorses/Puzzles/Dogs), cronograma Gantt y más.' },
+  { q: '¿El DOCX es editable?', a: 'Sí. Recibes dos versiones: el PDF editorial con diseño profesional para leer y consultar, y el DOCX editable para personalizar, añadir notas, adaptar a tu proyecto y presentar a socios o inversores.' },
+  { q: '¿Hay garantía de devolución?', a: '30 días de garantía completa. Si no estás satisfecho con el contenido, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones.' },
+  { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Restaurante Gastronómico» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },
+];
 
 const data: GuiaData = {
+  apertura,
   slug: 'guia-restaurante-gastronomico',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_GUIA_RESTAURANTE_GASTRONOMICO',
 
   seo: {
-    title: 'Cómo Montar un Restaurante Gastronómico 65 Plazas — Guía España (Michelin · Sol Repsol) | AI Chef Pro',
-    description: 'Guía premium para montar un restaurante gastronómico en España: 22 capítulos, 24 páginas, plan financiero, diseño de cocina y sala, brigada, bodega, Michelin, Sol Repsol. 10 plantillas Excel + 8 checklists + business plan. 85 EUR.',
+    title: apertura.title,
+    description: apertura.description,
     keywords: 'como montar restaurante gastronomico, abrir restaurante fine dining, estrella michelin requisitos, sol repsol restaurante, plan financiero restaurante, equipamiento cocina profesional, brigada cocina, restaurante 65 plazas, AI Chef Pro',
     ogImage: 'https://aichef.pro/lovable-uploads/ai-gallery/guia-gastro-hero.jpg',
   },
@@ -18,13 +32,13 @@ const data: GuiaData = {
   showCompatibleApps: true, // John 11-oct-2026: el carrusel de logos va en todas las landings
 
   hero: {
-    badge: 'Solo el 15% de los restaurantes gastronómicos supera los 3 años — los que planifican bien, lo logran',
+    badge: edicionApertura,
     titlePre: 'Cómo Montar un ',
     titleGold: 'Restaurante Gastronómico',
     subtitleLine: '65 Plazas · Guía Completa España (Michelin · Sol Repsol)',
-    description: 'Guía completa con 22 capítulos, 24 páginas, 10 plantillas Excel, 8 checklists, business plan modelo y manual de servicio. Todo para abrir tu restaurante fine dining.',
+    description: 'Calcula cuánto aporta cada menú degustación, reserva caja para la apertura y comprueba si el equipo previsto cubre los servicios de la semana.',
     checkItems: [
-      'Guía completa PDF + DOCX editable (22 capítulos, 24 páginas)',
+      'Guía completa PDF + DOCX editable (22 capítulos)',
       '10 plantillas Excel con fórmulas: plan financiero, escandallos, menú engineering',
       '8 checklists de apertura incluyendo preparación Michelin y Sol Repsol',
       'Business Plan modelo para presentar a bancos e inversores',
@@ -64,9 +78,9 @@ const data: GuiaData = {
     subtitle: 'Todo lo que necesitas saber para montar tu restaurante gastronómico en España, escrito por un chef en cocina desde los 17 años y consultor gastronómico desde 2010.',
     chapters: [
       { icon: 'Building2', num: '01', title: 'Qué es un Restaurante Gastronómico', desc: 'Definición, categorías (fine dining, casual fine, tasting menu) y diferencias con la restauración convencional.' },
-      { icon: 'TrendingUp', num: '02', title: 'El Mercado de la Alta Cocina en España 2026', desc: 'Datos del sector, ticket medio, tendencias de gasto y ciudades con mayor demanda gastronómica.' },
+      { icon: 'TrendingUp', num: '02', title: 'Estudio del mercado de alta cocina', desc: 'Ticket medio, demanda gastronómica y gasto por comensal para contrastar con las propuestas de tu ciudad.' },
       { icon: 'Briefcase', num: '03', title: 'Modelos de Negocio', desc: "Menú degustación, carta premium, omakase, chef's table. Pros, contras y márgenes de cada formato." },
-      { icon: 'Calculator', num: '04', title: 'Estudio de Viabilidad y Plan Financiero', desc: 'Inversión 500K-900K€, P&L mensual, food cost 25-28%, break-even y proyecciones a 3 años.' },
+      { icon: 'Calculator', num: '04', title: 'Viabilidad y plan financiero', desc: 'Presupuesto por partidas de cocina, sala y bodega. Tres escenarios de inversión con fondo de maniobra.' },
       { icon: 'Scale', num: '05', title: 'Requisitos Legales en España', desc: 'Licencias, registro sanitario, Hacienda, seguros, LOPD, normativa de terraza y alcohol.' },
       { icon: 'ShieldCheck', num: '06', title: 'APPCC y Seguridad Alimentaria', desc: 'Plan APPCC obligatorio, trazabilidad premium, alérgenos, control de temperaturas y auditorías.' },
       { icon: 'MapPin', num: '07', title: 'Ubicación y Local', desc: 'Zonas prime, metros mínimos para 65 plazas, accesibilidad, aparcamiento y entorno competitivo.' },
@@ -75,7 +89,7 @@ const data: GuiaData = {
       { icon: 'Armchair', num: '10', title: 'Diseño de Sala para 65 Plazas', desc: 'Distribución, iluminación, acústica, mobiliario premium, interiorismo y experiencia del comensal.' },
       { icon: 'GlassWater', num: '11', title: 'Vajilla, Cristalería y Cubertería Premium', desc: 'Selección de marcas (Riedel, Zwiesel, RAK), inversión por cubierto y reposición anual.' },
       { icon: 'Wine', num: '12', title: 'Bodega y Servicio de Vinos', desc: 'Diseño de carta de vinos, maridajes, almacenamiento, sommelier y márgenes por copa/botella.' },
-      { icon: 'Users', num: '13', title: 'Brigada de Cocina (12-17 personas)', desc: 'Organigrama, perfiles, salarios España 2026, turnos, formación continua y retención de talento.' },
+      { icon: 'Users', num: '13', title: 'Brigada de cocina de 12 a 17 personas', desc: 'Perfiles, turnos y formación del equipo. Cómo revisar salarios y complementos según la jornada y el convenio.' },
       { icon: 'UserCheck', num: '14', title: 'Equipo de Sala (9-12 personas)', desc: 'Maître, sumiller, jefes de rango, runners. Salarios, formación en protocolo y gestión de turnos.' },
       { icon: 'UtensilsCrossed', num: '15', title: 'Menú Engineering para Fine Dining', desc: 'Diseño de carta, food cost por plato, matrix Stars/Plowhorses/Puzzles/Dogs y pricing psicológico.' },
       { icon: 'Leaf', num: '16', title: 'Proveedores Km0 y Producto de Temporada', desc: 'Red de proveedores locales, lonjas, huertos propios, temporalidad y trazabilidad del producto.' },
@@ -84,7 +98,7 @@ const data: GuiaData = {
       { icon: 'Globe', num: '19', title: "The World's 50 Best", desc: 'Cómo funciona el ranking, votantes, categorías y qué hacer para entrar en el radar internacional.' },
       { icon: 'Megaphone', num: '20', title: 'Marketing, PR y Lanzamiento', desc: 'Estrategia pre-apertura, prensa gastronómica, influencers food, redes sociales y evento inaugural.' },
       { icon: 'Tablet', num: '21', title: 'Tecnología para Fine Dining', desc: 'TPV, reservas (TheFork, Resy), CRM de comensales, gestión de alérgenos y digitalización discreta.' },
-      { icon: 'Sparkles', num: '22', title: 'Tendencias 2025-2026', desc: 'Sostenibilidad, fermentación, cocina vegetal, experiencias inmersivas, IA aplicada y nuevos formatos.' },
+      { icon: 'Sparkles', num: '22', title: 'Tendencias de la edición original', desc: 'Fermentación, cocina vegetal, experiencias inmersivas, tecnología y formatos de servicio.' },
     ],
   },
 
@@ -97,7 +111,7 @@ const data: GuiaData = {
   why: {
     reasons: [
       { icon: 'UtensilsCrossed', title: 'Escrita por un Profesional', desc: 'Chef desde los 17 años y consultor desde 2010, 200+ aperturas asesoradas, clientes con Estrella Michelin y Soles Repsol. Experiencia real, no teoría de manual.' },
-      { icon: 'Calculator', title: 'Números Reales, No Fantasía', desc: 'Inversión real (500K-900K€), food cost 25-28%, salarios España 2026, márgenes por cubierto y punto de equilibrio calculado.' },
+      { icon: 'Calculator', title: 'Coste por cubierto', desc: 'Calcula el margen de cada menú y las ventas necesarias para sostener la brigada y la inversión en cocina y bodega.' },
       { icon: 'FileSpreadsheet', title: 'Incluye Plantillas por Valor de 100€+', desc: 'Plan financiero completo, escandallos por plato, menú engineering matrix, cronograma Gantt de apertura y más — todo en Excel con fórmulas.' },
       { icon: 'RefreshCw', title: 'Un Consultor Cobra 3.000-20.000€', desc: 'La misma información que reciben los clientes de consultoría gastronómica premium, en formato guía por un pago único de 85€.' },
     ],
@@ -129,21 +143,13 @@ const data: GuiaData = {
     text: 'Si la guía no te aporta valor real para montar tu restaurante gastronómico, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones. Tienes 30 días para decidir.',
   },
 
-  faqs: [
-    { q: '¿Cuánto cuesta montar un restaurante gastronómico?', a: 'Entre 500.000€ y 900.000€ dependiendo de la ubicación, nivel de acabados, equipamiento de cocina y tamaño de la bodega. La guía desglosa cada partida con costes reales del mercado español en el capítulo 4 y las plantillas Excel.' },
-    { q: '¿Sirve para cualquier tipo de restaurante?', a: 'Está diseñada específicamente para restaurantes de alta cocina y fine dining (65 plazas). Dicho esto, la base de planificación financiera, legal y operativa es aplicable a cualquier restaurante de nivel medio-alto que aspire a la excelencia.' },
-    { q: '¿Incluye información sobre cómo aspirar a Estrella Michelin?', a: "Sí. Los capítulos 17, 18 y 19 cubren en detalle cómo aspirar a Estrella Michelin, Sol Repsol y The World's 50 Best. Incluye criterios de evaluación, qué buscan los inspectores y un checklist de 45 ítems como bonus." },
-    { q: '¿Las plantillas Excel incluyen fórmulas?', a: 'Sí. Las 10 plantillas Excel incluyen fórmulas automáticas: plan financiero con P&L y break-even, escandallos por plato, calculadora de menú engineering (matrix Stars/Plowhorses/Puzzles/Dogs), cronograma Gantt y más.' },
-    { q: '¿El DOCX es editable?', a: 'Sí. Recibes dos versiones: el PDF editorial con diseño profesional para leer y consultar, y el DOCX editable para personalizar, añadir notas, adaptar a tu proyecto y presentar a socios o inversores.' },
-    { q: '¿Hay garantía de devolución?', a: '30 días de garantía completa. Si no estás satisfecho con el contenido, te devolvemos el 100% de tu dinero. Sin preguntas, sin complicaciones.' },
-    { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Restaurante Gastronómico» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },
-  ],
+  faqs,
 
   cta: {
     heading: 'No Abras Tu Restaurante a Ciegas',
     subtitle: 'Todo lo que necesitas por menos de lo que cuesta una hora de consultoría.',
     items: [
-      'Guía completa PDF + DOCX (22 capítulos, 24 páginas)',
+      'Guía completa PDF + DOCX (22 capítulos)',
       '10 plantillas Excel con fórmulas',
       '8 checklists de apertura completos',
       'Business Plan modelo para bancos',
@@ -165,7 +171,7 @@ const data: GuiaData = {
     { label: 'Contacto', href: 'mailto:info@aichef.pro' },
   ],
 
-  updateNote: 'Producto actualizado · Versión 1.1 · agosto 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'guia-restaurante-gastronomico',
@@ -174,15 +180,9 @@ const data: GuiaData = {
 
   schema: {
     productName: 'Cómo Montar un Restaurante Gastronómico 65 Plazas — Guía España (Michelin · Sol Repsol)',
-    productDescription: 'Guía premium de 22 capítulos para montar un restaurante gastronómico: plan financiero, diseño cocina y sala, brigada, bodega, Michelin, Sol Repsol. Incluye 10 plantillas Excel, 8 checklists, business plan y manual de sala.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '85.00',
-    priceValidUntil: '2026-12-31',
-    faqs: [
-      { q: '¿Cuánto cuesta montar un restaurante gastronómico?', a: 'Entre 500.000€ y 900.000€ para 65 plazas de nivel medio-alto en capital de provincia española. La guía desglosa cada partida.' },
-      { q: '¿Incluye información sobre cómo aspirar a Estrella Michelin?', a: "Sí. Los capítulos 17-19 cubren Michelin, Sol Repsol y The World's 50 Best con criterios, proceso de inspección y estrategia." },
-      { q: '¿Las plantillas Excel incluyen fórmulas?', a: 'Sí. Plan financiero a 3 años, escandallos, menu engineering, cash flow, break-even y más. Todo con fórmulas encadenadas.' },
-      { q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?', a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Guía Restaurante Gastronómico» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.' },
-    ],
+    faqs,
     breadcrumb: [
       { name: 'AI Chef Pro', item: 'https://aichef.pro' },
       { name: 'Productos Digitales', item: 'https://aichef.pro/productos-digitales' },

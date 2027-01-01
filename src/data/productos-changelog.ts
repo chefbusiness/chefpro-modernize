@@ -248,9 +248,18 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-casual': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El PDF y el Word separan los sueldos brutos de cocina y sala del coste para la empresa. Se indica cómo aplicar el SMI de 2027 y comprobar el convenio.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -274,9 +283,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'guia-restaurante-gastronomico': {
-    version: '1.1.1',
-    updated: '2026-10-25',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El PDF y el Word separan los sueldos brutos de cocina y sala del coste para la empresa. Se indica cómo aplicar el SMI de 2027 y comprobar el convenio.',
+          'El Excel de turnos compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '1.1.1',
         date: '2026-10-25',
@@ -2100,9 +2119,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-catering-tematico-eventos': {
-    version: '2.2',
-    updated: '2026-10-12',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-10-12',
@@ -2131,9 +2160,18 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-chef-privado-showcooking-eventos': {
-    version: '1.1',
-    updated: '2026-08-22',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+        ],
+      },
       {
         version: '1.1',
         date: '2026-08-22',
@@ -2146,9 +2184,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-bar-restaurante': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2206,9 +2254,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-cafeteria': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2238,9 +2296,18 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-cocteleria-eventos': {
-    version: '1.1',
-    updated: '2026-08-22',
+    version: '1.2',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '1.2',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+        ],
+      },
       {
         version: '1.1',
         date: '2026-08-22',
@@ -2256,9 +2323,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-food-truck': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2288,9 +2365,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-paellero-eventos': {
-    version: '2.2',
-    updated: '2026-10-12',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-10-12',
@@ -2334,9 +2421,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-panaderia': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',
@@ -2478,9 +2575,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-parrillero-asador-eventos': {
-    version: '2.2',
-    updated: '2026-10-12',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-10-12',
@@ -2509,9 +2616,19 @@ export const PRODUCT_CHANGELOGS: Record<string, ProductChangelogData> = {
     ],
   },
   'plan-negocio-tapas-bar': {
-    version: '2.2',
-    updated: '2026-09-05',
+    version: '2.3',
+    updated: '2027-01-01',
     entries: [
+      {
+        version: '2.3',
+        date: '2027-01-01',
+        title: 'Edición 2027 · Mercado y presupuesto de personal',
+        changes: [
+          'La ficha inicial del documento explica cómo contrastar la demanda local con el Directorio Central de Empresas del INE, con datos a 1 de enero de 2026.',
+          'El plan incluye un cálculo de coste laboral con el SMI de 2027, la jornada y el convenio aplicable.',
+          'El Excel de planificación financiera compara los sueldos con 18.004 € brutos anuales a jornada completa y ajusta la referencia a la jornada de cada puesto.',
+        ],
+      },
       {
         version: '2.2',
         date: '2026-09-05',

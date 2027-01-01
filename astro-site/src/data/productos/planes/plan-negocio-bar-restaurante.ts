@@ -1,5 +1,5 @@
 // astro-site/src/data/productos/planes/plan-negocio-bar-restaurante.ts
-// LÍNEA PLANES (sub-línea A "planes de negocio") — producto de REFERENCIA. Copy VERBATIM de la SPA:
+// LÍNEA PLANES (sub-línea A "planes de negocio") — producto de REFERENCIA. Punto de partida de la SPA:
 //   · src/pages/PlanNegocioBarRestaurante.tsx (Helmet: SEO + 3 JSON-LD, orden de secciones, footer, AlreadyBought)
 //   · src/components/plan-negocio-bar-restaurante/*  (HeroSection, ContentGrid, WhySection, AuthorSection,
 //     BonusSection, BuyBox, GuaranteeSection, FaqAccordion, CtaFinal, StickyBar)
@@ -13,19 +13,50 @@
 //     que es EXACTAMENTE el par de este producto.
 //   · hero.titlePost se omite (Forma B: titlePre + gold + titleSubtitle en bloque).
 //
-// QUIRK VERBATIM: schema.faqs (FAQPage JSON-LD) = 5 preguntas (subconjunto), mientras que faqs on-page
-// (acordeón) = 6 preguntas. Cada bloque copiado según su origen en la SPA.
 import type { PlanNegocioData } from './types';
+import { fichaApertura, edicionApertura, preguntaEdicion } from '../ficha-apertura.ts';
+
+const apertura = fichaApertura('plan-negocio-bar-restaurante');
+const faqs = [
+  preguntaEdicion,
+  {
+    q: '¿Es un plan genérico o específico para bar-restaurante?',
+    a: 'Trabaja con la combinación de barra y comedor. Puedes desglosar la cocina, la sala, el personal de cada turno y los gastos de adecuación del local.',
+  },
+  {
+    q: '¿Puedo presentar este plan al banco o a inversores?',
+    a: 'Puedes usar la previsión a tres años y el desglose de la inversión para explicar el proyecto. Completa el modelo con presupuestos actuales y pregunta a tu entidad qué justificantes necesita.',
+  },
+  {
+    q: '¿Puedo modificar las cifras del Excel?',
+    a: 'Modifica los importes en la hoja de supuestos y conserva las fórmulas. Comprueba cómo cambian la cuenta de resultados y la tesorería al variar los salarios o el alquiler.',
+  },
+  {
+    q: '¿Qué trámites legales incluye el checklist de apertura?',
+    a: '64 trámites organizados en 7 fases: constitución de la SL (notaría, registro mercantil, Hacienda), licencias municipales (actividad, terraza, música), obra y acondicionamiento (proyecto técnico, licencia de obra), RRHH (contratos, Seg. Social, PRL), marketing pre-apertura y primeros 90 días de operación.',
+  },
+  {
+    q: '¿Cuál es la diferencia con planes de negocio gratuitos?',
+    a: 'Dispones del plan en Word, un modelo de Excel con escenarios y una lista de apertura. Puedes relacionar las ventas previstas con los costes de cocina, personal y alquiler.',
+  },
+  {
+    q: '¿Cómo funciona la garantía?',
+    a: '30 días. Si el plan de negocio no cumple tus expectativas, te devolvemos el 100 % de tu dinero. Sin preguntas, sin complicaciones. Queremos que abras tu restaurante con total confianza.',
+  },
+  {
+    q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
+    a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Bar-Restaurante» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
+  },
+];
 
 const data: PlanNegocioData = {
+  apertura,
   slug: 'plan-negocio-bar-restaurante',
   stripeEnvKey: 'VITE_STRIPE_PAYMENT_LINK_PLAN_BAR_RESTAURANTE',
 
   seo: {
-    title:
-      'Plan de Negocio: Bar-Restaurante — Plan Financiero Excel, Inversión Inicial y Checklist Apertura | AI Chef Pro',
-    description:
-      'Plan de negocio completo para abrir un bar-restaurante en España 2026. Plan financiero Excel con P&L 3 años, punto de equilibrio, escenarios. Checklist apertura con 64 trámites. Datos reales mercado español. €35.',
+    title: apertura.title,
+    description: apertura.description,
     keywords:
       'plan de negocio bar-restaurante, plan financiero restaurante España, abrir restaurante, checklist apertura restaurante, inversión inicial restaurante, punto de equilibrio hostelería, AI Chef Pro',
     ogImage: 'https://aichef.pro/og-plan-negocio-bar-restaurante.jpg',
@@ -34,37 +65,9 @@ const data: PlanNegocioData = {
   schema: {
     productName:
       'Plan de Negocio: Bar-Restaurante — Plan Financiero Excel, Inversión Inicial y Checklist Apertura',
-    productDescription:
-      'Plan de negocio completo para abrir un bar-restaurante en España. Incluye plan financiero Excel con P&L previsional a 3 años, inversión inicial detallada, punto de equilibrio, 3 escenarios financieros, cuadro de personal con Seg. Social, checklist de apertura con 64 trámites y análisis de mercado España 2026.',
+    productDescription: `${edicionApertura} · ${apertura.description}`,
     price: '35.00',
-    priceValidUntil: '2026-12-31',
-    // FAQPage schema (5 preguntas — subconjunto VERBATIM del Helmet; on-page tiene 6)
-    faqs: [
-      {
-        q: '¿Es un plan genérico o específico para bar-restaurante?',
-        a: 'Es 100% específico para bar-restaurante en España. Las partidas de inversión, los ratios financieros, los costes de personal y los trámites legales están adaptados al modelo de negocio de bar-restaurante con barra y sala, incluyendo licencias de hostelería españolas actualizadas a 2026.',
-      },
-      {
-        q: '¿Puedo presentar este plan al banco o a inversores?',
-        a: 'Sí. El plan financiero Excel incluye cuenta de resultados (P&L) previsional a 3 años, punto de equilibrio, análisis de viabilidad financiera y 3 escenarios. Es exactamente el formato que piden bancos e inversores.',
-      },
-      {
-        q: '¿Puedo modificar las cifras del Excel?',
-        a: 'Sí, todas las celdas son editables y las fórmulas se recalculan automáticamente. Puedes cambiar el alquiler, el número de cubiertos, el ticket medio, los salarios y cualquier partida de inversión.',
-      },
-      {
-        q: '¿Qué trámites legales incluye el checklist de apertura?',
-        a: '64 trámites en 7 fases: constitución de la SL, licencias municipales, obra y acondicionamiento, RRHH, marketing pre-apertura y primeros 90 días de operación.',
-      },
-      {
-        q: '¿Hay garantía de devolución?',
-        a: '30 días de garantía completa. 100% reembolso sin preguntas.',
-      },
-      {
-        q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-        a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Bar-Restaurante» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-      },
-    ],
+    faqs,
     breadcrumbName: 'Plan de Negocio: Bar-Restaurante',
   },
 
@@ -93,17 +96,16 @@ const data: PlanNegocioData = {
   },
 
   hero: {
-    badge: 'El plan de negocio más completo para abrir tu restaurante en España',
+    badge: edicionApertura,
     titlePre: 'Plan de Negocio: ',
     titleGold: 'Bar-Restaurante',
     titleSubtitle: 'Plan Financiero Excel, Inversión Inicial y Checklist de Apertura',
-    description:
-      'El plan de negocio completo para abrir un bar-restaurante en España. Plan financiero Excel con P&L a 3 años, inversión inicial detallada, punto de equilibrio, escenarios pesimista/realista/optimista y checklist de apertura con 64 trámites y licencias.',
+    description: 'Comprueba cuántos cubiertos necesitas para pagar el alquiler y el equipo. Prueba distintos niveles de ocupación y revisa cómo cambia la caja del primer año.',
     checkItems: [
       'Plan financiero Excel: P&L previsional a 3 años con fórmulas',
-      'Inversión inicial detallada por partidas (~80K-150K EUR)',
+      'Inversión inicial y fondo de maniobra por partidas',
       'Punto de equilibrio y análisis de viabilidad financiera',
-      'Checklist apertura: 64 trámites y licencias España 2026',
+      'Lista de apertura con 64 tareas',
       'Acceso inmediato + actualizaciones de por vida',
     ],
     ctaLabel: 'DESCARGAR PLAN DE NEGOCIO — €35',
@@ -111,15 +113,15 @@ const data: PlanNegocioData = {
 
   grid: {
     subtitle:
-      '9 secciones profesionales con datos reales del mercado español para construir la viabilidad financiera de tu bar-restaurante y presentarla a banco o inversores.',
+      'Compara el volumen de ventas de la barra y el comedor con el gasto de personal, el alquiler y el coste de producto.',
     templates: [
       { icon: 'FileSpreadsheet', title: 'Plan Financiero Excel (9 hojas)', desc: 'Hoja de supuestos que manda sobre todo el libro, P&L previsional a 3 años, inversión inicial, punto de equilibrio, escenarios, personal, tesorería mensual, cuadro de amortización del préstamo e instrucciones. Las celdas verdes se editan; el resto se calcula.' },
-      { icon: 'Coins', title: 'Inversión Inicial Detallada', desc: 'Local, cocina, sala, marketing, legal y fondo de maniobra desglosados (~133K EUR de referencia para bar-restaurante medio en España).' },
+      { icon: 'Coins', title: 'Inversión inicial por partidas', desc: 'Separa la adecuación, el equipamiento y la reserva para hacer frente a los primeros meses. Consulta el IVA de la inversión al calcular la necesidad de caja.' },
       { icon: 'TrendingUp', title: 'Punto de Equilibrio (Break-Even)', desc: 'Cuántos cubiertos al día necesitas para cubrir costes fijos, margen de contribución e interpretación de resultados con sensibilidad a ticket medio.' },
       { icon: 'BarChart3', title: 'Escenarios Financieros', desc: 'Tres escenarios — pesimista, realista y optimista — con diferentes ocupaciones y ticket medio para presentar a banco o inversores.' },
-      { icon: 'Users', title: 'Cuadro de Personal y Costes', desc: 'Salarios brutos por puesto, Seguridad Social al 33 %, 14 pagas y coste real por jefe de cocina, jefe de sala, cocineros, camareros y ayudantes.' },
+      { icon: 'Users', title: 'Coste de cocina y sala', desc: 'Modela el salario bruto de cada puesto y ajusta la cotización empresarial según el contrato.' },
       { icon: 'ShieldCheck', title: 'Checklist Apertura (7 fases)', desc: 'Constitución SL, licencias hostelería, obra y acondicionamiento, RRHH, marketing pre-apertura, obligaciones que hay que tener cerradas antes de abrir y primeros 90 días de operación.' },
-      { icon: 'Globe', title: 'Análisis de Mercado España 2026', desc: '81K+ restaurantes activos, ticket medio por comunidad, inversión media por tipo de local y tasa de cierre en los 3 primeros años.' },
+      { icon: 'Globe', title: 'Análisis de mercado', desc: 'Empresas de restauración y puestos de comidas en España, precios de la competencia y gasto por cliente.' },
       { icon: 'FileText', title: 'Instrucciones y Ratios de Referencia', desc: 'Food cost 28-32 %, personal inferior a 35 %, alquiler inferior a 10 % y datos sectoriales para comparar con tu proyecto y detectar desviaciones.' },
       { icon: 'Banknote', title: 'Plan de Financiación', desc: 'Opciones reales: ICO, ENISA, préstamo bancario, inversores privados, business angels y subvenciones autonómicas con orden recomendado de gestión.' },
     ],
@@ -133,12 +135,12 @@ const data: PlanNegocioData = {
 
   why: {
     subtitle:
-      'No es otra plantilla genérica. Es el plan financiero profesional con datos reales del mercado español para abrir un bar-restaurante con cabeza.',
+      'Anticipa qué ocurre con la caja si la reforma se encarece o el comedor tarda en llenarse.',
     reasons: [
-      { icon: 'FileSpreadsheet', title: 'Plan Financiero Profesional', desc: 'No es una plantilla genérica. Es un plan financiero Excel con P&L previsional a 3 años, fórmulas activas y celdas editables. Cambias el alquiler o el ticket medio y todo se recalcula automáticamente.' },
-      { icon: 'BarChart3', title: 'Datos Reales España 2026', desc: '81K+ restaurantes activos en España, ticket medio por comunidad autónoma, inversión media por tipo de local y tasa de cierre del sector en los primeros 3 años. No supuestos: cifras del mercado real.' },
-      { icon: 'ShieldCheck', title: 'Checklist Apertura Completo', desc: '64 trámites organizados en 7 fases: constitución SL, licencias hostelería, obra, RRHH, marketing pre-apertura y primeros 90 días. No te dejas nada pendiente.' },
-      { icon: 'Banknote', title: 'Listo para Banco e Inversores', desc: 'Es exactamente el formato que pide un banco para evaluar la financiación: P&L 3 años, punto de equilibrio, 3 escenarios, ratios financieros y plan de financiación. Pago único, sin suscripciones.' },
+      { icon: 'FileSpreadsheet', title: 'Plan financiero en Excel', desc: 'Modifica el alquiler y el ticket medio en la hoja de supuestos para ver cómo cambian los resultados del negocio.' },
+      { icon: 'BarChart3', title: 'Demanda de tu zona', desc: 'Contrasta los negocios del entorno con el número de clientes que necesitas en cada servicio.' },
+      { icon: 'ShieldCheck', title: 'Lista de apertura', desc: 'Distribuye las 64 tareas entre la constitución, los permisos, la obra, las contrataciones, el lanzamiento y la puesta en marcha.' },
+      { icon: 'Banknote', title: 'Solicitud de financiación', desc: 'Utiliza la previsión a tres años, el punto de equilibrio y los escenarios para explicar tu proyecto al banco.' },
     ],
     compatLabel: 'Compatible con cualquier software ofimático:',
     compatPills: [
@@ -164,15 +166,15 @@ const data: PlanNegocioData = {
         label: 'BONUS 1',
         title: 'Cuadro de Personal con Seg. Social',
         value: '€19',
-        desc: 'Cuadro completo de personal con salarios brutos, Seguridad Social al 33 %, 14 pagas y coste real por puesto: jefe de cocina, jefe de sala, cocineros, camareros y ayudantes.',
+        desc: 'Salarios de cocina y sala con pagas y cotizaciones desglosadas. Actualiza el convenio y los importes para cada puesto.',
         image: '/lovable-uploads/ai-gallery/plan-bar-restaurante-equipo.jpg',
       },
       {
         icon: 'BarChart3',
         label: 'BONUS 2',
-        title: 'Análisis de Mercado España 2026',
+        title: 'Análisis del mercado de restauración',
         value: '€19',
-        desc: 'Datos actualizados del sector: 81K+ restaurantes activos, ticket medio por comunidad autónoma, inversión media por tipo de local y tasa de cierre en los 3 primeros años.',
+        desc: 'Contrasta los datos del INE con la competencia de tu entorno y el gasto medio que necesitas por comensal.',
         image: '/lovable-uploads/ai-gallery/plan-bar-restaurante-interior.jpg',
       },
       {
@@ -201,36 +203,7 @@ const data: PlanNegocioData = {
   },
 
   // FAQ on-page (acordeón) — VERBATIM de FaqAccordion.tsx (6 preguntas; distinto subconjunto/texto que schema.faqs)
-  faqs: [
-    {
-      q: '¿Es un plan genérico o específico para bar-restaurante?',
-      a: 'Es 100 % específico para bar-restaurante en España. Las partidas de inversión, los ratios financieros, los costes de personal y los trámites legales están adaptados al modelo de negocio de bar-restaurante con barra y sala, incluyendo licencias de hostelería españolas actualizadas a 2026.',
-    },
-    {
-      q: '¿Puedo presentar este plan al banco o a inversores?',
-      a: 'Sí. El plan financiero Excel incluye cuenta de resultados (P&L) previsional a 3 años, punto de equilibrio, análisis de viabilidad financiera y 3 escenarios (pesimista, realista, optimista). Es exactamente el formato que piden bancos e inversores para evaluar la financiación de un restaurante.',
-    },
-    {
-      q: '¿Puedo modificar las cifras del Excel?',
-      a: 'Sí, todas las celdas son editables y las fórmulas se recalculan automáticamente. Puedes cambiar el alquiler, el número de cubiertos, el ticket medio, los salarios y cualquier partida de inversión para adaptarlo a tu proyecto concreto. Incluye hoja de instrucciones.',
-    },
-    {
-      q: '¿Qué trámites legales incluye el checklist de apertura?',
-      a: '64 trámites organizados en 7 fases: constitución de la SL (notaría, registro mercantil, Hacienda), licencias municipales (actividad, terraza, música), obra y acondicionamiento (proyecto técnico, licencia de obra), RRHH (contratos, Seg. Social, PRL), marketing pre-apertura y primeros 90 días de operación.',
-    },
-    {
-      q: '¿Cuál es la diferencia con planes de negocio gratuitos?',
-      a: 'Los planes gratuitos son plantillas genéricas sin datos reales. Este plan incluye cifras del mercado español 2026 (81K+ restaurantes, ticket medio, tasa de cierre), ratios financieros profesionales (food cost, personal, alquiler), cuadro de personal con Seg. Social y un checklist de trámites verificado con la legislación vigente.',
-    },
-    {
-      q: '¿Cómo funciona la garantía?',
-      a: '30 días. Si el plan de negocio no cumple tus expectativas, te devolvemos el 100 % de tu dinero. Sin preguntas, sin complicaciones. Queremos que abras tu restaurante con total confianza.',
-    },
-    {
-      q: '¿Sirve en México, Colombia, Argentina y el resto de Latinoamérica?',
-      a: 'Sí. Su contenido parte del marco profesional de España, que aporta rigor, y se adapta con facilidad. Con «Plan de Negocio Bar-Restaurante» recibes la Guía de Equivalencias para tu país, con 20 países: vocabulario, impuestos, normas sanitarias, aspectos laborales, licencias y unidades. Por ejemplo, «tesorería» es «flujo de efectivo» en México y «flujo de caja» en Argentina; «camarero» es «mesero» en México y «mozo» en Argentina. Si prefieres que lo adaptemos a la normativa de tu país, también lo hacemos como servicio: escríbenos a info@aichef.pro.',
-    },
-  ],
+  faqs,
 
   cta: {
     headingPre: 'Es Hora de Hacer Realidad tu ',
@@ -239,13 +212,13 @@ const data: PlanNegocioData = {
       'No dejes pasar esta oportunidad. Únete a emprendedores que ya abrieron su restaurante con un plan financiero profesional y un checklist de apertura completo.',
     items: [
       'Plan financiero Excel con P&L previsional a 3 años',
-      'Inversión inicial detallada (~133K EUR de referencia)',
+      'Inversión de ejemplo con fondo de maniobra',
       'Punto de equilibrio + 3 escenarios (pesimista/realista/optimista)',
-      'Checklist apertura con 64 trámites en 7 fases',
-      'Análisis de mercado España 2026 con ratios sectoriales',
+      'Checklist apertura con 64 tareas en 7 fases',
+      'Análisis de mercado y referencias de actividad del INE',
       'Plan de financiación: ICO, ENISA, banca, business angels',
       'BONUS: Cuadro Personal con Seg. Social (€19)',
-      'BONUS: Análisis de Mercado España 2026 (€19)',
+      'BONUS: Análisis de mercado en España (€19)',
       'BONUS: Guía de Equivalencias para tu país (€15)',
     ],
     ctaLabel: 'SÍ, QUIERO EL PLAN — €35',
@@ -271,7 +244,7 @@ const data: PlanNegocioData = {
     { href: '/plan-negocio-pizzeria', label: 'Plan de Negocio: Pizzería Napolitana' },
     { href: 'mailto:info@aichef.pro', label: 'Contacto' },
   ],
-  updateNote: 'Producto actualizado · Versión 2.2 · septiembre 2026',
+  updateNote: apertura.updateNote,
 
   alreadyBought: {
     product: 'plan-negocio-bar-restaurante',

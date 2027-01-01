@@ -17,6 +17,7 @@
 // FAQ, marquee de testimonios, formulario "¿ya compraste?") en <script> vanilla.
 import type { GuiaData } from '../../data/productos/guias/types';
 import Icon from '../Icon.astro';
+import EjemploApertura from './EjemploApertura.astro';
 // Segunda puerta de pago (NOWPayments). Stripe sigue siendo el CTA dorado PRINCIPAL; esto es el
 // botón secundario para quien no tiene tarjeta internacional. Se pinta SÓLO en los productos del
 // allowlist `CRYPTO_PRODUCTS` (env, scope builds): en las demás landings de la línea el componente
@@ -347,6 +348,8 @@ const nlSp = (s: string) => '\n' + s + ' ';
       </div>
     </div>
   </section>
+
+  {lang === 'es' && data.apertura && <EjemploApertura caso={data.apertura} />}
 
   {/* ===== 3. CompatibleAppsMarquee (variant tareas) — sólo si showCompatibleApps ===== */}
   {data.showCompatibleApps && (
