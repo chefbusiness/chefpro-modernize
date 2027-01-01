@@ -35,7 +35,7 @@ const first = items[0];
 
 {items.length > 0 && (
 <product-previews id="capturas" lang={en ? 'en' : undefined} role="region" aria-label={en ? `Preview of the ${product}` : `Vista previa de ${product}`} aria-roledescription={en ? 'carousel' : 'carrusel'}>
-  <h2>{heading} <em>{product}</em></h2>
+  <h2>{heading + ' '}<em>{product}</em></h2>
   <p data-kicker>{isBook
     ? (en ? 'A selection of sample pages' : 'Una selección de páginas de ejemplo')
     : (en ? 'Screenshots of the files with sample data' : 'Capturas de los archivos con datos de ejemplo')}</p>
