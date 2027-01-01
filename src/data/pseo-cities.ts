@@ -115,7 +115,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Lavapiés / La Latina', ticketMedio: '€20-40', notes: 'Tapas tradicionales + cocinas del mundo. Alquiler más asequible.' },
       { name: 'Tetuán / Cuatro Caminos', ticketMedio: '€18-35', notes: 'Zona emergente. Alquileres 40% menos que centro. Gentrificación gastronómica activa.' },
     ],
-    marketNotes: 'Madrid lidera España en aperturas y cierres de hostelería (~3.000 aperturas/año). Tendencias 2026: bistronomic, cocina latinoamericana premium (peruana, mexicana de autor), conceptos sostenibles, dark kitchens en perímetro. Concentración alta de restaurantes Michelin (~25 estrellas).',
+    marketNotes: 'Madrid lidera España en aperturas y cierres de hostelería (~3.000 aperturas/año). Tendencias 2027: bistronomic, cocina latinoamericana premium (peruana, mexicana de autor), conceptos sostenibles, dark kitchens en perímetro. Concentración alta de restaurantes Michelin (~25 estrellas).',
     sources: [
       'Hostelería de España — Anuario',
       'Ayuntamiento de Madrid — Ordenanza ALAR',
@@ -159,7 +159,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Poblenou', ticketMedio: '€25-55', notes: 'Zona emergente post-22@. Tech workers + lofts. Alquiler 30% menos que centro.' },
       { name: 'Sant Antoni', ticketMedio: '€28-55', notes: 'Renovado tras mercado. Mix locals + turistas. Gastronomía catalana moderna.' },
     ],
-    marketNotes: 'Barcelona tiene la moratoria PEUAT activa que restringe nuevas licencias en zonas saturadas — fundamental verificar antes de firmar contrato. Escena gastronómica en consolidación post-elBulli: Disfrutar (#1 World 50 Best 2024), Cinc Sentits, Suculent. Tendencias 2026: sostenibilidad, km 0 catalán (Empordà), vermut moderno, brunch mediterráneo, cocina mediterránea fusión, vinos naturales Penedès.',
+    marketNotes: 'Barcelona tiene la moratoria PEUAT activa que restringe nuevas licencias en zonas saturadas — fundamental verificar antes de firmar contrato. Escena gastronómica en consolidación post-elBulli: Disfrutar (#1 World 50 Best 2024), Cinc Sentits, Suculent. Tendencias 2027: sostenibilidad, km 0 catalán (Empordà), vermut moderno, brunch mediterráneo, cocina mediterránea fusión, vinos naturales Penedès.',
     sources: [
       'Departament de Salut Generalitat de Catalunya',
       'Ajuntament de Barcelona — PEUAT 2024',
@@ -198,7 +198,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Cabanyal', ticketMedio: '€20-45', notes: 'Frente al mar, gentrificación reciente. Mejor coste de entrada de Valencia capital.' },
       { name: 'Eixample / Gran Vía Marqués del Turia', ticketMedio: '€35-70', notes: 'Premium residencial. Target ejecutivos y familias alto poder.' },
     ],
-    marketNotes: 'Valencia con boom de aperturas post-COVID — World Design Capital 2022 + Capital Verde 2024 atrajeron turismo gastronómico. Costes 30-40% menores que Madrid/Barcelona. Tendencias 2026: arroz moderno (no solo paella), cocina mediterránea km 0, vermutería, brunch healthy mediterráneo.',
+    marketNotes: 'Valencia con boom de aperturas post-COVID — World Design Capital 2022 + Capital Verde 2024 atrajeron turismo gastronómico. Costes 30-40% menores que Madrid/Barcelona. Tendencias 2027: arroz moderno (no solo paella), cocina mediterránea km 0, vermutería, brunch healthy mediterráneo.',
     sources: [
       'Conselleria Sanitat Universal Generalitat Valenciana',
       'Ayuntamiento de Valencia — Ordenanza Municipal',
@@ -237,7 +237,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Los Remedios', ticketMedio: '€30-60', notes: 'Residencial alto. Restaurantes familiares premium, baja rotación clientela.' },
       { name: 'Nervión', ticketMedio: '€22-45', notes: 'Comercial + residencial medio. Buen ratio precio/visibilidad.' },
     ],
-    marketNotes: 'Sevilla con fuerte componente turístico (~3M visitantes/año, 9M pernoctaciones). Tapeo identitario. Costes muy bajos vs Madrid. Tendencias 2026: tapas creativas, fusión andaluza-internacional, vermut moderno, slow food km 0 sevillano. Ojo con saturación Centro: rotación de cierres alta.',
+    marketNotes: 'Sevilla con fuerte componente turístico (~3M visitantes/año, 9M pernoctaciones). Tapeo identitario. Costes muy bajos vs Madrid. Tendencias 2027: tapas creativas, fusión andaluza-internacional, vermut moderno, slow food km 0 sevillano. Ojo con saturación Centro: rotación de cierres alta.',
     sources: [
       'Junta de Andalucía — Sanidad Alimentaria',
       'Ayuntamiento de Sevilla — Ordenanza Municipal',
@@ -315,7 +315,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Bilbao La Vieja / San Francisco', ticketMedio: '€20-45', notes: 'Emergente, gentrificación, escena foodie joven. Alquileres más asequibles.' },
       { name: 'Deusto', ticketMedio: '€22-48', notes: 'Residencial universitario + familias. Restaurantes de barrio fieles.' },
     ],
-    marketNotes: 'Bilbao referente gastronómico mundial (Asador Etxebarri #1 Best 50, Mina, Mugaritz cercano). Guggenheim effect mantiene flujo turístico premium constante. Salarios 15-20% mayores que media española. Pintxo es identitario y barrera de entrada (calidad muy alta del estándar local). Tendencias 2026: alta cocina vasca de producto km 0, txakoli pairings, txuleta de vaca vieja, conservas premium.',
+    marketNotes: 'Bilbao referente gastronómico mundial (Asador Etxebarri #1 Best 50, Mina, Mugaritz cercano). Guggenheim effect mantiene flujo turístico premium constante. Salarios 15-20% mayores que media española. Pintxo es identitario y barrera de entrada (calidad muy alta del estándar local). Tendencias 2027: alta cocina vasca de producto km 0, txakoli pairings, txuleta de vaca vieja, conservas premium.',
     sources: [
       'Departamento Salud Gobierno Vasco',
       'Ayuntamiento de Bilbao — Ordenanza Municipal',
@@ -354,7 +354,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Universidad / Romareda', ticketMedio: '€18-35', notes: 'Estudiantes + residencial joven. Volumen alto, ticket bajo. Casual y fast-casual rentables.' },
       { name: 'Actur / Parque Goya', ticketMedio: '€20-40', notes: 'Residencial moderno expansión norte. Familias. Alquileres bajos.' },
     ],
-    marketNotes: 'Zaragoza con costes 35-45% menores que Madrid y mercado consolidado de baja rotación (clientela fiel multigeneracional). Población estable pero economía industrial sólida (Opel/PSA, logística). Tendencias 2026: tapa moderna evolución del tradicional Tubo, ternasco aragonés contemporáneo, vino DO Cariñena/Calatayud, productos km 0 aragoneses (jamón Teruel, aceite Bajo Aragón).',
+    marketNotes: 'Zaragoza con costes 35-45% menores que Madrid y mercado consolidado de baja rotación (clientela fiel multigeneracional). Población estable pero economía industrial sólida (Opel/PSA, logística). Tendencias 2027: tapa moderna evolución del tradicional Tubo, ternasco aragonés contemporáneo, vino DO Cariñena/Calatayud, productos km 0 aragoneses (jamón Teruel, aceite Bajo Aragón).',
     sources: [
       'Departamento Sanidad Gobierno de Aragón',
       'Ayuntamiento de Zaragoza — Ordenanza Municipal Actividades',
@@ -394,7 +394,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Juárez / Cuauhtémoc', ticketMedio: '$300-800 MXN', notes: 'Renovación urbana. Mezcalerías + cocina autor emergente. Mejor ratio precio/visibilidad centro.' },
       { name: 'Santa Fe', ticketMedio: '$400-1.200 MXN', notes: 'Corporativo lunes-viernes. Comida ejecutiva + cenas premium. Riesgo: vacío fines de semana.' },
     ],
-    marketNotes: 'CDMX es el mercado gastronómico líder de LATAM con 6 restaurantes en World\'s 50 Best Latam (Pujol, Quintonil, Sud777, Rosetta, Máximo, Em). Tendencias 2026: revalorización cocina mexicana de origen y producto endémico (huitlacoche, chinicuiles, hormigas chicatanas), mezcal y destilados nativos, omakase mexicano, fonda gourmet, sostenibilidad agrícola tradicional. Mercado muy competitivo en zonas premium — diferencial creativo es vital.',
+    marketNotes: 'CDMX es el mercado gastronómico líder de LATAM con 6 restaurantes en World\'s 50 Best Latam (Pujol, Quintonil, Sud777, Rosetta, Máximo, Em). Tendencias 2027: revalorización cocina mexicana de origen y producto endémico (huitlacoche, chinicuiles, hormigas chicatanas), mezcal y destilados nativos, omakase mexicano, fonda gourmet, sostenibilidad agrícola tradicional. Mercado muy competitivo en zonas premium — diferencial creativo es vital.',
     sources: [
       'CANIRAC — Cámara Nacional Industria de Restaurantes',
       'COFEPRIS — Comisión Federal Protección Riesgos Sanitarios',
@@ -433,7 +433,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Centro Histórico', ticketMedio: '$200-500 MXN', notes: 'Tradicional + turístico. Alquileres moderados pero normativa patrimonio.' },
       { name: 'Andares / Puerta de Hierro (Zapopan)', ticketMedio: '$500-1.300 MXN', notes: 'Zona corporate premium. Target ejecutivos + alto poder adquisitivo. Comparable Polanco CDMX.' },
     ],
-    marketNotes: 'Guadalajara cuna del tequila y birria, capital cultural de Occidente. Costes 30-40% menores que CDMX y mercado menos saturado. Tendencias 2026: birria moderna (caldo + taco), tequila pairings, cocina tapatía contemporánea, mezcal jalisciense, omakase y fine dining elevando la ciudad gastronómica. Andares concentra concepto premium nuevo.',
+    marketNotes: 'Guadalajara cuna del tequila y birria, capital cultural de Occidente. Costes 30-40% menores que CDMX y mercado menos saturado. Tendencias 2027: birria moderna (caldo + taco), tequila pairings, cocina tapatía contemporánea, mezcal jalisciense, omakase y fine dining elevando la ciudad gastronómica. Andares concentra concepto premium nuevo.',
     sources: [
       'CANIRAC Jalisco',
       'COFEPRIS — Aviso Funcionamiento',
@@ -511,7 +511,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Milenio III / Antea', ticketMedio: '$250-600 MXN', notes: 'Comercial moderno + plazas. Concepto familiar y casual rentables.' },
       { name: 'El Refugio / La Vista', ticketMedio: '$400-1.000 MXN', notes: 'Residencial premium emergente. Target ejecutivos y empresarios.' },
     ],
-    marketNotes: 'Querétaro es la ciudad de mayor crecimiento económico de México (clúster aeroespacial + tech + automotriz). Migración nacional alta (CDMX, Monterrey expats), demanda creciente. Vinos Valle Tequisquiapan / Bernal emergentes. Costes muy competitivos. Tendencias 2026: cocina queretana con producto local (xoconostle, queso Tequisquiapan), enoturismo gastronómico, fine dining de mercado, conceptos familiares premium.',
+    marketNotes: 'Querétaro es la ciudad de mayor crecimiento económico de México (clúster aeroespacial + tech + automotriz). Migración nacional alta (CDMX, Monterrey expats), demanda creciente. Vinos Valle Tequisquiapan / Bernal emergentes. Costes muy competitivos. Tendencias 2027: cocina queretana con producto local (xoconostle, queso Tequisquiapan), enoturismo gastronómico, fine dining de mercado, conceptos familiares premium.',
     sources: [
       'CANIRAC Querétaro',
       'COFEPRIS — Aviso Funcionamiento',
@@ -551,7 +551,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Chapinero Alto / La Macarena', ticketMedio: 'COP $40k-95k', notes: 'Foodie + autor + bohemio. Mejor zona aperturas creativas. Alquileres más bajos vs Zona G.' },
       { name: 'Salitre / Park Way', ticketMedio: 'COP $45k-100k', notes: 'Residencial alto. Familias clase alta. Restaurantes consolidados con clientela fiel.' },
     ],
-    marketNotes: 'Bogotá con escena gastronómica explosiva: Leo (Leonor Espinosa) #1 World\'s 50 Best Latin 2022, Mini-Mal, Sumá, El Chato consolidados. Tendencias 2026: cocina colombiana contemporánea con ingredientes endémicos amazónicos (asaí, copoazú, hormigas culonas), café especial origen Quindío/Huila, fusión afro-andina del Pacífico, sostenibilidad agropecuaria con campesinado. Mercado en plena expansión, lugar para concepto autor diferencial.',
+    marketNotes: 'Bogotá con escena gastronómica explosiva: Leo (Leonor Espinosa) #1 World\'s 50 Best Latin 2022, Mini-Mal, Sumá, El Chato consolidados. Tendencias 2027: cocina colombiana contemporánea con ingredientes endémicos amazónicos (asaí, copoazú, hormigas culonas), café especial origen Quindío/Huila, fusión afro-andina del Pacífico, sostenibilidad agropecuaria con campesinado. Mercado en plena expansión, lugar para concepto autor diferencial.',
     sources: [
       'INVIMA — Resolución 2674/2013',
       'Cámara de Comercio de Bogotá',
@@ -591,7 +591,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Envigado', ticketMedio: 'COP $30k-75k', notes: 'Tradicional paisa, residencial alto. Restaurantes familiares premium con clientela fiel.' },
       { name: 'Manila / La Strada', ticketMedio: 'COP $45k-110k', notes: 'Subzona El Poblado emergente. Aperturas autor + concepto. Alquileres altos pero crecientes.' },
     ],
-    marketNotes: 'Medellín capital nómada digital LATAM 2024-2026 (~30k extranjeros residiendo). Boom internacionalización gastronómica. Costes 25-35% menores que Bogotá. Tendencias 2026: trucha andina, café de origen Antioquia, arepas gourmet con masas alternativas, cocina paisa moderna (frijolada deconstructiva), cocina del Pacífico afrocolombiana, mercado coctelería autor con destilados nativos (viche, aguardiente).',
+    marketNotes: 'Medellín capital nómada digital LATAM 2024-2026 (~30k extranjeros residiendo). Boom internacionalización gastronómica. Costes 25-35% menores que Bogotá. Tendencias 2027: trucha andina, café de origen Antioquia, arepas gourmet con masas alternativas, cocina paisa moderna (frijolada deconstructiva), cocina del Pacífico afrocolombiana, mercado coctelería autor con destilados nativos (viche, aguardiente).',
     sources: [
       'INVIMA — Resolución 2674/2013',
       'Cámara de Comercio Medellín para Antioquia',
@@ -632,7 +632,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Villa Crespo / Chacarita', ticketMedio: 'USD $18-40', notes: 'Emergente, alquileres 40-50% más bajos. Mejor zona aperturas autor con presupuesto ajustado.' },
       { name: 'Puerto Madero', ticketMedio: 'USD $40-90', notes: 'Corporativo + turismo premium. Comida ejecutiva y cenas alta gama. Vista río.' },
     ],
-    marketNotes: 'Buenos Aires con escena reconocida internacionalmente: Don Julio (#1 Best 50 Latin), El Preferido, Mishiguene, Tegui. Inflación + brecha cambiaria crean oportunidades para extranjeros con dólares (poder adquisitivo 3-5x sobre local). Parrilla y carne argentina identitarias pero crece neo-cocina argentina con producto local. Tendencias 2026: parrilla autor con cortes alternativos, vino Mendoza/Patagonia pairings, cocina judía-argentina (Mishiguene), bodegones modernos.',
+    marketNotes: 'Buenos Aires con escena reconocida internacionalmente: Don Julio (#1 Best 50 Latin), El Preferido, Mishiguene, Tegui. Inflación + brecha cambiaria crean oportunidades para extranjeros con dólares (poder adquisitivo 3-5x sobre local). Parrilla y carne argentina identitarias pero crece neo-cocina argentina con producto local. Tendencias 2027: parrilla autor con cortes alternativos, vino Mendoza/Patagonia pairings, cocina judía-argentina (Mishiguene), bodegones modernos.',
     sources: [
       'AHRCC — Asociación de Hoteles, Restaurantes, Confiterías y Cafés',
       'Código Alimentario Argentino — ANMAT',
@@ -673,7 +673,7 @@ export const PSEO_CITIES: Record<string, CityData> = {
       { name: 'Ñuñoa', ticketMedio: 'CLP $15k-40k', notes: 'Residencial creciente, costes moderados. Mejor ratio para concepto local fiel.' },
       { name: 'Barrio Italia', ticketMedio: 'CLP $22k-55k', notes: 'Distrito gastronómico-diseño emergente. Aperturas autor + gastronomía + decoración.' },
     ],
-    marketNotes: 'Santiago con escena gastronómica madura: Boragó (Rodolfo Guzmán) #2 Best 50 Latin, Karai, 99, Ambrosía, Demencia. Chile país más caro LATAM pero también con poder adquisitivo más alto (clase media consolidada). Tendencias 2026: cocina chilena contemporánea con productos endémicos (merkén, piñones araucanos, locos, machas, mariscos australes Chiloé), wine pairings DO Maipo/Casablanca/Colchagua, fermentos pre-hispánicos (chicha mapuche), sostenibilidad pesca artesanal.',
+    marketNotes: 'Santiago con escena gastronómica madura: Boragó (Rodolfo Guzmán) #2 Best 50 Latin, Karai, 99, Ambrosía, Demencia. Chile país más caro LATAM pero también con poder adquisitivo más alto (clase media consolidada). Tendencias 2027: cocina chilena contemporánea con productos endémicos (merkén, piñones araucanos, locos, machas, mariscos australes Chiloé), wine pairings DO Maipo/Casablanca/Colchagua, fermentos pre-hispánicos (chicha mapuche), sostenibilidad pesca artesanal.',
     sources: [
       'SEREMI Salud Metropolitana — Reglamento Sanitario',
       'Servicio Impuestos Internos (SII)',
