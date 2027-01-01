@@ -2,7 +2,7 @@
 title: "IA para Restaurantes {year}: Guía por Áreas y Herramientas"
 description: "IA para restaurantes en {year}: qué herramienta usar en mermas, escandallos, carta, marketing y reservas, y por dónde empezar sin gastar de más."
 pubDate: 2026-03-13
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/05/pillar-restaurantes-destacada.jpg
 imageAlt: "Panel de IA en una cocina de restaurante"
@@ -23,7 +23,7 @@ faq:
     a: "Sí, y quizá más que en uno grande. Con una carta pequeña, cada plato pesa más en el margen total. Tener los escandallos al día, el inventario ajustado y las fichas técnicas listas para inspección te da un control absoluto con muy poco esfuerzo. La IA es proporcionalmente más útil cuanto más ajustado es el negocio."
 ---
 
-Si estás al frente de un restaurante, tienes dos problemas que te quitan el sueño: el margen y el tiempo. En 2026, la **ia para restaurantes** no es un experimento de laboratorio: es una caja de herramientas que ya está resolviendo justo eso, área por área, sin necesidad de infraestructuras complejas ni conocimientos técnicos. El dinero más rápido lo vas a recuperar donde más duele —mermas y food cost—, porque cada punto de eficiencia en un sector donde el margen neto rara vez llega al 10% se nota en la cuenta de resultados. Después, la automatización de tareas repetitivas (WhatsApp, reservas, reseñas) libera horas de personal cualificado. Esta guía recorre el restaurante de principio a fin, con tipos de herramienta concretos y criterios para elegir sin caer en humo.
+Si estás al frente de un restaurante, tienes dos problemas que te quitan el sueño: el margen y el tiempo. En 2027, la **ia para restaurantes** no es un experimento de laboratorio: es una caja de herramientas que ya está resolviendo justo eso, área por área, sin necesidad de infraestructuras complejas ni conocimientos técnicos. El dinero más rápido lo vas a recuperar donde más duele —mermas y food cost—, porque cada punto de eficiencia en un sector donde el margen neto rara vez llega al 10% se nota en la cuenta de resultados. Después, la automatización de tareas repetitivas (WhatsApp, reservas, reseñas) libera horas de personal cualificado. Esta guía recorre el restaurante de principio a fin, con tipos de herramienta concretos y criterios para elegir sin caer en humo.
 
 
 

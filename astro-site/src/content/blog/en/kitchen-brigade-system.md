@@ -2,7 +2,7 @@
 title: "Kitchen Brigade System: Chef Hierarchy"
 description: "The kitchen brigade system is the hierarchy of ranks and stations Escoffier formalized. See each role, classic vs modern and how small kitchens adapt it."
 pubDate: 2026-10-05
-modDate: 2026-11-14
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 image: /blog-assets/en/2026/10/kitchen-brigade-system-featured.jpg
@@ -162,7 +162,7 @@ A few practical rules I have seen work again and again:
 
 <figure class="wp-block-image size-large"><img decoding="async" src="/blog-assets/en/2026/10/kitchen-brigade-small-team.jpg" alt="A small restaurant kitchen team of three cross-trained cooks sharing stations before service" loading="lazy" width="1200" height="675"/></figure>
 
-Once the roles are set, the numbers follow. If you are not sure how many people each role needs for your volume, the [kitchen brigade calculator](https://aichef.pro/en/restaurant-brigade-calculator) estimates the recommended kitchen and front-of-house positions from your covers, service type and services per day. Your brigade is your biggest cost line, so it has to be built together with your budget and recipe costs. Our guide to [AI recipe costing and ingredient profit](https://aichef.pro/en/blog/ai-recipe-costing-ingredients-profit) walks through the cost side, and the [chef productivity tools for 2026](https://aichef.pro/en/blog/chef-productivity-tools-2026) cover the day-to-day tools that reduce the admin time your sous chef loses in the office.
+Once the roles are set, the numbers follow. If you are not sure how many people each role needs for your volume, the [kitchen brigade calculator](https://aichef.pro/en/restaurant-brigade-calculator) estimates the recommended kitchen and front-of-house positions from your covers, service type and services per day. Your brigade is your biggest cost line, so it has to be built together with your budget and recipe costs. Our guide to [AI recipe costing and ingredient profit](https://aichef.pro/en/blog/ai-recipe-costing-ingredients-profit) walks through the cost side, and the [chef productivity tools for 2027](https://aichef.pro/en/blog/chef-productivity-tools-2027) cover the day-to-day tools that reduce the admin time your sous chef loses in the office.
 
 Don't forget the people who are not on the line. Family meal is also a brigade moment: who cooks it, with what budget, using which trim. Our [staff meals prompt library](https://aichef.pro/en/blog/prompt-library-staff-meals) gives you ready-made ideas so it never becomes an afterthought.
 
@@ -182,7 +182,7 @@ Typical roles include:
 - **Executive pastry chef:** leads the pastry team for the whole hotel, including breakfast viennoiserie, banquet desserts and the restaurants.
 - **Support teams:** stewarding (led by a chief steward), butchery, purchasing and receiving, often with their own supervisors.
 
-For a hotel, the core challenge is communication across outlets: the banquet chef needs to know what the restaurant is using, and purchasing needs one version of the truth. If you are evaluating systems for a multi-outlet operation, our comparison of the [best restaurant management software in 2026](https://aichef.pro/en/blog/best-restaurant-management-software-2026) is a good place to start.
+For a hotel, the core challenge is communication across outlets: the banquet chef needs to know what the restaurant is using, and purchasing needs one version of the truth. If you are evaluating systems for a multi-outlet operation, our comparison of the [best restaurant management software in 2027](https://aichef.pro/en/blog/best-restaurant-management-software-2027) is a good place to start.
 
 ## Why the brigade still works (and where it fails)
 

@@ -2,7 +2,7 @@
 title: "Cómo se Utiliza la IA en la Gastronomía: 6 Usos Reales"
 description: "Descubre cómo se utiliza la IA en la gastronomía en {year}: los 6 usos reales en cocina —escandallos, costes, cartas y APPCC— y por dónde empezar desde 25 € al mes."
 pubDate: 2026-03-02
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/03/Como-se-utiliza-la-IA-en-la-Gastronomia-1.jpg
 imageAlt: "Cómo se utiliza la IA en la Gastronomía"
@@ -91,7 +91,7 @@ Esto no es una simple multiplicación de recetas. El agente entiende que para un
 
 La planificación semanal gana también en control de inventario. El responsable de compras le pasa al agente el stock actual del almacén y los menús previstos. La IA cruza los datos y genera una propuesta de pedido para el proveedor, con los cortes por día para que no falte ni un gramo de beurre blanc el viernes. Si un pescado no llega y hay que improvisar, se recalcula toda la producción en tiempo real.
 
-Si todavía no tienes claro todo lo que la IA puede hacer en un restaurante, aquí hemos recopilado [las mejores IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026). La idea no es que la máquina sustituya al jefe de compras, sino que llegue a la reunión con los números ya puestos.
+Si todavía no tienes claro todo lo que la IA puede hacer en un restaurante, aquí hemos recopilado [las mejores IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2027). La idea no es que la máquina sustituya al jefe de compras, sino que llegue a la reunión con los números ya puestos.
 
 ### 4. Marketing y contenido
 

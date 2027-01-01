@@ -28,7 +28,7 @@ const AnnouncementBar = () => {
     currentLanguage === 'es'
       ? '/pro-prompts-ebook'
       : currentLanguage === 'en'
-        ? '/en/blog/best-ai-tools-for-chefs-2026'
+        ? '/en/blog/best-ai-tools-for-chefs-2027'
         : '/blog/30-hacks-con-inteligencia-artificial-de-ai-chef-pro-para-mejorar-la-eficiencia-en-tu-cocina';
 
   return (

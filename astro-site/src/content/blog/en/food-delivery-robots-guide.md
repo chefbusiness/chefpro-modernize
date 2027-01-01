@@ -2,7 +2,7 @@
 title: "Food Delivery Robots: Technology, Companies, and What Restaurants Need to Know"
 description: "Autonomous food delivery robots are rolling out across US cities and campuses, fundamentally changing how restaurants reach their customers. The market is…"
 pubDate: 2026-04-03
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3337
@@ -338,7 +338,7 @@ imageAlt: "Autonomous food delivery robot on sidewalk in modern city neighborhoo
 <h2>Related Reading</h2>
 <ul>
 <li><a href="https://aichef.pro/en/blog/robotic-restaurants-robot-chefs-servers">Robotic Restaurants: How Robot Chefs and Servers Are Reshaping the Industry</a></li>
-<li><a href="https://aichef.pro/en/blog/restaurant-technology-2026-guide">Restaurant Technology 2026: The Definitive Guide</a></li>
+<li><a href="https://aichef.pro/en/blog/restaurant-technology-2027-guide">Restaurant Technology 2027: The Definitive Guide</a></li>
 <li><a href="https://aichef.pro/en/blog/ghost-kitchen-complete-guide">Ghost Kitchen Guide 2026</a></li>
 <li><a href="https://aichef.pro/en/blog/ghost-kitchen-technology-stack">Ghost Kitchen Technology Stack</a></li>
 <li><a href="https://aichef.pro/en/blog/virtual-kitchen-ai-launch-guide">How to Launch a Virtual Kitchen with AI</a></li>

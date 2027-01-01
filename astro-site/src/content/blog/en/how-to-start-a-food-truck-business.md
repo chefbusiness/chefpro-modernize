@@ -319,7 +319,7 @@ Private catering, such as weddings and corporate lunches, can smooth out slow we
 
 Food truck marketing is mostly about telling people where you will be: a weekly schedule posted on social media and your Google Business Profile, a recognizable wrap and a reason to come back. Your customers cannot visit a truck they cannot find.
 
-Post your location and hours on your Google Business Profile and on Instagram every time they change. Add a simple loyalty idea, such as a stamp card or a returning-customer treat, and ask happy customers for reviews while they are standing at the window. For more ideas, see our <a href="https://aichef.pro/en/blog/restaurant-marketing-strategy-2026">restaurant marketing strategy guide</a> and our <a href="https://aichef.pro/en/blog/restaurant-seo-complete-guide">restaurant SEO guide</a>.
+Post your location and hours on your Google Business Profile and on Instagram every time they change. Add a simple loyalty idea, such as a stamp card or a returning-customer treat, and ask happy customers for reviews while they are standing at the window. For more ideas, see our <a href="https://aichef.pro/en/blog/restaurant-marketing-strategy-2027">restaurant marketing strategy guide</a> and our <a href="https://aichef.pro/en/blog/restaurant-seo-complete-guide">restaurant SEO guide</a>.
 
 Here is a compact plan for the first 90 days.
 

@@ -2,7 +2,7 @@
 title: "Robotic Restaurants: How Robot Chefs and Servers Are Reshaping the Industry"
 description: "The automated restaurant is no longer a glimpse into a dystopian future—it’s happening right now in kitchens and dining rooms across the globe. The robotic…"
 pubDate: 2026-04-02
-modDate: 2026-10-18
+modDate: 2027-01-01
 category: ai-in-gastronomy
 lang: en
 wpId: 3333
@@ -262,7 +262,7 @@ faq:
 <hr style="margin: 48px 0;" />
 <h2>Related Reading</h2>
 <ul>
-<li><a href="https://aichef.pro/en/blog/restaurant-technology-2026-guide">Restaurant Technology 2026: The Definitive Guide</a></li>
+<li><a href="https://aichef.pro/en/blog/restaurant-technology-2027-guide">Restaurant Technology 2027: The Definitive Guide</a></li>
 <li><a href="https://aichef.pro/en/blog/smart-kitchen-technology-commercial">Smart Kitchen Technology for Commercial Kitchens</a></li>
 <li><a href="https://aichef.pro/en/blog/ghost-kitchen-technology-stack">Ghost Kitchen Technology Stack</a></li>
 <li><a href="https://aichef.pro/en/blog/ai-cooking-assistant-professional-chefs">AI Cooking Assistant for Professional Chefs</a></li>

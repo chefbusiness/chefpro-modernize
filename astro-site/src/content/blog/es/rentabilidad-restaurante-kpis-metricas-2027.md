@@ -1,15 +1,15 @@
 ---
-title: "Rentabilidad de un Restaurante: KPIs y Benchmarks 2026"
-description: "KPIs que miden la rentabilidad de un restaurante en 2026: food cost, prime cost y margen neto con fórmulas, benchmarks por tipo de local y plan de 30 días."
+title: "Rentabilidad de un Restaurante: KPIs y Benchmarks {year}"
+description: "KPIs que miden la rentabilidad de un restaurante en {year}: food cost, prime cost y margen neto con fórmulas, benchmarks por tipo de local y plan de 30 días."
 pubDate: 2026-04-05
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/b8-1.jpg
 imageAlt: "Propietario revisando panel financiero con graficos de ingresos"
 lang: es
 wpId: 3467
 faq:
-  - q: "¿Cuál es un margen de beneficio sano para un restaurante en 2026?"
+  - q: "¿Cuál es un margen de beneficio sano para un restaurante en 2027?"
     a: "En hostelería, un margen neto entre el 8 % y el 12 % se considera sano para la mayoría de modelos de servicio completo. Locales como cafeterías o pizzerías pueden alcanzar el 15-18 %, mientras que la alta gastronomía se mueve entre el 2 % y el 8 %. Lo importante es compararse con el benchmark de tu categoría, no con una cifra universal."
   - q: "¿Qué es el prime cost y por qué importa más que el food cost solo?"
     a: "El prime cost suma el coste de materia prima y el coste de personal. Representa los dos mayores gastos operativos y suele absorber entre el 55 % y el 65 % de las ventas. Mirar solo el food cost es engañoso: puedes tener un food cost impecable y aun así perder dinero porque la plantilla está sobredimensionada. El prime cost da la foto real."
@@ -109,7 +109,7 @@ Indica cuántas veces ocupas cada mesa por servicio. Una rotación baja con tick
 
 
 
-## Benchmarks de rentabilidad por tipo de local (2026)
+## Benchmarks de rentabilidad por tipo de local (2027)
 
 Cada modelo de negocio tiene su propia estructura de costes. Compararte con la categoría equivocada solo genera frustración. La tabla siguiente recoge los rangos que el sector considera sanos a día de hoy; no son promesas, sino referencias para que sepas dónde apretar.
 
@@ -191,7 +191,7 @@ Con 12.000 € de costes fijos al mes, ticket medio 25 € y coste variable 10 �
 
 Controlar los KPIs de rentabilidad de un restaurante exige datos precisos y actualizados, pero el día a día en cocina no da tregua para pasarse horas con hojas de cálculo. Ahí es donde las herramientas de IA bien aplicadas te devuelven el tiempo.
 
-Con [AI Chef Pro](https://aichef.pro/blog/mejores-ia-restaurantes-2026) tienes más de 70 agentes de IA culinarios que hablan español nativo y trabajan en 7 idiomas. Puedes generar escandallos con IA, calcular el food cost por plato o por periodo, simular la rentabilidad de la carta y ajustar recetas al instante. Todo sin depender de un consultor externo cada semana.
+Con [AI Chef Pro](https://aichef.pro/blog/mejores-ia-restaurantes-2027) tienes más de 70 agentes de IA culinarios que hablan español nativo y trabajan en 7 idiomas. Puedes generar escandallos con IA, calcular el food cost por plato o por periodo, simular la rentabilidad de la carta y ajustar recetas al instante. Todo sin depender de un consultor externo cada semana.
 
 Los planes se adaptan al volumen de cada cocina: el plan de entrada, Premium Pro, cuesta 25 €/mes (85.000 créditos); Plus, 50 €/mes (175.000 créditos); y Max ofrece créditos ilimitados por 95 €/mes o 950 €/año. Así puedes empezar sin riesgo y escalar cuando veas los resultados.
 

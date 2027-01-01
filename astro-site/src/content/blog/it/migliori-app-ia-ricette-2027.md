@@ -2,7 +2,7 @@
 title: "Le 7 migliori app di IA per creare ricette nel {year}"
 description: "Le 7 migliori app di IA per ricette nel {year}, rilette come agenti IA. A chi serve ognuna, senza voti inventati, e cosa controlla un ristorante."
 pubDate: 2026-10-22
-modDate: 2026-10-22
+modDate: 2027-01-01
 category: ia-in-gastronomia
 tags: ["migliori app ia ricette", "agenti ia cucina", "ricette ai"]
 image: /blog-assets/2026/10/it-7-app-ia-featured.jpg
@@ -10,18 +10,18 @@ imageAlt: "Sette piatti in uscita sul pass di una cucina, senza persone nell'inq
 lang: it
 translations:
   es: las-7-mejores-apps-de-ia-para-crear-recetas-de-cocina-en-2025-comparativa-completa
-  fr: meilleures-applications-ia-recettes-2026
-  de: beste-ki-apps-rezepte-2026
-  it: migliori-app-ia-ricette-2026
-  pt: melhores-aplicacoes-ia-receitas-2026
-  nl: beste-ai-apps-recepten-2026
+  fr: meilleures-applications-ia-recettes-2027
+  de: beste-ki-apps-rezepte-2027
+  it: migliori-app-ia-ricette-2027
+  pt: melhores-aplicacoes-ia-receitas-2027
+  nl: beste-ai-apps-recepten-2027
 faq:
-  - q: "Qual è la migliore app di IA per creare ricette nel 2026?"
+  - q: "Qual è la migliore app di IA per creare ricette nel 2027?"
     a: "Dipende da chi cucina. Per un'idea a cena bastano ChatGPT o un'app dispensa. Per un ristorante serve un agente che consegni scheda tecnica, allergeni e food cost. AI Chef Pro è fatto per questo: piano Premium Pro a 25 € al mese, 85.000 crediti, senza vincolo. Non pubblichiamo un voto sulle altre sei: non abbiamo rifatto un test a punti."
   - q: "Esiste un'IA per ricette gratuite?"
     a: "Gli assistenti generali hanno un accesso gratuito con limiti. ChefGPT si scarica gratis, ma chi lo pubblica scrive sull'App Store che le funzioni richiedono un abbonamento. AI Chef Pro non ha un piano gratuito: il primo è il Premium Pro, 25 € al mese. Una ricetta gratis che sbaglia un allergene costa più dell'abbonamento."
   - q: "Che differenza c'è tra un'app di ricette e un agente IA?"
-    a: "L'app di ricette propone un piatto, di solito per casa. L'agente IA culinario svolge un compito da cucina professionale: scheda, adattamento di un menu, costo materia, allergeni. Nel 2026 la ricerca «migliori app» mescola le due cose. In servizio conta il compito, non la chat."
+    a: "L'app di ricette propone un piatto, di solito per casa. L'agente IA culinario svolge un compito da cucina professionale: scheda, adattamento di un menu, costo materia, allergeni. Nel 2027 la ricerca «migliori app» mescola le due cose. In servizio conta il compito, non la chat."
   - q: "GialloZafferano è un'app di IA?"
     a: "No. È il ricettario italiano di riferimento, fatto di ricette scritte da persone. Compare nella stessa ricerca perché chi cerca «ricette» atterra lì. Va tenuto nel confronto proprio per non confonderlo con un generatore."
   - q: "Queste app servono in un ristorante?"
@@ -30,7 +30,7 @@ faq:
     a: "Sono una bozza. Dosi, cotture e allergeni si controllano in cucina. Nessuno strumento di questo elenco, AI Chef Pro compreso, sostituisce chi assaggia e firma."
 ---
 
-Se cerchi le 7 migliori app di IA per creare ricette nel 2026, la risposta breve è questa: la ricerca italiana mescola ricettari, chatbot e app di casa. Solo una voce dell'elenco è una suite di agenti per la ristorazione. ChatGPT, ChefGPT, SuperCook, Samsung Food e DishGen aiutano a decidere la cena. GialloZafferano è un archivio di ricette, non un'IA. AI Chef Pro serve a produrre una scheda, un costo e un menu.
+Se cerchi le 7 migliori app di IA per creare ricette nel 2027, la risposta breve è questa: la ricerca italiana mescola ricettari, chatbot e app di casa. Solo una voce dell'elenco è una suite di agenti per la ristorazione. ChatGPT, ChefGPT, SuperCook, Samsung Food e DishGen aiutano a decidere la cena. GialloZafferano è un archivio di ricette, non un'IA. AI Chef Pro serve a produrre una scheda, un costo e un menu.
 
 Non diamo voti in stelle e non ricopiamo i prezzi dei comparativi affiliati. Descriviamo il mestiere di ciascun prodotto, come si presenta a ottobre 2026. L'unico prezzo che citiamo è il nostro, pubblicato sui [prezzi](https://aichef.pro/it/prezzi): piano Premium Pro a 25 € al mese, 85.000 crediti, senza vincolo.
 
@@ -38,7 +38,7 @@ Non diamo voti in stelle e non ricopiamo i prezzi dei comparativi affiliati. Des
 
 ## Un'app di ricette non è un agente IA
 
-Nel 2026 «ia per ricette» e «ricette AI» coprono tre famiglie.
+Nel 2027 «ia per ricette» e «ricette AI» coprono tre famiglie.
 
 La prima è il chatbot generale. Descrivi il frigo, ti propone un piatto. Non conserva le schede e non conosce il tuo fornitore.
 

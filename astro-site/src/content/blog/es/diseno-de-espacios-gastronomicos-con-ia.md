@@ -76,7 +76,7 @@ wpId: 1845
 
 
 
-<p class="wp-block-paragraph">Para profundizar en cómo la IA está transformando cada aspecto de la gestión gastronómica, recomendamos consultar nuestra <a href="https://aichef.pro/blog/mejores-ia-restaurantes-2026" target="_blank" rel="noopener">guía de inteligencia artificial para restaurantes</a>.</p>
+<p class="wp-block-paragraph">Para profundizar en cómo la IA está transformando cada aspecto de la gestión gastronómica, recomendamos consultar nuestra <a href="https://aichef.pro/blog/mejores-ia-restaurantes-2027" target="_blank" rel="noopener">guía de inteligencia artificial para restaurantes</a>.</p>
 
 
 

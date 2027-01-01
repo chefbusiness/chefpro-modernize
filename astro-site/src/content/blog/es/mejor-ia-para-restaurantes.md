@@ -25,7 +25,7 @@ faq:
 
 Si has aterrizado aquí buscando un nombre, un enlace de afiliado o un veredicto rápido, te lo digo ya: no hay *una* mejor IA para restaurantes. La respuesta correcta es "depende". Depende de si tu prioridad es llenar la sala un martes de febrero o cuadrar el escandallo de un menú degustación que apenas cubre costes. Depende de si tienes tres empleados o cuarenta. Depende de si tu presupuesto para tecnología este trimestre es cero o 100 euros al mes.
 
-Lo que vas a encontrar en este artículo no es otro ranking de aplicaciones —para eso tenemos una [comparativa completa de herramientas de IA para restaurantes](https://aichef.pro/blog/mejores-ia-restaurantes-2026)—. Esto es un marco de decisión. Un método para que tú mismo determines qué tipo de IA necesita tu negocio, cómo evaluarla, cuánto pagar y por dónde empezar sin quemar dinero.
+Lo que vas a encontrar en este artículo no es otro ranking de aplicaciones —para eso tenemos una [comparativa completa de herramientas de IA para restaurantes](https://aichef.pro/blog/mejores-ia-restaurantes-2027)—. Esto es un marco de decisión. Un método para que tú mismo determines qué tipo de IA necesita tu negocio, cómo evaluarla, cuánto pagar y por dónde empezar sin quemar dinero.
 
 
 
@@ -208,6 +208,6 @@ Después de ver implementaciones fallidas y algunas muy rentables, estos son los
 
 ---
 
-Si después de leer esto quieres ver nombres concretos, comparar características y tener un panorama completo de lo que hay en el mercado, aquí tienes el [ranking completo de herramientas de IA para restaurantes](https://aichef.pro/blog/mejores-ia-restaurantes-2026). Allí analizamos más de una docena de opciones con sus puntos fuertes y débiles.
+Si después de leer esto quieres ver nombres concretos, comparar características y tener un panorama completo de lo que hay en el mercado, aquí tienes el [ranking completo de herramientas de IA para restaurantes](https://aichef.pro/blog/mejores-ia-restaurantes-2027). Allí analizamos más de una docena de opciones con sus puntos fuertes y débiles.
 
 Mi recomendación final de método es sencilla: **diagnostica tu cuello de botella → prueba gratis la categoría de IA que lo resuelve → mide resultados durante 15 días → escala solo si los números cuadran.** La tecnología está para servir a la cocina, no al revés.

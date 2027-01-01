@@ -135,7 +135,7 @@ Estos son los planes actuales:
 
 El plan AI Chef Premium Pro cuesta 25 € al mes, sin permanencia, y te da 85.000 créditos, suficiente para un uso profesional diario. Para equipos que prototipan menús con frecuencia, el plan Plus ofrece 175.000 créditos por 50 € al mes. Y si necesitas uso intensivo sin preocuparte por el contador, el plan Max incluye créditos ilimitados por 95 € al mes. Existe también la opción Max Anual (950 €/año) para quien prefiera facturación anual.
 
-Antes de elegir plan, conviene echar un vistazo a la [comparativa de herramientas de IA para restaurantes](https://aichef.pro/blog/mejores-ia-restaurantes-2026) y entender qué tipo de agente encaja mejor con tu operativa. Y si quieres empezar ya, puedes [contratar AI Chef Premium Pro aquí](https://app.aichef.pro/?utm_source=blog&utm_medium=body&utm_content=michelin).
+Antes de elegir plan, conviene echar un vistazo a la [comparativa de herramientas de IA para restaurantes](https://aichef.pro/blog/mejores-ia-restaurantes-2027) y entender qué tipo de agente encaja mejor con tu operativa. Y si quieres empezar ya, puedes [contratar AI Chef Premium Pro aquí](https://app.aichef.pro/?utm_source=blog&utm_medium=body&utm_content=michelin).
 
 ## Conclusión
 

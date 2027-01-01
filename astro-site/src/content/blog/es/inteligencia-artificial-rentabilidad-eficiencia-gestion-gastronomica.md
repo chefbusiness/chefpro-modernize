@@ -2,7 +2,7 @@
 title: "Rentabilidad de Restaurante con IA: 5 Palancas del Margen"
 description: "La inteligencia artificial que mueve la rentabilidad de un restaurante: 5 palancas del margen (costes, mermas, carta, personal, marketing) y un caso numérico."
 pubDate: 2026-01-25
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/01/rentabilidad-cocina-aichefpro-1.jpg
 imageAlt: "Cómo Transforma la Inteligencia Artificial la Rentabilidad y Eficiencia en la Gestión Gastronómica"
@@ -73,7 +73,7 @@ Reducir ese porcentaje a la mitad no es una utopía: es cuestión de medir, pred
 
 La ingeniería de menú clásica requiere horas de Excel. La IA automatiza los escandallos, los cruza con las ventas reales y te señala sin piedad los platos que hunden el margen y los que lo sostienen. Imagina una carta con 40 referencias donde descubres que tres entrantes representan el 12 % de las ventas pero aportan el 20 % del margen bruto, mientras que dos principales de pescado, con mucho volumen, tienen un margen inferior al 8 % por la fluctuación del precio de la materia prima. Con ese dato, reubicas los entrantes en la zona noble de la carta y reduces la presencia visual de los platos conflictivos, sin eliminarlos del todo si tienen valor estratégico.
 
-Reordenar la carta —destacar los platos rentables, reposicionar o eliminar los que no lo son— puede subir el margen global de la carta entre un 3 % y un 8 % sin tocar un solo ingrediente. Para entender el contexto de rentabilidad y los KPIs que mandan en 2026, revisa [los KPIs y benchmarks de rentabilidad de 2026](https://aichef.pro/blog/rentabilidad-restaurante-kpis-metricas-2026).
+Reordenar la carta —destacar los platos rentables, reposicionar o eliminar los que no lo son— puede subir el margen global de la carta entre un 3 % y un 8 % sin tocar un solo ingrediente. Para entender el contexto de rentabilidad y los KPIs que mandan en 2027, revisa [los KPIs y benchmarks de rentabilidad de 2027](https://aichef.pro/blog/rentabilidad-restaurante-kpis-metricas-2027).
 
 ### 4. Personal y Planificación de Turnos
 

@@ -2,7 +2,7 @@
 title: "15 Herramientas de IA para Chefs que Sí Usarás en {year}"
 description: "Las 15 herramientas de IA para chefs por oficio: creatividad, escandallos, fotografía, gestión y formación. AI Chef Premium Pro: 25 €/mes con 85.000 créditos."
 pubDate: 2025-12-26
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/12/15-herramientas-ia-para-chefs-2026-1.jpeg
 imageAlt: "15 Herramientas de IA que Todo Chef Debería Conocer en 2026 | AI Chef Pro"
@@ -25,7 +25,7 @@ faq:
 
 Si trabajas en cocina, ya sabes que el oficio va de repetir gestos con precisión y de tomar decisiones rápidas con poca información. Las herramientas de IA para chefs no vienen a cambiar eso: vienen a darte un segundo par de manos cuando toca crear un menú nuevo, cuadrar un escandallo o sacar contenido para redes sin que se te queme el fondo. Son asistentes, no chefs.
 
-En este artículo he reunido 15 herramientas de IA organizadas por las cinco áreas donde más tiempo gastamos a diario: creatividad e I+D, escandallos y costes, fotografía y contenido, gestión de cocina a pie de partida, y formación. No hablo aquí de plataformas de gestión del negocio —reservas, mermas globales, TPV— porque eso merece capítulo aparte (tienes el análisis completo en [las mejores IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026)). Esto va de la caja de herramientas del cocinero, la que te ayuda a pensar platos, controlar el food cost y formar al equipo sin salir de la partida.
+En este artículo he reunido 15 herramientas de IA organizadas por las cinco áreas donde más tiempo gastamos a diario: creatividad e I+D, escandallos y costes, fotografía y contenido, gestión de cocina a pie de partida, y formación. No hablo aquí de plataformas de gestión del negocio —reservas, mermas globales, TPV— porque eso merece capítulo aparte (tienes el análisis completo en [las mejores IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2027)). Esto va de la caja de herramientas del cocinero, la que te ayuda a pensar platos, controlar el food cost y formar al equipo sin salir de la partida.
 
 Cada categoría incluye tres tipos de herramienta con ejemplos concretos de uso. Al final te cuento por dónde empezar sin gastar de más, con los planes de AI Chef Pro —la plataforma que concentra buena parte de estas funciones en español y pensada para hostelería— y un FAQ para resolver las dudas que siempre aparecen.
 

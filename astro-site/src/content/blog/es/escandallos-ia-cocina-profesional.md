@@ -272,7 +272,7 @@ Mantener al día los escandallos de una carta con 40 platos es una tarea ingrata
 
 Con IA, el trabajo cambia de sitio: ya no rehaces fórmulas, revisas borradores. En AI Chef Pro escribes los precios del albarán y el agente te devuelve el coste por ración; Mermas GenCal anota la merma y el rendimiento de cada producto, y Calcula Pax pasa la receta a otro número de comensales. Tú contrastas el resultado con la báscula y el albarán antes del servicio. La IA no sustituye el criterio del cocinero: le quita la parte mecánica.
 
-Más abajo tienes cuándo compensa cada herramienta. Y si quieres el panorama general, échale un vistazo a [las herramientas de IA para restaurantes que están marcando la diferencia](https://aichef.pro/blog/mejores-ia-restaurantes-2026).
+Más abajo tienes cuándo compensa cada herramienta. Y si quieres el panorama general, échale un vistazo a [las herramientas de IA para restaurantes que están marcando la diferencia](https://aichef.pro/blog/mejores-ia-restaurantes-2027).
 
 
 

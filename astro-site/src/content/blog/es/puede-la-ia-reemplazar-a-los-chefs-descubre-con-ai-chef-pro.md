@@ -2,7 +2,7 @@
 title: "¿Puede la IA Reemplazar a los Chefs? La Respuesta Honesta"
 description: "¿Puede la IA reemplazar a los chefs? No: los amplifica. Un chef veterano explica qué automatiza la IA y qué es irreemplazable: paladar, criterio y oficio."
 pubDate: 2025-02-21
-modDate: 2026-08-31
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2025/02/Puede-la-Inteligencia-Artificial-reemplazar-a-los-Chefs.jpg
 imageAlt: "Puede la Inteligencia Artificial reemplazar a los Chefs"
@@ -91,7 +91,7 @@ Si tuviera que resumir el cambio en una frase: el chef pasa de operario multitar
 
 Esto tiene implicaciones reales en el día a día. Un chef que dedica tres horas diarias a escandallos, fichas y pedidos puede reducirlo a una hora de supervisión. Lo que gana son dos horas para estar en el pase, probar fondos, enseñar a un aprendiz o hablar con clientes. Eso no es perder control, es recuperar el mando donde importa.
 
-Para quien quiera explorar qué herramientas concretas existen en 2026, hay un artículo útil en el blog: [mejores IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026). No voy a hacer aquí un listado, pero sí digo una cosa: la diferencia entre usar estas herramientas y que ellas te usen a ti se llama saber preguntar. Y eso se entrena. Lo explico con detalle en esta guía sobre [cómo dirigir bien a la IA con buenos prompts](https://aichef.pro/blog/prompt-engineering-chefs-guia). No es ingeniería aeroespacial. Es aprender a dar instrucciones claras, como harías con cualquier persona que entra nueva en tu cocina.
+Para quien quiera explorar qué herramientas concretas existen en 2027, hay un artículo útil en el blog: [mejores IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2027). No voy a hacer aquí un listado, pero sí digo una cosa: la diferencia entre usar estas herramientas y que ellas te usen a ti se llama saber preguntar. Y eso se entrena. Lo explico con detalle en esta guía sobre [cómo dirigir bien a la IA con buenos prompts](https://aichef.pro/blog/prompt-engineering-chefs-guia). No es ingeniería aeroespacial. Es aprender a dar instrucciones claras, como harías con cualquier persona que entra nueva en tu cocina.
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Guía Restaurante Peruano</h3><p class="mt-2 text-muted-foreground">80 plazas: 20 capítulos, 8 plantillas Excel y manual de operaciones.</p><a href="/guia-restaurante-peruano?utm_source=blog&amp;utm_medium=banner&amp;utm_content=puede-la-ia-reemplazar-a-los-chefs-descubre-con-ai-chef-pro" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Guía Restaurante Peruano por €65</a></aside>
 

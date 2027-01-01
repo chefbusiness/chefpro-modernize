@@ -39,7 +39,7 @@ wpId: 3965
   <li><strong>Caos multi-local:</strong> si gestionas varios restaurantes, replicar tus checklists y saber qué pasa en cada uno sin llamar por teléfono es casi una quimera cuando dependes de papeles y hojas de cálculo dispersas.</li>
 </ul>
 
-<p>Este descontrol tiene un coste directo en <a href="https://aichef.pro/blog/rentabilidad-restaurante-kpis-metricas-2026">los KPIs que de verdad importan en un restaurante</a>: merma de producto, ineficiencia operativa, sanciones de sanidad, y lo peor, una experiencia de cliente inconsistente. Timlup ataca justo esa raíz.</p>
+<p>Este descontrol tiene un coste directo en <a href="https://aichef.pro/blog/rentabilidad-restaurante-kpis-metricas-2027">los KPIs que de verdad importan en un restaurante</a>: merma de producto, ineficiencia operativa, sanciones de sanidad, y lo peor, una experiencia de cliente inconsistente. Timlup ataca justo esa raíz.</p>
 
 <h2>Cómo funciona Timlup en 3 pasos</h2>
 

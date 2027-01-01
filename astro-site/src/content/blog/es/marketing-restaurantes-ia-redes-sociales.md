@@ -146,6 +146,6 @@ Si trabajas con AI Chef Pro, el plan **Premium Pro** te da 85.000 créditos al m
 
 Cuando el volumen de publicaciones crece, esos créditos cubren sin problemas la producción de contenidos de un restaurante con presencia activa en tres canales. Si además llevas la comunicación de varios locales o quieres generar recetas, cartas y contenido a diario, el plan **Plus** (50 €/mes, 175.000 créditos) te da más margen. Para equipos grandes o asesorías que necesitan créditos ilimitados, el plan **Max** cuesta 95 €/mes (o 950 €/año en su versión anual).
 
-Elegir la herramienta de IA adecuada marca la diferencia entre un sistema que te aligera el trabajo y uno que te hace perder el tiempo. [Aquí puedes comparar opciones](https://aichef.pro/blog/mejores-ia-restaurantes-2026) con criterios de hostelería real, no de oficina.
+Elegir la herramienta de IA adecuada marca la diferencia entre un sistema que te aligera el trabajo y uno que te hace perder el tiempo. [Aquí puedes comparar opciones](https://aichef.pro/blog/mejores-ia-restaurantes-2027) con criterios de hostelería real, no de oficina.
 
 Si quieres empezar hoy a generar tus copys, calendarios y respuestas a reseñas sin atarte a nada, [entra en AI Chef Pro](https://app.aichef.pro/?utm_source=blog&utm_medium=body&utm_content=marketing) y empieza con el plan AI Chef Premium Pro.

@@ -2,7 +2,7 @@
 title: "Die 7 besten KI-Apps für Rezepte {year}: Agenten statt Chat"
 description: "Die 7 besten KI-Apps für Rezepte {year}, gelesen als KI-Agenten für die Gastronomie. Ohne erfundene Noten: welches Werkzeug welche Aufgabe wirklich löst."
 pubDate: 2026-10-22
-modDate: 2026-10-22
+modDate: 2027-01-01
 category: ki-in-der-gastronomie
 tags: ["ki apps rezepte", "ki-agenten gastronomie", "rezept generator"]
 image: /blog-assets/2026/10/de-7-ki-apps-featured.jpg
@@ -10,27 +10,27 @@ imageAlt: "Sieben Teller auf dem Pass einer Profiküche, ohne Personen im Bild"
 lang: de
 translations:
   es: las-7-mejores-apps-de-ia-para-crear-recetas-de-cocina-en-2025-comparativa-completa
-  fr: meilleures-applications-ia-recettes-2026
-  de: beste-ki-apps-rezepte-2026
-  it: migliori-app-ia-ricette-2026
-  pt: melhores-aplicacoes-ia-receitas-2026
-  nl: beste-ai-apps-recepten-2026
+  fr: meilleures-applications-ia-recettes-2027
+  de: beste-ki-apps-rezepte-2027
+  it: migliori-app-ia-ricette-2027
+  pt: melhores-aplicacoes-ia-receitas-2027
+  nl: beste-ai-apps-recepten-2027
 faq:
-  - q: "Was sind die besten KI-Apps für Rezepte im Jahr 2026?"
+  - q: "Was sind die besten KI-Apps für Rezepte im Jahr 2027?"
     a: "Für das Abendessen zu Hause reichen ChatGPT, KptnCook oder eine Vorratssuche. Für ein Restaurant brauchen Sie einen KI-Agenten, der eine Rezeptkarte, Allergene und den Wareneinsatz liefert. AI Chef Pro ist für diese Aufgabe gebaut: Tarif Premium Pro 25 € im Monat, 85.000 Credits, ohne Bindung. Wir vergeben keine Noten für die anderen sechs. Einen Punkttest haben wir nicht wiederholt."
   - q: "Ist KptnCook eine KI-App?"
     a: "KptnCook ist zuerst eine Rezept-App mit täglich drei kostenlosen Rezepten, so steht es auf der eigenen Preisseite. Der KI-Assistent Skippi gehört zu den kostenpflichtigen Stufen. Es ist ein Werkzeug für den Haushalt, keine Kalkulation für die Gastronomie. Den Euro-Preis der Stufe nennen wir hier nicht: er steht beim Anbieter und ändert sich."
   - q: "Ist Chefkoch eine KI?"
     a: "Nein. Chefkoch ist die große deutsche Rezeptgemeinschaft. Sie taucht in derselben Suche auf, weil dort Rezepte stehen, nicht weil ein Agent sie erzeugt. Wer die beiden verwechselt, sucht am falschen Ort nach einer Kalkulation."
   - q: "Was unterscheidet eine Rezept-App von einem KI-Agenten?"
-    a: "Die App schlägt ein Gericht vor, meist für zu Hause. Der KI-Agent erledigt eine Aufgabe der Profiküche: Rezeptkarte, Speisekarte, Wareneinsatz, Allergene nach der Verordnung 1169/2011. 2026 mischt die Suche beides."
+    a: "Die App schlägt ein Gericht vor, meist für zu Hause. Der KI-Agent erledigt eine Aufgabe der Profiküche: Rezeptkarte, Speisekarte, Wareneinsatz, Allergene nach der Verordnung 1169/2011. 2027 mischt die Suche beides."
   - q: "Gibt es einen kostenlosen KI-Rezeptgenerator?"
     a: "Allgemeine Assistenten haben einen begrenzten Gratiszugang. ChefGPT lässt sich kostenlos laden; der Herausgeber schreibt im App Store, dass die Funktionen ein Abo brauchen. AI Chef Pro hat keinen Gratistarif. Der erste Tarif ist Premium Pro, 25 € im Monat."
   - q: "Sind KI-Rezepte verlässlich?"
     a: "Sie sind ein Entwurf. Mengen, Garzeiten und Allergene prüfen Sie in der Küche. Kein Werkzeug auf dieser Liste, auch AI Chef Pro nicht, ersetzt die Person, die abschmeckt und unterschreibt."
 ---
 
-Wenn Sie die 7 besten KI-Apps für Rezepte 2026 suchen, ist die kurze Antwort diese: Die deutsche Suche mischt Haushalts-Apps, Rezeptsammlungen und Chatbots. Für den Dienst am Abend brauchen Sie keinen weiteren Chat. Sie brauchen einen KI-Agenten, der eine Karte, einen Wareneinsatz und eine Allergenangabe liefert.
+Wenn Sie die 7 besten KI-Apps für Rezepte 2027 suchen, ist die kurze Antwort diese: Die deutsche Suche mischt Haushalts-Apps, Rezeptsammlungen und Chatbots. Für den Dienst am Abend brauchen Sie keinen weiteren Chat. Sie brauchen einen KI-Agenten, der eine Karte, einen Wareneinsatz und eine Allergenangabe liefert.
 
 Wir vergeben keine Sterne und übernehmen keine Preise aus Partnervergleichen. Wir beschreiben die Aufgabe jedes Produkts, so wie sie sich im Oktober 2026 zeigt. Den einzigen Preis, den wir nennen, veröffentlichen wir selbst auf der [Preisseite](https://aichef.pro/de/preise): Tarif Premium Pro, 25 € im Monat, 85.000 Credits, ohne Bindung.
 
@@ -38,7 +38,7 @@ Wir vergeben keine Sterne und übernehmen keine Preise aus Partnervergleichen. W
 
 ## Eine Rezept-App ist kein KI-Agent
 
-2026 fallen unter «KI Rezepte» drei Familien.
+2027 fallen unter «KI Rezepte» drei Familien.
 
 Die erste ist der allgemeine Chatbot. Sie beschreiben den Kühlschrank, er schlägt ein Gericht vor. Er speichert keine Rezeptkarten und kennt Ihren Lieferanten nicht.
 

@@ -2,7 +2,7 @@
 title: "De 7 beste AI-apps voor recepten in {year}"
 description: "De 7 beste AI-apps voor recepten in {year}, gelezen als AI-agents voor de horeca. Geen verzonnen scores: welke tool welke taak echt doet."
 pubDate: 2026-10-22
-modDate: 2026-10-22
+modDate: 2027-01-01
 category: ai-chef-pro
 tags: ["ai apps recepten", "ai-agents horeca", "recepten ai"]
 image: /blog-assets/2026/10/nl-7-ai-apps-featured.jpg
@@ -10,18 +10,18 @@ imageAlt: "Zeven borden op de passe van een professionele keuken, zonder mensen 
 lang: nl
 translations:
   es: las-7-mejores-apps-de-ia-para-crear-recetas-de-cocina-en-2025-comparativa-completa
-  fr: meilleures-applications-ia-recettes-2026
-  de: beste-ki-apps-rezepte-2026
-  it: migliori-app-ia-ricette-2026
-  pt: melhores-aplicacoes-ia-receitas-2026
-  nl: beste-ai-apps-recepten-2026
+  fr: meilleures-applications-ia-recettes-2027
+  de: beste-ki-apps-rezepte-2027
+  it: migliori-app-ia-ricette-2027
+  pt: melhores-aplicacoes-ia-receitas-2027
+  nl: beste-ai-apps-recepten-2027
 faq:
-  - q: "Wat zijn de beste AI-apps voor recepten in 2026?"
+  - q: "Wat zijn de beste AI-apps voor recepten in 2027?"
     a: "Voor het avondeten thuis volstaan ChatGPT, een voorraad-app of een bestaand receptenarchief zoals Allerhande. Voor een restaurant hebt u een AI-agent nodig die een receptkaart, allergenen en een kostprijs oplevert. AI Chef Pro is voor die taak gebouwd: Premium Pro, 25 euro per maand, 85.000 credits, zonder binding. Wij geven de andere zes geen score. Een puntenproef hebben wij niet overgedaan."
   - q: "Is Allerhande een AI-app?"
     a: "Nee. Allerhande is het receptenarchief van Albert Heijn. Het hoort in dit lijstje omdat de Nederlandse zoekopdracht naar recepten daar landt, niet omdat een agent het gerecht verzint. Een kostprijs vindt u er niet."
   - q: "Wat is het verschil tussen een recepten-app en een AI-agent?"
-    a: "Een app stelt een gerecht voor, meestal voor thuis. Een culinaire AI-agent voert een taak van de professionele keuken uit: kaart, menu, kostprijs, allergenen volgens verordening 1169/2011. In 2026 haalt de zoekopdracht die twee door elkaar."
+    a: "Een app stelt een gerecht voor, meestal voor thuis. Een culinaire AI-agent voert een taak van de professionele keuken uit: kaart, menu, kostprijs, allergenen volgens verordening 1169/2011. In 2027 haalt de zoekopdracht die twee door elkaar."
   - q: "Bestaat er een gratis AI voor recepten?"
     a: "Algemene assistenten hebben een beperkte gratis toegang. ChefGPT is gratis te downloaden; de uitgever schrijft in de App Store dat de functies een abonnement vragen. AI Chef Pro heeft geen gratis plan. Het eerste plan is Premium Pro, 25 euro per maand."
   - q: "Zijn deze apps bruikbaar in de horeca?"
@@ -30,7 +30,7 @@ faq:
     a: "Het zijn schetsen. Hoeveelheden, gaartijden en allergenen controleert u in de keuken. Geen enkel hulpmiddel op deze lijst, ook AI Chef Pro niet, vervangt degene die proeft en tekent."
 ---
 
-Zoekt u de 7 beste AI-apps voor recepten in 2026, dan is het korte antwoord dit: de Nederlandse zoekopdracht mengt kookarchieven, huishoud-apps en chatbots. Voor de service hebt u geen extra chat nodig. U hebt een AI-agent nodig die een kaart, een kostprijs en een allergeen oplevert.
+Zoekt u de 7 beste AI-apps voor recepten in 2027, dan is het korte antwoord dit: de Nederlandse zoekopdracht mengt kookarchieven, huishoud-apps en chatbots. Voor de service hebt u geen extra chat nodig. U hebt een AI-agent nodig die een kaart, een kostprijs en een allergeen oplevert.
 
 Wij geven geen sterren en nemen geen prijzen over uit partnervergelijkingen. Wij beschrijven de taak van elk product, zoals die in oktober 2026 zichtbaar is. De enige prijs die wij noemen, staat op onze eigen [prijspagina](https://aichef.pro/nl/prijzen): Premium Pro, 25 euro per maand, 85.000 credits, zonder binding.
 
@@ -38,7 +38,7 @@ Wij geven geen sterren en nemen geen prijzen over uit partnervergelijkingen. Wij
 
 ## Een recepten-app is geen AI-agent
 
-In 2026 vallen onder «AI recepten» drie families.
+In 2027 vallen onder «AI recepten» drie families.
 
 De eerste is de algemene chatbot. U beschrijft de koelkast, hij stelt een gerecht voor. Hij bewaart geen kaarten en kent uw leverancier niet.
 

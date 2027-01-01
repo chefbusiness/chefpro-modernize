@@ -1,11 +1,11 @@
 ---
-title: "Subida de Precios Alimentos: Protege tu Margen 2026"
+title: "Subida de Precios Alimentos: Protege tu Margen {year}"
 description: "Ante la subida de precios de alimentos en tu restaurante, protege el margen con reingeniería de recetas, sustituciones y repricing. Simula con IA."
 pubDate: 2026-02-22
-modDate: 2026-09-05
+modDate: 2027-01-01
 category: ia-en-gastronomia
 image: /blog-assets/2026/02/foodcost-ia-featured-1.jpg
-imageAlt: "Cómo proteger tu food cost con IA ante la subida de precios de alimentos en 2026"
+imageAlt: "Cómo proteger tu food cost con IA ante la subida de precios de alimentos en 2027"
 lang: es
 wpId: 3045
 faq:
@@ -29,7 +29,7 @@ El objetivo no es que el cliente pague más y se vaya con la sensación de que l
 
 
 
-<figure><img data-recalc-dims="1" decoding="async" src="/blog-assets/2026/02/foodcost-ia-1.jpg" alt="Gráfico de inflación de precios alimentos restaurantes 2026" style="width: 100%; max-width: 800px; display: block; margin: 30px auto; border-radius: 8px;"></figure>
+<figure><img data-recalc-dims="1" decoding="async" src="/blog-assets/2026/02/foodcost-ia-1.jpg" alt="Gráfico de inflación de precios alimentos restaurantes 2027" style="width: 100%; max-width: 800px; display: block; margin: 30px auto; border-radius: 8px;"></figure>
 
 
 
