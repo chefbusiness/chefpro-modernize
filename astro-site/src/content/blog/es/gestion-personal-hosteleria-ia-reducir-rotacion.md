@@ -2,7 +2,7 @@
 title: "Rotación de Personal en Hostelería: Cómo Reducirla con IA"
 description: "La rotación de personal en hostelería cuesta 3.000-5.000 € por baja. Por qué se van y cómo retenerlos con onboarding, turnos justos, formación e IA."
 pubDate: 2026-03-21
-modDate: 2027-01-01
+modDate: 2026-09-06
 category: ia-en-gastronomia
 image: /blog-assets/2026/03/gestion-personal-hosteleria-ia-1.jpg
 imageAlt: "Equipo de restaurante en reunión con gerente revisando turnos en pantalla digital"
@@ -143,7 +143,7 @@ La clave está en cómo lo integras: los agentes producen borradores en segundos
 
 Si quieres explorar todas las áreas donde la inteligencia artificial puede apoyar a un gerente, desde la gestión de equipos hasta la optimización de costes, en AI Chef Pro hemos desglosado [20 áreas clave donde la IA te puede ayudar en el día a día del restaurante](https://aichef.pro/blog/gerente-de-restaurante-20-areas-clave-donde-la-ia-te-puede-ayudar).
 
-Y si aún estás decidiendo qué herramientas encajan mejor en tu operativa, aquí tienes [un panorama actualizado de las mejores soluciones de IA para restaurantes en 2027](https://aichef.pro/blog/mejores-ia-restaurantes-2026).
+Y si aún estás decidiendo qué herramientas encajan mejor en tu operativa, aquí tienes [un panorama actualizado de las mejores soluciones de IA para restaurantes en 2026](https://aichef.pro/blog/mejores-ia-restaurantes-2026).
 
 <aside class="not-prose my-10 rounded-xl border border-accent/30 bg-accent/5 p-6"><p class="text-xs font-semibold uppercase tracking-wide text-accent">Producto digital · pago único, acceso de por vida</p><h3 class="mt-2 text-xl font-bold text-foreground">Manual del Manager de Restaurante</h3><p class="mt-2 text-muted-foreground">Operaciones, personas, números, servicio y ley: 20 capítulos y 7 Excel.</p><a href="/manual-manager-restaurante?utm_source=blog&amp;utm_medium=banner&amp;utm_content=gestion-personal-hosteleria-ia-reducir-rotacion" class="mt-4 inline-block rounded-lg bg-accent px-6 py-2.5 font-semibold text-accent-foreground transition-opacity hover:opacity-90">Ver Manual del Manager de Restaurante por €55</a></aside>
 
